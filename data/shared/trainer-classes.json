@@ -1,0 +1,311 @@
+{
+ "source": "trainer class names of the Generation 4 games in French, Spanish and Italian, from WikiDex, Poképédia and Pokémon Central (keyed by the English class name; German comes from the game copy)",
+ "generatedAt": "2026-11-28T20:23:07.000Z",
+ "classes": {
+  "Ace Trainer": {
+   "fr": "Topdresseur",
+   "es": "Entrenador guay",
+   "it": "Fantallenatore"
+  },
+  "Aroma Lady": {
+   "fr": "Aroma",
+   "es": "Señorita aroma",
+   "it": "Profumina"
+  },
+  "Artist": {
+   "fr": "Peintre",
+   "es": "Artista",
+   "it": "Artista"
+  },
+  "Battle Girl": {
+   "fr": "Combattante",
+   "es": "Luchadora",
+   "it": "Combat Girl"
+  },
+  "Beauty": {
+   "fr": "Canon",
+   "es": "Bella",
+   "it": "Bellezza"
+  },
+  "Belle & Pa": {
+   "fr": "Fille & Père",
+   "es": "Padre e hija",
+   "it": "Ranch Family"
+  },
+  "Bird Keeper": {
+   "fr": "Ornithologue",
+   "es": "Ornitóloga",
+   "it": "Avicoltrice"
+  },
+  "Black Belt": {
+   "fr": "Karatéka",
+   "es": "Karateka",
+   "it": "Cinturanera"
+  },
+  "Bug Catcher": {
+   "fr": "Scout",
+   "es": "Cazabichos",
+   "it": "Pigliamosche"
+  },
+  "Cameraman": {
+   "fr": "Caméraman",
+   "es": "Cámara",
+   "it": "Cameraman"
+  },
+  "Camper": {
+   "fr": "Campeur",
+   "es": "Campista",
+   "it": "Campeggista"
+  },
+  "Champion": {
+   "fr": "Maître",
+   "es": "Campeón",
+   "it": "Campione"
+  },
+  "Clown": {
+   "fr": "Bouffon",
+   "es": "Payaso",
+   "it": "Clown"
+  },
+  "Collector": {
+   "fr": "Collec",
+   "es": "Pokécolector",
+   "it": "Cerca PKMN"
+  },
+  "Commander": {
+   "fr": "Commandant",
+   "es": "Comandante",
+   "it": "Comandante"
+  },
+  "Cowgirl": {
+   "fr": "Cowgirl",
+   "es": "Vaquera",
+   "it": "Cow Girl"
+  },
+  "Cyclist": {
+   "fr": "Cycliste",
+   "es": "Ciclista",
+   "it": "Ciclista"
+  },
+  "Double Team": {
+   "fr": "Duo",
+   "es": "Dúo",
+   "it": "Doppioteam"
+  },
+  "Dragon Tamer": {
+   "fr": "Dracologue",
+   "es": "Domadragón",
+   "it": "Domadraghi"
+  },
+  "Elite Four": {
+   "fr": "Conseil 4",
+   "es": "Alto Mando",
+   "it": "Superquattro"
+  },
+  "Fisherman": {
+   "fr": "Pêcheur",
+   "es": "Pescador",
+   "it": "Pescatore"
+  },
+  "Galactic": {
+   "fr": "Sbire Galaxie",
+   "es": "Recluta del Equipo Galaxia",
+   "it": "Recluta Galassia"
+  },
+  "Galactic Boss": {
+   "fr": "Chef Galaxie",
+   "es": "Líder del Equipo Galaxia",
+   "it": "Capogalassia"
+  },
+  "Gentleman": {
+   "fr": "Gentleman",
+   "es": "Duque",
+   "it": "Gentiluomo"
+  },
+  "Guitarist": {
+   "fr": "Guitariste",
+   "es": "Guitarrista",
+   "it": "Chitarrista"
+  },
+  "Hiker": {
+   "fr": "Montagnard",
+   "es": "Montañero",
+   "it": "Avventuriero"
+  },
+  "Idol": {
+   "fr": "Star",
+   "es": "Famosa",
+   "it": "Pop star"
+  },
+  "Jogger": {
+   "fr": "Joggeur",
+   "es": "Corredor",
+   "it": "Podista"
+  },
+  "Lady": {
+   "fr": "Mademoiselle",
+   "es": "Damisela",
+   "it": "Lady"
+  },
+  "Lass": {
+   "fr": "Fillette",
+   "es": "Chica",
+   "it": "Pupa"
+  },
+  "Leader": {
+   "fr": "Champion d'Arène",
+   "es": "Líder de Gimnasio",
+   "it": "Capopalestra"
+  },
+  "Ninja Boy": {
+   "fr": "Ninja Fan",
+   "es": "Chico ninja",
+   "it": "Ninja Boy"
+  },
+  "Parasol Lady": {
+   "fr": "Sœur Parasol",
+   "es": "Dama parasol",
+   "it": "Ombrellina"
+  },
+  "Picnicker": {
+   "fr": "Pique-Nique",
+   "es": "Dominguera",
+   "it": "Picnic Girl"
+  },
+  "Poké Kid": {
+   "fr": "Poké Enfant",
+   "es": "Pokéchica",
+   "it": "Poké Bimba"
+  },
+  "Pokéfan": {
+   "fr": "Pokéfan",
+   "es": "Pokéfan",
+   "it": "Pokéfan"
+  },
+  "Pokémon Breeder": {
+   "fr": "Éleveur",
+   "es": "Criapokémon",
+   "it": "Alleva PKMN"
+  },
+  "Pokémon Ranger": {
+   "fr": "PKMN Ranger",
+   "es": "Pokémon Ranger",
+   "it": "PKMN Scout"
+  },
+  "Pokémon Trainer": {
+   "fr": "Dresseur de Pokémon",
+   "es": "Entrenador Pokémon",
+   "it": "Allenatore"
+  },
+  "Policeman": {
+   "fr": "Agent",
+   "es": "Policía",
+   "it": "Guardia"
+  },
+  "Psychic": {
+   "fr": "Kinésiste",
+   "es": "Médium",
+   "it": "Psiche"
+  },
+  "Rancher": {
+   "fr": "Fermier",
+   "es": "Ranchero",
+   "it": "Fattore"
+  },
+  "Rich Boy": {
+   "fr": "Richard",
+   "es": "Niño bien",
+   "it": "Elegantone"
+  },
+  "Roughneck": {
+   "fr": "Loubard",
+   "es": "Calvo",
+   "it": "Zuccapelata"
+  },
+  "Ruin Maniac": {
+   "fr": "Ruinemaniac",
+   "es": "Ruinamaníaco",
+   "it": "Scoprirovine"
+  },
+  "Sailor": {
+   "fr": "Marin",
+   "es": "Marinero",
+   "it": "Marinaio"
+  },
+  "School Kid": {
+   "fr": "Élève",
+   "es": "Escolar",
+   "it": "Scolaro"
+  },
+  "Scientist": {
+   "fr": "Scientifique",
+   "es": "Científico",
+   "it": "Scienziato"
+  },
+  "Sis and Bro": {
+   "fr": "Frère et Sœur",
+   "es": "Hermanos",
+   "it": "Fratellini"
+  },
+  "Skier": {
+   "fr": "Skieur",
+   "es": "Esquiador",
+   "it": "Sciatore"
+  },
+  "Swimmer♀": {
+   "fr": "Nageuse",
+   "es": "Nadadora",
+   "it": "Nuotatrice"
+  },
+  "Swimmer♂": {
+   "fr": "Nageur",
+   "es": "Nadador",
+   "it": "Nuotatore"
+  },
+  "Tower Tycoon": {
+   "fr": "Aigle Tour",
+   "es": "As del Frente Batalla",
+   "it": "Boss Torre"
+  },
+  "Tuber": {
+   "fr": "Flotteur",
+   "es": "Playero",
+   "it": "Ciambellino"
+  },
+  "Twins": {
+   "fr": "Jumelles",
+   "es": "Gemelas",
+   "it": "Gemelle"
+  },
+  "Veteran": {
+   "fr": "Vénérable",
+   "es": "Veterano",
+   "it": "Veterano"
+  },
+  "Waiter": {
+   "fr": "Serveur",
+   "es": "Camarero",
+   "it": "Cameriere"
+  },
+  "Waitress": {
+   "fr": "Serveuse",
+   "es": "Camarera",
+   "it": "Cameriera"
+  },
+  "Worker": {
+   "fr": "Ouvrier",
+   "es": "Obrero",
+   "it": "Lavoratore"
+  },
+  "Young Couple": {
+   "fr": "Jeune Couple",
+   "es": "Pareja joven",
+   "it": "Coppietta"
+  },
+  "Youngster": {
+   "fr": "Gamin",
+   "es": "Joven",
+   "it": "Bullo"
+  }
+ }
+}
