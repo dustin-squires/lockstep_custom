@@ -339,6 +339,12 @@ export function getAbilityNames(): Record<string, NamedEntry> {
 export function getNatures(): Record<string, NatureEntry> {
   return readJson<{ natures: Record<string, NatureEntry> }>("natures.json").natures;
 }
+// Items only a ROM hack has (Platinum Kaizo's Berserk Gene): data/games/<id>/custom-items.json,
+// { "<slug>": { names: { en } } }, English names only like custom-moves.json.
+export function getPackItems(gameId: string): Record<string, NamedEntry> | null {
+  const file = path.join(gameDir(gameId), "custom-items.json");
+  return fs.existsSync(file) ? (parseFileCached(file) as Record<string, NamedEntry>) : null;
+}
 
 export function getPackTmCompat(gameId: string): TmCompatTable | null {
   const file = path.join(gameDir(gameId), "tm-compat.json");

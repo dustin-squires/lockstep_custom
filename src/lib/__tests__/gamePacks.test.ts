@@ -37,7 +37,9 @@ function packContext(dir: string, game: { dexLimit: number }): PackContext {
   for (const p of pokemon) if ((p.baseId ?? p.id) <= game.dexLimit) species.add(p.id);
   const custom = path.join(dir, "custom-moves.json");
   const moves = new Set([...allMoves, ...(existsSync(custom) ? Object.keys(read(custom)) : [])]);
-  return { ...ctx, speciesIds: species, moveIds: moves, itemIds, abilityIds, natureIds };
+  const ownItems = path.join(dir, "custom-items.json");
+  const items = existsSync(ownItems) ? new Set([...itemIds, ...Object.keys(read(ownItems))]) : itemIds;
+  return { ...ctx, speciesIds: species, moveIds: moves, itemIds: items, abilityIds, natureIds };
 }
 
 describe("game packs in data/games", () => {

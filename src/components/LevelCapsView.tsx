@@ -1,5 +1,7 @@
 "use client";
 
+import { TrainerCard } from "@/components/RouteKnowledge";
+import type { KnowledgeData, ShownTrainer } from "@/lib/battleKnowledge";
 import { useEffect, useId, useRef, useState, useTransition, type ReactNode } from "react";
 import { useRouter } from "next/navigation";
 import type { LevelCap } from "@/lib/data";
@@ -94,6 +96,7 @@ export function LevelCapsView({
   includeKanto = true,
   teamOffset,
   players,
+  opponents = null,
 }: {
   runKey: string;
   lang: Lang;
@@ -107,6 +110,9 @@ export function LevelCapsView({
   players: Player[];
   // Folder under public/trainers/ for game-specific avatars (see TrainerSprite).
   trainerSet: string;
+  // The opponents' teams by level-cap id, when the run plays the game
+  // unrandomized and the pack knows them (knowledgeData.ts getCapOpponents).
+  opponents?: { byCap: Record<number, ShownTrainer[]>; names: KnowledgeData["names"] } | null;
 }) {
   const router = useRouter();
   const t = translations[lang].levelcaps;
@@ -118,6 +124,7 @@ export function LevelCapsView({
   const bandRef = useRef<HTMLOListElement>(null);
   const scrolledOnce = useRef(false);
   const bandId = useId();
+  const opponentsId = useId();
   // Whether the band can scroll further either way, for the arrows.
   const [ends, setEnds] = useState({ start: true, end: true });
   const measureEnds = () => {
@@ -349,10 +356,11 @@ export function LevelCapsView({
 
       <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_20rem]">
         {next ? (
-          // Named "Next fight: <trainer>" for assistive tech; on screen the
-          // band's "you are here" and the button say what this is.
-          // The accent frame is the "you are here" flag's colour: this is
-          // that station, large.
+          <div className="flex flex-col gap-3 self-start lg:w-full">
+          {/* Named "Next fight: <trainer>" for assistive tech; on screen the
+              band's "you are here" and the button say what this is.
+              The accent frame is the "you are here" flag's colour: this is
+              that station, large. */}
           <section
             aria-label={`${t.nextFight}: ${levelCapName(next, lang)}`}
             className="flex flex-col gap-4 self-start rounded-md border-2 border-accent bg-panel p-4 sm:flex-row sm:items-center sm:gap-6 sm:p-6 lg:w-full"
@@ -394,6 +402,32 @@ export function LevelCapsView({
               </Button>
             </div>
           </section>
+          {/* The opponent's team from the game data, only for a run that plays
+              unrandomized; a rival's team follows the players' starters. */}
+          {opponents && (opponents.byCap[next.id]?.length ?? 0) > 0 && (
+            <section aria-labelledby={opponentsId}>
+              <h3 id={opponentsId} className="mb-1.5 text-xs font-semibold text-ink-muted">
+                {translations[lang].knowledge.opponentTeam}
+              </h3>
+              <ul className="space-y-2">
+                {opponents.byCap[next.id].map((trainer, i) => (
+                  <li key={i}>
+                    <TrainerCard
+                      lang={lang}
+                      trainer={trainer}
+                      names={opponents.names}
+                      playerLabel={playerLabel}
+                      soloRun={players.length < 2}
+                    />
+                  </li>
+                ))}
+              </ul>
+              {opponents.byCap[next.id].some((trainer) => trainer.forPlayers) && (
+                <p className="mt-1.5 text-xs text-ink-subtle">{translations[lang].knowledge.starterInfo}</p>
+              )}
+            </section>
+          )}
+          </div>
         ) : (
           <section className="flex items-center gap-3 self-start rounded-md border border-success-line bg-success-bg p-4 sm:p-6">
             <CheckIcon className="h-6 w-6 text-success" />

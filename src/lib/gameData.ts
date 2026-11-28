@@ -25,6 +25,12 @@ import {
   getPackTmCompat,
   getPackEncounters,
   getPackTrainers,
+  getPackItems,
+  getItemNames,
+  getAbilityNames,
+  getNatures,
+  type NamedEntry,
+  type NatureEntry,
   getTmCompat,
   getSpeciesData,
   getSpeciesList,
@@ -268,6 +274,17 @@ export function getEncountersForGame(game: GameInfo): EncounterTable | null {
 
 export function getTrainersForGame(game: GameInfo): TrainerTable | null {
   return getPackTrainers(game.id);
+}
+
+// The names an opponent team's held item, ability and nature are shown with:
+// the shared tables plus the pack's own items (custom-items.json).
+export function getBattleNamesForGame(game: GameInfo): {
+  items: Record<string, NamedEntry>;
+  abilities: Record<string, NamedEntry>;
+  natures: Record<string, NatureEntry>;
+} {
+  const own = getPackItems(game.id);
+  return { items: own ? { ...getItemNames(), ...own } : getItemNames(), abilities: getAbilityNames(), natures: getNatures() };
 }
 
 // The damaging-type coverage table (type -> lowest level). For a pack with its

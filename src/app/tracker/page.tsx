@@ -9,6 +9,7 @@ import { getRoutesForRun } from "@/lib/runRoutes";
 import { getLang } from "@/lib/i18n/getLang";
 import { tabMetadata } from "@/lib/pageMetadata";
 import { TrackerView } from "@/components/TrackerView";
+import { getKnowledgeData } from "@/lib/knowledgeData";
 import { RunProviders } from "@/components/RunProviders";
 import { RunLanding } from "@/components/RunLanding";
 
@@ -49,6 +50,7 @@ export default async function TrackerPage({
           encounters={encounters}
           fusionEnabled={Boolean(game.fusion)}
           englishOnly={game.kind === "romhack"}
+          knowledge={getKnowledgeData(game, settings, lang)}
         />
       </div>
     </RunProviders>

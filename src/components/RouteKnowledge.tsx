@@ -1,0 +1,245 @@
+"use client";
+
+import type { Player } from "@/generated/prisma/enums";
+import type { EncounterSlot, TrainerMon } from "@/lib/battleData";
+import type { KnowledgeData, ShownTrainer } from "@/lib/battleKnowledge";
+import { translations, type Lang } from "@/lib/i18n/dictionary";
+import { useBlindflug } from "@/components/BlindflugProvider";
+import { usePokemonDetail } from "@/components/PokemonDetailProvider";
+import { PokemonSprite } from "@/components/PokemonSprite";
+import { Badge } from "@/components/ui/Badge";
+
+type Names = KnowledgeData["names"];
+
+// What a place offers and who fights there, from the game data
+// (encounters.json / trainers.json), under a route's editors on the Encounter
+// tab. Both lists start collapsed: the editors stay the tray's main content.
+export function RouteKnowledge({
+  lang,
+  slots,
+  trainers,
+  names,
+  lockedSpecies,
+  playerLabel,
+  soloRun,
+}: {
+  lang: Lang;
+  slots: readonly EncounterSlot[];
+  trainers: readonly ShownTrainer[];
+  names: Names;
+  // Species the Species Clause has used up for every player (clauseView).
+  lockedSpecies: (pokemonId: number) => boolean;
+  playerLabel: (player: Player) => string;
+  soloRun: boolean;
+}) {
+  const t = translations[lang].knowledge;
+  if (slots.length === 0 && trainers.length === 0) return null;
+  return (
+    <div className="divide-y divide-line border-t border-line bg-panel">
+      {slots.length > 0 && (
+        <details className="group">
+          <summary className="cursor-pointer list-none [&::-webkit-details-marker]:hidden px-3 py-2 text-sm font-semibold text-ink-muted hover:bg-hover hover:text-ink sm:px-4">
+            <Chevron /> {t.possible} <span className="font-mono text-xs font-normal">· {new Set(slots.map((s) => s.pokemonId)).size}</span>
+          </summary>
+          <EncounterList lang={lang} slots={slots} names={names} lockedSpecies={lockedSpecies} />
+        </details>
+      )}
+      {trainers.length > 0 && (
+        <details className="group">
+          <summary className="cursor-pointer list-none [&::-webkit-details-marker]:hidden px-3 py-2 text-sm font-semibold text-ink-muted hover:bg-hover hover:text-ink sm:px-4">
+            <Chevron /> {t.trainers} <span className="font-mono text-xs font-normal">· {trainers.length}</span>
+          </summary>
+          <ul className="space-y-2 px-3 pb-3 sm:px-4">
+            {trainers.map((trainer, i) => (
+              <li key={i}>
+                <TrainerCard lang={lang} trainer={trainer} names={names} playerLabel={playerLabel} soloRun={soloRun} />
+              </li>
+            ))}
+          </ul>
+        </details>
+      )}
+    </div>
+  );
+}
+
+function Chevron() {
+  return (
+    <svg
+      aria-hidden="true"
+      viewBox="0 0 16 16"
+      className="mr-1 inline-block h-3 w-3 align-[-1px] transition-transform group-open:rotate-90 motion-reduce:transition-none"
+    >
+      <path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}
+
+function EncounterList({
+  lang,
+  slots,
+  names,
+  lockedSpecies,
+}: {
+  lang: Lang;
+  slots: readonly EncounterSlot[];
+  names: Names;
+  lockedSpecies: (pokemonId: number) => boolean;
+}) {
+  const t = translations[lang].knowledge;
+  const detail = usePokemonDetail();
+  // Groups in table order: the area (a floor of a merged route), then the method.
+  const groups: { key: string; area?: string; method: EncounterSlot["method"]; slots: EncounterSlot[] }[] = [];
+  for (const slot of slots) {
+    const area = slot.area ? (slot.area[lang] ?? slot.area.en) : undefined;
+    const key = `${area ?? ""}|${slot.method}`;
+    const group = groups.find((g) => g.key === key);
+    if (group) group.slots.push(slot);
+    else groups.push({ key, area, method: slot.method, slots: [slot] });
+  }
+  return (
+    <div className="space-y-3 px-3 pb-3 sm:px-4">
+      {groups.map((group) => (
+        <section key={group.key}>
+          <h4 className="mb-1 text-xs font-semibold text-ink-muted">
+            {group.area ? `${group.area} · ` : ""}
+            {t.methods[group.method]}
+          </h4>
+          <ul className="grid grid-cols-1 gap-x-4 gap-y-1 sm:grid-cols-2 xl:grid-cols-3">
+            {group.slots.map((slot, i) => {
+              const name = names.pokemon[slot.pokemonId] ?? `#${slot.pokemonId}`;
+              const locked = lockedSpecies(slot.pokemonId);
+              const label = (
+                <>
+                  {/* Only the picture fades for a locked species; the state is said in words. */}
+                  <span className={locked ? "opacity-40" : undefined}>
+                    <PokemonSprite pokemonId={slot.pokemonId} name={name} size="sm" />
+                  </span>
+                  <span className={`min-w-0 flex-1 truncate ${locked ? "text-ink-muted" : "text-ink"}`}>
+                    {name}
+                    {locked && <span className="ml-1 text-xs">({t.clauseLocked})</span>}
+                  </span>
+                  <span className="font-mono text-xs tabular-nums text-ink-muted">{t.level(slot.minLevel, slot.maxLevel)}</span>
+                  {slot.chance !== undefined && (
+                    <span className="w-10 text-right font-mono text-xs tabular-nums text-ink-muted">{slot.chance} %</span>
+                  )}
+                  {slot.time && <Badge>{t.times[slot.time]}</Badge>}
+                  {slot.season && <Badge>{t.seasons[slot.season]}</Badge>}
+                  {slot.version && <Badge tone="info">{slot.version}</Badge>}
+                </>
+              );
+              return (
+                <li key={i}>
+                  {detail ? (
+                    <button
+                      type="button"
+                      onClick={() => detail.open(slot.pokemonId)}
+                      className="flex w-full items-center gap-2 rounded-md px-1 text-left text-sm hover:bg-hover"
+                    >
+                      {label}
+                    </button>
+                  ) : (
+                    <div className="flex items-center gap-2 px-1 text-sm">{label}</div>
+                  )}
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+      ))}
+    </div>
+  );
+}
+
+// One opponent: class and name, flags, the team as sprites with levels; the
+// details (item, ability, nature, moves) open below. Blindflug hides moves and
+// abilities - sprites and levels stay.
+export function TrainerCard({
+  lang,
+  trainer,
+  names,
+  playerLabel,
+  soloRun,
+}: {
+  lang: Lang;
+  trainer: ShownTrainer;
+  names: Names;
+  playerLabel: (player: Player) => string;
+  soloRun: boolean;
+}) {
+  const t = translations[lang].knowledge;
+  const blind = useBlindflug();
+  const title = [trainer.class ? (trainer.class[lang] ?? trainer.class.en) : null, trainer.name[lang] ?? trainer.name.en]
+    .filter(Boolean)
+    .join(" ");
+  const variant = trainer.forPlayers
+    ? trainer.forPlayers.length === 0
+      ? t.variants[trainer.variant as keyof typeof t.variants]
+      : soloRun
+        ? t.starterYours
+        : t.starterFor(trainer.forPlayers.map(playerLabel).join(", "))
+    : null;
+  return (
+    <details className="group/trainer rounded-md border border-line">
+      <summary className="flex cursor-pointer list-none [&::-webkit-details-marker]:hidden flex-wrap items-center gap-x-3 gap-y-1 px-2 py-1.5 hover:bg-hover">
+        <span className="text-sm font-semibold text-ink">{title}</span>
+        {trainer.double && <Badge tone="info">{t.double}</Badge>}
+        {trainer.optional && <Badge>{t.optional}</Badge>}
+        {trainer.partner && (
+          <span className="text-xs text-ink-muted">{t.partner(trainer.partner[lang] ?? trainer.partner.en)}</span>
+        )}
+        {variant && (
+          <span className="text-xs text-ink-muted" title={t.starterInfo}>
+            {variant}
+          </span>
+        )}
+        <span className="flex w-full flex-wrap gap-1 sm:ml-auto sm:w-auto">
+          {trainer.team.map((mon, i) => (
+            <span key={i} className="inline-flex flex-col items-center">
+              <PokemonSprite pokemonId={mon.pokemonId} name={names.pokemon[mon.pokemonId] ?? `#${mon.pokemonId}`} size="sm" />
+              <span className="font-mono text-xs tabular-nums text-ink-muted">{mon.level}</span>
+            </span>
+          ))}
+        </span>
+      </summary>
+      <div className="border-t border-line px-2 py-2">
+        {blind && <p className="mb-2 text-xs text-ink-muted">{t.hiddenByBlindflug}</p>}
+        <ul className="grid grid-cols-1 gap-2 sm:grid-cols-2 xl:grid-cols-3">
+          {trainer.team.map((mon, i) => (
+            <li key={i}>
+              <MonDetail lang={lang} mon={mon} names={names} blind={blind} />
+            </li>
+          ))}
+        </ul>
+      </div>
+    </details>
+  );
+}
+
+function MonDetail({ lang, mon, names, blind }: { lang: Lang; mon: TrainerMon; names: Names; blind: boolean }) {
+  const t = translations[lang].knowledge;
+  const name = names.pokemon[mon.pokemonId] ?? `#${mon.pokemonId}`;
+  const rows: [string, string][] = [];
+  if (mon.item) rows.push([t.item, names.items[mon.item] ?? mon.item]);
+  if (mon.ability && !blind) rows.push([t.ability, names.abilities[mon.ability] ?? mon.ability]);
+  if (mon.nature) rows.push([t.nature, names.natures[mon.nature] ?? mon.nature]);
+  return (
+    <div className="flex gap-2 text-sm">
+      <PokemonSprite pokemonId={mon.pokemonId} name={name} size="md" />
+      <div className="min-w-0">
+        <p className="font-semibold text-ink">
+          {name} <span className="font-mono text-xs font-normal text-ink-muted">{t.level(mon.level, mon.level)}</span>
+        </p>
+        {rows.map(([label, value]) => (
+          <p key={label} className="text-xs text-ink-muted">
+            {label}: <span className="text-ink">{value}</span>
+          </p>
+        ))}
+        {!blind && mon.moves && mon.moves.length > 0 && (
+          <p className="text-xs text-ink-muted">
+            {t.moves}: <span className="text-ink">{mon.moves.map((m) => names.moves[m] ?? m).join(", ")}</span>
+          </p>
+        )}
+      </div>
+    </div>
+  );
+}

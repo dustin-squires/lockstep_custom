@@ -25,6 +25,9 @@ import { ChevronDownIcon } from "@/components/ActionIcons";
 import { formatCatalogueNumber, routeNumbers } from "@/lib/routeNumbers";
 import { EnglishOnlyNote } from "@/components/EnglishOnlyNote";
 import { applyRegionRule, hasKanto } from "@/lib/regions";
+import { RouteKnowledge } from "@/components/RouteKnowledge";
+import { isStarterRoute, starterVariants, visibleTrainers, type KnowledgeData } from "@/lib/battleKnowledge";
+import { clauseView } from "@/lib/speciesClause";
 
 // The two regions' names read the same in every language the app speaks.
 const REGION_LABELS = { main: "Johto", kanto: "Kanto" } as const;
@@ -52,6 +55,7 @@ export function TrackerView({
   encounters,
   fusionEnabled = false,
   englishOnly = false,
+  knowledge = null,
 }: {
   runKey: string;
   // The run's players in order - one in Classic, 2-4 in SoulLink.
@@ -69,6 +73,9 @@ export function TrackerView({
   fusionEnabled?: boolean;
   // A ROM hack: its names are English, as in the game (EnglishOnlyNote).
   englishOnly?: boolean;
+  // The game data's encounter tables and opponent teams, when the run may see
+  // them (knowledgeData.ts); null otherwise.
+  knowledge?: KnowledgeData | null;
 }) {
   const playerLabel = usePlayerLabel();
   // A Kanto the run leaves out is post-game from here on (src/lib/regions.ts).
@@ -97,6 +104,21 @@ export function TrackerView({
   // the one route wanted right now, unlike the "open only" habit.
   const [routeQuery, setRouteQuery] = useState("");
   const [customOpen, setCustomOpen] = useState(false);
+
+  // Which rival team applies: each player's starter type (battleKnowledge.ts).
+  const starterIds = new Set(runRoutes.filter(isStarterRoute).map((r) => r.id));
+  const speciesById = new Map(pokemonList.map((p) => [p.id, p]));
+  const starters = knowledge
+    ? starterVariants(players, starterIds, encounters, (id) => speciesById.get(id)?.types)
+    : new Map();
+  // Species no player may catch any more under the Species Clause: greyed out in "found here".
+  const lockedFamilies = knowledge
+    ? clauseView(encounters, { rules: settings, players, boundRouteOf: new Map(boundRoutes) }).lockedForAll()
+    : new Set<number>();
+  const lockedSpecies = (id: number) => {
+    const family = speciesById.get(id)?.family_id;
+    return family !== undefined && lockedFamilies.has(family);
+  };
 
   // Every route in display order, for the "insert after" picker - statics
   // included, since an added location may well belong after one, but not the
@@ -253,6 +275,17 @@ export function TrackerView({
             </div>
           ))}
         </div>
+        {knowledge && (
+          <RouteKnowledge
+            lang={lang}
+            slots={knowledge.encounters[route.id] ?? []}
+            trainers={visibleTrainers(knowledge.trainers[route.id] ?? [], starters)}
+            names={knowledge.names}
+            lockedSpecies={lockedSpecies}
+            playerLabel={playerLabel}
+            soloRun={isClassic}
+          />
+        )}
       </div>
     );
   }

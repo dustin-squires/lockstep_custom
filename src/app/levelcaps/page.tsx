@@ -18,6 +18,7 @@ import { effectiveDeathCapId } from "@/lib/deathPoint";
 import { EncounterStatus, LinkStatus } from "@/generated/prisma/client";
 import { getPokemonByIdForGame } from "@/lib/gameData";
 import { pokemonName } from "@/lib/i18n/localize";
+import { getCapOpponents, runStarters } from "@/lib/knowledgeData";
 
 export const dynamic = "force-dynamic";
 
@@ -118,6 +119,7 @@ export default async function LevelCapsPage({
         includeKanto={resolvedRun.settings.includeKanto}
         teamOffset={resolvedRun.settings.capTeamOffset}
         players={resolvedRun.players}
+        opponents={getCapOpponents(game, resolvedRun.settings, lang, await runStarters(runId, game, resolvedRun.players))}
       />
     </RunProviders>
   );
