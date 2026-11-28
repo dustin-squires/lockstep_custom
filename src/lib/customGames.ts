@@ -1,5 +1,5 @@
 // Game packs a user imported in the app (New Run -> Import your own game).
-// They are stored as ordinary pack folders - the same four files as
+// They are stored as ordinary pack folders - the same files as
 // data/games/<id>/ - in a `custom-games` folder NEXT TO THE DATABASE, so they
 // live in the same volume as the runs that use them and survive image
 // updates, while data.ts reads them exactly like a built-in pack. Ids always
@@ -16,6 +16,8 @@ const FILES = {
   routes: "routes.json",
   levelcaps: "levelcaps.json",
   evolutionOverrides: "evolution-overrides.json",
+  encounters: "encounters.json",
+  trainers: "trainers.json",
 } as const;
 
 // CUSTOM_GAMES_DIR wins; otherwise `custom-games` beside the SQLite file of
@@ -65,6 +67,11 @@ export function writeCustomGame(bundle: GamePackBundle): string {
   ];
   if (bundle.evolutionOverrides?.length) parts.push([FILES.evolutionOverrides, bundle.evolutionOverrides]);
   else fs.rmSync(path.join(dir, FILES.evolutionOverrides), { force: true });
+  // The optional tables of what a place offers and who fights there.
+  for (const key of ["encounters", "trainers"] as const) {
+    if (bundle[key] && Object.keys(bundle[key]).length) parts.push([FILES[key], bundle[key]]);
+    else fs.rmSync(path.join(dir, FILES[key]), { force: true });
+  }
   for (const [name, value] of parts) {
     const target = path.join(dir, name);
     fs.writeFileSync(target + ".tmp", json(value));
@@ -86,6 +93,8 @@ export function readCustomGameBundle(gameId: string): GamePackBundle | null {
   if (!dir || !fs.existsSync(path.join(dir, FILES.game))) return null;
   const read = (name: string) => JSON.parse(fs.readFileSync(path.join(dir, name), "utf-8"));
   const overrides = path.join(dir, FILES.evolutionOverrides);
+  const optional = (key: "encounters" | "trainers") =>
+    fs.existsSync(path.join(dir, FILES[key])) ? { [key]: read(FILES[key]) } : {};
   return {
     format: BUNDLE_FORMAT,
     version: 1,
@@ -93,5 +102,7 @@ export function readCustomGameBundle(gameId: string): GamePackBundle | null {
     routes: read(FILES.routes),
     levelcaps: read(FILES.levelcaps),
     ...(fs.existsSync(overrides) ? { evolutionOverrides: read(FILES.evolutionOverrides) } : {}),
+    ...optional("encounters"),
+    ...optional("trainers"),
   };
 }

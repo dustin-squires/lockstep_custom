@@ -4,6 +4,7 @@
 // pure - no fs, no Prisma - so the New Run page can check a file before it
 // is uploaded. docs/game-packs.md is the human-readable version of these rules.
 import { LANGS } from "@/lib/i18n/dictionary";
+import { ENCOUNTER_METHODS, ENCOUNTER_SEASONS, ENCOUNTER_TIMES } from "@/lib/battleData";
 
 // Sprite sets scripts/download-sprites.mjs knows how to fetch (its
 // SPRITE_SETS keys - gamePacks.test.ts keeps the two in step).
@@ -98,9 +99,11 @@ export type GamePackBundle = {
   routes: Record<string, unknown>[];
   levelcaps: Record<string, unknown>[];
   evolutionOverrides?: Record<string, unknown>[];
+  encounters?: Record<string, unknown>;
+  trainers?: Record<string, unknown>;
 };
 
-export type PackFile = "bundle" | "game" | "routes" | "levelcaps" | "evolution-overrides";
+export type PackFile = "bundle" | "game" | "routes" | "levelcaps" | "evolution-overrides" | "encounters" | "trainers";
 
 export type PackIssue = {
   level: "error" | "warning";
@@ -120,6 +123,15 @@ export type PackContext = {
   // The pack is a user import, not a repository pack: its id must carry
   // CUSTOM_PACK_PREFIX.
   custom?: boolean;
+  // When known, what encounters.json/trainers.json may name: the species the
+  // pack offers (formes and its own Pokémon included), its moves (data/moves.json
+  // plus custom-moves.json) and the item, ability and nature slugs. Left out,
+  // those names are only checked for their shape.
+  speciesIds?: ReadonlySet<number>;
+  moveIds?: ReadonlySet<string>;
+  itemIds?: ReadonlySet<string>;
+  abilityIds?: ReadonlySet<string>;
+  natureIds?: ReadonlySet<string>;
 };
 
 const isObj = (v: unknown): v is Record<string, unknown> => typeof v === "object" && v !== null && !Array.isArray(v);
@@ -318,12 +330,139 @@ function checkOverrides(c: Collector, overrides: unknown, ctx: PackContext) {
   });
 }
 
-// The pack's four parts, as they sit in data/games/<id>/ or in a bundle.
+const SLUG = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+
+// Names where only English is required (a hack's trainers, a sub-area).
+function checkLooseNames(c: Collector, file: PackFile, at: string, value: unknown) {
+  if (!isObj(value)) {
+    c.error(file, at, 'must be an object of names per language with at least "en"');
+    return;
+  }
+  if (!isNonEmpty(value.en)) c.error(file, `${at}.en`, "is required");
+  for (const [lang, name] of Object.entries(value)) {
+    if (!(LANGS as readonly string[]).includes(lang)) c.warn(file, `${at}.${lang}`, `unknown language (use ${LANGS.join(", ")})`);
+    else if (typeof name !== "string") c.error(file, `${at}.${lang}`, "must be text");
+  }
+}
+
+function idsOf(list: unknown): Set<number> {
+  return new Set(Array.isArray(list) ? list.filter(isObj).map((e) => e.id).filter(isInt) : []);
+}
+
+function checkSpecies(c: Collector, file: PackFile, at: string, id: unknown, ctx: PackContext) {
+  if (!isInt(id) || id < 1) c.error(file, at, "must be a Pokémon id");
+  else if (ctx.speciesIds && !ctx.speciesIds.has(id)) c.error(file, at, `${id} is not a Pokémon of this game`);
+}
+
+function checkSlug(c: Collector, file: PackFile, at: string, value: unknown, known: ReadonlySet<string> | undefined, what: string) {
+  if (typeof value !== "string" || !SLUG.test(value)) c.error(file, at, `must be a ${what} slug such as "sitrus-berry"`);
+  else if (known && !known.has(value)) c.error(file, at, `"${value}" is not a known ${what}`);
+}
+
+// A table keyed by route id: every key a route of the pack, every value a list.
+function tableEntries(c: Collector, file: PackFile, table: unknown, routeIds: Set<number>): [string, unknown[]][] {
+  if (!isObj(table)) {
+    c.error(file, "", "must be an object keyed by route id");
+    return [];
+  }
+  const out: [string, unknown[]][] = [];
+  for (const [key, list] of Object.entries(table)) {
+    if (!/^\d+$/.test(key) || !routeIds.has(Number(key))) c.error(file, key, "is not a route id of routes.json");
+    if (!Array.isArray(list)) c.error(file, key, "must be a list");
+    else out.push([key, list]);
+  }
+  return out;
+}
+
+function checkEncounters(c: Collector, table: unknown, routeIds: Set<number>, ctx: PackContext) {
+  if (table === undefined) return;
+  for (const [key, list] of tableEntries(c, "encounters", table, routeIds)) {
+    list.forEach((slot, i) => {
+      const at = `${key}[${i}]`;
+      if (!isObj(slot)) {
+        c.error("encounters", at, "must be an object");
+        return;
+      }
+      if (!(ENCOUNTER_METHODS as readonly unknown[]).includes(slot.method)) {
+        c.error("encounters", `${at}.method`, `must be one of ${ENCOUNTER_METHODS.join(", ")}`);
+      }
+      checkSpecies(c, "encounters", `${at}.pokemonId`, slot.pokemonId, ctx);
+      const lo = slot.minLevel;
+      const hi = slot.maxLevel;
+      if (!isInt(lo) || lo < 1 || lo > 100) c.error("encounters", `${at}.minLevel`, "must be a level from 1 to 100");
+      if (!isInt(hi) || hi < 1 || hi > 100) c.error("encounters", `${at}.maxLevel`, "must be a level from 1 to 100");
+      if (isInt(lo) && isInt(hi) && lo > hi) c.error("encounters", `${at}.maxLevel`, "is lower than minLevel");
+      if (slot.chance !== undefined && (typeof slot.chance !== "number" || !(slot.chance > 0) || slot.chance > 100)) {
+        c.error("encounters", `${at}.chance`, "must be a percentage above 0 and up to 100");
+      }
+      if (slot.time !== undefined && !(ENCOUNTER_TIMES as readonly unknown[]).includes(slot.time)) {
+        c.error("encounters", `${at}.time`, `must be one of ${ENCOUNTER_TIMES.join(", ")}`);
+      }
+      if (slot.season !== undefined && !(ENCOUNTER_SEASONS as readonly unknown[]).includes(slot.season)) {
+        c.error("encounters", `${at}.season`, `must be one of ${ENCOUNTER_SEASONS.join(", ")}`);
+      }
+      if (slot.version !== undefined && (typeof slot.version !== "string" || !SLUG.test(slot.version))) {
+        c.error("encounters", `${at}.version`, 'must be a version slug such as "firered"');
+      }
+      if (slot.area !== undefined) checkLooseNames(c, "encounters", `${at}.area`, slot.area);
+    });
+  }
+}
+
+function checkTrainerMon(c: Collector, at: string, mon: unknown, ctx: PackContext) {
+  if (!isObj(mon)) {
+    c.error("trainers", at, "must be an object");
+    return;
+  }
+  checkSpecies(c, "trainers", `${at}.pokemonId`, mon.pokemonId, ctx);
+  if (!isInt(mon.level) || mon.level < 1 || mon.level > 100) c.error("trainers", `${at}.level`, "must be a level from 1 to 100");
+  if (mon.moves !== undefined) {
+    if (!Array.isArray(mon.moves) || mon.moves.length > 4) c.error("trainers", `${at}.moves`, "must be a list of up to 4 moves");
+    else mon.moves.forEach((mv: unknown, j: number) => checkSlug(c, "trainers", `${at}.moves[${j}]`, mv, ctx.moveIds, "move"));
+  }
+  if (mon.item !== undefined) checkSlug(c, "trainers", `${at}.item`, mon.item, ctx.itemIds, "item");
+  if (mon.ability !== undefined) checkSlug(c, "trainers", `${at}.ability`, mon.ability, ctx.abilityIds, "ability");
+  if (mon.nature !== undefined) checkSlug(c, "trainers", `${at}.nature`, mon.nature, ctx.natureIds, "nature");
+}
+
+function checkTrainers(c: Collector, table: unknown, routeIds: Set<number>, capIds: Set<number>, ctx: PackContext) {
+  if (table === undefined) return;
+  for (const [key, list] of tableEntries(c, "trainers", table, routeIds)) {
+    list.forEach((trainer, i) => {
+      const at = `${key}[${i}]`;
+      if (!isObj(trainer)) {
+        c.error("trainers", at, "must be an object");
+        return;
+      }
+      checkLooseNames(c, "trainers", `${at}.name`, trainer.name);
+      if (trainer.class !== undefined) checkLooseNames(c, "trainers", `${at}.class`, trainer.class);
+      if (trainer.partner !== undefined) checkLooseNames(c, "trainers", `${at}.partner`, trainer.partner);
+      if (trainer.levelCapId !== undefined && !(isInt(trainer.levelCapId) && capIds.has(trainer.levelCapId))) {
+        c.error("trainers", `${at}.levelCapId`, "is not a fight id of levelcaps.json");
+      }
+      if (trainer.variant !== undefined && (typeof trainer.variant !== "string" || !SLUG.test(trainer.variant))) {
+        c.error("trainers", `${at}.variant`, 'must be a slug such as "starter-grass"');
+      }
+      for (const flag of ["double", "optional"] as const) {
+        if (trainer[flag] !== undefined && typeof trainer[flag] !== "boolean") c.error("trainers", `${at}.${flag}`, "must be true or false");
+      }
+      if (!Array.isArray(trainer.team) || trainer.team.length === 0 || trainer.team.length > 6) {
+        c.error("trainers", `${at}.team`, "must be a list of 1 to 6 Pokémon");
+        return;
+      }
+      trainer.team.forEach((mon: unknown, k: number) => checkTrainerMon(c, `${at}.team[${k}]`, mon, ctx));
+    });
+  }
+}
+
+// The pack's parts, as they sit in data/games/<id>/ or in a bundle.
 export type PackParts = {
   game: unknown;
   routes: unknown;
   levelcaps: unknown;
   evolutionOverrides?: unknown;
+  encounters?: unknown;
+  trainers?: unknown;
 };
 
 export function validatePackParts(parts: PackParts, ctx: PackContext): PackIssue[] {
@@ -332,6 +471,9 @@ export function validatePackParts(parts: PackParts, ctx: PackContext): PackIssue
   checkRoutes(c, parts.routes);
   checkLevelCaps(c, parts.levelcaps);
   checkOverrides(c, parts.evolutionOverrides, ctx);
+  const routeIds = idsOf(parts.routes);
+  checkEncounters(c, parts.encounters, routeIds, ctx);
+  checkTrainers(c, parts.trainers, routeIds, idsOf(parts.levelcaps), ctx);
   return c.issues;
 }
 
@@ -345,7 +487,14 @@ export function validateBundle(bundle: unknown, ctx: PackContext): PackIssue[] {
     return [{ level: "error", file: "bundle", at: "version", message: "unsupported version (this app reads version 1)" }];
   }
   return validatePackParts(
-    { game: bundle.game, routes: bundle.routes, levelcaps: bundle.levelcaps, evolutionOverrides: bundle.evolutionOverrides },
+    {
+      game: bundle.game,
+      routes: bundle.routes,
+      levelcaps: bundle.levelcaps,
+      evolutionOverrides: bundle.evolutionOverrides,
+      encounters: bundle.encounters,
+      trainers: bundle.trainers,
+    },
     ctx,
   );
 }

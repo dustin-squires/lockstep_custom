@@ -34,6 +34,8 @@ import {
   NEW_RUN_SETTINGS_JSON,
   PRESET_NAME_MAX,
   parsePlayerNames,
+  parseRandomized,
+  withRandomized,
   parseRunSettings,
   serializePresetSettings,
   RUN_SETTING_KEYS,
@@ -1344,6 +1346,9 @@ export async function createRun(
   playerCount?: number,
   // The New Run page's "default rules": copy from no run at all.
   freshRules?: boolean,
+  // The New Run dialog's "do you play a randomized copy?"; missing = unknown,
+  // asked later. Never inherited from the source run.
+  randomized?: boolean | null,
 ): Promise<CreateRunResult> {
   const trimmed = name.trim();
   if (!trimmed) {
@@ -1376,7 +1381,7 @@ export async function createRun(
   const rulesMarkdown = source?.rulesMarkdown.trim()
     ? source.rulesMarkdown
     : DEFAULT_RULES[lang ?? "de"];
-  const settingsJson = source?.settingsJson ?? NEW_RUN_SETTINGS_JSON;
+  const settingsJson = withRandomized(source?.settingsJson ?? NEW_RUN_SETTINGS_JSON, randomized ?? null);
 
   const run = await prisma.run.create({
     data: {
@@ -1462,6 +1467,7 @@ export async function updateRunSettings(
     // Names the caller did not send keep their stored value.
     settings.playerNames = parsePlayerNames({ ...settings.playerNames, ...changes.playerNames });
   }
+  if (changes.randomized !== undefined) settings.randomized = parseRandomized(changes.randomized);
 
   await prisma.run.update({
     where: { id: runId },
@@ -1807,7 +1813,7 @@ export async function saveRulePreset(
 
 
 // Overwrites the run's toggles and house rules with the preset's. The run's
-// own playerNames survive - a preset never carries them (see
+// own playerNames and randomizer answer survive - a preset never carries them (see
 // serializePresetSettings).
 export async function applyRulePreset(
   runKey: string,
@@ -1826,7 +1832,9 @@ export async function applyRulePreset(
   // older preset saved before a new toggle existed applies that toggle's
   // default rather than leaving the run's current value dangling.
   const next = parseRunSettings(preset.settingsJson);
-  next.playerNames = parseRunSettings(run.settingsJson).playerNames;
+  const own = parseRunSettings(run.settingsJson);
+  next.playerNames = own.playerNames;
+  next.randomized = own.randomized;
 
   await prisma.run.update({
     where: { id: runId },

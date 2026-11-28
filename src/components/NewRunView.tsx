@@ -14,6 +14,7 @@ import type { GameSummary } from "@/lib/types";
 import { CustomGameControls } from "@/components/CustomGameControls";
 import { EnglishOnlyNote } from "@/components/EnglishOnlyNote";
 import { GameCover } from "@/components/GameCover";
+import { RandomizedChoice } from "@/components/RandomizedChoice";
 import { Button, ButtonLink } from "@/components/ui/Button";
 import { cn } from "@/components/ui/cn";
 import { FieldLabel, Input, Select } from "@/components/ui/Input";
@@ -54,6 +55,8 @@ export function NewRunView({
   const [name, setName] = useState("");
   const [mode, setMode] = useState<RunMode>(RunMode.SOULLINK);
   const [playerCount, setPlayerCount] = useState(MIN_SOULLINK_PLAYERS);
+  // Asked here and never copied from another run (RunSettings.randomized).
+  const [randomized, setRandomized] = useState<boolean | null>(null);
   const [gameId, setGameId] = useState(initialGameId);
   const [sourceKey, setSourceKey] = useState(initialSourceKey);
   const [query, setQuery] = useState("");
@@ -85,9 +88,18 @@ export function NewRunView({
   function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
     const trimmed = name.trim();
-    if (!trimmed || !picked) return;
+    if (!trimmed || !picked || randomized === null) return;
     startTransition(async () => {
-      const result = await createRun(trimmed, mode, sourceKey || null, gameId, lang, playerCount, sourceKey === DEFAULT_RULES);
+      const result = await createRun(
+        trimmed,
+        mode,
+        sourceKey || null,
+        gameId,
+        lang,
+        playerCount,
+        sourceKey === DEFAULT_RULES,
+        randomized,
+      );
       if (result.success) {
         // The Rules tab first, so the copied rules can be reviewed.
         router.push(`/rules?run=${result.runKey}`);
@@ -98,7 +110,7 @@ export function NewRunView({
   }
 
   const createButton = (
-    <Button type="submit" variant="primary" loading={pending} disabled={!name.trim() || !picked}>
+    <Button type="submit" variant="primary" loading={pending} disabled={!name.trim() || !picked || randomized === null}>
       {t.create}
     </Button>
   );
@@ -119,7 +131,7 @@ export function NewRunView({
           frame in the shell colour and a soft shadow, set off from the
           trays of the games below. */}
       <div className="mb-8 rounded-md border-2 border-accent bg-panel p-4 shadow-md sm:p-5">
-        <div className="grid gap-x-6 gap-y-4 sm:grid-cols-2 xl:grid-cols-[minmax(0,1.1fr)_minmax(0,1.3fr)_minmax(0,1fr)_minmax(0,0.9fr)_minmax(0,1.2fr)_auto] xl:items-start">
+        <div className="grid gap-x-6 gap-y-4 sm:grid-cols-2 xl:grid-cols-[minmax(0,1.1fr)_minmax(0,1.3fr)_minmax(0,1fr)_minmax(0,0.9fr)_minmax(0,0.9fr)_minmax(0,1.2fr)_auto] xl:items-start">
           <div className="flex items-center gap-3 sm:col-span-2 xl:col-span-1">
             <GameCover src={picked?.cover} name={pickedName} size="sm" />
             <div className="min-w-0">
@@ -193,6 +205,22 @@ export function NewRunView({
             )}
           </div>
 
+          {/* Decides whether the run is shown the game data's encounters and
+              opponent teams, so it is asked before the run exists. */}
+          <div>
+            <span id={`${ids}-randomized`} className="mb-1 block text-xs font-medium text-ink-muted">
+              {translations[lang].randomized.question}
+            </span>
+            <RandomizedChoice
+              lang={lang}
+              value={randomized}
+              onChange={setRandomized}
+              disabled={pending}
+              labelledBy={`${ids}-randomized`}
+            />
+            <p className="mt-1 text-xs text-ink-subtle">{translations[lang].randomized.hint}</p>
+          </div>
+
           {runs.length > 0 && (
             <div>
               <FieldLabel htmlFor={`${ids}-rules`}>{tNew.rulesFrom}</FieldLabel>
@@ -210,7 +238,7 @@ export function NewRunView({
 
           {/* In line with the fields from xl (the margin is a label's
               height), at the band's end below that. */}
-          <div className="flex justify-end sm:col-span-2 xl:col-span-1 xl:col-start-6 xl:mt-5">{createButton}</div>
+          <div className="flex justify-end sm:col-span-2 xl:col-span-1 xl:col-start-7 xl:mt-5">{createButton}</div>
         </div>
         {picked?.kind === "romhack" && <EnglishOnlyNote lang={lang} className="mt-4" />}
       </div>

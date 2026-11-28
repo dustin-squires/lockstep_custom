@@ -5,6 +5,8 @@ import {
   parseRunSettings,
   DEFAULT_RUN_SETTINGS,
   NEW_RUN_SETTINGS_JSON,
+  showsGameKnowledge,
+  withRandomized,
 } from "@/lib/runSettings";
 
 describe("parseRunSettings", () => {
@@ -145,5 +147,33 @@ describe("NEW_RUN_SETTINGS_JSON", () => {
     expect(old.evolutionOverridesImpossible).toBe(true);
     expect(old.evolutionOverridesEasier).toBe(true);
     expect(old.evolutionOverridesTimeBased).toBe(true);
+  });
+});
+
+describe("randomized (does the run play a randomized copy?)", () => {
+  it("is unknown for every run that never answered, and only a real boolean counts", () => {
+    expect(parseRunSettings("{}").randomized).toBeNull();
+    expect(parseRunSettings('{"randomized": "yes"}').randomized).toBeNull();
+    expect(parseRunSettings('{"randomized": true}').randomized).toBe(true);
+    expect(parseRunSettings('{"randomized": false}').randomized).toBe(false);
+  });
+
+  it("is not a toggle and never travels in a preset", () => {
+    expect(RUN_SETTING_KEYS).not.toContain("randomized");
+    const json = JSON.parse(serializePresetSettings({ ...DEFAULT_RUN_SETTINGS, randomized: true }));
+    expect(json).not.toHaveProperty("randomized");
+  });
+
+  it("shows the game data's encounters and teams only to an unrandomized run", () => {
+    expect(showsGameKnowledge({ randomized: false })).toBe(true);
+    expect(showsGameKnowledge({ randomized: true })).toBe(false);
+    expect(showsGameKnowledge({ randomized: null })).toBe(false);
+  });
+
+  it("lets a new run answer for itself instead of inheriting the answer", () => {
+    const inherited = JSON.stringify({ blindflug: true, randomized: true });
+    expect(parseRunSettings(withRandomized(inherited, false))).toMatchObject({ blindflug: true, randomized: false });
+    expect(parseRunSettings(withRandomized(inherited, null)).randomized).toBeNull();
+    expect(parseRunSettings(withRandomized("not json", true)).randomized).toBe(true);
   });
 });

@@ -24,19 +24,38 @@ const ctx: PackContext = {
   versionGroups: readdirSync(path.join(root, "data", "movesets")).map((f) => f.replace(/\.json$/, "")),
 };
 
+// What a pack's encounters.json/trainers.json may name: its species (national
+// dex up to dexLimit, their formes, every pack-own Pokémon) and its moves.
+const allMoves = Object.keys(read(path.join(root, "data", "moves.json")));
+const allFakemon = (read(path.join(root, "data", "fakemon.json")).fakemon as { id: number }[]).map((f) => f.id);
+const slugs = (file: string, key: string) => new Set(Object.keys(read(path.join(root, "data", file))[key]));
+const itemIds = slugs("items.json", "items");
+const abilityIds = slugs("abilities.json", "abilities");
+const natureIds = slugs("natures.json", "natures");
+function packContext(dir: string, game: { dexLimit: number }): PackContext {
+  const species = new Set<number>(allFakemon);
+  for (const p of pokemon) if ((p.baseId ?? p.id) <= game.dexLimit) species.add(p.id);
+  const custom = path.join(dir, "custom-moves.json");
+  const moves = new Set([...allMoves, ...(existsSync(custom) ? Object.keys(read(custom)) : [])]);
+  return { ...ctx, speciesIds: species, moveIds: moves, itemIds, abilityIds, natureIds };
+}
+
 describe("game packs in data/games", () => {
   for (const id of readdirSync(gamesDir)) {
     it(`${id} is a valid pack`, () => {
       const dir = path.join(gamesDir, id);
-      const overrides = path.join(dir, "evolution-overrides.json");
+      const optional = (file: string) => (existsSync(path.join(dir, file)) ? read(path.join(dir, file)) : undefined);
+      const game = read(path.join(dir, "game.json"));
       const issues = validatePackParts(
         {
-          game: read(path.join(dir, "game.json")),
+          game,
           routes: read(path.join(dir, "routes.json")),
           levelcaps: read(path.join(dir, "levelcaps.json")),
-          evolutionOverrides: existsSync(overrides) ? read(overrides) : undefined,
+          evolutionOverrides: optional("evolution-overrides.json"),
+          encounters: optional("encounters.json"),
+          trainers: optional("trainers.json"),
         },
-        ctx,
+        packContext(dir, game),
       );
       const errors = issues.filter((issue) => issue.level === "error").map(formatIssue);
       expect(errors).toEqual([]);
@@ -97,6 +116,69 @@ describe("validateBundle", () => {
         "routes:routes[1].id",
         "routes:routes[0].names.en",
         "levelcaps:levelcaps[0].max_level",
+      ]),
+    );
+  });
+
+  it("accepts encounter and trainer tables keyed by the pack's own ids", () => {
+    const pack = {
+      ...good(),
+      encounters: {
+        "1": [
+          { method: "walk", pokemonId: 16, minLevel: 2, maxLevel: 4, chance: 20, time: "day", version: "firered" },
+          { method: "surf", pokemonId: 72, minLevel: 5, maxLevel: 40, area: { en: "North" } },
+        ],
+      },
+      trainers: {
+        "1": [
+          { name: { en: "Joey" }, class: { en: "Youngster" }, team: [{ pokemonId: 19, level: 4 }] },
+          {
+            name: { en: "Roark" },
+            levelCapId: 1,
+            variant: "starter-grass",
+            double: false,
+            team: [{ pokemonId: 95, level: 12, moves: ["rock-tomb"], item: "sitrus-berry", ability: "sturdy", nature: "adamant" }],
+          },
+        ],
+      },
+    };
+    const known: PackContext = { ...custom, speciesIds: new Set([16, 19, 72, 95]), moveIds: new Set(["rock-tomb"]) };
+    expect(validateBundle(pack, known).filter((i) => i.level === "error").map(formatIssue)).toEqual([]);
+  });
+
+  it("names every broken encounter and trainer entry", () => {
+    const pack = {
+      ...good(),
+      encounters: {
+        "9": [],
+        "1": [{ method: "fly", pokemonId: 999, minLevel: 9, maxLevel: 3, chance: 0, time: "dusk" }],
+      },
+      trainers: {
+        "2": [
+          { name: { de: "Nur Deutsch" }, levelCapId: 7, team: [] },
+          { name: { en: "Ace" }, variant: "Starter Grass", team: [{ pokemonId: 19, level: 0, moves: ["a", "b", "c", "d", "e"] }] },
+          { name: { en: "Ace" }, team: [{ pokemonId: 19, level: 5, moves: ["tackle", "made-up"], item: "Sitrus Berry" }] },
+        ],
+      },
+    };
+    const known: PackContext = { ...custom, speciesIds: new Set([19]), moveIds: new Set(["tackle"]) };
+    const at = validateBundle(pack, known).filter((i) => i.level === "error").map((i) => `${i.file}:${i.at}`);
+    expect(at).toEqual(
+      expect.arrayContaining([
+        "encounters:9",
+        "encounters:1[0].method",
+        "encounters:1[0].pokemonId",
+        "encounters:1[0].maxLevel",
+        "encounters:1[0].chance",
+        "encounters:1[0].time",
+        "trainers:2[0].name.en",
+        "trainers:2[0].levelCapId",
+        "trainers:2[0].team",
+        "trainers:2[1].variant",
+        "trainers:2[1].team[0].level",
+        "trainers:2[1].team[0].moves",
+        "trainers:2[2].team[0].moves[1]",
+        "trainers:2[2].team[0].item",
       ]),
     );
   });

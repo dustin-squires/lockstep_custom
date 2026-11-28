@@ -98,6 +98,13 @@ export type RunSettings = {
   // "Player 1"/"Player 2"/...). Not a toggle - handled separately from the
   // boolean keys below.
   playerNames: PlayerNames;
+  // Whether the run plays a randomized copy of its game: true, false, or null
+  // = not answered yet (every run from before the question; the app asks once).
+  // Only an unrandomized run is shown what the game data knows - the wild
+  // Pokémon of each place and the opponents' teams (showsGameKnowledge).
+  // Not a rule but a property of the run, like the player count: handled
+  // separately from the boolean keys below and never part of a preset.
+  randomized: boolean | null;
 };
 
 // Defaults mirror the app's behavior before settings existed, so old runs
@@ -125,6 +132,7 @@ export const DEFAULT_RUN_SETTINGS: RunSettings = {
   capsGymsOnly: true,
   capTeamOffset: CAP_TEAM_OFFSET_DEFAULT,
   playerNames: { PLAYER1: "", PLAYER2: "", PLAYER3: "", PLAYER4: "" },
+  randomized: null,
 };
 
 // What a run with nothing to inherit from (a fresh install, a public
@@ -139,7 +147,7 @@ export const NEW_RUN_SETTINGS_JSON = JSON.stringify({
   evolutionOverridesTimeBased: false,
 });
 
-// Only the boolean toggles - playerNames and capTeamOffset are handled separately.
+// Only the boolean toggles - playerNames, capTeamOffset and randomized are handled separately.
 export const RUN_SETTING_KEYS = (
   Object.keys(DEFAULT_RUN_SETTINGS) as (keyof RunSettings)[]
 ).filter((k) => typeof DEFAULT_RUN_SETTINGS[k] === "boolean") as (keyof RunSettings)[];
@@ -171,7 +179,34 @@ export function parseRunSettings(json: string): RunSettings {
   if (settings.blindflugPermanent) settings.blindflug = true;
   settings.capTeamOffset = parseCapTeamOffset((raw as Record<string, unknown>).capTeamOffset);
   settings.playerNames = parsePlayerNames((raw as Record<string, unknown>).playerNames);
+  settings.randomized = parseRandomized((raw as Record<string, unknown>).randomized);
   return settings;
+}
+
+export function parseRandomized(raw: unknown): boolean | null {
+  return typeof raw === "boolean" ? raw : null;
+}
+
+// A stored settingsJson with the randomizer answer replaced (null removes it).
+// A new run copies its rules from another run but answers this itself.
+export function withRandomized(settingsJson: string, randomized: boolean | null): string {
+  let raw: unknown;
+  try {
+    raw = JSON.parse(settingsJson);
+  } catch {
+    raw = {};
+  }
+  const out = typeof raw === "object" && raw !== null && !Array.isArray(raw) ? { ...(raw as Record<string, unknown>) } : {};
+  if (randomized === null) delete out.randomized;
+  else out.randomized = randomized;
+  return JSON.stringify(out);
+}
+
+// The encounter tables and opponent teams of the game data: only for a run
+// that said it plays the game unrandomized. Unknown shows nothing until the
+// question is answered.
+export function showsGameKnowledge(settings: Pick<RunSettings, "randomized">): boolean {
+  return settings.randomized === false;
 }
 
 // Every name falls back to "" on its own, so a stored two-player object reads
@@ -195,9 +230,9 @@ export const PRESET_NAME_MAX = 40;
 
 
 // Serialize the rules (the boolean toggles and capTeamOffset), for storing in RulePreset.settingsJson.
-// playerNames is deliberately left out: it is the one part of a run's settings
-// that is about *that* run, so a preset carrying it would rename the players
-// of every run it was applied to. Reading a preset back needs no counterpart -
+// playerNames and randomized are deliberately left out: they are the parts of a
+// run's settings that are about *that* run, so a preset carrying them would
+// rename the players (or flip the randomizer answer) of every run it was applied to. Reading a preset back needs no counterpart -
 // parseRunSettings already defaults every missing key, and the caller keeps
 // the run's own playerNames.
 export function serializePresetSettings(settings: RunSettings): string {

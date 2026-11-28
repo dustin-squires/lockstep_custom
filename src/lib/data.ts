@@ -11,6 +11,7 @@ import {
 import type { LocalizedNames } from "@/lib/i18n/localize";
 import type { GameSummary } from "@/lib/types";
 import type { PackContext, PackKind } from "@/lib/gamePack";
+import type { EncounterTable, TrainerTable } from "@/lib/battleData";
 import { isCustomPackId } from "@/lib/gamePack";
 import { customGameDir, listCustomGameIds } from "@/lib/customGames";
 import { IS_PUBLIC_INSTANCE } from "@/lib/instance";
@@ -313,6 +314,32 @@ export function getPackMoves(gameId: string): Record<string, MoveInfo> | null {
   return fs.existsSync(file) ? (parseFileCached(file) as Record<string, MoveInfo>) : null;
 }
 
+// What a place offers and who fights there (battleData.ts): optional pack
+// files keyed by route id. Missing file = null - the pack has no such data
+// and the pages show nothing; never a fallback to another pack.
+export function getPackEncounters(gameId: string): EncounterTable | null {
+  const file = path.join(gameDir(gameId), "encounters.json");
+  return fs.existsSync(file) ? (parseFileCached(file) as EncounterTable) : null;
+}
+
+export function getPackTrainers(gameId: string): TrainerTable | null {
+  const file = path.join(gameDir(gameId), "trainers.json");
+  return fs.existsSync(file) ? (parseFileCached(file) as TrainerTable) : null;
+}
+
+// Localized names of held items, abilities and natures (generate-battle-names.mjs).
+export type NamedEntry = { names: LocalizedNames };
+export type NatureEntry = NamedEntry & { up?: string; down?: string };
+export function getItemNames(): Record<string, NamedEntry> {
+  return readJson<{ items: Record<string, NamedEntry> }>("items.json").items;
+}
+export function getAbilityNames(): Record<string, NamedEntry> {
+  return readJson<{ abilities: Record<string, NamedEntry> }>("abilities.json").abilities;
+}
+export function getNatures(): Record<string, NatureEntry> {
+  return readJson<{ natures: Record<string, NatureEntry> }>("natures.json").natures;
+}
+
 export function getPackTmCompat(gameId: string): TmCompatTable | null {
   const file = path.join(gameDir(gameId), "tm-compat.json");
   return fs.existsSync(file) ? (parseFileCached(file) as TmCompatTable) : null;
@@ -333,6 +360,11 @@ export function getPackContext(): PackContext {
       .filter((entry) => entry.isDirectory())
       .map((entry) => entry.name),
     custom: true,
+    // An imported pack brings no moves of its own, so its trainers name shared ones.
+    moveIds: new Set(Object.keys(readJson<Record<string, unknown>>("moves.json"))),
+    itemIds: new Set(Object.keys(getItemNames())),
+    abilityIds: new Set(Object.keys(getAbilityNames())),
+    natureIds: new Set(Object.keys(getNatures())),
   };
 }
 

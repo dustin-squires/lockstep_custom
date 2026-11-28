@@ -1,8 +1,9 @@
 "use client";
 
-import { useState, useTransition } from "react";
+import { useId, useState, useTransition } from "react";
 import { useRouter } from "next/navigation";
 import ReactMarkdown from "react-markdown";
+import { RandomizedChoice } from "@/components/RandomizedChoice";
 import { applyRulePreset, exportRouteOrder, saveRules, updateRunSettings } from "@/lib/actions";
 import { formatActionError } from "@/lib/actionErrors";
 import { useDialog } from "@/components/DialogProvider";
@@ -23,7 +24,7 @@ import { startTour } from "@/lib/tourStore";
 import type { EvolutionOverrideCategory } from "@/lib/data";
 
 // The boolean rule toggles (playerNames and capTeamOffset are handled separately).
-type BooleanSettingKey = Exclude<keyof RunSettings, "playerNames" | "capTeamOffset">;
+type BooleanSettingKey = Exclude<keyof RunSettings, "playerNames" | "capTeamOffset" | "randomized">;
 
 // react-markdown emits bare elements and Tailwind's preflight strips all
 // default styles, so every rendered element gets its look via this mapping.
@@ -257,6 +258,7 @@ export function RulesView({
   // no loading state and no effect.
   const [orderText, setOrderText] = useState<string | null>(null);
   const [exporting, startExport] = useTransition();
+  const randomizedId = useId();
   const [pending, startTransition] = useTransition();
   // Optimistic toggle state; server state (possibly changed on another
   // device via live sync) wins whenever a refresh delivers new props -
@@ -295,6 +297,23 @@ export function RulesView({
         router.refresh();
       } else {
         setLocal((prev) => ({ ...prev, capTeamOffset: previous }));
+        toast.error(formatActionError(result.error, lang));
+      }
+    });
+  }
+
+  // Not a rule but a property of the run (never in a preset): whether the
+  // game data's encounters and opponent teams may be shown.
+  function handleRandomized(next: boolean) {
+    const previous = local.randomized;
+    if (next === previous) return;
+    setLocal((prev) => ({ ...prev, randomized: next }));
+    startTransition(async () => {
+      const result = await updateRunSettings(runKey, { randomized: next });
+      if (result.success) {
+        router.refresh();
+      } else {
+        setLocal((prev) => ({ ...prev, randomized: previous }));
         toast.error(formatActionError(result.error, lang));
       }
     });
@@ -591,6 +610,27 @@ export function RulesView({
         </div>
 
         <div>
+          <Section title={translations[lang].randomized.heading}>
+            <Card>
+              <p id={randomizedId} className="mb-2 text-sm font-medium text-ink">
+                {translations[lang].randomized.question}
+                {local.randomized === null && (
+                  <span className="ml-2 text-xs font-normal text-ink-muted">({translations[lang].randomized.unknown})</span>
+                )}
+              </p>
+              <div className="max-w-xs">
+                <RandomizedChoice
+                  lang={lang}
+                  value={local.randomized}
+                  onChange={handleRandomized}
+                  disabled={pending}
+                  labelledBy={randomizedId}
+                />
+              </div>
+              <p className="mt-2 max-w-prose text-xs text-ink-muted">{translations[lang].randomized.rulesHint}</p>
+            </Card>
+          </Section>
+
           {mode === RunMode.SOULLINK && (
             <Section title={t.playerNamesHeading}>
               <Card>

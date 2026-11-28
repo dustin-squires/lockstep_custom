@@ -95,6 +95,10 @@ async function bundle(dir) {
     levelcaps: await readJson(path.join(dir, "levelcaps.json")),
   };
   if (existsSync(overrides)) pack.evolutionOverrides = await readJson(overrides);
+  for (const key of ["encounters", "trainers"]) {
+    const file = path.join(dir, `${key}.json`);
+    if (existsSync(file)) pack[key] = await readJson(file);
+  }
   return pack;
 }
 
@@ -110,6 +114,9 @@ async function unbundle(pack, to) {
   await writeFile(path.join(dir, "routes.json"), json(pack.routes));
   await writeFile(path.join(dir, "levelcaps.json"), json(pack.levelcaps));
   if (pack.evolutionOverrides?.length) await writeFile(path.join(dir, "evolution-overrides.json"), json(pack.evolutionOverrides));
+  for (const key of ["encounters", "trainers"]) {
+    if (pack[key] && Object.keys(pack[key]).length) await writeFile(path.join(dir, `${key}.json`), json(pack[key]));
+  }
   return dir;
 }
 

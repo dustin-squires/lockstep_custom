@@ -7,6 +7,8 @@ import {
   getMovesetForGame,
   getPokemonFormsForGame,
   getPokemonListForGame,
+  getEncountersForGame,
+  getTrainersForGame,
 } from "@/lib/gameData";
 import { evolutionOptions } from "@/lib/runSettings";
 import type { ResolvedRun } from "@/lib/runs";
@@ -16,6 +18,7 @@ import type { Moveset, MovesTable } from "@/lib/learnset";
 import { BlindflugProvider } from "@/components/BlindflugProvider";
 import { SpriteSetProvider } from "@/components/SpriteSetProvider";
 import { CanonicalRun } from "@/components/CanonicalRun";
+import { RandomizedPrompt } from "@/components/RandomizedPrompt";
 import { PlayerNamesProvider } from "@/components/PlayerNamesProvider";
 import { PokemonDetailProvider, type ClauseLockInfo } from "@/components/PokemonDetailProvider";
 import { prisma } from "@/lib/prisma";
@@ -91,6 +94,10 @@ export async function RunProviders({
     <BlindflugProvider on={settings.blindflug} hideTypes={settings.blindflugTypes}>
       <SpriteSetProvider spriteSet={game.spriteSet} fusion={getFusionSpriteConfigForGame(game)}>
         <CanonicalRun runKey={run.runKey} version={run.version} solo={run.players.length < 2} />
+        {/* Only worth asking when the game has something to show for an answer. */}
+        {settings.randomized === null && (getEncountersForGame(game) || getTrainersForGame(game)) && (
+          <RandomizedPrompt runKey={run.runKey} lang={lang} />
+        )}
         <PlayerNamesProvider names={settings.playerNames} lang={lang}>
           <PokemonDetailProvider
             pokemonList={pokemonList ?? getPokemonListForGame(game)}

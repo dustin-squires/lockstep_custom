@@ -23,6 +23,8 @@ import {
   getPackMoves,
   getPackMoveset,
   getPackTmCompat,
+  getPackEncounters,
+  getPackTrainers,
   getTmCompat,
   getSpeciesData,
   getSpeciesList,
@@ -32,6 +34,7 @@ import {
   type CatchRateEntry,
   type SpeciesDataEntry,
 } from "@/lib/data";
+import type { EncounterTable, TrainerTable } from "@/lib/battleData";
 import { getTypesForGeneration, type EffectivenessTable } from "@/lib/effectiveness";
 import { LANGS, type Lang } from "@/lib/i18n/dictionary";
 import type { LocalizedNames } from "@/lib/i18n/localize";
@@ -253,6 +256,18 @@ export function getMovesetForGame(game: GameInfo): Moveset {
 
 export function getTmCompatForGame(game: GameInfo): TmCompatTable {
   return getPackTmCompat(game.id) ?? getTmCompat(game.versionGroup);
+}
+
+// What each place offers and the trainers fought there (encounters.json /
+// trainers.json, keyed by route id). null when the pack has none - pages then
+// show nothing. Whether a run may see them at all is the run's call
+// (runSettings.ts showsGameKnowledge: not for a randomized run).
+export function getEncountersForGame(game: GameInfo): EncounterTable | null {
+  return getPackEncounters(game.id);
+}
+
+export function getTrainersForGame(game: GameInfo): TrainerTable | null {
+  return getPackTrainers(game.id);
 }
 
 // The damaging-type coverage table (type -> lowest level). For a pack with its

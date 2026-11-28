@@ -22,6 +22,8 @@ There are two ways to add a game:
 | `routes.json` | yes | Every place you can get an encounter, in play order |
 | `levelcaps.json` | yes | Every boss fight, in play order, with its level cap |
 | `evolution-overrides.json` | no | Evolutions a ROM hack or randomizer changes |
+| `encounters.json` | no | The wild Pokémon of each place, from the game data |
+| `trainers.json` | no | The trainers of each place and their teams, from the game data |
 
 ### game.json
 
@@ -112,6 +114,27 @@ Evolutions a hack or randomizer changes, e.g. trade evolutions turned into level
 - **`category: "game"`:** how the game itself evolves the Pokémon, e.g. a ROM hack that turned Kadabra's trade into level 36. These always apply and have no switch. An entry for an evolution the shared table lacks adds it (a hack that gives a Pokémon a new evolution, or a new pre-evolution); `from` and `to` must belong to the same evolution family. The randomizer categories apply on top of them.
 - For Gen 1-7 games, `node scripts/generate-randomizer-evolutions.mjs <gameId> --write` writes the list the Universal Pokemon Randomizer ZX's three evolution options produce; without `--write` it compares with the existing file.
 - **`method.kind`:** `level` (`level`), `item` (`item`), `levelHeld` (`item`), `levelWith` (`name`), `levelMove` (`move`), `levelParty` (`species`), `levelLocation` (`location`), `happiness`, `trade`, `shed`, `beauty` or `other`. The field in brackets is required for that kind.
+
+### encounters.json and trainers.json
+
+What each place offers and who fights there, keyed by the route id of `routes.json`. A run sees them only when it plays the game without a randomizer (the New Run question, changeable on the Rules tab); with a randomizer they would be wrong.
+
+```json
+{ "12": [ { "method": "walk", "pokemonId": 16, "minLevel": 3, "maxLevel": 5, "chance": 20, "time": "day", "version": "firered" } ] }
+```
+
+- **`method`:** `walk`, `dark-grass`, `rustling`, `surf`, `rippling-surf`, `old-rod`, `good-rod`, `super-rod`, `rippling-fish`, `rock-smash`, `headbutt`, `honey`, `swarm`, `radar`, `hidden-grotto`, `horde`, `sos`, `roaming`, `static`, `gift`, `egg`, `trade` or `other`.
+- **Optional:** `chance` (percent of that method's encounters), `time` (`morning`, `day`, `night`), `season` (`spring`, `summer`, `autumn`, `winter`), `version` (a version-exclusive in a two-version pack) and `area` (`{ "en": "1F" }`, a part of a merged route).
+
+```json
+{ "7": [ { "name": { "en": "Roark" }, "class": { "en": "Leader" }, "levelCapId": 2, "variant": "starter-grass",
+           "team": [ { "pokemonId": 95, "level": 14, "moves": ["rock-tomb"], "item": "sitrus-berry", "ability": "sturdy", "nature": "adamant" } ] } ] }
+```
+
+- **`levelCapId`:** the fight in `levelcaps.json` this trainer is (bosses only).
+- **`variant`:** `starter-grass`, `starter-fire` or `starter-water` for a rival whose team depends on the player's starter (the team for the player who picked that starter); anything else names a hack's difficulty or split.
+- **Optional:** `class`, `double`, `optional` (can be skipped), `partner` (a multi battle's ally). Per Pokémon: `moves` (up to 4), `item`, `ability`, `nature` - slugs as in `data/moves.json`, `data/items.json`, `data/abilities.json`, `data/natures.json`. Leave out what the game does not have.
+- Names need English; other languages are optional.
 
 ### ROM hacks: their own stats, types and moves
 
