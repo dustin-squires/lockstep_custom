@@ -59,6 +59,8 @@ const ITEM_LABELS: Record<Lang, Record<string, string>> = {
     "mining-kit": "Mining Kit",
     "link-cable": "Link Cable",
     "trade-stone": "Trade Stone",
+    "twisted-spoon": "Krummlöffel",
+    "hard-stone": "Granitstein",
   },
   en: {
     "fire-stone": "Fire Stone",
@@ -113,6 +115,8 @@ const ITEM_LABELS: Record<Lang, Record<string, string>> = {
     "mining-kit": "Mining Kit",
     "link-cable": "Link Cable",
     "trade-stone": "Trade Stone",
+    "twisted-spoon": "Twisted Spoon",
+    "hard-stone": "Hard Stone",
   },
   fr: {
     "fire-stone": "Pierre Feu",
@@ -167,6 +171,8 @@ const ITEM_LABELS: Record<Lang, Record<string, string>> = {
     "mining-kit": "Mining Kit",
     "link-cable": "Link Cable",
     "trade-stone": "Trade Stone",
+    "twisted-spoon": "Cuillère Tordue",
+    "hard-stone": "Pierre Dure",
   },
   es: {
     "fire-stone": "Piedra Fuego",
@@ -221,6 +227,8 @@ const ITEM_LABELS: Record<Lang, Record<string, string>> = {
     "mining-kit": "Mining Kit",
     "link-cable": "Link Cable",
     "trade-stone": "Trade Stone",
+    "twisted-spoon": "Cuchara Torcida",
+    "hard-stone": "Piedra Dura",
   },
   it: {
     "fire-stone": "Pietrafocaia",
@@ -275,6 +283,8 @@ const ITEM_LABELS: Record<Lang, Record<string, string>> = {
     "mining-kit": "Mining Kit",
     "link-cable": "Link Cable",
     "trade-stone": "Trade Stone",
+    "twisted-spoon": "Cucchiaio Torto",
+    "hard-stone": "Pietradura",
   },
 };
 
@@ -294,6 +304,7 @@ const MOVE_LABELS: Record<Lang, Record<string, string>> = {
     "hyper-drill": "Hyperbohrer",
     "dragon-cheer": "Drachenschrei",
     "barb-barrage": "Giftstachelregen",
+    "power-whip": "Blattgeißel",
   },
   en: {
     "mimic": "Mimic",
@@ -307,6 +318,7 @@ const MOVE_LABELS: Record<Lang, Record<string, string>> = {
     "hyper-drill": "Hyper Drill",
     "dragon-cheer": "Dragon Cheer",
     "barb-barrage": "Barb Barrage",
+    "power-whip": "Power Whip",
   },
   fr: {
     "mimic": "Copie",
@@ -320,6 +332,7 @@ const MOVE_LABELS: Record<Lang, Record<string, string>> = {
     "hyper-drill": "Hyperceuse",
     "dragon-cheer": "Cri Draconique",
     "barb-barrage": "Multitoxik",
+    "power-whip": "Mégafouet",
   },
   es: {
     "mimic": "Mimético",
@@ -333,6 +346,7 @@ const MOVE_LABELS: Record<Lang, Record<string, string>> = {
     "hyper-drill": "Hipertaladro",
     "dragon-cheer": "Bramido Dragón",
     "barb-barrage": "Mil Púas Tóxicas",
+    "power-whip": "Latigazo",
   },
   it: {
     "mimic": "Mimica",
@@ -346,6 +360,7 @@ const MOVE_LABELS: Record<Lang, Record<string, string>> = {
     "hyper-drill": "Ipertrapano",
     "dragon-cheer": "Grido del Drago",
     "barb-barrage": "Mille Fielespine",
+    "power-whip": "Vigorcolpo",
   },
 };
 
@@ -393,18 +408,33 @@ const LOCATION_LABELS: Record<Lang, Record<string, string>> = {
 const PARTY_SPECIES_LABELS: Record<Lang, Record<string, string>> = {
   de: {
     "remoraid": "Remoraid",
+    "graveler": "Georok",
+    "machoke": "Maschock",
+    "shellder": "Muschas",
   },
   en: {
     "remoraid": "Remoraid",
+    "graveler": "Graveler",
+    "machoke": "Machoke",
+    "shellder": "Shellder",
   },
   fr: {
     "remoraid": "Rémoraid",
+    "graveler": "Gravalanch",
+    "machoke": "Machopeur",
+    "shellder": "Kokiyas",
   },
   es: {
     "remoraid": "Remoraid",
+    "graveler": "Graveler",
+    "machoke": "Machoke",
+    "shellder": "Shellder",
   },
   it: {
     "remoraid": "Remoraid",
+    "graveler": "Graveler",
+    "machoke": "Machoke",
+    "shellder": "Shellder",
   },
 };
 

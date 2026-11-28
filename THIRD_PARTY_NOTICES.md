@@ -103,6 +103,12 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
 
+### Platinum Kaizo documentation (SinisterHoodedFigure and Mr. Keating)
+
+- **What:** the order and names of the places in the Platinum Kaizo pack (`data/games/platinum-kaizo/routes.json`) follow the hack authors' own nuzlocke list (the "Encounter Tracker" sheet of their public Encounter Document); their public Mastersheet and Trainer Docs were used to check the boss order and the values read from the game data (stats, moves, evolutions, teams). Only facts are taken, no text.
+- **Source:** the hack's public Google Sheets, linked from the hack's community pages.
+- **License:** none stated. The hack and its documentation belong to its authors; they do not endorse this project.
+
 ### Pokémon Infinite Fusion (infinitefusion/infinitefusion-e18)
 
 - **What:** the fan game's own values, read from the compiled data files of its public project repository, version 6.2.4, by the `scripts/generate-infinite-fusion-*.mjs` scripts. These are:

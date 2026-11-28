@@ -39,7 +39,7 @@ folder, so a picture there serves all of them):
   emerald/                Emerald, Ruby, Sapphire, Emerald Kaizo, Inclement Emerald, Blazed Glazed, Glazed, Run & Bun, Blazing Emerald v1.5.1, Blazing Emerald v1.6
   red-blue/               Red / Blue, Yellow
   gold-silver/            Crystal, Gold, Silver
-  platinum/               Platinum, Diamond / Pearl, Renegade Platinum
+  platinum/               Platinum, Diamond / Pearl, Platinum Kaizo, Renegade Platinum
   heartgold-soulsilver/   HeartGold, SoulSilver, Sacred Gold, Storm Silver
   black-white/            Black, White, Blaze Black, Volt White, Blaze Black 2 / Volt White 2 Redux, Blaze Black 2 / Volt White 2 Redux v1.4.1
   infinite-fusion/        Pokémon Infinite Fusion (Classic), Pokémon Infinite Fusion (Remix)
@@ -62,7 +62,7 @@ games: one file in the root is enough, unless you want generation-accurate art
 - then drop a per-game copy in that game folder.
 
 BY FOLDER - the games using it, then every trainer in journey order
-(404 distinct slugs, 118 entries marked * without an automatic picture).
+(405 distinct slugs, 119 entries marked * without an automatic picture).
 A name listed under several folders can live once in the root instead.
 
   FireRed / LeafGreen, New Generations, Radical Red  ->  firered/   (59)
@@ -262,7 +262,7 @@ A name listed under several folders can live once in the root instead.
     blau.png                    Blau (Blue)
     rot.png                     Rot (Red)
 
-  Platinum, Diamond / Pearl, Renegade Platinum  ->  platinum/   (48)
+  Platinum, Diamond / Pearl, Platinum Kaizo, Renegade Platinum  ->  platinum/   (49)
     rivale.png                  Rivale (Rival)
     veit.png                    Veit (Roark)
     mars.png                    Mars
@@ -283,6 +283,7 @@ A name listed under several folders can live once in the root instead.
     lucian.png                  Lucian
     cynthia.png                 Cynthia
     barry.png                   Barry
+    sinister-hooded-figure.png  Sinister Hooded Figure   *
     cheryl.png                  Cheryl
     lucas.png                   Lucas
     dawn.png                    Dawn
