@@ -38,7 +38,8 @@ export const BACKUP_FORMAT = "nuzlocke-tracker-backup";
 // 8 added `trainerChecks`: the route trainers the run has ticked as beaten
 // (Encounter tab); missing = none ticked.
 // 9 added `overlayJson`: the stream overlay's own numbers (attempt, best);
-// missing = '{}', nothing set.
+// missing = '{}', nothing set. And `gameKey` on encounters (auto-tracking);
+// missing = null.
 export const BACKUP_VERSION = 9;
 
 export type BackupRulePreset = {
@@ -91,6 +92,9 @@ export type BackupEncounter = {
   // one (see setEncounterBody), which is what makes clearing the head take it
   // along. Missing/false in older files, and on every self-made fusion.
   isFusionBody: boolean;
+  // Added in v9: the auto-tracking's identity of the Pokémon in the game
+  // (src/lib/sync); null for entries made by hand and in older files.
+  gameKey: string | null;
   createdAt: string;
   updatedAt: string;
 };
@@ -283,6 +287,7 @@ export function parseBackup(json: string): BackupFile | null {
               typeof e.soulLinkRouteId === "number" ? e.soulLinkRouteId : null,
             fusedInto: fusedIntoRef(e.fusedInto),
             isFusionBody: e.isFusionBody === true,
+            gameKey: typeof e.gameKey === "string" && /^[0-9a-f]{8}-[0-9a-f]{8}$/.test(e.gameKey) ? e.gameKey : null,
             createdAt: isoString(e.createdAt),
             updatedAt: isoString(e.updatedAt),
           }))

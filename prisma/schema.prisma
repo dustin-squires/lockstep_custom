@@ -95,6 +95,8 @@ model Run {
   routeEntries     RouteEntry[]
   trainerChecks    TrainerCheck[]
   members          RunMember[]
+  syncSources      SyncSource[]
+  syncProposals    SyncProposal[]
 }
 
 // One SoulLink per (run, route), created once at least one player has a
@@ -188,6 +190,10 @@ model Encounter {
   // be told to ignore it (fusionLocksBothFamilies). Cleared when the pair is
   // split, because then it IS a Pokemon of its own.
   isFusionBody     Boolean         @default(false)
+  // Auto-tracking (src/lib/sync): the Pokémon's identity in the game (PID and
+  // trainer ids as hex), so evolutions and renames in the game find this row.
+  // Null for everything entered by hand. Travels in backups (version 9).
+  gameKey          String?
   fusedInto        Encounter?      @relation("EncounterFusion", fields: [fusedIntoId], references: [id], onDelete: SetNull)
   fusionDonor      Encounter?      @relation("EncounterFusion")
   run              Run             @relation(fields: [runId], references: [id], onDelete: Cascade)
@@ -197,6 +203,7 @@ model Encounter {
 
   @@unique([runId, routeId, player])
   @@index([runId, familyId])
+  @@index([runId, gameKey])
 }
 
 // Per-run "have we beaten this trainer yet" toggle for a levelcaps.json entry.
@@ -369,4 +376,42 @@ model RunMember {
 
   @@id([runId, userId])
   @@index([userId])
+}
+
+// Auto-tracking from RetroArch (src/lib/sync, docs/auto-tracking.md): where
+// one player's game runs. Installation-bound like the device it names, so
+// never part of a backup.
+model SyncSource {
+  runId      Int
+  player     Player
+  host       String
+  port       Int       @default(55355)
+  enabled    Boolean   @default(true)
+  // The game code last read from the cartridge header ("BPRD")
+  gameCode   String?
+  lastSeenAt DateTime?
+  lastError  String?
+  // The poller's memory between rounds (where the team was found, the box
+  // being read, the last snapshot), as JSON
+  stateJson  String    @default("{}")
+  run        Run       @relation(fields: [runId], references: [id], onDelete: Cascade)
+
+  @@id([runId, player])
+}
+
+// Something the game showed that the app does not enter on its own: a catch
+// it cannot place, or a Pokémon at 0 HP. Shown as a note to confirm or dismiss.
+// Not part of backups.
+model SyncProposal {
+  id          Int      @id @default(autoincrement())
+  runId       Int
+  player      Player
+  // "CATCH" or "DEATH"
+  kind        String
+  gameKey     String
+  payloadJson String   @default("{}")
+  createdAt   DateTime @default(now())
+  run         Run      @relation(fields: [runId], references: [id], onDelete: Cascade)
+
+  @@unique([runId, kind, gameKey])
 }

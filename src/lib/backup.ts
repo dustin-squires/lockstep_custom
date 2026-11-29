@@ -119,6 +119,7 @@ function runToBackupRun(run: RunWithRelations): BackupRun {
       soulLinkRouteId: e.soulLinkId !== null ? routeBySoulLinkId.get(e.soulLinkId) ?? null : null,
       fusedInto: e.fusedIntoId !== null ? routeAndPlayerByEncounterId.get(e.fusedIntoId) ?? null : null,
       isFusionBody: e.isFusionBody,
+      gameKey: e.gameKey,
       createdAt: e.createdAt.toISOString(),
       updatedAt: e.updatedAt.toISOString(),
     })),
@@ -305,6 +306,7 @@ export async function applyBackup(backup: BackupFile): Promise<string[]> {
                   ? soulLinkIdByRoute.get(e.soulLinkRouteId) ?? null
                   : null,
               isFusionBody: e.isFusionBody,
+              gameKey: e.gameKey,
               createdAt: new Date(e.createdAt),
             },
           });

@@ -1,0 +1,179 @@
+// The heart of the auto-tracking: what one player's game shows, compared with
+// what the run already knows, turned into steps. Pure - no database, no clock -
+// so every rule is tested on its own (docs/auto-tracking.md). The server side
+// (apply.ts) carries the steps out through the same code paths as a click.
+//
+// The rules, in short:
+// - a new catch is entered when exactly one free route fits; otherwise it is
+//   proposed with the routes that could be meant;
+// - evolutions and nicknames follow the game, but a nickname typed in the app wins;
+// - a badge ticks its fight off, never back;
+// - a Pokémon at 0 HP is only ever proposed as dead, and the proposal goes away
+//   when its HP comes back;
+// - nothing is ever deleted (loading an older save shows fewer Pokémon).
+import type { GameMon } from "@/lib/sync/gameMon";
+
+export type KnownEncounter = {
+  id: number;
+  routeId: number;
+  pokemonId: number;
+  currentPokemonId: number;
+  nickname: string | null;
+  gameKey: string | null;
+  // The encounter's link is still alive (false: dead, or no link)
+  alive: boolean;
+};
+
+export type ReconcileInput = {
+  party: GameMon[];
+  box: GameMon[];
+  // Badges 1-8 as the game has them, null when they could not be read
+  badges: boolean[] | null;
+};
+
+export type ReconcileContext = {
+  // This player's encounters in the run
+  encounters: KnownEncounter[];
+  // Game location number -> the pack's routes (locations.json)
+  locations: Record<string, number[]>;
+  // The run's routes that count (hidden routes and others' custom routes left out)
+  routeIds: number[];
+  // Of those, the static places (gifts, legendaries, roamers): a roamer carries
+  // the route it was cornered on, but the run lists it under its own place
+  staticRouteIds: ReadonlySet<number>;
+  // Which species a route's encounter table names (encounters.json), as family ids
+  routeFamilies: (routeId: number) => ReadonlySet<number>;
+  familyOf: (species: number) => number;
+  inDex: (species: number) => boolean;
+  // Badge i (0-7) -> the level-cap fight it belongs to, if the pack has it
+  badgeCaps: (number | null)[];
+  defeatedCapIds: ReadonlySet<number>;
+  // Gen 3 stores the species name as the name of a Pokémon never renamed
+  isDefaultName: (species: number, name: string) => boolean;
+  // The nickname last taken over from the game, per game key (so a name typed
+  // in the app is never overwritten)
+  lastTakenNicknames: Readonly<Record<string, string>>;
+  openDeathKeys: ReadonlySet<string>;
+  openCatchKeys: ReadonlySet<string>;
+};
+
+export type Step =
+  | { kind: "catch"; routeId: number; gameKey: string; pokemonId: number; nickname: string | null; shiny: boolean }
+  | { kind: "proposeCatch"; gameKey: string; pokemonId: number; nickname: string | null; shiny: boolean; routeIds: number[] }
+  | { kind: "linkKey"; encounterId: number; gameKey: string }
+  | { kind: "evolve"; encounterId: number; pokemonId: number }
+  | { kind: "setNickname"; encounterId: number; gameKey: string; nickname: string }
+  | { kind: "capDefeated"; levelCapId: number }
+  | { kind: "proposeDeath"; encounterId: number; gameKey: string; pokemonId: number }
+  | { kind: "withdraw"; proposal: "DEATH" | "CATCH"; gameKey: string };
+
+function nicknameOf(mon: GameMon, ctx: ReconcileContext): string | null {
+  if (!mon.nickname) return null;
+  return ctx.isDefaultName(mon.species, mon.nickname) ? null : mon.nickname;
+}
+
+export function reconcile(input: ReconcileInput, ctx: ReconcileContext): Step[] {
+  const steps: Step[] = [];
+  const byKey = new Map(ctx.encounters.filter((e) => e.gameKey).map((e) => [e.gameKey!, e]));
+  const usedRoutes = new Set(ctx.encounters.map((e) => e.routeId));
+  const runRoutes = new Set(ctx.routeIds);
+  const linkedNow = new Set<number>(); // encounters given a key in this round
+  const seen = new Set<string>();
+
+  for (const mon of [...input.party, ...input.box]) {
+    if (mon.isEgg || seen.has(mon.gameKey)) continue;
+    seen.add(mon.gameKey);
+    const known = byKey.get(mon.gameKey);
+    const nickname = nicknameOf(mon, ctx);
+
+    if (known) {
+      if (mon.species !== known.currentPokemonId && ctx.inDex(mon.species)) {
+        steps.push({ kind: "evolve", encounterId: known.id, pokemonId: mon.species });
+      }
+      const last = ctx.lastTakenNicknames[mon.gameKey];
+      if (nickname && nickname !== known.nickname && (!known.nickname || known.nickname === last)) {
+        steps.push({ kind: "setNickname", encounterId: known.id, gameKey: mon.gameKey, nickname });
+      }
+      continue;
+    }
+
+    const family = ctx.familyOf(mon.species);
+    const fromLocation = (ctx.locations[String(mon.metLocation)] ?? []).filter((r) => runRoutes.has(r));
+    // Where the species can be met: decides between several routes of one place,
+    // and places the catches the location does not name (starters, roamers, gifts)
+    const bySpecies = (routes: number[]) => routes.filter((r) => ctx.routeFamilies(r).has(family));
+    const staticHit = bySpecies(ctx.routeIds.filter((r) => ctx.staticRouteIds.has(r)));
+    const candidates =
+      fromLocation.length > 0 && (bySpecies(fromLocation).length > 0 || staticHit.length === 0)
+        ? fromLocation
+        : staticHit.length > 0
+          ? staticHit
+          : bySpecies(ctx.routeIds);
+
+    // Switched on mid-run: an entry without a game key on one of these routes,
+    // of the same family, is this Pokémon - it gets the key instead of a twin
+    const unkeyed = ctx.encounters.filter(
+      (e) =>
+        !e.gameKey &&
+        !linkedNow.has(e.id) &&
+        ctx.familyOf(e.currentPokemonId) === family &&
+        (candidates.length === 0 || candidates.includes(e.routeId)),
+    );
+    if (unkeyed.length === 1) {
+      linkedNow.add(unkeyed[0].id);
+      steps.push({ kind: "linkKey", encounterId: unkeyed[0].id, gameKey: mon.gameKey });
+      continue;
+    }
+
+    const free = candidates.filter((r) => !usedRoutes.has(r));
+    const preferred = free.length > 1 ? bySpecies(free) : free;
+    const pick = preferred.length === 1 ? preferred : free.length === 1 ? free : [];
+    if (pick.length === 1 && unkeyed.length === 0) {
+      usedRoutes.add(pick[0]);
+      steps.push({ kind: "catch", routeId: pick[0], gameKey: mon.gameKey, pokemonId: mon.species, nickname, shiny: mon.shiny });
+    } else if (!ctx.openCatchKeys.has(mon.gameKey)) {
+      steps.push({
+        kind: "proposeCatch",
+        gameKey: mon.gameKey,
+        pokemonId: mon.species,
+        nickname,
+        shiny: mon.shiny,
+        routeIds: (free.length > 0 ? free : candidates).slice(0, 20),
+      });
+    }
+  }
+
+  // A catch proposal whose Pokémon has meanwhile been entered (by hand, or accepted elsewhere) goes away
+  for (const key of ctx.openCatchKeys) if (byKey.has(key)) steps.push({ kind: "withdraw", proposal: "CATCH", gameKey: key });
+
+  if (input.badges) {
+    input.badges.forEach((has, i) => {
+      const cap = ctx.badgeCaps[i];
+      if (has && cap !== null && cap !== undefined && !ctx.defeatedCapIds.has(cap)) steps.push({ kind: "capDefeated", levelCapId: cap });
+    });
+  }
+
+  const partyKeys = new Map(input.party.map((m) => [m.gameKey, m]));
+  for (const mon of input.party) {
+    const known = byKey.get(mon.gameKey);
+    if (!known || !known.alive || mon.hp !== 0 || ctx.openDeathKeys.has(mon.gameKey)) continue;
+    steps.push({ kind: "proposeDeath", encounterId: known.id, gameKey: mon.gameKey, pokemonId: known.currentPokemonId });
+  }
+  for (const key of ctx.openDeathKeys) {
+    const mon = partyKeys.get(key);
+    if (mon && mon.hp !== null && mon.hp > 0) steps.push({ kind: "withdraw", proposal: "DEATH", gameKey: key });
+  }
+  return steps;
+}
+
+// SoulLink: the team in Lockstep is the links', shared by every player. It
+// follows the games only once every connected player has the same links in
+// their team; until then it stays as it is. Returns the link ids the team
+// should hold, or null while the players disagree (or none is connected).
+export function teamTarget(partyLinksByPlayer: (number[] | null)[]): number[] | null {
+  const known = partyLinksByPlayer.filter((links): links is number[] => links !== null);
+  if (known.length === 0) return null;
+  const sets = known.map((links) => [...new Set(links)].sort((a, b) => a - b));
+  const first = JSON.stringify(sets[0]);
+  return sets.every((s) => JSON.stringify(s) === first) ? sets[0] : null;
+}
