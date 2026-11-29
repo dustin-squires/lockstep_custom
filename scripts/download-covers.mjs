@@ -10,9 +10,20 @@
 // fit 400x400 and saved as WebP with sharp, so a cover costs tens of
 // kilobytes, not the hundreds a PNG of a photo would.
 //
+// A source is one picture ("<url>"), or for a pack of two games both games'
+// covers in one picture split diagonally (["<url A>", "<url B>"]: A top left,
+// B bottom right, in A's format), or one half of a picture showing two games
+// side by side ({ "url", "half": "left" | "right" }, Sword and Shield's shared
+// Wikipedia image), or such a picture's two halves split diagonally
+// ({ "url", "halves": true }).
+//
 // The user's own pictures always win: an existing public/covers/<gameId>.webp
 // or .png is never touched (GameCover reads either), which is also how a ROM
-// hack without a source gets one.
+// hack without a source gets one. The one exception: a cover this script made
+// itself is made again when its source changed (public/covers/.generated.json
+// remembers what each was made from); a combined source with no record yet was
+// made by an older version of this script, as a single picture, and is
+// replaced once.
 // Off with COVERS=off. A read-only covers mount only produces one warning.
 // Failures never stop the start; GameCover then draws its tile.
 import { mkdir, readFile, writeFile, access } from "node:fs/promises";
@@ -48,15 +59,56 @@ async function download(url, hops = 0) {
   return body;
 }
 
+const signature = (src) => JSON.stringify(src);
+
+async function half(buf, side) {
+  const { width, height } = await sharp(buf).metadata();
+  const w = Math.floor(width / 2);
+  return sharp(buf).extract({ left: side === "left" ? 0 : width - w, top: 0, width: w, height }).png().toBuffer();
+}
+
+// Two covers in one: A's format (fitted into SIZE x SIZE), B cut to the same
+// size, B's bottom-right triangle over A, a thin light line along the cut.
+async function diagonal(a, b) {
+  const { data: base, info } = await sharp(a).resize(SIZE, SIZE, { fit: "inside" }).png().toBuffer({ resolveWithObject: true });
+  const { width: W, height: H } = info;
+  const triangle = Buffer.from(`<svg width="${W}" height="${H}"><polygon points="${W},0 ${W},${H} 0,${H}" fill="#fff"/></svg>`);
+  const lower = await sharp(await sharp(b).resize(W, H, { fit: "cover" }).png().toBuffer())
+    .ensureAlpha()
+    .composite([{ input: triangle, blend: "dest-in" }])
+    .png()
+    .toBuffer();
+  const cut = Buffer.from(
+    `<svg width="${W}" height="${H}"><line x1="${W}" y1="0" x2="0" y2="${H}" stroke="#fff" stroke-opacity="0.85" stroke-width="3"/></svg>`,
+  );
+  return sharp(base).composite([{ input: lower }, { input: cut }]).webp({ quality: 82 }).toBuffer();
+}
+
+async function render(src, load) {
+  if (Array.isArray(src)) return diagonal(await load(src[0]), await load(src[1]));
+  if (typeof src === "object" && src.halves) {
+    const buf = await load(src.url);
+    return diagonal(await half(buf, "left"), await half(buf, "right"));
+  }
+  const picture = typeof src === "object" ? await half(await load(src.url), src.half) : await load(src);
+  return sharp(picture).resize(SIZE, SIZE, { fit: "inside", withoutEnlargement: true }).webp({ quality: 82 }).toBuffer();
+}
+
 async function main() {
   if ((process.env.COVERS || "").trim().toLowerCase() === "off") {
     console.log("covers: COVERS=off - skipped");
     return;
   }
   const { covers } = JSON.parse(await readFile(mapFile, "utf-8"));
-  const todo = Object.entries(covers).filter(
-    ([gameId]) => !existsSync(path.join(outDir, `${gameId}.webp`)) && !existsSync(path.join(outDir, `${gameId}.png`)),
-  );
+  const madeFile = path.join(outDir, ".generated.json");
+  const made = existsSync(madeFile) ? JSON.parse(await readFile(madeFile, "utf-8")) : {};
+  const todo = Object.entries(covers).filter(([gameId, src]) => {
+    const webp = existsSync(path.join(outDir, `${gameId}.webp`));
+    if (!webp && !existsSync(path.join(outDir, `${gameId}.png`))) return true;
+    if (!webp) return false;   // the user's own .png
+    if (made[gameId] !== undefined) return made[gameId] !== signature(src);
+    return typeof src !== "string";
+  });
   if (todo.length === 0) {
     console.log("covers: all present");
     return;
@@ -70,7 +122,7 @@ async function main() {
     return;
   }
 
-  // Sword and Shield share one banner: fetch each URL once.
+  // Sword and Shield share one picture: fetch each URL once.
   const fetched = new Map();
   const load = (url) => {
     if (!fetched.has(url)) fetched.set(url, download(url));
@@ -82,21 +134,19 @@ async function main() {
   const queue = [...todo];
   async function worker() {
     for (let next = queue.shift(); next; next = queue.shift()) {
-      const [gameId, url] = next;
+      const [gameId, src] = next;
       try {
-        const webp = await sharp(await load(url))
-          .resize(SIZE, SIZE, { fit: "inside", withoutEnlargement: true })
-          .webp({ quality: 82 })
-          .toBuffer();
-        await writeFile(path.join(outDir, `${gameId}.webp`), webp);
+        await writeFile(path.join(outDir, `${gameId}.webp`), await render(src, load));
+        made[gameId] = signature(src);
         done++;
       } catch (err) {
         failed++;
-        console.log(`covers: ${gameId} <- ${url} failed (${err.message})`);
+        console.log(`covers: ${gameId} <- ${JSON.stringify(src)} failed (${err.message})`);
       }
     }
   }
   await Promise.all(Array.from({ length: CONCURRENCY }, worker));
+  await writeFile(madeFile, JSON.stringify(made, null, 1) + "\n");
   console.log(`covers: ${done} downloaded` + (failed ? `, ${failed} failed` : ""));
   if (failed) process.exitCode = 1;
 }

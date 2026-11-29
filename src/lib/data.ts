@@ -393,12 +393,16 @@ export function getGameSummaries(): GameSummary[] {
 // Wikipedia's non-free images (the Switch games), which are meant for their
 // articles, not for other sites: those games get the drawn tile there.
 const COVER_DIR = path.join(process.cwd(), "public", "covers");
+// data/cover-sources.json's entry: see scripts/download-covers.mjs
+type CoverSource = string | [string, string] | { url: string; half?: "left" | "right"; halves?: boolean };
 export function getGameCover(gameId: string): string | null {
   for (const ext of ["webp", "png"]) {
     if (fs.existsSync(path.join(COVER_DIR, `${gameId}.${ext}`))) return `/covers/${gameId}.${ext}`;
   }
   if (!IS_PUBLIC_INSTANCE) return null;
-  const url = readJson<{ covers: Record<string, string> }>("cover-sources.json").covers[gameId];
+  // A combined source (two games, a half picture) is made by the download; hotlinked, the first game's picture stands in
+  const src = readJson<{ covers: Record<string, CoverSource> }>("cover-sources.json").covers[gameId];
+  const url = typeof src === "string" ? src : Array.isArray(src) ? src[0] : src?.url;
   return url && !url.startsWith("https://upload.wikimedia.org/") ? url : null;
 }
 
