@@ -127,6 +127,12 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 - **Source:** [github.com/infinitefusion/infinitefusion-e18](https://github.com/infinitefusion/infinitefusion-e18)
 - **License:** the repository does not state one. Only factual game values are used, and the project is credited in the app's menu while an Infinite Fusion run is open.
 
+### Pokémon Database (pokemondb.net)
+
+- **What:** the wild Pokémon of Sword, Shield, Brilliant Diamond/Shining Pearl and Scarlet/Violet (`data/games/<pack>/encounters.json`): species, version, times of day, rarity and levels per place, and Scarlet/Violet's biome or a place's part as the entry's area. Read once from the location pages; facts, no text copied. The other games' wild Pokémon come from PokéAPI or the games' own data.
+- **Source:** [pokemondb.net/location](https://pokemondb.net/location)
+- **License:** the site states none for its data; the games' content belongs to its owners (see the top of this file).
+
 ### Pokémon Showdown (smogon/pokemon-showdown)
 
 - **What:** the per-generation move values (power, accuracy, PP) in its `data/moves.ts` and `data/mods/gen1`-`gen8`, read once to build `data/move-stat-history.json` where PokéAPI's history is wrong or missing. The values were checked against the Gen 1-4 games; only facts (numbers) are used, no code. Its `data/mods/gen8bdsp/learnsets.ts` is the source of the level-up moves and TM compatibility of the Brilliant Diamond / Shining Pearl pack (`data/games/brilliant-diamond-shining-pearl/movesets.json`, `tm-compat.json`), which PokéAPI does not have.
