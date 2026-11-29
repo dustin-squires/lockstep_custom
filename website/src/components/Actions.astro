@@ -1,0 +1,24 @@
+---
+// The landing page's buttons. "Try the demo" appears only once PUBLIC_DEMO_URL
+// is set (the public instance's /demo page) - until the public instance is up
+// the site simply does not offer it, and nothing else has to change.
+import { LinkButton } from "@astrojs/starlight/components";
+
+interface Props {
+  lang: "en" | "de";
+}
+const { lang } = Astro.props;
+const demo = import.meta.env.PUBLIC_DEMO_URL as string | undefined;
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const prefix = lang === "de" ? `${base}/de` : base;
+const text = {
+  en: { demo: "Try the demo", install: "Install it", guide: "Read the guide" },
+  de: { demo: "Demo ausprobieren", install: "Installieren", guide: "Zum Guide" },
+}[lang];
+---
+
+<div class="ls-actions not-content">
+  {demo && <LinkButton href={demo} icon="right-arrow">{text.demo}</LinkButton>}
+  <LinkButton href={`${prefix}/start/install/`} variant={demo ? "secondary" : "primary"}>{text.install}</LinkButton>
+  <LinkButton href={`${prefix}/start/getting-started/`} variant="secondary">{text.guide}</LinkButton>
+</div>

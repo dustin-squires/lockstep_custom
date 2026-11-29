@@ -1,0 +1,107 @@
+/* Lockstep's look on top of Starlight: the app's shell green as the accent,
+   its two typefaces (self-hosted through Fontsource, so no font request ever
+   leaves for a third-party host). */
+:root {
+  --sl-font: "Familjen Grotesk", system-ui, sans-serif;
+  --sl-font-mono: "Red Hat Mono", ui-monospace, monospace;
+}
+
+/* Dark (Starlight's default) */
+:root {
+  --sl-color-accent-low: #0c3328;
+  --sl-color-accent: #3f9a76;
+  --sl-color-accent-high: #c6ecd6;
+  --sl-color-white: #ffffff;
+  --sl-color-gray-1: #dcebe1;
+  --sl-color-gray-2: #c2d3c8;
+  --sl-color-gray-3: #8fa398;
+  --sl-color-gray-4: #5a665f;
+  --sl-color-gray-5: #2f3d36;
+  --sl-color-gray-6: #16211c;
+  --sl-color-black: #0e1512;
+}
+
+:root[data-theme="light"] {
+  --sl-color-accent-low: #d6ebdf;
+  --sl-color-accent: #0f3d30;
+  --sl-color-accent-high: #0c3328;
+  --sl-color-white: #1a1f1c;
+  --sl-color-gray-1: #26302b;
+  --sl-color-gray-2: #3a4640;
+  --sl-color-gray-3: #46524b;
+  --sl-color-gray-4: #8fa398;
+  --sl-color-gray-5: #c9d6cd;
+  --sl-color-gray-6: #e2e8e2;
+  --sl-color-gray-7: #ebefea;
+  --sl-color-black: #ffffff;
+}
+
+/* The landing page's demo button and video frame */
+.ls-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-block: 1rem;
+}
+
+.ls-video {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  width: 100%;
+  border-radius: 0.75rem;
+  overflow: hidden;
+  background: #0f3d30;
+  border: 1px solid var(--sl-color-gray-5);
+}
+
+.ls-video button {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  width: 100%;
+  border: 0;
+  background: transparent;
+  color: #ffffff;
+  font: inherit;
+  cursor: pointer;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.ls-video button:focus-visible {
+  outline: 3px solid #c6ecd6;
+  outline-offset: -6px;
+}
+
+.ls-video .ls-play {
+  width: 4.5rem;
+  height: 4.5rem;
+  border-radius: 9999px;
+  background: #ffffff;
+  color: #0f3d30;
+  display: grid;
+  place-items: center;
+}
+
+.ls-video small {
+  max-width: 34rem;
+  color: #dcebe1;
+}
+
+.ls-video iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.ls-features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 1rem;
+}

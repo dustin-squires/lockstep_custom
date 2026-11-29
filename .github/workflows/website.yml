@@ -1,0 +1,64 @@
+# Builds the website (website/, Astro + Starlight) and publishes it on GitHub
+# Pages at https://smiei.github.io/lockstep/. Runs when something under
+# website/ changes on master, or by hand. Independent of the app's image and
+# of the public instance: neither waits for the other.
+#
+# One-time setup in the repository: Settings -> Pages -> Source: GitHub Actions.
+# Optional repository variables (Settings -> Secrets and variables -> Actions ->
+# Variables), each read at build time and simply left out while unset:
+#   DEMO_URL      the public instance's demo page, e.g. https://lockstep.vercel.app/demo
+#   YOUTUBE_ID    the demo video's YouTube id
+#   IMPRINT_URL   the operator's imprint page
+#   PRIVACY_URL   the operator's privacy policy
+name: Website
+
+on:
+  push:
+    branches: [master]
+    paths: ["website/**", ".github/workflows/website.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: website
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: website/package-lock.json
+      - run: npm ci
+      - run: npm run build
+        env:
+          PUBLIC_DEMO_URL: ${{ vars.DEMO_URL }}
+          PUBLIC_YOUTUBE_ID: ${{ vars.YOUTUBE_ID }}
+          PUBLIC_IMPRINT_URL: ${{ vars.IMPRINT_URL }}
+          PUBLIC_PRIVACY_URL: ${{ vars.PRIVACY_URL }}
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: website/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

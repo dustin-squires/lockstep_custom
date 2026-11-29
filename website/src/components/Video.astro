@@ -1,0 +1,59 @@
+---
+// The demo video, from YouTube - but only after a click. Until then nothing
+// is requested from YouTube or Google (no thumbnail either), so the page needs
+// no consent banner. The id comes from PUBLIC_YOUTUBE_ID at build time; without
+// one the frame says the video is coming.
+interface Props {
+  lang: "en" | "de";
+}
+const { lang } = Astro.props;
+const id = import.meta.env.PUBLIC_YOUTUBE_ID as string | undefined;
+const text = {
+  en: {
+    play: "Play the video",
+    note: "Playing loads the video from YouTube (Google), which then sees your IP address and may set cookies.",
+    soon: "The video is coming soon.",
+  },
+  de: {
+    play: "Video abspielen",
+    note: "Beim Abspielen lädt das Video von YouTube (Google); YouTube sieht dabei deine IP-Adresse und kann Cookies setzen.",
+    soon: "Das Video kommt bald.",
+  },
+}[lang];
+---
+
+<div class="ls-video not-content" data-video-id={id ?? ""}>
+  {
+    id ? (
+      <button type="button" aria-label={text.play}>
+        <span class="ls-play" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="32" height="32">
+            <path d="M8 5v14l11-7z" fill="currentColor" />
+          </svg>
+        </span>
+        <strong>{text.play}</strong>
+        <small>{text.note}</small>
+      </button>
+    ) : (
+      <button type="button" disabled>
+        <strong>{text.soon}</strong>
+      </button>
+    )
+  }
+</div>
+
+<script>
+  for (const frame of document.querySelectorAll<HTMLElement>(".ls-video[data-video-id]")) {
+    const id = frame.dataset.videoId;
+    const button = frame.querySelector("button");
+    if (!id || !button) continue;
+    button.addEventListener("click", () => {
+      const iframe = document.createElement("iframe");
+      iframe.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0`;
+      iframe.title = "Lockstep";
+      iframe.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+      iframe.referrerPolicy = "strict-origin-when-cross-origin";
+      button.replaceWith(iframe);
+    });
+  }
+</script>

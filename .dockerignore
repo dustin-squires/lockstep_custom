@@ -33,6 +33,8 @@ branding-local
 # screenshots in them show Pokémon artwork). A CI checkout has none of them;
 # excluding them keeps a local build context small.
 brag-output*
+# The website is its own static site (GitHub Pages), never part of the image.
+website
 release-assets
 raw_trainer_sprites
 graphify-out

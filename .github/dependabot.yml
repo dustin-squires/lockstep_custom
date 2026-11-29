@@ -23,6 +23,21 @@ updates:
     commit-message:
       prefix: "deps"
 
+  # The website (website/, Astro + Starlight): same rules, its own lockfile.
+  - package-ecosystem: npm
+    directory: /website
+    schedule:
+      interval: weekly
+      day: monday
+    groups:
+      website-minor-and-patch:
+        update-types: [minor, patch]
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
+    commit-message:
+      prefix: "deps(website)"
+
   - package-ecosystem: github-actions
     directory: /
     schedule:

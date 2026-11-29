@@ -33,6 +33,7 @@
   "exclude": [
     "node_modules",
     "fboschinfinite-fusion-nuzlocke",
-    "reference_domtronn_nuzlocke_app"
+    "reference_domtronn_nuzlocke_app",
+    "website"
   ]
 }

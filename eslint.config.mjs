@@ -15,6 +15,8 @@ const eslintConfig = defineConfig([
     // The Windows app build (scripts/build-windows.mjs): a copy of the app
     // plus its node_modules.
     "dist/**",
+    // The website (Astro, its own package and build).
+    "website/**",
     // Local reference clone (see .gitignore) - a separate Next.js project
     // with its own lint baseline, not part of this app.
     "fboschinfinite-fusion-nuzlocke/**",

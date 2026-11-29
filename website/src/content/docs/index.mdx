@@ -1,0 +1,46 @@
+---
+title: Lockstep
+description: A free, self-hosted Nuzlocke and SoulLink tracker for one to four players, live on every device at the table.
+template: splash
+hero:
+  tagline: The Nuzlocke tracker built around SoulLink. One to four players, linked deaths, the rules of your generation. Free, self-hosted, and live on every device at the table.
+---
+
+import { Card, CardGrid } from "@astrojs/starlight/components";
+import Actions from "../../components/Actions.astro";
+import Video from "../../components/Video.astro";
+
+<Actions lang="en" />
+
+<Video lang="en" />
+
+## What it does for you
+
+<CardGrid>
+  <Card title="SoulLink as you play it" icon="random">
+    Two to four players, each with their own catches per route. A link forms only once every player has caught there; marking it dead takes all of its Pokémon and remembers who lost theirs and how.
+  </Card>
+  <Card title="Clauses that know the difference" icon="approve-check">
+    Species Clause in three variants, Shiny Clause, statics and fusions handled. The clauses warn, they never block: your house rules win.
+  </Card>
+  <Card title="Your generation's rules" icon="setting">
+    The type chart, base stats, catch formula and move names your game actually had, from Gen 1's single Special to Scarlet/Violet's badge rules.
+  </Card>
+  <Card title="Every route, every trainer" icon="list-format">
+    The wild Pokémon of each place and the trainers with their teams, read from the games themselves. Tick trainers off as you beat them.
+  </Card>
+  <Card title="The journey and the memorial" icon="star">
+    Level caps as a route band with the next fight's team, a graveyard of every death and a statistics page when the run ends.
+  </Card>
+  <Card title="Live on stream" icon="seti:video">
+    An OBS overlay with team, deaths, badges and counters for one to three players, updating as you play.
+  </Card>
+</CardGrid>
+
+## Games
+
+Every main series game from Red/Blue to Scarlet/Violet, popular ROM hacks such as Radical Red, Unbound, Emerald Kaizo, Platinum Kaizo, Renegade Platinum, Sacred Gold and Storm Silver, and Pokémon Infinite Fusion. You can add your own game as a pack.
+
+## Free and yours
+
+Lockstep runs on your own machine: as a Windows app, a Docker container (Unraid included), with Pinokio or with Node.js. Your runs stay with you. It is open source under the MIT license and a non-commercial fan project.

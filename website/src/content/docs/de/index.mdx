@@ -1,0 +1,46 @@
+---
+title: Lockstep
+description: Ein kostenloser, selbst gehosteter Nuzlocke- und SoulLink-Tracker für einen bis vier Spieler, live auf jedem Gerät am Tisch.
+template: splash
+hero:
+  tagline: Der Nuzlocke-Tracker, der um SoulLink herum gebaut ist. Ein bis vier Spieler, verbundene Tode, die Regeln deiner Generation. Kostenlos, selbst gehostet und live auf jedem Gerät am Tisch.
+---
+
+import { Card, CardGrid } from "@astrojs/starlight/components";
+import Actions from "../../../components/Actions.astro";
+import Video from "../../../components/Video.astro";
+
+<Actions lang="de" />
+
+<Video lang="de" />
+
+## Was es dir abnimmt
+
+<CardGrid>
+  <Card title="SoulLink, wie ihr spielt" icon="random">
+    Zwei bis vier Spieler, jeder mit seinen eigenen Fängen pro Route. Ein Link entsteht erst, wenn alle dort gefangen haben; stirbt er, sterben alle seine Pokémon, und die App merkt sich, wer seins verloren hat und wodurch.
+  </Card>
+  <Card title="Clauses, die den Unterschied kennen" icon="approve-check">
+    Species Clause in drei Varianten, Shiny Clause, Statics und Fusionen berücksichtigt. Die Clauses warnen nur, sie sperren nie: eure Hausregeln gelten.
+  </Card>
+  <Card title="Die Regeln deiner Generation" icon="setting">
+    Die Typtabelle, Basiswerte, Fangformel und Attackennamen, die dein Spiel wirklich hatte, von Gen 1 mit nur einem Spezial-Wert bis zu den Orden-Regeln von Karmesin/Purpur.
+  </Card>
+  <Card title="Jede Route, jeder Trainer" icon="list-format">
+    Die wilden Pokémon jedes Orts und die Trainer mit ihren Teams, aus den Spielen selbst gelesen. Besiegte Trainer hakst du ab.
+  </Card>
+  <Card title="Reise und Gedenkstätte" icon="star">
+    Die Level-Caps als Routenband mit dem Team des nächsten Gegners, ein Friedhof für jeden Tod und eine Statistik-Seite zum Ende des Runs.
+  </Card>
+  <Card title="Live im Stream" icon="seti:video">
+    Ein OBS-Overlay mit Team, Toden, Orden und Zählern für einen bis drei Spieler, das sich beim Spielen selbst aktualisiert.
+  </Card>
+</CardGrid>
+
+## Spiele
+
+Alle Hauptspiele von Rot/Blau bis Karmesin/Purpur, beliebte ROM-Hacks wie Radical Red, Unbound, Emerald Kaizo, Platinum Kaizo, Renegade Platinum, Sacred Gold und Storm Silver sowie Pokémon Infinite Fusion. Eigene Spiele fügst du als Spielpaket hinzu.
+
+## Kostenlos und deins
+
+Lockstep läuft auf deinem eigenen Rechner: als Windows-App, als Docker-Container (auch auf Unraid), mit Pinokio oder mit Node.js. Deine Runs bleiben bei dir. Es ist Open Source unter der MIT-Lizenz und ein nicht kommerzielles Fanprojekt.
