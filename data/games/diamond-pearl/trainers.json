@@ -11084,6 +11084,58 @@
  "67": [
   {
    "name": {
+    "en": "Jupiter"
+   },
+   "class": {
+    "en": "Commander",
+    "de": "Commander",
+    "fr": "Commandant",
+    "es": "Comandante",
+    "it": "Comandante"
+   },
+   "levelCapId": 18,
+   "team": [
+    {
+     "pokemonId": 436,
+     "level": 41,
+     "moves": [
+      "gyro-ball",
+      "extrasensory",
+      "rock-slide",
+      "reflect"
+     ],
+     "ability": "levitate",
+     "nature": "calm"
+    },
+    {
+     "pokemonId": 42,
+     "level": 41,
+     "moves": [
+      "sludge-bomb",
+      "air-cutter",
+      "giga-drain",
+      "mean-look"
+     ],
+     "ability": "inner-focus",
+     "nature": "relaxed"
+    },
+    {
+     "pokemonId": 435,
+     "level": 46,
+     "moves": [
+      "night-slash",
+      "poison-jab",
+      "flamethrower",
+      "smokescreen"
+     ],
+     "item": "sitrus-berry",
+     "ability": "stench",
+     "nature": "brave"
+    }
+   ]
+  },
+  {
+   "name": {
     "en": "Mars"
    },
    "class": {
