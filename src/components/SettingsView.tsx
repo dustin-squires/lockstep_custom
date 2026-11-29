@@ -348,6 +348,12 @@ export function SettingsView({
               <Button onClick={() => startTour("rules")}>{t.tour.startRules}</Button>
             </Row>
           )}
+          <Row title={ts.guideTitle} hint={ts.guideHint}>
+            {/* The website's guide exists in English and German (website/). */}
+            <ButtonLink href={`https://smiei.github.io/lockstep/${lang === "de" ? "de/" : ""}`} target="_blank" rel="noreferrer">
+              {ts.guideOpen}
+            </ButtonLink>
+          </Row>
           <Row title={ts.feedbackTitle} hint={ts.feedbackHint}>
             <ButtonLink href={feedbackUrl("bug", version)} target="_blank" rel="noreferrer">
               {ts.reportBug}

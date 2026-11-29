@@ -14,11 +14,11 @@ sidebar:
 
 ## Sharing a run
 
-Each run has its own address. **Settings → Copy run link** copies it; whoever opens it can view and edit the run. Every device with the run open sees changes live.
+Each run has its own address. **Settings → Copy link to this run** copies it; whoever opens it can view and edit the run. Every device with the run open sees changes live.
 
 ## Backups
 
-- **Settings → Backup** downloads the current run, or every run and ruleset as one file.
+- **Settings → Backup & Import** downloads the current run, or every run and ruleset as one file.
 - **Import** adds the runs of a backup as new runs and never overwrites anything.
 - Backups carry the rulesets, ticked trainers and your own game packs.
 

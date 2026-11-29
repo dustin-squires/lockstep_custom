@@ -1,0 +1,46 @@
+---
+title: FAQ
+description: Kurze Antworten auf die häufigsten Fragen.
+sidebar:
+  order: 2
+---
+
+## Kostet Lockstep etwas?
+
+Nein. Es ist kostenlos, Open Source unter der MIT-Lizenz und ein nicht kommerzielles Fanprojekt.
+
+## Wo liegen meine Runs?
+
+Auf dem Rechner, auf dem Lockstep läuft, in einer Datenbankdatei. Nichts wird irgendwohin geschickt. **Einstellungen → Backup & Import** speichert eine Kopie als Datei.
+
+## Müssen meine Freunde etwas installieren?
+
+Nein. Einer betreibt Lockstep; alle anderen öffnen den Link des Runs im Browser im selben Netzwerk. Um übers Internet zu spielen, macht der Betreiber Lockstep von außen erreichbar (zum Beispiel über ein VPN wie Tailscale oder einen Reverse Proxy mit HTTPS).
+
+## Geht es auf dem Handy?
+
+Ja, im Browser. Mit HTTPS lässt es sich auch als App auf den Startbildschirm legen.
+
+## Setzt Lockstep die Regeln durch?
+
+Nein. Die Regel-Schalter warnen nur und entscheiden, was die App zeigt. Sie verweigert nie das Speichern wegen einer Regel: Eure Gruppe entscheidet.
+
+## Warum sehe ich die wilden Pokémon und Trainer eines Orts nicht?
+
+Sie erscheinen nur in einem Run ohne Randomizer. Beantworte die Frage beim Anlegen des Runs oder ändere sie im Tab Regeln. Manche Spiele führen nur die Level-Cap-Kämpfe; siehe [bekannte Grenzen](../limitations/).
+
+## Mein Spiel fehlt
+
+Importier es als eigenes Spielpaket: **Neuer Run → Eigenes Spiel importieren**. Siehe [Spiele und Spielpakete](../../app/game-packs/).
+
+## Gibt es meine Sprache?
+
+Deutsch, Englisch, Französisch, Spanisch und Italienisch. Die Oberflächentexte auf Französisch, Spanisch und Italienisch sind maschinell übersetzt; Pokémon und die Ortsnamen der offiziellen Spiele sind in jeder Sprache offiziell.
+
+## Woher kommen die Pokémon-Bilder?
+
+Lockstep lädt sie beim ersten Start aus der Sprite-Sammlung von PokéAPI herunter. Sie sind nie Teil des Programms selbst.
+
+## Ich habe einen Fehler gefunden oder eine Idee
+
+Öffne ein Issue auf [GitHub](https://github.com/smiei/lockstep/issues), oder nutze **Einstellungen → Fehler melden / Feature wünschen**.

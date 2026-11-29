@@ -19,7 +19,7 @@ Open Lockstep and choose **New run**:
 
 ## 2. Share it
 
-Every run has its own address. Copy it from **Settings → Copy run link** and send it to the other players. Whoever opens it can play along; there is no account needed unless the person hosting Lockstep switched accounts on.
+Every run has its own address. Copy it from **Settings → Copy link to this run** and send it to the other players. Whoever opens it can play along; there is no account needed unless the person hosting Lockstep switched accounts on.
 
 ## 3. Enter your catches
 

@@ -66,6 +66,6 @@ npm start
 
 - **Windows:** run the new setup over the old one.
 - **Docker:** pull the new image and recreate the container; your volumes stay.
-- **Backups:** Settings → Backup downloads the current run or all runs as a file. An import only ever adds runs.
+- **Backups:** Settings → Backup & Import downloads the current run or all runs as a file. An import only ever adds runs.
 
 The full guide, with HTTPS for installing the app on a phone, accounts and every environment variable, is in [self-hosting](https://github.com/smiei/lockstep/blob/master/docs/self-hosting.md) on GitHub.

@@ -11,7 +11,7 @@ No. It is free, open source under the MIT license and a non-commercial fan proje
 
 ## Where are my runs stored?
 
-On the computer that runs Lockstep, in one database file. Nothing is sent anywhere. **Settings → Backup** saves a copy as a file.
+On the computer that runs Lockstep, in one database file. Nothing is sent anywhere. **Settings → Backup & Import** saves a copy as a file.
 
 ## Do my friends need to install anything?
 
