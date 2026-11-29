@@ -128,9 +128,11 @@ export function getKnowledgeData(
     const names = table[slug]?.names;
     return names ? localizeName({ de: names.de ?? names.en, en: names.en, ...names } as LocalizedNames, lang) : slug;
   };
+  const allTrainerList = Object.values(allTrainers ?? {}).flat();
   return {
     encounters,
     trainers,
+    bossesOnly: allTrainerList.length > 0 && allTrainerList.every((t) => t.levelCapId !== undefined),
     names: {
       pokemon: Object.fromEntries(
         [...pokemonIds].map((id) => {

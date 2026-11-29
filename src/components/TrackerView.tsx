@@ -300,6 +300,16 @@ export function TrackerView({
             runKey={runKey}
             routeId={route.id}
             beaten={beatenByRoute.get(route.id) ?? NO_KEYS}
+            bossesOnly={knowledge.bossesOnly}
+            players={players}
+            routeEncounters={
+              new Map(
+                encounters
+                  .filter((e) => e.routeId === route.id)
+                  .map((e) => [e.player, { pokemonId: e.pokemonId, status: e.status }] as const),
+              )
+            }
+            onTouched={setLastTouchedRouteId}
           />
         )}
       </div>

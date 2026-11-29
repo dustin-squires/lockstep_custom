@@ -9,6 +9,8 @@ import { STARTER_VARIANTS, type EncounterTable, type Trainer, type TrainerTable 
 export type KnowledgeData = {
   encounters: EncounterTable;
   trainers: TrainerTable;
+  // The pack lists only its level-cap fights, not the ordinary trainers (docs/known-limitations.md)
+  bossesOnly: boolean;
   names: {
     pokemon: Record<number, string>;
     moves: Record<string, string>;

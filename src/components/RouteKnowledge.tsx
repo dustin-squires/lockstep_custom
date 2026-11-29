@@ -2,7 +2,13 @@
 
 import type { Player } from "@/generated/prisma/enums";
 import type { EncounterSlot, TrainerMon } from "@/lib/battleData";
-import { useTransition } from "react";
+import { useState, useTransition } from "react";
+import { useRouter } from "next/navigation";
+import { EncounterStatus } from "@/generated/prisma/enums";
+import { saveEncounter } from "@/lib/actions";
+import { useDialog } from "@/components/DialogProvider";
+import { Modal } from "@/components/ui/Modal";
+import { Button } from "@/components/ui/Button";
 import { trainerKey, type KnowledgeData, type ShownTrainer } from "@/lib/battleKnowledge";
 import { translations, type Lang } from "@/lib/i18n/dictionary";
 import { setTrainerBeaten } from "@/lib/actions";
@@ -30,6 +36,10 @@ export function RouteKnowledge({
   runKey,
   routeId,
   beaten,
+  bossesOnly = false,
+  players,
+  routeEncounters,
+  onTouched,
 }: {
   lang: Lang;
   slots: readonly EncounterSlot[];
@@ -43,6 +53,13 @@ export function RouteKnowledge({
   routeId: number;
   // The route's trainers the run has ticked as beaten (trainerKey()), one tick for the whole run.
   beaten: ReadonlySet<string>;
+  // The pack lists only its level-cap fights: said under the list, so a route's missing trainers are not a surprise
+  bossesOnly?: boolean;
+  // The run's players and what each has on this route: a tap in "found here" enters the species for one of them
+  players: readonly Player[];
+  routeEncounters: ReadonlyMap<Player, { pokemonId: number; status: EncounterStatus }>;
+  // The Encounter tab keeps the route on screen under "Open only" once something was entered
+  onTouched: (routeId: number) => void;
 }) {
   const t = translations[lang].knowledge;
   if (slots.length === 0 && trainers.length === 0) return null;
@@ -55,7 +72,18 @@ export function RouteKnowledge({
           <summary className="cursor-pointer list-none [&::-webkit-details-marker]:hidden px-3 py-2 text-sm font-semibold text-ink-muted hover:bg-hover hover:text-ink sm:px-4">
             <Chevron /> {t.possible} <span className="font-mono text-xs font-normal">· {new Set(slots.map((s) => s.pokemonId)).size}</span>
           </summary>
-          <EncounterList lang={lang} slots={slots} names={names} lockedSpecies={lockedSpecies} />
+          <EncounterList
+            lang={lang}
+            slots={slots}
+            names={names}
+            lockedSpecies={lockedSpecies}
+            runKey={runKey}
+            routeId={routeId}
+            players={players}
+            routeEncounters={routeEncounters}
+            playerLabel={playerLabel}
+            onTouched={onTouched}
+          />
         </details>
       )}
       {trainers.length > 0 && (
@@ -83,6 +111,7 @@ export function RouteKnowledge({
               </li>
             ))}
           </ul>
+          {bossesOnly && <p className="px-3 pb-3 text-xs text-ink-muted sm:px-4">{t.bossesOnly}</p>}
         </details>
       )}
     </div>
@@ -154,14 +183,62 @@ function EncounterList({
   slots,
   names,
   lockedSpecies,
+  runKey,
+  routeId,
+  players,
+  routeEncounters,
+  playerLabel,
+  onTouched,
 }: {
   lang: Lang;
   slots: readonly EncounterSlot[];
   names: Names;
   lockedSpecies: (pokemonId: number) => boolean;
+  runKey: string;
+  routeId: number;
+  players: readonly Player[];
+  routeEncounters: ReadonlyMap<Player, { pokemonId: number; status: EncounterStatus }>;
+  playerLabel: (player: Player) => string;
+  onTouched: (routeId: number) => void;
 }) {
   const t = translations[lang].knowledge;
   const detail = usePokemonDetail();
+  const router = useRouter();
+  const toast = useToast();
+  const { confirm } = useDialog();
+  const [pending, startTransition] = useTransition();
+  // The species whose player choice is open (two or more players)
+  const [choosing, setChoosing] = useState<number | null>(null);
+  const nameOf = (id: number) => names.pokemon[id] ?? `#${id}`;
+
+  // Enter the species for a player, as picking it in the route's search field does: a different
+  // species than the one there drops its nickname and shiny mark, the status stays (new: caught).
+  // Replacing what the player already has asks first; the confirm runs outside the transition.
+  async function enter(player: Player, pokemonId: number) {
+    const current = routeEncounters.get(player);
+    if (current && current.pokemonId !== pokemonId) {
+      const ok = await confirm({ message: t.pickOverwrite(playerLabel(player), nameOf(current.pokemonId), nameOf(pokemonId)) });
+      if (!ok) return;
+    }
+    onTouched(routeId);
+    startTransition(async () => {
+      const result = await saveEncounter({
+        runKey,
+        routeId,
+        player,
+        pokemonId,
+        status: current?.status ?? EncounterStatus.CAUGHT,
+        ...(current && current.pokemonId === pokemonId ? {} : { nickname: null, shiny: false }),
+      });
+      if (result.success) router.refresh();
+      else toast.error(formatActionError(result.error, lang));
+    });
+  }
+
+  function pick(pokemonId: number) {
+    if (players.length === 1) void enter(players[0], pokemonId);
+    else setChoosing(pokemonId);
+  }
   // Groups in table order: the area (a floor of a merged route), then the method.
   const groups: { key: string; area?: string; method: EncounterSlot["method"]; slots: EncounterSlot[] }[] = [];
   for (const slot of slots) {
@@ -203,17 +280,26 @@ function EncounterList({
                 </>
               );
               return (
-                <li key={i}>
-                  {detail ? (
+                <li key={i} className="flex items-center gap-1">
+                  <button
+                    type="button"
+                    disabled={pending}
+                    onClick={() => pick(slot.pokemonId)}
+                    aria-label={t.pick(name)}
+                    className="flex min-w-0 flex-1 items-center gap-2 rounded-md px-1 text-left text-sm hover:bg-hover disabled:cursor-wait"
+                  >
+                    {label}
+                  </button>
+                  {detail && (
                     <button
                       type="button"
                       onClick={() => detail.open(slot.pokemonId)}
-                      className="flex w-full items-center gap-2 rounded-md px-1 text-left text-sm hover:bg-hover"
+                      aria-label={t.info(name)}
+                      title={t.info(name)}
+                      className="flex h-7 w-7 shrink-0 items-center justify-center rounded-md text-ink-muted hover:bg-hover hover:text-ink"
                     >
-                      {label}
+                      <InfoGlyph />
                     </button>
-                  ) : (
-                    <div className="flex items-center gap-2 px-1 text-sm">{label}</div>
                   )}
                 </li>
               );
@@ -221,7 +307,54 @@ function EncounterList({
           </ul>
         </section>
       ))}
+      {pending && (
+        <p className="flex items-center gap-2 text-xs text-ink-muted" role="status">
+          <Spinner className="h-3 w-3" /> {translations[lang].dialog.saving}
+        </p>
+      )}
+      <Modal
+        open={choosing !== null}
+        onClose={() => setChoosing(null)}
+        title={choosing !== null ? t.pickFor(nameOf(choosing)) : ""}
+        footer={
+          <Button variant="secondary" onClick={() => setChoosing(null)}>
+            {translations[lang].dialog.cancel}
+          </Button>
+        }
+      >
+        <div className="flex flex-col gap-2">
+          {players.map((player) => {
+            const current = routeEncounters.get(player);
+            return (
+              <Button
+                key={player}
+                variant="secondary"
+                className="justify-between"
+                onClick={() => {
+                  const id = choosing;
+                  setChoosing(null);
+                  if (id !== null) void enter(player, id);
+                }}
+              >
+                <span>{playerLabel(player)}</span>
+                {current && <span className="text-xs text-ink-muted">{t.pickCurrent(nameOf(current.pokemonId))}</span>}
+              </Button>
+            );
+          })}
+        </div>
+      </Modal>
     </div>
+  );
+}
+
+// The "i" beside a species in "found here": its info card (a tap on the species itself enters it)
+function InfoGlyph() {
+  return (
+    <svg aria-hidden="true" viewBox="0 0 16 16" className="h-4 w-4">
+      <circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" strokeWidth="1.5" />
+      <path d="M8 7.2v4" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
+      <circle cx="8" cy="4.9" r="0.95" fill="currentColor" />
+    </svg>
   );
 }
 
