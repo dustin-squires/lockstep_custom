@@ -20,6 +20,7 @@ export const ENCOUNTER_METHODS = [
   "honey", // honey trees
   "swarm", // mass outbreaks
   "radar", // Poké Radar
+  "radio", // HeartGold/SoulSilver: the Pokégear's Hoenn/Sinnoh sound
   "hidden-grotto",
   "horde", // Gen 6 hordes
   "sos", // Gen 7 SOS calls

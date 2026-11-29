@@ -14,7 +14,7 @@
 // Translation of PokeAPI's slots: every encounter detail is one slot with its
 // chance and conditions. Base slots (no condition, a time of day, radar-off,
 // swarm-no, slot2-none) are the ordinary method; swarm-yes becomes "swarm",
-// radar-on "radar"; slot2-<game> (a GBA cartridge in the DS's second slot) is
+// radar-on "radar", radio-hoenn/radio-sinnoh "radio"; slot2-<game> (a GBA cartridge in the DS's second slot) is
 // left out. time-*/season-* become the slot's time/season. Chances of one
 // species, method, time, season and version add up.
 import { mkdir, readFile, writeFile } from "node:fs/promises";
@@ -153,6 +153,8 @@ function translate(detailsByVersion, versions, inGame) {
       if (conds.some((c) => c.startsWith("slot2-") && c !== "slot2-none")) continue;
       if (conds.includes("swarm-yes")) method = "swarm";
       if (conds.includes("radar-on")) method = "radar";
+      // HeartGold/SoulSilver: the Pokégear's Hoenn/Sinnoh sound replaces two grass slots - not plain grass
+      if (conds.includes("radio-hoenn") || conds.includes("radio-sinnoh")) method = "radio";
       const time = conds.map((c) => TIME[c]).find(Boolean);
       const season = conds.map((c) => SEASON[c]).find(Boolean);
       const key = [method, time ?? "", season ?? "", version, pokemonId].join("|");
