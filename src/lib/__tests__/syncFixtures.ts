@@ -34,6 +34,8 @@ export function encodeGen3Mon(spec: MonSpec): Uint8Array {
   v.setUint32(0, spec.pid >>> 0, true);
   v.setUint32(4, otid, true);
   mon.set(encodeGen3(spec.name ?? "NAME", 10), 0x08);
+  mon[0x12] = 2; // language: English
+  mon[0x13] = 0x02; // "has species"
   // G, A, E, M in plain order
   const blocks = new Uint8Array(48);
   const b = new DataView(blocks.buffer);

@@ -1,0 +1,65 @@
+// What the auto-tracking knows about each supported game engine. A game is
+// recognised by the code in its cartridge header (the last letter is the
+// language), never by a fixed address per language: the team is found by
+// searching memory (scan.ts). Client-safe and pure.
+//
+// The numbers below come from the public decompilations (pret) and are the same
+// in every language, because they are offsets inside structures rather than
+// addresses. They are confirmed against running games in the probe run.
+
+export type Engine = "rs" | "e" | "frlg" | "dp" | "pt" | "hgss";
+
+export type Profile = {
+  engine: Engine;
+  generation: 3 | 4;
+  // Memory regions to search, as [start address, length]
+  regions: [number, number][];
+  // Gen 3 keeps the player's and the opponent's team side by side (600 bytes
+  // each); whether the player's comes first differs between engines.
+  playerPartyFirst: boolean;
+  // Gen 3: the save block's flag array, relative to the copy of the team the
+  // save block keeps (its party sits at SaveBlock1 + 0x238), and the badge flags
+  badgeFlags?: { flagsFromParty: number; firstFlag: number; count: number };
+};
+
+const EWRAM: [number, number] = [0x02000000, 0x40000];
+const IWRAM: [number, number] = [0x03000000, 0x8000];
+const DS_MAIN: [number, number] = [0x02000000, 0x400000];
+const SAVE_PARTY = 0x238;
+
+const PROFILES: Record<string, Profile> = {
+  AXV: { engine: "rs", generation: 3, regions: [IWRAM, EWRAM], playerPartyFirst: true, badgeFlags: { flagsFromParty: 0x1220 - SAVE_PARTY, firstFlag: 0x807, count: 8 } },
+  AXP: { engine: "rs", generation: 3, regions: [IWRAM, EWRAM], playerPartyFirst: true, badgeFlags: { flagsFromParty: 0x1220 - SAVE_PARTY, firstFlag: 0x807, count: 8 } },
+  BPE: { engine: "e", generation: 3, regions: [EWRAM], playerPartyFirst: true, badgeFlags: { flagsFromParty: 0x1270 - SAVE_PARTY, firstFlag: 0x867, count: 8 } },
+  BPR: { engine: "frlg", generation: 3, regions: [EWRAM], playerPartyFirst: false, badgeFlags: { flagsFromParty: 0x0ee0 - SAVE_PARTY, firstFlag: 0x820, count: 8 } },
+  BPG: { engine: "frlg", generation: 3, regions: [EWRAM], playerPartyFirst: false, badgeFlags: { flagsFromParty: 0x0ee0 - SAVE_PARTY, firstFlag: 0x820, count: 8 } },
+  ADA: { engine: "dp", generation: 4, regions: [DS_MAIN], playerPartyFirst: true },
+  APA: { engine: "dp", generation: 4, regions: [DS_MAIN], playerPartyFirst: true },
+  CPU: { engine: "pt", generation: 4, regions: [DS_MAIN], playerPartyFirst: true },
+  IPK: { engine: "hgss", generation: 4, regions: [DS_MAIN], playerPartyFirst: true },
+  IPG: { engine: "hgss", generation: 4, regions: [DS_MAIN], playerPartyFirst: true },
+};
+
+export const LANGUAGES: Record<string, string> = { E: "en", D: "de", F: "fr", I: "it", S: "es", J: "ja", K: "ko", P: "en" };
+
+// "BPRD" -> FireRed, German. null for a game the auto-tracking does not know.
+export function profileFor(gameCode: string): (Profile & { language: string | null }) | null {
+  if (!/^[A-Z0-9]{4}$/.test(gameCode)) return null;
+  const profile = PROFILES[gameCode.slice(0, 3)];
+  if (!profile) return null;
+  return { ...profile, language: LANGUAGES[gameCode[3]] ?? null };
+}
+
+// Where the cartridge's game code sits in memory: the GBA header in the
+// cartridge area, the DS header copy at the top of main memory
+export const GAME_CODE_ADDRESS = { 3: 0x080000ac, 4: 0x027ffe0c } as const;
+
+// Which packs a game belongs to (Lockstep's game ids), for "is this the run's game?"
+export const PACKS_BY_ENGINE: Record<Engine, string[]> = {
+  rs: ["ruby", "sapphire"],
+  e: ["emerald"],
+  frlg: ["firered"],
+  dp: ["diamond-pearl"],
+  pt: ["platinum", "renegade-platinum"],
+  hgss: ["heartgold", "soulsilver", "sacred-gold", "storm-silver"],
+};

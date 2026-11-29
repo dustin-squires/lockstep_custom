@@ -1,0 +1,61 @@
+// Reading the player's badges from a running game, found the same way as the
+// team: by structure, not by a fixed address per language. Client-safe, pure.
+import { decodeGen4 } from "@/lib/sync/charmaps";
+import type { PartyWindow } from "@/lib/sync/scan";
+import type { Profile } from "@/lib/sync/profiles";
+
+// Bit n of a flag array, as the games store event flags
+export function flagSet(flags: Uint8Array, flag: number): boolean {
+  return ((flags[flag >> 3] ?? 0) & (1 << (flag & 7))) !== 0;
+}
+
+// Gen 3: the save block keeps a copy of the team (count as a 32-bit number,
+// then the six slots), and the badge flags sit a fixed distance after it. The
+// copy is the window, other than the live team, whose count word matches.
+// Returns the badges 1-8 as booleans, or null when no copy is found.
+export function gen3Badges(
+  mem: Uint8Array,
+  base: number,
+  windows: PartyWindow[],
+  live: PartyWindow,
+  profile: Pick<Profile, "badgeFlags">,
+): boolean[] | null {
+  const spec = profile.badgeFlags;
+  if (!spec) return null;
+  const liveKeys = new Set(live.mons.map((m) => m.gameKey));
+  for (const w of windows) {
+    if (w.address === live.address) continue;
+    const at = w.address - base;
+    if (at < 4) continue;
+    const count = new DataView(mem.buffer, mem.byteOffset + at - 4, 4).getUint32(0, true);
+    if (count !== w.mons.length) continue;
+    // The copy is of the player's own team (at its last save): it shares Pokémon with the live one
+    if (!w.mons.some((m) => liveKeys.has(m.gameKey))) continue;
+    const flagsAt = at + spec.flagsFromParty;
+    const flags = mem.subarray(flagsAt, flagsAt + 0x200);
+    if (flags.length < 0x200) continue;
+    return Array.from({ length: spec.count }, (_, i) => flagSet(flags, spec.firstFlag + i));
+  }
+  return null;
+}
+
+// Gen 4: the trainer's own record starts with their name (eight 16-bit
+// characters) and their id; the badge byte (Sinnoh's, or Johto's in
+// HeartGold/SoulSilver) follows at +0x1A. Found by the player's id, which
+// every one of their own catches carries.
+export function gen4Badges(mem: Uint8Array, playerId: string | null): boolean[] | null {
+  if (!playerId || !/^[0-9a-f]{8}$/.test(playerId)) return null;
+  const tid = parseInt(playerId.slice(0, 4), 16);
+  const sid = parseInt(playerId.slice(4), 16);
+  const id = ((sid << 16) | tid) >>> 0;
+  const view = new DataView(mem.buffer, mem.byteOffset, mem.byteLength);
+  for (let at = 0x10; at + 0x1c <= mem.length; at += 4) {
+    if (view.getUint32(at, true) !== id) continue;
+    const words = Array.from({ length: 8 }, (_, i) => view.getUint16(at - 0x10 + i * 2, true));
+    const name = decodeGen4(words);
+    if (!name || name.length === 0) continue;
+    const badges = mem[at - 0x10 + 0x1a];
+    return Array.from({ length: 8 }, (_, i) => (badges & (1 << i)) !== 0);
+  }
+  return null;
+}
