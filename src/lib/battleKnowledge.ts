@@ -2,7 +2,7 @@
 // (battleData.ts): which rival team applies, decided from the run's starter.
 // Client-safe and pure.
 import type { Player } from "@/generated/prisma/enums";
-import { STARTER_VARIANTS, type EncounterTable, type Trainer, type TrainerTable } from "@/lib/battleData";
+import { STARTER_VARIANTS, type EncounterMethod, type EncounterTable, type Trainer, type TrainerTable } from "@/lib/battleData";
 
 // What a run-scoped page hands its client view (knowledgeData.ts builds it):
 // the tables keyed by route id plus the names they use, already localized.
@@ -102,3 +102,11 @@ export function trainerKey(trainer: Trainer): string {
 }
 
 export const TRAINER_KEY_PATTERN = /^[0-9a-f]{8}$/;
+
+// The order of "found here"'s methods within a place's area, the same in every game: what the player
+// gets for sure first, the ordinary ways to find Pokémon next, then the special ones.
+export const ENCOUNTER_METHOD_ORDER: readonly EncounterMethod[] = [
+  "gift", "static", "walk", "dark-grass", "surf", "old-rod", "good-rod", "super-rod", "rock-smash", "headbutt",
+  "rustling", "rippling-surf", "rippling-fish", "horde", "sos", "swarm", "radar", "honey", "radio", "hidden-grotto",
+  "roaming", "egg", "trade", "other",
+];

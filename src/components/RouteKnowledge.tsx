@@ -9,7 +9,7 @@ import { saveEncounter } from "@/lib/actions";
 import { useDialog } from "@/components/DialogProvider";
 import { Modal } from "@/components/ui/Modal";
 import { Button } from "@/components/ui/Button";
-import { trainerKey, type KnowledgeData, type ShownTrainer } from "@/lib/battleKnowledge";
+import { ENCOUNTER_METHOD_ORDER, trainerKey, type KnowledgeData, type ShownTrainer } from "@/lib/battleKnowledge";
 import { translations, type Lang } from "@/lib/i18n/dictionary";
 import { setTrainerBeaten } from "@/lib/actions";
 import { formatActionError } from "@/lib/actionErrors";
@@ -248,12 +248,12 @@ function EncounterList({
     if (group) group.slots.push(slot);
     else groups.push({ key, area, method: slot.method, slots: [slot] });
   }
-  // HeartGold/SoulSilver's radio replaces a grass slot only with the Pokégear on: it comes last within its area
+  // Areas in table order; within an area the methods in the one order every game shares
   const areaOrder = [...new Set(groups.map((g) => g.area ?? ""))];
   groups.sort(
     (a, b) =>
       areaOrder.indexOf(a.area ?? "") - areaOrder.indexOf(b.area ?? "") ||
-      Number(a.method === "radio") - Number(b.method === "radio"),
+      ENCOUNTER_METHOD_ORDER.indexOf(a.method) - ENCOUNTER_METHOD_ORDER.indexOf(b.method),
   );
   return (
     <div className="space-y-3 px-3 pb-3 sm:px-4">
