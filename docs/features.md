@@ -24,12 +24,13 @@ Catch one Pokémon per route and player.
 - **Custom routes** add places a game pack does not list.
 - **What a place offers and who fights there**, under each route, for a run that plays without a randomizer (asked when the run is created, changeable on the Rules tab):
   - "Found here" lists the wild Pokémon by method (grass, surf, rods, swarm, Poké Radar, HeartGold/SoulSilver's radio, gifts ...) with levels, chances and time of day; a species the Species Clause has used up is greyed out.
-  - "Trainers" lists the route's trainers with their teams, opening to item, ability, nature and moves. Each trainer can be ticked as beaten (one tick for the whole run, kept in backups); the list counts beaten/all ("Trainer · 1/3"). Blindflug hides moves and abilities.
+  - A tap on a species there enters it for the route, as picking it in the search field does: solo at once, with two or more players after choosing whom it is for; replacing a player's entry asks first. The small "i" beside it opens its info card.
+  - "Trainers" lists the route's trainers with their teams, opening to item, ability, nature and moves. Each trainer can be ticked as beaten (one tick for the whole run, kept in backups); the list counts beaten/all ("Trainer · 1/3"). Blindflug hides moves and abilities. In a game that lists only its level-cap fights, the trainer list says so.
   - Which games have which lists:
     - wild Pokémon: every main game, the ROM hacks and Infinite Fusion (Scarlet/Violet by biome; Sword/Shield's Wild Area without its weather);
     - every trainer: generations 1-7 and the ROM hacks on the GBA and DS;
     - **only the level-cap fights** (gyms, rivals, villains, League): Sword, Shield, Brilliant Diamond/Shining Pearl, Scarlet/Violet, Rising Ruby, Sinking Sapphire and Infinite Fusion, where a fused opponent shows as its fusion.
-  - Generations 1-5 and the ROM hacks come from the games' own data; the 3DS games' route trainers and the Switch games' lists from PokéWiki and pokemondb.net.
+  - Generations 1-5 and the ROM hacks come from the games' own data; the 3DS games' route trainers and the Switch games' lists from PokéWiki and pokemondb.net. What the lists leave out: [known limitations](known-limitations.md).
   - Natures are missing for Generation 3 and 5 games, which derive them in a way the app does not reproduce.
 
 ## Team
