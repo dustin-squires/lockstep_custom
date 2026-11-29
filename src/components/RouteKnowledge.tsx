@@ -248,6 +248,13 @@ function EncounterList({
     if (group) group.slots.push(slot);
     else groups.push({ key, area, method: slot.method, slots: [slot] });
   }
+  // HeartGold/SoulSilver's radio replaces a grass slot only with the Pokégear on: it comes last within its area
+  const areaOrder = [...new Set(groups.map((g) => g.area ?? ""))];
+  groups.sort(
+    (a, b) =>
+      areaOrder.indexOf(a.area ?? "") - areaOrder.indexOf(b.area ?? "") ||
+      Number(a.method === "radio") - Number(b.method === "radio"),
+  );
   return (
     <div className="space-y-3 px-3 pb-3 sm:px-4">
       {groups.map((group) => (
