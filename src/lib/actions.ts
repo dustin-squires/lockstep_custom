@@ -6,6 +6,8 @@ import { revalidatePath } from "next/cache";
 import { publishChange } from "@/lib/liveBus";
 import { prisma } from "@/lib/prisma";
 import { findRunByKey, markRunChanged } from "@/lib/runAccess";
+import { randomBytes } from "node:crypto";
+import { parseOverlaySettings, serializeOverlaySettings } from "@/lib/overlay";
 import { IS_PUBLIC_INSTANCE } from "@/lib/instance";
 import { tooManyNewRuns } from "@/lib/runHousekeeping";
 import {
@@ -2053,5 +2055,35 @@ export async function removeGamePack(gameId: string): Promise<ActionResult> {
   if ((await prisma.run.count({ where: { gameId } })) > 0) return { success: false, error: { key: "packInUse" } };
   if (!removeCustomGame(gameId)) return { success: false, error: { key: "packNotFound" } };
   revalidatePath("/", "layout");
+  return { success: true };
+}
+
+
+// The stream overlay's read-only address (Run.overlayKey): created the first
+// time somebody sets the overlay up, and replaced on request - the old link
+// then stops working, which is the way to take back a leaked one.
+export async function createOverlayKey(
+  runKey: string,
+): Promise<{ success: true; overlayKey: string } | { success: false; error: ActionError }> {
+  const run = await findRunByKey(runKey);
+  if (!run) return RUN_NOT_FOUND;
+  const overlayKey = randomBytes(24).toString("base64url");
+  await prisma.run.update({ where: { id: run.id }, data: { overlayKey } });
+  await markRunChanged(run.id);
+  return { success: true, overlayKey };
+}
+
+// The overlay's "Run 2 / Best 3", typed in by hand (null clears a number).
+export async function saveOverlayNumbers(
+  runKey: string,
+  attempt: number | null,
+  best: number | null,
+): Promise<ActionResult> {
+  const run = await findRunByKey(runKey);
+  if (!run) return RUN_NOT_FOUND;
+  const current = parseOverlaySettings(run.overlayJson);
+  const overlayJson = serializeOverlaySettings({ ...current, attempt, best });
+  await prisma.run.update({ where: { id: run.id }, data: { overlayJson } });
+  await markRunChanged(run.id);
   return { success: true };
 }

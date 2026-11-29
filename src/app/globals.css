@@ -822,3 +822,9 @@ html.overlay-surface,
 html.overlay-surface body {
   background: transparent;
 }
+/* "normal" on both sides keeps the settings page's preview frame see-through:
+   Chromium paints an opaque backdrop behind a frame whose color scheme differs
+   from the frame element's. */
+html.overlay-surface {
+  color-scheme: normal;
+}

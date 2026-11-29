@@ -250,6 +250,9 @@ export function SettingsView({
             <Row title={ts.rulesRow} hint={ts.rulesRowHint}>
               <ButtonLink href={`/rules?run=${activeRun.accessKey}`}>{t.nav.rules}</ButtonLink>
             </Row>
+            <Row title={t.stream.title} hint={t.stream.rowHint}>
+              <ButtonLink href={`/stream?run=${activeRun.accessKey}`}>{t.stream.title}</ButtonLink>
+            </Row>
             <Row title={t.runSwitcher.deleteButton} hint={ts.deleteHint}>
               <Button variant="danger" loading={busy === "delete"} disabled={!idle} onClick={handleDelete}>
                 {t.runSwitcher.deleteButton}
