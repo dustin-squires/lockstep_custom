@@ -60,7 +60,9 @@ export type EncounterSlot = {
 export type EncounterTable = Record<string, EncounterSlot[]>;
 
 export type TrainerMon = {
+  // An Infinite Fusion fusion: pokemonId is its head, bodyId its body.
   pokemonId: number;
+  bodyId?: number;
   level: number;
   moves?: string[];
   item?: string;

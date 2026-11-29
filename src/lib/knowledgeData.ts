@@ -61,6 +61,7 @@ export function getCapOpponents(
       (byCap[trainer.levelCapId!] ??= []).push(trainer);
       for (const mon of trainer.team) {
         ids.add(mon.pokemonId);
+        if (mon.bodyId !== undefined) ids.add(mon.bodyId);
         mon.moves?.forEach((m) => moves.add(m));
         if (mon.item) items.add(mon.item);
         if (mon.ability) abilities.add(mon.ability);
@@ -112,6 +113,7 @@ export function getKnowledgeData(
     for (const trainer of list) {
       for (const mon of trainer.team) {
         pokemonIds.add(mon.pokemonId);
+        if (mon.bodyId !== undefined) pokemonIds.add(mon.bodyId);
         mon.moves?.forEach((m) => moves.add(m));
         if (mon.item) items.add(mon.item);
         if (mon.ability) abilities.add(mon.ability);

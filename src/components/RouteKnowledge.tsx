@@ -195,7 +195,7 @@ export function TrainerCard({
         <span className="flex w-full flex-wrap gap-1 sm:ml-auto sm:w-auto">
           {trainer.team.map((mon, i) => (
             <span key={i} className="inline-flex flex-col items-center">
-              <PokemonSprite pokemonId={mon.pokemonId} name={names.pokemon[mon.pokemonId] ?? `#${mon.pokemonId}`} size="sm" />
+              <PokemonSprite pokemonId={mon.pokemonId} bodyId={mon.bodyId ?? null} name={monName(mon, names)} size="sm" />
               <span className="font-mono text-xs tabular-nums text-ink-muted">{mon.level}</span>
             </span>
           ))}
@@ -215,16 +215,22 @@ export function TrainerCard({
   );
 }
 
+// A fusion's name: head and body, the way the game's own Pokédex lists a pair
+function monName(mon: TrainerMon, names: Names): string {
+  const one = (id: number) => names.pokemon[id] ?? `#${id}`;
+  return mon.bodyId != null ? `${one(mon.pokemonId)}/${one(mon.bodyId)}` : one(mon.pokemonId);
+}
+
 function MonDetail({ lang, mon, names, blind }: { lang: Lang; mon: TrainerMon; names: Names; blind: boolean }) {
   const t = translations[lang].knowledge;
-  const name = names.pokemon[mon.pokemonId] ?? `#${mon.pokemonId}`;
+  const name = monName(mon, names);
   const rows: [string, string][] = [];
   if (mon.item) rows.push([t.item, names.items[mon.item] ?? mon.item]);
   if (mon.ability && !blind) rows.push([t.ability, names.abilities[mon.ability] ?? mon.ability]);
   if (mon.nature) rows.push([t.nature, names.natures[mon.nature] ?? mon.nature]);
   return (
     <div className="flex gap-2 text-sm">
-      <PokemonSprite pokemonId={mon.pokemonId} name={name} size="md" />
+      <PokemonSprite pokemonId={mon.pokemonId} bodyId={mon.bodyId ?? null} name={name} size="md" />
       <div className="min-w-0">
         <p className="font-semibold text-ink">
           {name} <span className="font-mono text-xs font-normal text-ink-muted">{t.level(mon.level, mon.level)}</span>

@@ -416,6 +416,7 @@ function checkTrainerMon(c: Collector, at: string, mon: unknown, ctx: PackContex
     return;
   }
   checkSpecies(c, "trainers", `${at}.pokemonId`, mon.pokemonId, ctx);
+  if (mon.bodyId !== undefined) checkSpecies(c, "trainers", `${at}.bodyId`, mon.bodyId, ctx);
   if (!isInt(mon.level) || mon.level < 1 || mon.level > 100) c.error("trainers", `${at}.level`, "must be a level from 1 to 100");
   if (mon.moves !== undefined) {
     if (!Array.isArray(mon.moves) || mon.moves.length > 4) c.error("trainers", `${at}.moves`, "must be a list of up to 4 moves");

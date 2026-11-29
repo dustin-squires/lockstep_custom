@@ -120,7 +120,8 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 - **What:** the fan game's own values, read from the compiled data files of its public project repository, version 6.2.4, by the `scripts/generate-infinite-fusion-*.mjs` scripts. These are:
   - species stats, types, catch rates and weights (`data/shared/infinite-fusion-species.json`);
   - move lists, TM/HM and tutor compatibility;
-  - trainer levels for the level caps.
+  - trainer levels for the level caps;
+  - the wild tables (levels, chances) behind `data/games/infinite-fusion-*/encounters.json` and the level-cap fights' teams in `trainers.json`, read from the same compiled files of a current game copy. The places of the wild tables come from the reference tracker's encounter lists (see fbosch/infinite-fusion-nuzlocke above).
 - **Mechanics:** the capture formula and the ball list in `src/lib/catchrate.ts` are reimplemented from its Ruby scripts.
 - **Ball icons:** the game's own ball icons are downloaded from that repository when a container starts. They are never stored in this repository.
 - **Source:** [github.com/infinitefusion/infinitefusion-e18](https://github.com/infinitefusion/infinitefusion-e18)
