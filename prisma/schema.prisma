@@ -83,6 +83,7 @@ model Run {
   levelCapProgress LevelCapProgress[]
   customRoutes     CustomRoute[]
   routeEntries     RouteEntry[]
+  trainerChecks    TrainerCheck[]
   members          RunMember[]
 }
 
@@ -288,6 +289,22 @@ model RouteEntry {
   run     Run      @relation(fields: [runId], references: [id], onDelete: Cascade)
 
   @@unique([runId, routeId])
+}
+
+// A route's trainer the run has beaten (the Encounter tab's trainer list,
+// one tick for the whole run). trainerKey names the trainer by its content
+// (trainerKey() in src/lib/battleKnowledge.ts), since the pack's trainer lists
+// have no ids of their own; a regenerated list keeps the ticks of unchanged
+// trainers.
+model TrainerCheck {
+  id         Int      @id @default(autoincrement())
+  runId      Int
+  routeId    Int
+  trainerKey String
+  checkedAt  DateTime @default(now())
+  run        Run      @relation(fields: [runId], references: [id], onDelete: Cascade)
+
+  @@unique([runId, routeId, trainerKey])
 }
 
 // --- Accounts (optional, src/lib/auth.ts) ----------------------------------

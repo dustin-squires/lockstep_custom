@@ -35,6 +35,12 @@ export default async function TrackerPage({
   const pokemonList = getPokemonListForGame(game);
   const encounters = await prisma.encounter.findMany({ where: { runId } });
   const boundRoutes = [...(await getBoundRoutes(runId))];
+  const knowledge = getKnowledgeData(game, settings, lang);
+  const beatenTrainers = knowledge
+    ? (await prisma.trainerCheck.findMany({ where: { runId }, select: { routeId: true, trainerKey: true } })).map(
+        (c) => `${c.routeId}:${c.trainerKey}`,
+      )
+    : [];
 
   return (
     <RunProviders run={resolvedRun} game={game} lang={lang} pokemonList={pokemonList}>
@@ -50,7 +56,8 @@ export default async function TrackerPage({
           encounters={encounters}
           fusionEnabled={Boolean(game.fusion)}
           englishOnly={game.kind === "romhack"}
-          knowledge={getKnowledgeData(game, settings, lang)}
+          knowledge={knowledge}
+          beatenTrainers={beatenTrainers}
         />
       </div>
     </RunProviders>

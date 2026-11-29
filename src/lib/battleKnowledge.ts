@@ -79,3 +79,24 @@ export function visibleTrainers(trainers: readonly Trainer[], starters: Readonly
   }
   return out;
 }
+
+// A trainer's name in the run's ticks (TrainerCheck.trainerKey): the pack's
+// trainer lists have no ids, so the trainer is named by what it is - class,
+// name, starter variant and team. A regenerated list keeps the ticks of every
+// trainer it did not change. FNV-1a over that text, 8 hex digits.
+export function trainerKey(trainer: Trainer): string {
+  const text = [
+    trainer.class?.en ?? "",
+    trainer.name.en,
+    trainer.variant ?? "",
+    trainer.team.map((m) => `${m.pokemonId}${m.bodyId !== undefined ? `+${m.bodyId}` : ""}@${m.level}`).join(","),
+  ].join("|");
+  let hash = 0x811c9dc5;
+  for (let i = 0; i < text.length; i++) {
+    hash ^= text.charCodeAt(i);
+    hash = Math.imul(hash, 0x01000193) >>> 0;
+  }
+  return hash.toString(16).padStart(8, "0");
+}
+
+export const TRAINER_KEY_PATTERN = /^[0-9a-f]{8}$/;

@@ -35,7 +35,9 @@ export const BACKUP_FORMAT = "nuzlocke-tracker-backup";
 // `deathCapIsNext` on SoulLink (since 6.0 the death point names the
 // next open fight, older rows the last one won - src/lib/deathPoint.ts);
 // missing = false, the old meaning, which is right for every older file.
-export const BACKUP_VERSION = 7;
+// 8 added `trainerChecks`: the route trainers the run has ticked as beaten
+// (Encounter tab); missing = none ticked.
+export const BACKUP_VERSION = 8;
 
 export type BackupRulePreset = {
   name: string;
@@ -121,6 +123,12 @@ export type BackupRouteEntry = {
   seenAt: string;
 };
 
+export type BackupTrainerCheck = {
+  routeId: number;
+  trainerKey: string;
+  checkedAt: string;
+};
+
 export type BackupRun = {
   name: string;
   mode: RunMode;
@@ -145,6 +153,8 @@ export type BackupRun = {
   // Added in v2; absent in older files.
   customRoutes: BackupCustomRoute[];
   routeEntries: BackupRouteEntry[];
+  // Added in v8; absent in older files.
+  trainerChecks: BackupTrainerCheck[];
 };
 
 export type BackupFile = {
@@ -301,6 +311,16 @@ export function parseBackup(json: string): BackupFile | null {
             routeId: num(re.routeId),
             seenAt: isoString(re.seenAt),
           }))
+        : [],
+      trainerChecks: Array.isArray(rawRun.trainerChecks)
+        ? rawRun.trainerChecks
+            .filter(isRecord)
+            .filter((tc) => typeof tc.trainerKey === "string" && /^[0-9a-f]{8}$/.test(tc.trainerKey))
+            .map((tc) => ({
+              routeId: num(tc.routeId),
+              trainerKey: tc.trainerKey as string,
+              checkedAt: isoString(tc.checkedAt),
+            }))
         : [],
     });
   }

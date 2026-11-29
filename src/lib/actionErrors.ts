@@ -24,6 +24,7 @@ export type ActionError =
   | { key: "evolutionFamilyMismatch" }
   | { key: "noPreEvolution" }
   | { key: "unknownLevelCap"; id: number }
+  | { key: "unknownTrainer" }
   | { key: "presetNotFound"; id: number }
   | { key: "nameRequired" }
   | { key: "backupInvalid" }
@@ -83,6 +84,8 @@ export function formatActionError(error: ActionError, lang: Lang): string {
       return t.noPreEvolution;
     case "unknownLevelCap":
       return t.unknownLevelCap(error.id);
+    case "unknownTrainer":
+      return t.unknownTrainer;
     case "presetNotFound":
       return t.presetNotFound(error.id);
     case "nameRequired":

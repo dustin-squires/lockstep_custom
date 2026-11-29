@@ -180,8 +180,8 @@ describe("rulePresets (v6)", () => {
     expect(withPresets([])?.rulePresets).toBeUndefined();
   });
 
-  it("is version 7", () => {
-    expect(BACKUP_VERSION).toBe(7);
+  it("is version 8", () => {
+    expect(BACKUP_VERSION).toBe(8);
   });
 });
 
@@ -212,5 +212,20 @@ describe("level cap progress (v7 statistics)", () => {
   it("leaves both null in an older file", () => {
     const parsed = parseBackup(run([{ levelCapId: 1, defeated: true, updatedAt: "2026-02-01T00:00:00.000Z" }]))!;
     expect(parsed.runs[0].levelCapProgress[0]).toMatchObject({ defeatedAt: null, teamJson: null });
+  });
+});
+
+describe("trainer checks (v8)", () => {
+  const run = (extra: Record<string, unknown>) =>
+    envelope([{ name: "Ticks", mode: "CLASSIC", gameId: "heartgold", rulesMarkdown: "", soulLinks: [], encounters: [], ...extra }]);
+
+  it("reads the ticked trainers", () => {
+    const parsed = parseBackup(run({ trainerChecks: [{ routeId: 7, trainerKey: "0a1b2c3d", checkedAt: "2026-11-29T10:00:00.000Z" }] }));
+    expect(parsed?.runs[0].trainerChecks).toEqual([{ routeId: 7, trainerKey: "0a1b2c3d", checkedAt: "2026-11-29T10:00:00.000Z" }]);
+  });
+
+  it("defaults to none for older files and drops malformed keys", () => {
+    expect(parseBackup(run({}))?.runs[0].trainerChecks).toEqual([]);
+    expect(parseBackup(run({ trainerChecks: [{ routeId: 7, trainerKey: "not a key" }] }))?.runs[0].trainerChecks).toEqual([]);
   });
 });

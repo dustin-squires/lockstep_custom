@@ -44,6 +44,8 @@ const EDITOR_GRID: Record<number, string> = {
   4: "sm:grid-cols-2 lg:grid-cols-4",
 };
 
+const NO_KEYS: ReadonlySet<string> = new Set();
+
 export function TrackerView({
   runKey,
   players,
@@ -56,6 +58,7 @@ export function TrackerView({
   fusionEnabled = false,
   englishOnly = false,
   knowledge = null,
+  beatenTrainers = [],
 }: {
   runKey: string;
   // The run's players in order - one in Classic, 2-4 in SoulLink.
@@ -76,6 +79,8 @@ export function TrackerView({
   // The game data's encounter tables and opponent teams, when the run may see
   // them (knowledgeData.ts); null otherwise.
   knowledge?: KnowledgeData | null;
+  // The run's ticked trainers, "<routeId>:<trainerKey>" (TrainerCheck rows).
+  beatenTrainers?: string[];
 }) {
   const playerLabel = usePlayerLabel();
   // A Kanto the run leaves out is post-game from here on (src/lib/regions.ts).
@@ -115,6 +120,14 @@ export function TrackerView({
   const lockedFamilies = knowledge
     ? clauseView(encounters, { rules: settings, players, boundRouteOf: new Map(boundRoutes) }).lockedForAll()
     : new Set<number>();
+  // The ticked trainers per route
+  const beatenByRoute = new Map<number, Set<string>>();
+  for (const entry of beatenTrainers) {
+    const [routeId, key] = entry.split(":");
+    const set = beatenByRoute.get(Number(routeId)) ?? new Set<string>();
+    set.add(key);
+    beatenByRoute.set(Number(routeId), set);
+  }
   const lockedSpecies = (id: number) => {
     const family = speciesById.get(id)?.family_id;
     return family !== undefined && lockedFamilies.has(family);
@@ -284,6 +297,9 @@ export function TrackerView({
             lockedSpecies={lockedSpecies}
             playerLabel={playerLabel}
             soloRun={isClassic}
+            runKey={runKey}
+            routeId={route.id}
+            beaten={beatenByRoute.get(route.id) ?? NO_KEYS}
           />
         )}
       </div>

@@ -42,6 +42,8 @@ import {
   type RunSettings,
 } from "@/lib/runSettings";
 import { parseCapTeamOffset } from "@/lib/levelCapRule";
+import { getTrainersForGame } from "@/lib/gameData";
+import { TRAINER_KEY_PATTERN, trainerKey } from "@/lib/battleKnowledge";
 import { levelCapsInRun } from "@/lib/regions";
 import { nextOpenCapId } from "@/lib/deathPoint";
 import { snapshotMembers, type TeamSnapshotMember } from "@/lib/runStats";
@@ -1246,6 +1248,35 @@ export async function toggleLevelCapDefeated(
   return { success: true, defeated: nextDefeated };
 }
 
+// Ticks a route's trainer as beaten for the whole run, or takes the tick back.
+// The trainer is named by trainerKey() (src/lib/battleKnowledge.ts) and must
+// be one of the route's trainers in the run's game.
+export async function setTrainerBeaten(
+  runKey: string,
+  routeId: number,
+  key: string,
+  beaten: boolean,
+): Promise<ActionResult> {
+  const run = await findRunByKey(runKey);
+  if (!run) return RUN_NOT_FOUND;
+  const game = getGameById(run.gameId);
+  const list = game ? (getTrainersForGame(game)?.[routeId] ?? []) : [];
+  if (!Number.isInteger(routeId) || !TRAINER_KEY_PATTERN.test(key) || !list.some((t) => trainerKey(t) === key)) {
+    return { success: false, error: { key: "unknownTrainer" } };
+  }
+  if (beaten) {
+    await prisma.trainerCheck.upsert({
+      where: { runId_routeId_trainerKey: { runId: run.id, routeId, trainerKey: key } },
+      create: { runId: run.id, routeId, trainerKey: key },
+      update: {},
+    });
+  } else {
+    await prisma.trainerCheck.deleteMany({ where: { runId: run.id, routeId, trainerKey: key } });
+  }
+  revalidatePath("/tracker");
+  await markRunChanged(run.id);
+  return { success: true };
+}
 
 // Assigns a link to one of the run's 6 team slots (position 0-5), or clears
 // the slot when soulLinkId is null. Enforces both invariants - a slot holds at

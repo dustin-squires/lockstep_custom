@@ -2,8 +2,13 @@
 
 import type { Player } from "@/generated/prisma/enums";
 import type { EncounterSlot, TrainerMon } from "@/lib/battleData";
-import type { KnowledgeData, ShownTrainer } from "@/lib/battleKnowledge";
+import { useTransition } from "react";
+import { trainerKey, type KnowledgeData, type ShownTrainer } from "@/lib/battleKnowledge";
 import { translations, type Lang } from "@/lib/i18n/dictionary";
+import { setTrainerBeaten } from "@/lib/actions";
+import { formatActionError } from "@/lib/actionErrors";
+import { useToast } from "@/components/ui/ToastProvider";
+import { Spinner } from "@/components/ui/Spinner";
 import { useBlindflug } from "@/components/BlindflugProvider";
 import { usePokemonDetail } from "@/components/PokemonDetailProvider";
 import { PokemonSprite } from "@/components/PokemonSprite";
@@ -22,6 +27,9 @@ export function RouteKnowledge({
   lockedSpecies,
   playerLabel,
   soloRun,
+  runKey,
+  routeId,
+  beaten,
 }: {
   lang: Lang;
   slots: readonly EncounterSlot[];
@@ -31,9 +39,15 @@ export function RouteKnowledge({
   lockedSpecies: (pokemonId: number) => boolean;
   playerLabel: (player: Player) => string;
   soloRun: boolean;
+  runKey: string;
+  routeId: number;
+  // The route's trainers the run has ticked as beaten (trainerKey()), one tick for the whole run.
+  beaten: ReadonlySet<string>;
 }) {
   const t = translations[lang].knowledge;
   if (slots.length === 0 && trainers.length === 0) return null;
+  const keys = trainers.map((trainer) => trainerKey(trainer));
+  const beatenCount = keys.filter((key) => beaten.has(key)).length;
   return (
     <div className="divide-y divide-line border-t border-line bg-panel">
       {slots.length > 0 && (
@@ -47,12 +61,25 @@ export function RouteKnowledge({
       {trainers.length > 0 && (
         <details className="group">
           <summary className="cursor-pointer list-none [&::-webkit-details-marker]:hidden px-3 py-2 text-sm font-semibold text-ink-muted hover:bg-hover hover:text-ink sm:px-4">
-            <Chevron /> {t.trainers} <span className="font-mono text-xs font-normal">· {trainers.length}</span>
+            <Chevron /> {t.trainers}{" "}
+            <span className="font-mono text-xs font-normal tabular-nums">
+              · {beatenCount}/{trainers.length}
+            </span>
           </summary>
           <ul className="space-y-2 px-3 pb-3 sm:px-4">
             {trainers.map((trainer, i) => (
-              <li key={i}>
-                <TrainerCard lang={lang} trainer={trainer} names={names} playerLabel={playerLabel} soloRun={soloRun} />
+              <li key={i} className="flex items-start gap-2">
+                <BeatenToggle
+                  lang={lang}
+                  runKey={runKey}
+                  routeId={routeId}
+                  trainerKey={keys[i]}
+                  beaten={beaten.has(keys[i])}
+                  label={t.beaten(trainerTitle(trainer, lang))}
+                />
+                <div className={`min-w-0 flex-1 ${beaten.has(keys[i]) ? "text-ink-muted" : ""}`}>
+                  <TrainerCard lang={lang} trainer={trainer} names={names} playerLabel={playerLabel} soloRun={soloRun} />
+                </div>
               </li>
             ))}
           </ul>
@@ -60,6 +87,54 @@ export function RouteKnowledge({
       )}
     </div>
   );
+}
+
+// The tick beside a trainer: beaten or not, for the whole run. Saves at once;
+// the box waits (spinner) until the server has the change.
+function BeatenToggle({
+  lang,
+  runKey,
+  routeId,
+  trainerKey: key,
+  beaten,
+  label,
+}: {
+  lang: Lang;
+  runKey: string;
+  routeId: number;
+  trainerKey: string;
+  beaten: boolean;
+  label: string;
+}) {
+  const [pending, startTransition] = useTransition();
+  const toast = useToast();
+  return (
+    <label className="mt-1.5 flex h-6 w-6 shrink-0 cursor-pointer items-center justify-center">
+      {pending ? (
+        <Spinner className="h-4 w-4" />
+      ) : (
+        <input
+          type="checkbox"
+          checked={beaten}
+          aria-label={label}
+          onChange={(e) => {
+            const next = e.target.checked;
+            startTransition(async () => {
+              const result = await setTrainerBeaten(runKey, routeId, key, next);
+              if (!result.success) toast.error(formatActionError(result.error, lang));
+            });
+          }}
+          className="h-4 w-4 accent-success"
+        />
+      )}
+    </label>
+  );
+}
+
+function trainerTitle(trainer: ShownTrainer, lang: Lang): string {
+  const className = trainer.class ? (trainer.class[lang] ?? trainer.class.en) : null;
+  const personName = trainer.name[lang] ?? trainer.name.en;
+  return className && className.toLowerCase() !== personName.toLowerCase() ? `${className} ${personName}` : personName;
 }
 
 function Chevron() {
@@ -169,10 +244,7 @@ export function TrainerCard({
   const t = translations[lang].knowledge;
   const blind = useBlindflug();
   // Class and name; once when the game names a trainer after its class (HeartGold's "Rivale")
-  const className = trainer.class ? (trainer.class[lang] ?? trainer.class.en) : null;
-  const personName = trainer.name[lang] ?? trainer.name.en;
-  const title =
-    className && className.toLowerCase() !== personName.toLowerCase() ? `${className} ${personName}` : personName;
+  const title = trainerTitle(trainer, lang);
   const variant = trainer.forPlayers
     ? trainer.forPlayers.length === 0
       ? t.variants[trainer.variant as keyof typeof t.variants]

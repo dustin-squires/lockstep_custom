@@ -68,6 +68,7 @@ const BACKUP_INCLUDE = {
   levelCapProgress: true,
   customRoutes: true,
   routeEntries: true,
+  trainerChecks: true,
 } as const;
 
 type RunWithRelations = Prisma.RunGetPayload<{ include: typeof BACKUP_INCLUDE }>;
@@ -137,6 +138,11 @@ function runToBackupRun(run: RunWithRelations): BackupRun {
     routeEntries: run.routeEntries.map((re) => ({
       routeId: re.routeId,
       seenAt: re.seenAt.toISOString(),
+    })),
+    trainerChecks: run.trainerChecks.map((tc) => ({
+      routeId: tc.routeId,
+      trainerKey: tc.trainerKey,
+      checkedAt: tc.checkedAt.toISOString(),
     })),
   };
 }
@@ -336,6 +342,17 @@ export async function applyBackup(backup: BackupFile): Promise<string[]> {
               routeId: re.routeId,
               seenAt: new Date(re.seenAt),
             },
+          });
+        }
+
+        if (run.trainerChecks.length > 0) {
+          await tx.trainerCheck.createMany({
+            data: run.trainerChecks.map((tc) => ({
+              runId: createdRun.id,
+              routeId: tc.routeId,
+              trainerKey: tc.trainerKey,
+              checkedAt: new Date(tc.checkedAt),
+            })),
           });
         }
       }
