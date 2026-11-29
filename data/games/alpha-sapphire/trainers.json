@@ -1,0 +1,2568 @@
+{
+ "4": [
+  {
+   "name": {
+    "en": "Brendan",
+    "de": "Brix",
+    "fr": "Brice",
+    "es": "Bruno",
+    "it": "Brendon"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenador",
+    "it": "Allenatore"
+   },
+   "levelCapId": 1,
+   "variant": "starter-water",
+   "team": [
+    {
+     "pokemonId": 252,
+     "level": 5,
+     "moves": [
+      "pound"
+     ],
+     "ability": "overgrow"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Brendan",
+    "de": "Brix",
+    "fr": "Brice",
+    "es": "Bruno",
+    "it": "Brendon"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenador",
+    "it": "Allenatore"
+   },
+   "levelCapId": 1,
+   "variant": "starter-grass",
+   "team": [
+    {
+     "pokemonId": 255,
+     "level": 5,
+     "moves": [
+      "scratch"
+     ],
+     "ability": "blaze"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Brendan",
+    "de": "Brix",
+    "fr": "Brice",
+    "es": "Bruno",
+    "it": "Brendon"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenador",
+    "it": "Allenatore"
+   },
+   "levelCapId": 1,
+   "variant": "starter-fire",
+   "team": [
+    {
+     "pokemonId": 258,
+     "level": 5,
+     "moves": [
+      "tackle"
+     ],
+     "ability": "torrent"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "May",
+    "de": "Maike",
+    "fr": "Flora",
+    "es": "Aura",
+    "it": "Vera"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenadora",
+    "it": "Allenatrice"
+   },
+   "levelCapId": 1,
+   "variant": "starter-water",
+   "team": [
+    {
+     "pokemonId": 252,
+     "level": 5,
+     "moves": [
+      "pound"
+     ],
+     "ability": "overgrow"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "May",
+    "de": "Maike",
+    "fr": "Flora",
+    "es": "Aura",
+    "it": "Vera"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenadora",
+    "it": "Allenatrice"
+   },
+   "levelCapId": 1,
+   "variant": "starter-grass",
+   "team": [
+    {
+     "pokemonId": 255,
+     "level": 5,
+     "moves": [
+      "scratch"
+     ],
+     "ability": "blaze"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "May",
+    "de": "Maike",
+    "fr": "Flora",
+    "es": "Aura",
+    "it": "Vera"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenadora",
+    "it": "Allenatrice"
+   },
+   "levelCapId": 1,
+   "variant": "starter-fire",
+   "team": [
+    {
+     "pokemonId": 258,
+     "level": 5,
+     "moves": [
+      "tackle"
+     ],
+     "ability": "torrent"
+    }
+   ]
+  }
+ ],
+ "12": [
+  {
+   "name": {
+    "de": "Kamillo",
+    "en": "Brawly",
+    "fr": "Bastien",
+    "es": "Marcial",
+    "it": "Brawly"
+   },
+   "class": {
+    "en": "Leader",
+    "de": "Arenaleiter",
+    "fr": "Champion",
+    "es": "Líder",
+    "it": "Capopalestra"
+   },
+   "levelCapId": 3,
+   "team": [
+    {
+     "pokemonId": 66,
+     "level": 14,
+     "moves": [
+      "leer",
+      "karate-chop",
+      "seismic-toss",
+      "bulk-up"
+     ]
+    },
+    {
+     "pokemonId": 296,
+     "level": 16,
+     "moves": [
+      "arm-thrust",
+      "knock-off",
+      "sand-attack",
+      "bulk-up"
+     ]
+    }
+   ]
+  }
+ ],
+ "5": [
+  {
+   "name": {
+    "de": "Norman",
+    "en": "Norman",
+    "fr": "Norman",
+    "es": "Norman",
+    "it": "Norman"
+   },
+   "class": {
+    "en": "Leader",
+    "de": "Arenaleiter",
+    "fr": "Champion",
+    "es": "Líder",
+    "it": "Capopalestra"
+   },
+   "levelCapId": 11,
+   "team": [
+    {
+     "pokemonId": 289,
+     "level": 28,
+     "moves": [
+      "encore",
+      "retaliate",
+      "yawn",
+      "feint-attack"
+     ],
+     "ability": "truant"
+    },
+    {
+     "pokemonId": 288,
+     "level": 28,
+     "moves": [
+      "fury-swipes",
+      "feint-attack",
+      "retaliate",
+      "encore"
+     ],
+     "ability": "vital-spirit"
+    },
+    {
+     "pokemonId": 289,
+     "level": 30,
+     "moves": [
+      "chip-away",
+      "swagger",
+      "retaliate",
+      "feint-attack"
+     ],
+     "ability": "truant"
+    }
+   ]
+  }
+ ],
+ "17": [
+  {
+   "name": {
+    "en": "Brendan",
+    "de": "Brix",
+    "fr": "Brice",
+    "es": "Bruno",
+    "it": "Brendon"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenador",
+    "it": "Allenatore"
+   },
+   "levelCapId": 4,
+   "variant": "starter-water",
+   "team": [
+    {
+     "pokemonId": 218,
+     "level": 18,
+     "moves": [
+      "ember",
+      "rock-throw",
+      "harden",
+      "incinerate"
+     ],
+     "ability": "magma-armor"
+    },
+    {
+     "pokemonId": 320,
+     "level": 18,
+     "moves": [
+      "water-gun",
+      "rollout",
+      "whirlpool",
+      "astonish"
+     ],
+     "ability": "water-veil"
+    },
+    {
+     "pokemonId": 253,
+     "level": 20,
+     "moves": [
+      "quick-attack",
+      "mega-drain",
+      "fury-cutter",
+      "pursuit"
+     ],
+     "ability": "overgrow"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Brendan",
+    "de": "Brix",
+    "fr": "Brice",
+    "es": "Bruno",
+    "it": "Brendon"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenador",
+    "it": "Allenatore"
+   },
+   "levelCapId": 4,
+   "variant": "starter-grass",
+   "team": [
+    {
+     "pokemonId": 320,
+     "level": 18,
+     "moves": [
+      "water-gun",
+      "rollout",
+      "whirlpool",
+      "astonish"
+     ],
+     "ability": "water-veil"
+    },
+    {
+     "pokemonId": 285,
+     "level": 18,
+     "moves": [
+      "stun-spore",
+      "leech-seed",
+      "mega-drain",
+      "headbutt"
+     ],
+     "ability": "effect-spore"
+    },
+    {
+     "pokemonId": 256,
+     "level": 20,
+     "moves": [
+      "scratch",
+      "peck",
+      "double-kick",
+      "flame-charge"
+     ],
+     "ability": "blaze"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Brendan",
+    "de": "Brix",
+    "fr": "Brice",
+    "es": "Bruno",
+    "it": "Brendon"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenador",
+    "it": "Allenatore"
+   },
+   "levelCapId": 4,
+   "variant": "starter-fire",
+   "team": [
+    {
+     "pokemonId": 285,
+     "level": 18,
+     "moves": [
+      "stun-spore",
+      "leech-seed",
+      "mega-drain",
+      "headbutt"
+     ],
+     "ability": "effect-spore"
+    },
+    {
+     "pokemonId": 218,
+     "level": 18,
+     "moves": [
+      "ember",
+      "rock-throw",
+      "harden",
+      "incinerate"
+     ],
+     "ability": "magma-armor"
+    },
+    {
+     "pokemonId": 259,
+     "level": 20,
+     "moves": [
+      "water-gun",
+      "foresight",
+      "mud-shot",
+      "bide"
+     ],
+     "ability": "torrent"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "May",
+    "de": "Maike",
+    "fr": "Flora",
+    "es": "Aura",
+    "it": "Vera"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenadora",
+    "it": "Allenatrice"
+   },
+   "levelCapId": 4,
+   "variant": "starter-water",
+   "team": [
+    {
+     "pokemonId": 218,
+     "level": 18,
+     "moves": [
+      "ember",
+      "rock-throw",
+      "harden",
+      "incinerate"
+     ],
+     "ability": "magma-armor"
+    },
+    {
+     "pokemonId": 320,
+     "level": 18,
+     "moves": [
+      "water-gun",
+      "rollout",
+      "whirlpool",
+      "astonish"
+     ],
+     "ability": "water-veil"
+    },
+    {
+     "pokemonId": 253,
+     "level": 20,
+     "moves": [
+      "quick-attack",
+      "mega-drain",
+      "fury-cutter",
+      "pursuit"
+     ],
+     "ability": "overgrow"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "May",
+    "de": "Maike",
+    "fr": "Flora",
+    "es": "Aura",
+    "it": "Vera"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenadora",
+    "it": "Allenatrice"
+   },
+   "levelCapId": 4,
+   "variant": "starter-grass",
+   "team": [
+    {
+     "pokemonId": 320,
+     "level": 18,
+     "moves": [
+      "water-gun",
+      "rollout",
+      "whirlpool",
+      "astonish"
+     ],
+     "ability": "water-veil"
+    },
+    {
+     "pokemonId": 285,
+     "level": 18,
+     "moves": [
+      "stun-spore",
+      "leech-seed",
+      "mega-drain",
+      "headbutt"
+     ],
+     "ability": "effect-spore"
+    },
+    {
+     "pokemonId": 256,
+     "level": 20,
+     "moves": [
+      "scratch",
+      "peck",
+      "double-kick",
+      "flame-charge"
+     ],
+     "ability": "blaze"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "May",
+    "de": "Maike",
+    "fr": "Flora",
+    "es": "Aura",
+    "it": "Vera"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenadora",
+    "it": "Allenatrice"
+   },
+   "levelCapId": 4,
+   "variant": "starter-fire",
+   "team": [
+    {
+     "pokemonId": 285,
+     "level": 18,
+     "moves": [
+      "stun-spore",
+      "leech-seed",
+      "mega-drain",
+      "headbutt"
+     ],
+     "ability": "effect-spore"
+    },
+    {
+     "pokemonId": 218,
+     "level": 18,
+     "moves": [
+      "ember",
+      "rock-throw",
+      "harden",
+      "incinerate"
+     ],
+     "ability": "magma-armor"
+    },
+    {
+     "pokemonId": 259,
+     "level": 20,
+     "moves": [
+      "water-gun",
+      "foresight",
+      "mud-shot",
+      "bide"
+     ],
+     "ability": "torrent"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Heiko",
+    "en": "Wally",
+    "fr": "Timmy",
+    "es": "Blasco",
+    "it": "Wally"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenador",
+    "it": "Allenatore"
+   },
+   "levelCapId": 5,
+   "team": [
+    {
+     "pokemonId": 280,
+     "level": 17,
+     "moves": [
+      "teleport",
+      "disarming-voice",
+      "lucky-chant",
+      "magical-leaf"
+     ],
+     "ability": "synchronize"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Walter",
+    "en": "Wattson",
+    "fr": "Voltère",
+    "es": "Erico",
+    "it": "Wattson"
+   },
+   "class": {
+    "en": "Leader",
+    "de": "Arenaleiter",
+    "fr": "Champion",
+    "es": "Líder",
+    "it": "Capopalestra"
+   },
+   "levelCapId": 6,
+   "team": [
+    {
+     "pokemonId": 81,
+     "level": 19,
+     "moves": [
+      "thunder-wave",
+      "tackle",
+      "volt-switch"
+     ]
+    },
+    {
+     "pokemonId": 100,
+     "level": 19,
+     "moves": [
+      "rollout",
+      "charge",
+      "volt-switch"
+     ]
+    },
+    {
+     "pokemonId": 82,
+     "level": 21,
+     "moves": [
+      "supersonic",
+      "magnet-bomb",
+      "volt-switch"
+     ]
+    }
+   ]
+  }
+ ],
+ "8": [
+  {
+   "name": {
+    "de": "Felizia",
+    "en": "Roxanne",
+    "fr": "Roxanne",
+    "es": "Petra",
+    "it": "Roxanne"
+   },
+   "class": {
+    "en": "Leader",
+    "de": "Arenaleiterin",
+    "fr": "Championne",
+    "es": "Líder",
+    "it": "Capopalestra"
+   },
+   "levelCapId": 2,
+   "team": [
+    {
+     "pokemonId": 74,
+     "level": 12,
+     "moves": [
+      "tackle",
+      "defense-curl",
+      "rock-tomb"
+     ]
+    },
+    {
+     "pokemonId": 299,
+     "level": 14,
+     "moves": [
+      "tackle",
+      "harden",
+      "rock-tomb"
+     ]
+    }
+   ]
+  }
+ ],
+ "27": [
+  {
+   "name": {
+    "en": "Shelly",
+    "de": "Kordula",
+    "fr": "Sarah",
+    "es": "Silvina",
+    "it": "Ada"
+   },
+   "class": {
+    "en": "Aqua Admin",
+    "de": "Aqua-Vorstand",
+    "fr": "Admin Team Aqua",
+    "es": "Comandante Aqua",
+    "it": "Idrotenente"
+   },
+   "levelCapId": 7,
+   "team": [
+    {
+     "pokemonId": 262,
+     "level": 23,
+     "moves": [
+      "odor-sleuth",
+      "roar",
+      "snarl",
+      "swagger"
+     ]
+    },
+    {
+     "pokemonId": 318,
+     "level": 23,
+     "moves": [
+      "aqua-jet",
+      "assurance",
+      "screech",
+      "swagger"
+     ],
+     "ability": "rough-skin"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Grunt",
+    "de": "Rüpel",
+    "fr": "Sbire",
+    "es": "Recluta",
+    "it": "Recluta"
+   },
+   "class": {
+    "en": "Team Magma",
+    "de": "Team Magma",
+    "fr": "Team Magma",
+    "es": "Equipo Magma",
+    "it": "Team Magma"
+   },
+   "levelCapId": 7,
+   "team": [
+    {
+     "pokemonId": 109,
+     "level": 23,
+     "moves": [
+      "assurance",
+      "clear-smog",
+      "sludge",
+      "self-destruct"
+     ],
+     "ability": "levitate"
+    }
+   ]
+  }
+ ],
+ "29": [
+  {
+   "name": {
+    "de": "Archie",
+    "en": "Archie",
+    "fr": "Arthur",
+    "es": "Aquiles",
+    "it": "Archie"
+   },
+   "class": {
+    "en": "Aqua Leader",
+    "de": "Team-Aqua-Boss",
+    "fr": "Leader Team Aqua",
+    "es": "Líder Aqua",
+    "it": "Capo Idro"
+   },
+   "levelCapId": 9,
+   "team": [
+    {
+     "pokemonId": 262,
+     "level": 25,
+     "moves": [
+      "roar",
+      "snarl",
+      "swagger",
+      "assurance"
+     ]
+    },
+    {
+     "pokemonId": 42,
+     "level": 25,
+     "moves": [
+      "wing-attack",
+      "confuse-ray",
+      "air-cutter",
+      "swift"
+     ],
+     "ability": "inner-focus"
+    },
+    {
+     "pokemonId": 319,
+     "level": 27,
+     "moves": [
+      "assurance",
+      "screech",
+      "swagger",
+      "ice-fang"
+     ],
+     "ability": "rough-skin"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Kordula",
+    "en": "Shelly",
+    "fr": "Shelly",
+    "es": "Shelly",
+    "it": "Shelly"
+   },
+   "class": {
+    "en": "Aqua Admin",
+    "de": "Aqua-Vorstand",
+    "fr": "Admin Team Aqua",
+    "es": "Comandante Aqua",
+    "it": "Idrotenente"
+   },
+   "levelCapId": 8,
+   "team": [
+    {
+     "pokemonId": 88,
+     "level": 24,
+     "moves": [
+      "disable",
+      "sludge",
+      "mud-bomb",
+      "minimize"
+     ]
+    },
+    {
+     "pokemonId": 318,
+     "level": 24,
+     "moves": [
+      "aqua-jet",
+      "assurance",
+      "screech",
+      "swagger"
+     ],
+     "ability": "rough-skin"
+    }
+   ]
+  }
+ ],
+ "30": [
+  {
+   "name": {
+    "de": "Flavia",
+    "en": "Flannery",
+    "fr": "Adriane",
+    "es": "Candela",
+    "it": "Flannery"
+   },
+   "class": {
+    "en": "Leader",
+    "de": "Arenaleiterin",
+    "fr": "Championne",
+    "es": "Líder",
+    "it": "Capopalestra"
+   },
+   "levelCapId": 10,
+   "team": [
+    {
+     "pokemonId": 218,
+     "level": 26,
+     "moves": [
+      "overheat",
+      "rock-throw",
+      "light-screen",
+      "sunny-day"
+     ]
+    },
+    {
+     "pokemonId": 322,
+     "level": 26,
+     "moves": [
+      "earth-power",
+      "lava-plume",
+      "amnesia",
+      "sunny-day"
+     ]
+    },
+    {
+     "pokemonId": 324,
+     "level": 28,
+     "moves": [
+      "overheat",
+      "body-slam",
+      "curse",
+      "sunny-day"
+     ],
+     "ability": "white-smoke"
+    }
+   ]
+  }
+ ],
+ "32": [
+  {
+   "name": {
+    "en": "Grunt",
+    "de": "Rüpel",
+    "fr": "Sbire",
+    "es": "Recluta",
+    "it": "Recluta"
+   },
+   "class": {
+    "en": "Team Aqua",
+    "de": "Team Aqua",
+    "fr": "Team Aqua",
+    "es": "Equipo Aqua",
+    "it": "Team Idro"
+   },
+   "levelCapId": 12,
+   "team": [
+    {
+     "pokemonId": 88,
+     "level": 30,
+     "moves": [
+      "mud-bomb",
+      "minimize",
+      "fling",
+      "sludge-bomb"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Matt",
+    "de": "Wolfgang",
+    "fr": "Matthieu",
+    "es": "Matías",
+    "it": "Alan"
+   },
+   "class": {
+    "en": "Aqua Admin",
+    "de": "Aqua-Vorstand",
+    "fr": "Admin Team Aqua",
+    "es": "Comandante Aqua",
+    "it": "Idrotenente"
+   },
+   "levelCapId": 12,
+   "team": [
+    {
+     "pokemonId": 319,
+     "level": 31,
+     "moves": [
+      "swagger",
+      "ice-fang",
+      "scary-face",
+      "slash"
+     ],
+     "ability": "rough-skin"
+    }
+   ]
+  }
+ ],
+ "33": [
+  {
+   "name": {
+    "en": "Brendan",
+    "de": "Brix",
+    "fr": "Brice",
+    "es": "Bruno",
+    "it": "Brendon"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenador",
+    "it": "Allenatore"
+   },
+   "levelCapId": 14,
+   "variant": "starter-water",
+   "team": [
+    {
+     "pokemonId": 218,
+     "level": 31,
+     "moves": [
+      "clear-smog",
+      "ancient-power",
+      "flame-burst",
+      "rock-slide"
+     ],
+     "ability": "magma-armor"
+    },
+    {
+     "pokemonId": 320,
+     "level": 31,
+     "moves": [
+      "water-pulse",
+      "mist",
+      "brine",
+      "rest"
+     ],
+     "ability": "water-veil"
+    },
+    {
+     "pokemonId": 253,
+     "level": 33,
+     "moves": [
+      "pursuit",
+      "leaf-blade",
+      "agility",
+      "slam"
+     ],
+     "ability": "overgrow"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Brendan",
+    "de": "Brix",
+    "fr": "Brice",
+    "es": "Bruno",
+    "it": "Brendon"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenador",
+    "it": "Allenatore"
+   },
+   "levelCapId": 14,
+   "variant": "starter-grass",
+   "team": [
+    {
+     "pokemonId": 320,
+     "level": 31,
+     "moves": [
+      "water-pulse",
+      "mist",
+      "brine",
+      "rest"
+     ],
+     "ability": "water-veil"
+    },
+    {
+     "pokemonId": 285,
+     "level": 31,
+     "moves": [
+      "poison-powder",
+      "worry-seed",
+      "giga-drain",
+      "growth"
+     ],
+     "ability": "effect-spore"
+    },
+    {
+     "pokemonId": 256,
+     "level": 33,
+     "moves": [
+      "double-kick",
+      "flame-charge",
+      "quick-attack",
+      "bulk-up"
+     ],
+     "ability": "blaze"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Brendan",
+    "de": "Brix",
+    "fr": "Brice",
+    "es": "Bruno",
+    "it": "Brendon"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenador",
+    "it": "Allenatore"
+   },
+   "levelCapId": 14,
+   "variant": "starter-fire",
+   "team": [
+    {
+     "pokemonId": 285,
+     "level": 31,
+     "moves": [
+      "poison-powder",
+      "worry-seed",
+      "giga-drain",
+      "growth"
+     ],
+     "ability": "effect-spore"
+    },
+    {
+     "pokemonId": 218,
+     "level": 31,
+     "moves": [
+      "clear-smog",
+      "ancient-power",
+      "flame-burst",
+      "rock-slide"
+     ],
+     "ability": "magma-armor"
+    },
+    {
+     "pokemonId": 259,
+     "level": 33,
+     "moves": [
+      "bide",
+      "mud-bomb",
+      "rock-slide",
+      "protect"
+     ],
+     "ability": "torrent"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "May",
+    "de": "Maike",
+    "fr": "Flora",
+    "es": "Aura",
+    "it": "Vera"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenadora",
+    "it": "Allenatrice"
+   },
+   "levelCapId": 14,
+   "variant": "starter-water",
+   "team": [
+    {
+     "pokemonId": 218,
+     "level": 31,
+     "moves": [
+      "clear-smog",
+      "ancient-power",
+      "flame-burst",
+      "rock-slide"
+     ],
+     "ability": "magma-armor"
+    },
+    {
+     "pokemonId": 320,
+     "level": 31,
+     "moves": [
+      "water-pulse",
+      "mist",
+      "brine",
+      "rest"
+     ],
+     "ability": "water-veil"
+    },
+    {
+     "pokemonId": 253,
+     "level": 33,
+     "moves": [
+      "pursuit",
+      "leaf-blade",
+      "agility",
+      "slam"
+     ],
+     "ability": "overgrow"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "May",
+    "de": "Maike",
+    "fr": "Flora",
+    "es": "Aura",
+    "it": "Vera"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenadora",
+    "it": "Allenatrice"
+   },
+   "levelCapId": 14,
+   "variant": "starter-grass",
+   "team": [
+    {
+     "pokemonId": 320,
+     "level": 31,
+     "moves": [
+      "water-pulse",
+      "mist",
+      "brine",
+      "rest"
+     ],
+     "ability": "water-veil"
+    },
+    {
+     "pokemonId": 285,
+     "level": 31,
+     "moves": [
+      "poison-powder",
+      "worry-seed",
+      "giga-drain",
+      "growth"
+     ],
+     "ability": "effect-spore"
+    },
+    {
+     "pokemonId": 256,
+     "level": 33,
+     "moves": [
+      "double-kick",
+      "flame-charge",
+      "quick-attack",
+      "bulk-up"
+     ],
+     "ability": "blaze"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "May",
+    "de": "Maike",
+    "fr": "Flora",
+    "es": "Aura",
+    "it": "Vera"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenadora",
+    "it": "Allenatrice"
+   },
+   "levelCapId": 14,
+   "variant": "starter-fire",
+   "team": [
+    {
+     "pokemonId": 285,
+     "level": 31,
+     "moves": [
+      "poison-powder",
+      "worry-seed",
+      "giga-drain",
+      "growth"
+     ],
+     "ability": "effect-spore"
+    },
+    {
+     "pokemonId": 218,
+     "level": 31,
+     "moves": [
+      "clear-smog",
+      "ancient-power",
+      "flame-burst",
+      "rock-slide"
+     ],
+     "ability": "magma-armor"
+    },
+    {
+     "pokemonId": 259,
+     "level": 33,
+     "moves": [
+      "bide",
+      "mud-bomb",
+      "rock-slide",
+      "protect"
+     ],
+     "ability": "torrent"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Kordula",
+    "en": "Shelly",
+    "fr": "Shelly",
+    "es": "Shelly",
+    "it": "Shelly"
+   },
+   "class": {
+    "en": "Aqua Admin",
+    "de": "Aqua-Vorstand",
+    "fr": "Admin Team Aqua",
+    "es": "Comandante Aqua",
+    "it": "Idrotenente"
+   },
+   "levelCapId": 13,
+   "team": [
+    {
+     "pokemonId": 319,
+     "level": 32,
+     "moves": [
+      "swagger",
+      "ice-fang",
+      "scary-face",
+      "slash"
+     ],
+     "ability": "rough-skin"
+    }
+   ]
+  }
+ ],
+ "35": [
+  {
+   "name": {
+    "de": "Wibke",
+    "en": "Winona",
+    "fr": "Alizée",
+    "es": "Alana",
+    "it": "Winona"
+   },
+   "class": {
+    "en": "Leader",
+    "de": "Arenaleiterin",
+    "fr": "Championne",
+    "es": "Líder",
+    "it": "Capopalestra"
+   },
+   "levelCapId": 16,
+   "team": [
+    {
+     "pokemonId": 277,
+     "level": 33,
+     "moves": [
+      "quick-attack",
+      "aerial-ace",
+      "double-team",
+      "endeavor"
+     ],
+     "ability": "guts"
+    },
+    {
+     "pokemonId": 279,
+     "level": 33,
+     "moves": [
+      "water-pulse",
+      "roost",
+      "protect",
+      "aerial-ace"
+     ],
+     "ability": "keen-eye"
+    },
+    {
+     "pokemonId": 227,
+     "level": 33,
+     "moves": [
+      "sand-attack",
+      "air-cutter",
+      "steel-wing",
+      "aerial-ace"
+     ]
+    },
+    {
+     "pokemonId": 334,
+     "level": 35,
+     "moves": [
+      "earthquake",
+      "dragon-breath",
+      "cotton-guard",
+      "roost"
+     ],
+     "ability": "natural-cure"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Johnson",
+    "en": "Aarune",
+    "fr": "Millepertuis",
+    "es": "Perico",
+    "it": "Iperio"
+   },
+   "class": {
+    "en": "Secret Base Expert",
+    "de": "Geheimbasen-Meister",
+    "fr": "Maître Base Secrète",
+    "es": "Experto en Bases",
+    "it": "Mastro Base Segreta"
+   },
+   "levelCapId": 15,
+   "team": [
+    {
+     "pokemonId": 330,
+     "level": 23,
+     "moves": [
+      "secret-power",
+      "fly",
+      "earth-power",
+      "dragon-claw"
+     ],
+     "item": "normal-gem",
+     "ability": "levitate"
+    }
+   ]
+  }
+ ],
+ "39": [
+  {
+   "name": {
+    "de": "Wolfgang",
+    "en": "Matt",
+    "fr": "Matt",
+    "es": "Matt",
+    "it": "Matt"
+   },
+   "class": {
+    "en": "Aqua Admin",
+    "de": "Aqua-Vorstand",
+    "fr": "Admin Team Aqua",
+    "es": "Comandante Aqua",
+    "it": "Idrotenente"
+   },
+   "levelCapId": 17,
+   "team": [
+    {
+     "pokemonId": 319,
+     "level": 38,
+     "moves": [
+      "ice-fang",
+      "scary-face",
+      "slash",
+      "poison-fang"
+     ],
+     "ability": "rough-skin"
+    }
+   ]
+  }
+ ],
+ "42": [
+  {
+   "name": {
+    "en": "Brendan",
+    "de": "Brix",
+    "fr": "Brice",
+    "es": "Bruno",
+    "it": "Brendon"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenador",
+    "it": "Allenatore"
+   },
+   "levelCapId": 18,
+   "variant": "starter-water",
+   "team": [
+    {
+     "pokemonId": 277,
+     "level": 37,
+     "moves": [
+      "double-team",
+      "aerial-ace",
+      "quick-guard",
+      "agility"
+     ],
+     "ability": "guts"
+    },
+    {
+     "pokemonId": 219,
+     "level": 37,
+     "moves": [
+      "flame-burst",
+      "rock-slide",
+      "lava-plume",
+      "amnesia"
+     ],
+     "ability": "magma-armor"
+    },
+    {
+     "pokemonId": 321,
+     "level": 37,
+     "moves": [
+      "rest",
+      "brine",
+      "water-spout",
+      "amnesia"
+     ],
+     "ability": "water-veil"
+    },
+    {
+     "pokemonId": 254,
+     "level": 39,
+     "moves": [
+      "agility",
+      "slam",
+      "dual-chop",
+      "detect"
+     ],
+     "ability": "overgrow"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Brendan",
+    "de": "Brix",
+    "fr": "Brice",
+    "es": "Bruno",
+    "it": "Brendon"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenador",
+    "it": "Allenatore"
+   },
+   "levelCapId": 18,
+   "variant": "starter-grass",
+   "team": [
+    {
+     "pokemonId": 277,
+     "level": 37,
+     "moves": [
+      "double-team",
+      "aerial-ace",
+      "quick-guard",
+      "agility"
+     ],
+     "ability": "guts"
+    },
+    {
+     "pokemonId": 321,
+     "level": 37,
+     "moves": [
+      "rest",
+      "brine",
+      "water-spout",
+      "amnesia"
+     ],
+     "ability": "water-veil"
+    },
+    {
+     "pokemonId": 286,
+     "level": 37,
+     "moves": [
+      "counter",
+      "mach-punch",
+      "force-palm",
+      "mind-reader"
+     ],
+     "ability": "effect-spore"
+    },
+    {
+     "pokemonId": 257,
+     "level": 39,
+     "moves": [
+      "quick-attack",
+      "bulk-up",
+      "blaze-kick",
+      "focus-energy"
+     ],
+     "ability": "blaze"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Brendan",
+    "de": "Brix",
+    "fr": "Brice",
+    "es": "Bruno",
+    "it": "Brendon"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenador",
+    "it": "Allenatore"
+   },
+   "levelCapId": 18,
+   "variant": "starter-fire",
+   "team": [
+    {
+     "pokemonId": 277,
+     "level": 37,
+     "moves": [
+      "double-team",
+      "aerial-ace",
+      "quick-guard",
+      "agility"
+     ],
+     "ability": "guts"
+    },
+    {
+     "pokemonId": 286,
+     "level": 37,
+     "moves": [
+      "counter",
+      "mach-punch",
+      "force-palm",
+      "mind-reader"
+     ],
+     "ability": "effect-spore"
+    },
+    {
+     "pokemonId": 219,
+     "level": 37,
+     "moves": [
+      "flame-burst",
+      "rock-slide",
+      "lava-plume",
+      "amnesia"
+     ],
+     "ability": "magma-armor"
+    },
+    {
+     "pokemonId": 260,
+     "level": 39,
+     "moves": [
+      "mud-bomb",
+      "rock-slide",
+      "protect",
+      "muddy-water"
+     ],
+     "ability": "torrent"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "May",
+    "de": "Maike",
+    "fr": "Flora",
+    "es": "Aura",
+    "it": "Vera"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenadora",
+    "it": "Allenatrice"
+   },
+   "levelCapId": 18,
+   "variant": "starter-water",
+   "team": [
+    {
+     "pokemonId": 277,
+     "level": 37,
+     "moves": [
+      "double-team",
+      "aerial-ace",
+      "quick-guard",
+      "agility"
+     ],
+     "ability": "guts"
+    },
+    {
+     "pokemonId": 219,
+     "level": 37,
+     "moves": [
+      "flame-burst",
+      "rock-slide",
+      "lava-plume",
+      "amnesia"
+     ],
+     "ability": "magma-armor"
+    },
+    {
+     "pokemonId": 321,
+     "level": 37,
+     "moves": [
+      "rest",
+      "brine",
+      "water-spout",
+      "amnesia"
+     ],
+     "ability": "water-veil"
+    },
+    {
+     "pokemonId": 254,
+     "level": 39,
+     "moves": [
+      "agility",
+      "slam",
+      "dual-chop",
+      "detect"
+     ],
+     "ability": "overgrow"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "May",
+    "de": "Maike",
+    "fr": "Flora",
+    "es": "Aura",
+    "it": "Vera"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenadora",
+    "it": "Allenatrice"
+   },
+   "levelCapId": 18,
+   "variant": "starter-grass",
+   "team": [
+    {
+     "pokemonId": 277,
+     "level": 37,
+     "moves": [
+      "double-team",
+      "aerial-ace",
+      "quick-guard",
+      "agility"
+     ],
+     "ability": "guts"
+    },
+    {
+     "pokemonId": 321,
+     "level": 37,
+     "moves": [
+      "rest",
+      "brine",
+      "water-spout",
+      "amnesia"
+     ],
+     "ability": "water-veil"
+    },
+    {
+     "pokemonId": 286,
+     "level": 37,
+     "moves": [
+      "counter",
+      "mach-punch",
+      "force-palm",
+      "mind-reader"
+     ],
+     "ability": "effect-spore"
+    },
+    {
+     "pokemonId": 257,
+     "level": 39,
+     "moves": [
+      "quick-attack",
+      "bulk-up",
+      "blaze-kick",
+      "focus-energy"
+     ],
+     "ability": "blaze"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "May",
+    "de": "Maike",
+    "fr": "Flora",
+    "es": "Aura",
+    "it": "Vera"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenadora",
+    "it": "Allenatrice"
+   },
+   "levelCapId": 18,
+   "variant": "starter-fire",
+   "team": [
+    {
+     "pokemonId": 277,
+     "level": 37,
+     "moves": [
+      "double-team",
+      "aerial-ace",
+      "quick-guard",
+      "agility"
+     ],
+     "ability": "guts"
+    },
+    {
+     "pokemonId": 286,
+     "level": 37,
+     "moves": [
+      "counter",
+      "mach-punch",
+      "force-palm",
+      "mind-reader"
+     ],
+     "ability": "effect-spore"
+    },
+    {
+     "pokemonId": 219,
+     "level": 37,
+     "moves": [
+      "flame-burst",
+      "rock-slide",
+      "lava-plume",
+      "amnesia"
+     ],
+     "ability": "magma-armor"
+    },
+    {
+     "pokemonId": 260,
+     "level": 39,
+     "moves": [
+      "mud-bomb",
+      "rock-slide",
+      "protect",
+      "muddy-water"
+     ],
+     "ability": "torrent"
+    }
+   ]
+  }
+ ],
+ "43": [
+  {
+   "name": {
+    "de": "Wolfgang",
+    "en": "Matt",
+    "fr": "Matt",
+    "es": "Matt",
+    "it": "Matt"
+   },
+   "class": {
+    "en": "Aqua Admin",
+    "de": "Aqua-Vorstand",
+    "fr": "Admin Team Aqua",
+    "es": "Comandante Aqua",
+    "it": "Idrotenente"
+   },
+   "levelCapId": 19,
+   "team": [
+    {
+     "pokemonId": 319,
+     "level": 38,
+     "moves": [
+      "ice-fang",
+      "scary-face",
+      "slash",
+      "poison-fang"
+     ],
+     "ability": "rough-skin"
+    }
+   ]
+  }
+ ],
+ "45": [
+  {
+   "name": {
+    "en": "Vito",
+    "de": "Paul",
+    "fr": "Adalbert",
+    "es": "Serafín",
+    "it": "Enrico"
+   },
+   "class": {
+    "en": "Ace Trainer",
+    "de": "Ass-Trainer",
+    "fr": "Topdresseur",
+    "es": "Entrenador Guay",
+    "it": "Fantallenatore"
+   },
+   "levelCapId": 20,
+   "team": [
+    {
+     "pokemonId": 101,
+     "level": 44,
+     "moves": [
+      "self-destruct",
+      "light-screen",
+      "magnet-rise",
+      "discharge"
+     ]
+    },
+    {
+     "pokemonId": 317,
+     "level": 44,
+     "moves": [
+      "stockpile",
+      "swallow",
+      "sludge-bomb",
+      "gastro-acid"
+     ]
+    },
+    {
+     "pokemonId": 555,
+     "level": 44,
+     "moves": [
+      "belly-drum",
+      "flare-blitz",
+      "hammer-arm",
+      "taunt"
+     ],
+     "ability": "sheer-force"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Liza & Tate",
+    "de": "Ben&Svenja",
+    "fr": "Lévy & Tatia",
+    "es": "Vito y Leti",
+    "it": "Tell e Pat"
+   },
+   "class": {
+    "en": "Leaders",
+    "de": "Arenaleiter",
+    "fr": "Champions",
+    "es": "Líderes",
+    "it": "Capipalestra"
+   },
+   "levelCapId": 20,
+   "double": true,
+   "team": [
+    {
+     "pokemonId": 337,
+     "level": 45,
+     "moves": [
+      "light-screen",
+      "psychic",
+      "hypnosis",
+      "calm-mind"
+     ],
+     "ability": "levitate"
+    },
+    {
+     "pokemonId": 338,
+     "level": 45,
+     "moves": [
+      "sunny-day",
+      "rock-slide",
+      "psychic",
+      "solar-beam"
+     ],
+     "ability": "levitate"
+    }
+   ]
+  }
+ ],
+ "50": [
+  {
+   "name": {
+    "de": "Archie",
+    "en": "Archie",
+    "fr": "Arthur",
+    "es": "Aquiles",
+    "it": "Archie"
+   },
+   "class": {
+    "en": "Aqua Leader",
+    "de": "Team-Aqua-Boss",
+    "fr": "Leader Team Aqua",
+    "es": "Líder Aqua",
+    "it": "Capo Idro"
+   },
+   "levelCapId": 21,
+   "team": [
+    {
+     "pokemonId": 262,
+     "level": 41,
+     "moves": [
+      "scary-face",
+      "embargo",
+      "taunt",
+      "take-down"
+     ]
+    },
+    {
+     "pokemonId": 89,
+     "level": 41,
+     "moves": [
+      "sludge-wave",
+      "screech",
+      "venom-drench",
+      "gunk-shot"
+     ]
+    },
+    {
+     "pokemonId": 169,
+     "level": 41,
+     "moves": [
+      "poison-fang",
+      "mean-look",
+      "acrobatics",
+      "haze"
+     ],
+     "ability": "inner-focus"
+    },
+    {
+     "pokemonId": 319,
+     "level": 43,
+     "moves": [
+      "scary-face",
+      "slash",
+      "poison-fang",
+      "crunch"
+     ],
+     "item": "sharpedonite",
+     "ability": "rough-skin"
+    }
+   ]
+  }
+ ],
+ "52": [
+  {
+   "name": {
+    "de": "Wassili",
+    "en": "Wallace",
+    "fr": "Marc",
+    "es": "Plubio",
+    "it": "Wallace"
+   },
+   "class": {
+    "en": "Leader",
+    "de": "Arenaleiter",
+    "fr": "Champion",
+    "es": "Líder",
+    "it": "Capopalestra"
+   },
+   "levelCapId": 22,
+   "team": [
+    {
+     "pokemonId": 370,
+     "level": 44,
+     "moves": [
+      "water-pulse",
+      "attract",
+      "sweet-kiss",
+      "draining-kiss"
+     ],
+     "ability": "swift-swim"
+    },
+    {
+     "pokemonId": 340,
+     "level": 44,
+     "moves": [
+      "mud-sport",
+      "waterfall",
+      "zen-headbutt",
+      "earthquake"
+     ],
+     "ability": "oblivious"
+    },
+    {
+     "pokemonId": 364,
+     "level": 44,
+     "moves": [
+      "encore",
+      "body-slam",
+      "aurora-beam",
+      "waterfall"
+     ],
+     "ability": "thick-fat"
+    },
+    {
+     "pokemonId": 119,
+     "level": 44,
+     "moves": [
+      "aqua-ring",
+      "rain-dance",
+      "waterfall",
+      "horn-drill"
+     ],
+     "ability": "swift-swim"
+    },
+    {
+     "pokemonId": 350,
+     "level": 46,
+     "moves": [
+      "hydro-pump",
+      "disarming-voice",
+      "recover",
+      "ice-beam"
+     ],
+     "ability": "marvel-scale"
+    }
+   ]
+  }
+ ],
+ "69": [
+  {
+   "name": {
+    "de": "Ulrich",
+    "en": "Sidney",
+    "fr": "Damien",
+    "es": "Sixto",
+    "it": "Sidney"
+   },
+   "class": {
+    "en": "Elite Four",
+    "de": "Top Vier",
+    "fr": "Conseil 4",
+    "es": "Alto Mando",
+    "it": "Superquattro"
+   },
+   "levelCapId": 24,
+   "team": [
+    {
+     "pokemonId": 262,
+     "level": 50,
+     "moves": [
+      "swagger",
+      "take-down",
+      "sucker-punch",
+      "crunch"
+     ],
+     "ability": "intimidate"
+    },
+    {
+     "pokemonId": 275,
+     "level": 50,
+     "moves": [
+      "fake-out",
+      "feint-attack",
+      "extrasensory",
+      "leaf-blade"
+     ],
+     "ability": "chlorophyll"
+    },
+    {
+     "pokemonId": 332,
+     "level": 50,
+     "moves": [
+      "leech-seed",
+      "payback",
+      "needle-arm",
+      "spiky-shield"
+     ],
+     "ability": "sand-veil"
+    },
+    {
+     "pokemonId": 319,
+     "level": 50,
+     "moves": [
+      "crunch",
+      "poison-fang",
+      "aqua-jet",
+      "slash"
+     ],
+     "ability": "rough-skin"
+    },
+    {
+     "pokemonId": 359,
+     "level": 52,
+     "moves": [
+      "aerial-ace",
+      "night-slash",
+      "psycho-cut",
+      "slash"
+     ],
+     "ability": "super-luck"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Antonia",
+    "en": "Phoebe",
+    "fr": "Spectra",
+    "es": "Fátima",
+    "it": "Phoebe"
+   },
+   "class": {
+    "en": "Elite Four",
+    "de": "Top Vier",
+    "fr": "Conseil 4",
+    "es": "Alto Mando",
+    "it": "Superquattro"
+   },
+   "levelCapId": 25,
+   "team": [
+    {
+     "pokemonId": 356,
+     "level": 51,
+     "moves": [
+      "shadow-punch",
+      "confuse-ray",
+      "curse",
+      "future-sight"
+     ],
+     "ability": "pressure"
+    },
+    {
+     "pokemonId": 354,
+     "level": 51,
+     "moves": [
+      "shadow-ball",
+      "spite",
+      "will-o-wisp",
+      "feint-attack"
+     ],
+     "ability": "insomnia"
+    },
+    {
+     "pokemonId": 302,
+     "level": 51,
+     "moves": [
+      "shadow-claw",
+      "foul-play",
+      "power-gem",
+      "fake-out"
+     ],
+     "ability": "prankster"
+    },
+    {
+     "pokemonId": 354,
+     "level": 51,
+     "moves": [
+      "shadow-ball",
+      "grudge",
+      "toxic",
+      "psychic"
+     ],
+     "ability": "insomnia"
+    },
+    {
+     "pokemonId": 477,
+     "level": 53,
+     "moves": [
+      "hex",
+      "fire-punch",
+      "ice-punch",
+      "thunder-punch"
+     ],
+     "ability": "pressure"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Frosina",
+    "en": "Glacia",
+    "fr": "Glacia",
+    "es": "Nívea",
+    "it": "Glacia"
+   },
+   "class": {
+    "en": "Elite Four",
+    "de": "Top Vier",
+    "fr": "Conseil 4",
+    "es": "Alto Mando",
+    "it": "Superquattro"
+   },
+   "levelCapId": 26,
+   "team": [
+    {
+     "pokemonId": 362,
+     "level": 52,
+     "moves": [
+      "light-screen",
+      "ice-shard",
+      "hail",
+      "crunch"
+     ],
+     "ability": "inner-focus"
+    },
+    {
+     "pokemonId": 478,
+     "level": 52,
+     "moves": [
+      "confuse-ray",
+      "blizzard",
+      "hail",
+      "ominous-wind"
+     ],
+     "ability": "snow-cloak"
+    },
+    {
+     "pokemonId": 362,
+     "level": 52,
+     "moves": [
+      "protect",
+      "ice-shard",
+      "hail",
+      "freeze-dry"
+     ],
+     "ability": "inner-focus"
+    },
+    {
+     "pokemonId": 478,
+     "level": 52,
+     "moves": [
+      "draining-kiss",
+      "blizzard",
+      "hail",
+      "shadow-ball"
+     ],
+     "ability": "snow-cloak"
+    },
+    {
+     "pokemonId": 365,
+     "level": 54,
+     "moves": [
+      "surf",
+      "body-slam",
+      "blizzard",
+      "sheer-cold"
+     ],
+     "ability": "thick-fat"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Dragan",
+    "en": "Drake",
+    "fr": "Aragon",
+    "es": "Dracón",
+    "it": "Drake"
+   },
+   "class": {
+    "en": "Elite Four",
+    "de": "Top Vier",
+    "fr": "Conseil 4",
+    "es": "Alto Mando",
+    "it": "Superquattro"
+   },
+   "levelCapId": 27,
+   "team": [
+    {
+     "pokemonId": 334,
+     "level": 53,
+     "moves": [
+      "aerial-ace",
+      "cotton-guard",
+      "dragon-pulse",
+      "moonblast"
+     ],
+     "ability": "natural-cure"
+    },
+    {
+     "pokemonId": 330,
+     "level": 53,
+     "moves": [
+      "earthquake",
+      "dragon-claw",
+      "rock-slide",
+      "supersonic"
+     ],
+     "ability": "levitate"
+    },
+    {
+     "pokemonId": 230,
+     "level": 53,
+     "moves": [
+      "dragon-pulse",
+      "surf",
+      "yawn",
+      "ice-beam"
+     ],
+     "ability": "sniper"
+    },
+    {
+     "pokemonId": 330,
+     "level": 53,
+     "moves": [
+      "flamethrower",
+      "boomburst",
+      "dragon-pulse",
+      "screech"
+     ],
+     "ability": "levitate"
+    },
+    {
+     "pokemonId": 373,
+     "level": 55,
+     "moves": [
+      "dragon-rush",
+      "zen-headbutt",
+      "crunch",
+      "thunder-fang"
+     ],
+     "ability": "intimidate"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Troy Trumm",
+    "en": "Steven",
+    "fr": "Steven",
+    "es": "Steven",
+    "it": "Steven"
+   },
+   "class": {
+    "en": "Champion",
+    "de": "Champ",
+    "fr": "Maître",
+    "es": "Campeón",
+    "it": "Campione"
+   },
+   "levelCapId": 28,
+   "team": [
+    {
+     "pokemonId": 227,
+     "level": 57,
+     "moves": [
+      "toxic",
+      "aerial-ace",
+      "spikes",
+      "steel-wing"
+     ],
+     "ability": "sturdy"
+    },
+    {
+     "pokemonId": 344,
+     "level": 57,
+     "moves": [
+      "reflect",
+      "light-screen",
+      "extrasensory",
+      "earth-power"
+     ],
+     "ability": "levitate"
+    },
+    {
+     "pokemonId": 306,
+     "level": 57,
+     "moves": [
+      "stone-edge",
+      "earthquake",
+      "iron-tail",
+      "dragon-claw"
+     ],
+     "ability": "sturdy"
+    },
+    {
+     "pokemonId": 346,
+     "level": 57,
+     "moves": [
+      "giga-drain",
+      "ancient-power",
+      "sludge-bomb",
+      "confuse-ray"
+     ],
+     "ability": "suction-cups"
+    },
+    {
+     "pokemonId": 348,
+     "level": 57,
+     "moves": [
+      "x-scissor",
+      "rock-blast",
+      "metal-claw",
+      "crush-claw"
+     ],
+     "ability": "battle-armor"
+    },
+    {
+     "pokemonId": 376,
+     "level": 59,
+     "moves": [
+      "bullet-punch",
+      "zen-headbutt",
+      "meteor-mash",
+      "giga-impact"
+     ],
+     "item": "metagrossite",
+     "ability": "clear-body"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Heiko",
+    "en": "Wally",
+    "fr": "Timmy",
+    "es": "Blasco",
+    "it": "Wally"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenador",
+    "it": "Allenatore"
+   },
+   "levelCapId": 23,
+   "team": [
+    {
+     "pokemonId": 334,
+     "level": 46,
+     "moves": [
+      "aerial-ace",
+      "safeguard",
+      "dragon-pulse",
+      "cotton-guard"
+     ],
+     "ability": "natural-cure"
+    },
+    {
+     "pokemonId": 301,
+     "level": 46,
+     "moves": [
+      "sing",
+      "disarming-voice",
+      "charm",
+      "feint-attack"
+     ],
+     "ability": "cute-charm"
+    },
+    {
+     "pokemonId": 315,
+     "level": 46,
+     "moves": [
+      "synthesis",
+      "leech-seed",
+      "petal-blizzard",
+      "toxic"
+     ],
+     "ability": "poison-point"
+    },
+    {
+     "pokemonId": 82,
+     "level": 46,
+     "moves": [
+      "screech",
+      "discharge",
+      "tri-attack",
+      "flash-cannon"
+     ],
+     "ability": "sturdy"
+    },
+    {
+     "pokemonId": 475,
+     "level": 48,
+     "moves": [
+      "psycho-cut",
+      "close-combat",
+      "slash",
+      "swords-dance"
+     ],
+     "item": "galladite",
+     "ability": "steadfast"
+    }
+   ]
+  }
+ ]
+}

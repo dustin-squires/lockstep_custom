@@ -22,7 +22,7 @@ Catch one Pokémon per route and player.
   - the *i* opens the Pokémon's detail card;
   - the sparkle marks a catch as shiny when the Shiny Clause is on. A shiny is exempt from the Species Clause and does not lock its family for others.
 - **Custom routes** add places a game pack does not list.
-- **What a place offers and who fights there** (wild encounters for the official games of generations 1-7 and Platinum Kaizo; trainers for generations 1-5 and Platinum Kaizo so far; only for a run that plays without a randomizer - asked when the run is created, changeable on the Rules tab): under each route, "Found here" lists the wild Pokémon by method (grass, surf, rods, swarm, Poké Radar, gifts ...) with levels, chances and time of day, a species the Species Clause has used up greyed out; "Trainers" lists the route's trainers with their teams, opening to item, ability, nature and moves. Blindflug hides moves and abilities.
+- **What a place offers and who fights there** (wild encounters for the official games of generations 1-7 and Platinum Kaizo; trainers for generations 1-5 and Platinum Kaizo so far, for generations 6-7 the level-cap fights; only for a run that plays without a randomizer - asked when the run is created, changeable on the Rules tab): under each route, "Found here" lists the wild Pokémon by method (grass, surf, rods, swarm, Poké Radar, gifts ...) with levels, chances and time of day, a species the Species Clause has used up greyed out; "Trainers" lists the route's trainers with their teams, opening to item, ability, nature and moves. Blindflug hides moves and abilities.
 
 ## Team
 
@@ -89,7 +89,7 @@ Boss battles with their level caps and trainer pictures, laid out as a route: gy
 - Click a station to mark it as defeated, or to undo that. The app notes when, and with which team, for the Statistics page.
 - By default only gym leaders and the League set a level cap; rivals and villains stay on the route as stations to tick off, with their level small and in brackets. The rule and the team's distance to the cap are on the Rules tab.
 - Every entry that grants a badge lights it up on the Overview tab.
-- For a run without a randomizer whose pack knows the teams (so far generations 1-5 and Platinum Kaizo), the next fight shows the opponent's team below it; a rival's team follows the players' starters.
+- For a run without a randomizer whose pack knows the teams (so far generations 1-7 and Platinum Kaizo), the next fight shows the opponent's team below it; a rival's team follows the players' starters.
 
 ## Overview
 

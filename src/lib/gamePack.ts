@@ -330,7 +330,8 @@ function checkOverrides(c: Collector, overrides: unknown, ctx: PackContext) {
   });
 }
 
-const SLUG = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+// a double hyphen separates PokeAPI's held and bag variants of an item ("fightinium-z--held")
+const SLUG = /^[a-z0-9]+(--?[a-z0-9]+)*$/;
 
 // Names where only English is required (a hack's trainers, a sub-area).
 function checkLooseNames(c: Collector, file: PackFile, at: string, value: unknown) {

@@ -1,0 +1,2709 @@
+{
+ "2": [
+  {
+   "name": {
+    "de": "Sannah",
+    "en": "Shauna",
+    "fr": "Sannah",
+    "es": "Xana",
+    "it": "Shana"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenadora",
+    "it": "Allenatrice"
+   },
+   "levelCapId": 1,
+   "variant": "starter-grass",
+   "team": [
+    {
+     "pokemonId": 656,
+     "level": 5,
+     "moves": [
+      "growl",
+      "pound",
+      "bubble"
+     ],
+     "ability": "torrent"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Sannah",
+    "en": "Shauna",
+    "fr": "Sannah",
+    "es": "Xana",
+    "it": "Shana"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenadora",
+    "it": "Allenatrice"
+   },
+   "levelCapId": 1,
+   "variant": "starter-fire",
+   "team": [
+    {
+     "pokemonId": 650,
+     "level": 5,
+     "moves": [
+      "growl",
+      "tackle",
+      "vine-whip"
+     ],
+     "ability": "overgrow"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Sannah",
+    "en": "Shauna",
+    "fr": "Sannah",
+    "es": "Xana",
+    "it": "Shana"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenadora",
+    "it": "Allenatrice"
+   },
+   "levelCapId": 1,
+   "variant": "starter-water",
+   "team": [
+    {
+     "pokemonId": 653,
+     "level": 5,
+     "moves": [
+      "scratch",
+      "tail-whip",
+      "ember"
+     ],
+     "ability": "blaze"
+    }
+   ]
+  }
+ ],
+ "4": [
+  {
+   "name": {
+    "de": "Viola",
+    "en": "Viola",
+    "fr": "Violette",
+    "es": "Violeta",
+    "it": "Violetta"
+   },
+   "class": {
+    "en": "Leader",
+    "de": "Arenaleiterin",
+    "fr": "Championne",
+    "es": "Líder",
+    "it": "Capopalestra"
+   },
+   "levelCapId": 2,
+   "team": [
+    {
+     "pokemonId": 283,
+     "level": 10,
+     "moves": [
+      "quick-attack",
+      "bubble",
+      "water-sport"
+     ],
+     "ability": "swift-swim"
+    },
+    {
+     "pokemonId": 666,
+     "level": 12,
+     "moves": [
+      "harden",
+      "infestation",
+      "tackle"
+     ]
+    }
+   ]
+  }
+ ],
+ "7": [
+  {
+   "name": {
+    "de": "Citro",
+    "en": "Clemont",
+    "fr": "Lem",
+    "es": "Lem",
+    "it": "Lem"
+   },
+   "class": {
+    "en": "Leader",
+    "de": "Arenaleiter",
+    "fr": "Champion",
+    "es": "Líder",
+    "it": "Capopalestra"
+   },
+   "levelCapId": 14,
+   "team": [
+    {
+     "pokemonId": 587,
+     "level": 35,
+     "moves": [
+      "volt-switch",
+      "quick-attack",
+      "aerial-ace"
+     ],
+     "ability": "static"
+    },
+    {
+     "pokemonId": 82,
+     "level": 35,
+     "moves": [
+      "thunderbolt",
+      "electric-terrain",
+      "mirror-shot"
+     ]
+    },
+    {
+     "pokemonId": 695,
+     "level": 37,
+     "moves": [
+      "thunderbolt",
+      "quick-attack",
+      "grass-knot"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Flordelis",
+    "en": "Lysandre",
+    "fr": "Lysandre",
+    "es": "Lysson",
+    "it": "Elisio"
+   },
+   "class": {
+    "en": "Team Flare",
+    "de": "Team Flare",
+    "fr": "Team Flare",
+    "es": "Team Flare",
+    "it": "Team Flare"
+   },
+   "levelCapId": 21,
+   "team": [
+    {
+     "pokemonId": 619,
+     "level": 45,
+     "moves": [
+      "swords-dance",
+      "high-jump-kick",
+      "acrobatics"
+     ]
+    },
+    {
+     "pokemonId": 198,
+     "level": 45,
+     "moves": [
+      "foul-play",
+      "aerial-ace",
+      "retaliate",
+      "steel-wing"
+     ]
+    },
+    {
+     "pokemonId": 668,
+     "level": 47,
+     "moves": [
+      "hyper-voice",
+      "fire-blast",
+      "dark-pulse"
+     ]
+    },
+    {
+     "pokemonId": 130,
+     "level": 49,
+     "moves": [
+      "aqua-tail",
+      "earthquake",
+      "iron-head",
+      "outrage"
+     ],
+     "ability": "intimidate"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Professor Platan",
+    "en": "Sycamore",
+    "fr": "Professeur Platane",
+    "es": "Profesor Ciprés",
+    "it": "Professor Platan"
+   },
+   "class": {
+    "en": "Pokémon Professor",
+    "de": "Pokémon-Professor",
+    "fr": "Professeur Pokémon",
+    "es": "Profesor Pokémon",
+    "it": "Professore Pokémon"
+   },
+   "levelCapId": 3,
+   "team": [
+    {
+     "pokemonId": 1,
+     "level": 10,
+     "moves": [
+      "tackle",
+      "growl",
+      "leech-seed",
+      "vine-whip"
+     ],
+     "ability": "overgrow"
+    },
+    {
+     "pokemonId": 4,
+     "level": 10,
+     "moves": [
+      "growl",
+      "scratch",
+      "ember",
+      "smokescreen"
+     ],
+     "ability": "blaze"
+    },
+    {
+     "pokemonId": 7,
+     "level": 10,
+     "moves": [
+      "tackle",
+      "tail-whip",
+      "water-gun",
+      "withdraw"
+     ],
+     "ability": "torrent"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Aliana",
+    "en": "Aliana",
+    "fr": "Ancolie",
+    "es": "Amapola",
+    "it": "Akebia"
+   },
+   "class": {
+    "en": "Team Flare",
+    "de": "Team Flare",
+    "fr": "Team Flare",
+    "es": "Team Flare",
+    "it": "Team Flare"
+   },
+   "levelCapId": 22,
+   "team": [
+    {
+     "pokemonId": 262,
+     "level": 46,
+     "moves": [
+      "taunt",
+      "sucker-punch",
+      "crunch",
+      "embargo"
+     ]
+    },
+    {
+     "pokemonId": 621,
+     "level": 48,
+     "moves": [
+      "dragon-claw",
+      "crunch",
+      "shadow-claw",
+      "surf"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Xeros",
+    "en": "Xerosic",
+    "fr": "Xanthin",
+    "es": "Xero",
+    "it": "Xante"
+   },
+   "class": {
+    "en": "Team Flare",
+    "de": "Team Flare",
+    "fr": "Team Flare",
+    "es": "Team Flare",
+    "it": "Team Flare"
+   },
+   "levelCapId": 26,
+   "team": [
+    {
+     "pokemonId": 169,
+     "level": 46,
+     "moves": [
+      "x-scissor",
+      "cross-poison",
+      "steel-wing",
+      "air-slash"
+     ],
+     "ability": "inner-focus"
+    },
+    {
+     "pokemonId": 687,
+     "level": 48,
+     "moves": [
+      "superpower",
+      "payback",
+      "psycho-cut",
+      "retaliate"
+     ],
+     "ability": "contrary"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Magnolia",
+    "en": "Mable",
+    "fr": "Myosotis",
+    "es": "Melia",
+    "it": "Martynia"
+   },
+   "class": {
+    "en": "Team Flare",
+    "de": "Team Flare",
+    "fr": "Team Flare",
+    "es": "Team Flare",
+    "it": "Team Flare"
+   },
+   "levelCapId": 25,
+   "team": [
+    {
+     "pokemonId": 229,
+     "level": 46,
+     "moves": [
+      "snarl",
+      "flamethrower",
+      "sludge-bomb",
+      "foul-play"
+     ]
+    },
+    {
+     "pokemonId": 461,
+     "level": 48,
+     "moves": [
+      "night-slash",
+      "quick-attack",
+      "ice-shard",
+      "low-sweep"
+     ],
+     "ability": "pressure"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Calluna",
+    "en": "Celosia",
+    "fr": "Cyane",
+    "es": "Caléndula",
+    "it": "Cytisia"
+   },
+   "class": {
+    "en": "Team Flare",
+    "de": "Team Flare",
+    "fr": "Team Flare",
+    "es": "Team Flare",
+    "it": "Team Flare"
+   },
+   "levelCapId": 23,
+   "team": [
+    {
+     "pokemonId": 310,
+     "level": 46,
+     "moves": [
+      "thunderbolt",
+      "quick-attack",
+      "flamethrower",
+      "thunder-wave"
+     ]
+    },
+    {
+     "pokemonId": 452,
+     "level": 48,
+     "moves": [
+      "night-slash",
+      "x-scissor",
+      "poison-jab",
+      "acupressure"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Begonia",
+    "en": "Bryony",
+    "fr": "Brasénie",
+    "es": "Begonia",
+    "it": "Bromelia"
+   },
+   "class": {
+    "en": "Team Flare",
+    "de": "Team Flare",
+    "fr": "Team Flare",
+    "es": "Team Flare",
+    "it": "Team Flare"
+   },
+   "levelCapId": 24,
+   "team": [
+    {
+     "pokemonId": 510,
+     "level": 46,
+     "moves": [
+      "fake-out",
+      "sucker-punch",
+      "taunt",
+      "slash"
+     ]
+    },
+    {
+     "pokemonId": 625,
+     "level": 48,
+     "moves": [
+      "night-slash",
+      "iron-head",
+      "x-scissor",
+      "shadow-claw"
+     ]
+    }
+   ]
+  }
+ ],
+ "8": [
+  {
+   "name": {
+    "de": "Tierno",
+    "en": "Tierno",
+    "fr": "Tierno",
+    "es": "Benigno",
+    "it": "Tierno"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenador",
+    "it": "Allenatore"
+   },
+   "levelCapId": 4,
+   "team": [
+    {
+     "pokemonId": 341,
+     "level": 12,
+     "moves": [
+      "swords-dance",
+      "vice-grip"
+     ],
+     "ability": "shell-armor"
+    }
+   ]
+  }
+ ],
+ "11": [
+  {
+   "name": {
+    "en": "Tierno",
+    "de": "Tierno",
+    "fr": "Tierno",
+    "es": "Beni",
+    "it": "Tierno"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenador",
+    "it": "Allenatore"
+   },
+   "levelCapId": 5,
+   "team": [
+    {
+     "pokemonId": 341,
+     "level": 16,
+     "moves": [
+      "swords-dance",
+      "vice-grip"
+     ],
+     "ability": "shell-armor"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Trevor",
+    "de": "Trovato",
+    "fr": "Trovato",
+    "es": "Trovato",
+    "it": "Trovato"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenador",
+    "it": "Allenatore"
+   },
+   "levelCapId": 5,
+   "team": [
+    {
+     "pokemonId": 25,
+     "level": 14,
+     "moves": [
+      "thunder-shock",
+      "quick-attack"
+     ],
+     "ability": "static"
+    },
+    {
+     "pokemonId": 669,
+     "level": 14,
+     "moves": [
+      "vine-whip",
+      "fairy-wind"
+     ],
+     "ability": "flower-veil"
+    }
+   ]
+  }
+ ],
+ "17": [
+  {
+   "name": {
+    "de": "Lino",
+    "en": "Grant",
+    "fr": "Lino",
+    "es": "Lino",
+    "it": "Lino"
+   },
+   "class": {
+    "en": "Leader",
+    "de": "Arenaleiter",
+    "fr": "Champion",
+    "es": "Líder",
+    "it": "Capopalestra"
+   },
+   "levelCapId": 6,
+   "team": [
+    {
+     "pokemonId": 698,
+     "level": 25,
+     "moves": [
+      "aurora-beam",
+      "rock-tomb",
+      "thunder-wave",
+      "take-down"
+     ],
+     "ability": "refrigerate"
+    },
+    {
+     "pokemonId": 696,
+     "level": 25,
+     "moves": [
+      "rock-tomb",
+      "bite",
+      "stomp"
+     ],
+     "ability": "strong-jaw"
+    }
+   ]
+  }
+ ],
+ "18": [
+  {
+   "name": {
+    "de": "Connie",
+    "en": "Korrina",
+    "fr": "Cornélia",
+    "es": "Corelia",
+    "it": "Ornella"
+   },
+   "class": {
+    "en": "Leader",
+    "de": "Arenaleiterin",
+    "fr": "Championne",
+    "es": "Líder",
+    "it": "Capopalestra"
+   },
+   "levelCapId": 7,
+   "team": [
+    {
+     "pokemonId": 448,
+     "level": 25,
+     "moves": [
+      "feint",
+      "metal-sound",
+      "swords-dance",
+      "power-up-punch"
+     ],
+     "ability": "steadfast"
+    },
+    {
+     "pokemonId": 448,
+     "level": 25,
+     "moves": [
+      "feint",
+      "metal-sound",
+      "swords-dance",
+      "power-up-punch"
+     ],
+     "ability": "steadfast"
+    }
+   ]
+  }
+ ],
+ "21": [
+  {
+   "name": {
+    "de": "Connie",
+    "en": "Korrina",
+    "fr": "Cornélia",
+    "es": "Corelia",
+    "it": "Ornella"
+   },
+   "class": {
+    "en": "Leader",
+    "de": "Arenaleiterin",
+    "fr": "Championne",
+    "es": "Líder",
+    "it": "Capopalestra"
+   },
+   "levelCapId": 9,
+   "team": [
+    {
+     "pokemonId": 619,
+     "level": 29,
+     "moves": [
+      "power-up-punch",
+      "fake-out",
+      "double-slap"
+     ]
+    },
+    {
+     "pokemonId": 67,
+     "level": 28,
+     "moves": [
+      "power-up-punch",
+      "rock-tomb",
+      "leer"
+     ]
+    },
+    {
+     "pokemonId": 701,
+     "level": 32,
+     "moves": [
+      "flying-press",
+      "hone-claws",
+      "power-up-punch"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Serena",
+    "en": "Serena",
+    "fr": "Serena",
+    "es": "Serena",
+    "it": "Serena"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenadora",
+    "it": "Allenatrice"
+   },
+   "levelCapId": 8,
+   "variant": "starter-grass",
+   "team": [
+    {
+     "pokemonId": 678,
+     "level": 28,
+     "moves": [
+      "psybeam",
+      "fake-out",
+      "light-screen",
+      "disarming-voice"
+     ],
+     "ability": "keen-eye"
+    },
+    {
+     "pokemonId": 359,
+     "level": 28,
+     "moves": [
+      "slash",
+      "bite",
+      "quick-attack"
+     ],
+     "ability": "super-luck"
+    },
+    {
+     "pokemonId": 654,
+     "level": 30,
+     "moves": [
+      "psybeam",
+      "fire-spin"
+     ],
+     "ability": "blaze"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Serena",
+    "en": "Serena",
+    "fr": "Serena",
+    "es": "Serena",
+    "it": "Serena"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenadora",
+    "it": "Allenatrice"
+   },
+   "levelCapId": 8,
+   "variant": "starter-fire",
+   "team": [
+    {
+     "pokemonId": 678,
+     "level": 28,
+     "moves": [
+      "psybeam",
+      "fake-out",
+      "light-screen",
+      "disarming-voice"
+     ],
+     "ability": "keen-eye"
+    },
+    {
+     "pokemonId": 359,
+     "level": 28,
+     "moves": [
+      "slash",
+      "bite",
+      "quick-attack"
+     ],
+     "ability": "super-luck"
+    },
+    {
+     "pokemonId": 657,
+     "level": 30,
+     "moves": [
+      "water-pulse",
+      "quick-attack"
+     ],
+     "ability": "torrent"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Serena",
+    "en": "Serena",
+    "fr": "Serena",
+    "es": "Serena",
+    "it": "Serena"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenadora",
+    "it": "Allenatrice"
+   },
+   "levelCapId": 8,
+   "variant": "starter-water",
+   "team": [
+    {
+     "pokemonId": 678,
+     "level": 28,
+     "moves": [
+      "psybeam",
+      "fake-out",
+      "light-screen",
+      "disarming-voice"
+     ],
+     "ability": "keen-eye"
+    },
+    {
+     "pokemonId": 359,
+     "level": 28,
+     "moves": [
+      "slash",
+      "bite",
+      "quick-attack"
+     ],
+     "ability": "super-luck"
+    },
+    {
+     "pokemonId": 651,
+     "level": 30,
+     "moves": [
+      "needle-arm",
+      "bite"
+     ],
+     "ability": "overgrow"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Connie",
+    "en": "Korrina",
+    "fr": "Cornélia",
+    "es": "Corelia",
+    "it": "Ornella"
+   },
+   "class": {
+    "en": "Leader",
+    "de": "Arenaleiterin",
+    "fr": "Championne",
+    "es": "Líder",
+    "it": "Capopalestra"
+   },
+   "levelCapId": 10,
+   "team": [
+    {
+     "pokemonId": 448,
+     "level": 25,
+     "moves": [
+      "feint",
+      "metal-sound",
+      "swords-dance",
+      "power-up-punch"
+     ],
+     "ability": "steadfast"
+    },
+    {
+     "pokemonId": 448,
+     "level": 25,
+     "moves": [
+      "feint",
+      "metal-sound",
+      "swords-dance",
+      "power-up-punch"
+     ],
+     "ability": "steadfast"
+    }
+   ]
+  }
+ ],
+ "25": [
+  {
+   "name": {
+    "de": "Amaro",
+    "en": "Ramos",
+    "fr": "Amaro",
+    "es": "Amaro",
+    "it": "Amur"
+   },
+   "class": {
+    "en": "Leader",
+    "de": "Arenaleiter",
+    "fr": "Champion",
+    "es": "Líder",
+    "it": "Capopalestra"
+   },
+   "levelCapId": 12,
+   "team": [
+    {
+     "pokemonId": 189,
+     "level": 30,
+     "moves": [
+      "grass-knot",
+      "acrobatics",
+      "leech-seed"
+     ]
+    },
+    {
+     "pokemonId": 70,
+     "level": 31,
+     "moves": [
+      "grass-knot",
+      "acid",
+      "poison-powder",
+      "gastro-acid"
+     ],
+     "ability": "chlorophyll"
+    },
+    {
+     "pokemonId": 673,
+     "level": 34,
+     "moves": [
+      "grass-knot",
+      "bulldoze",
+      "take-down"
+     ],
+     "ability": "sap-sipper"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Aliana",
+    "en": "Aliana",
+    "fr": "Ancolie",
+    "es": "Amapola",
+    "it": "Akebia"
+   },
+   "class": {
+    "en": "Team Flare",
+    "de": "Team Flare",
+    "fr": "Team Flare",
+    "es": "Team Flare",
+    "it": "Team Flare"
+   },
+   "levelCapId": 13,
+   "team": [
+    {
+     "pokemonId": 262,
+     "level": 38,
+     "moves": [
+      "roar",
+      "swagger",
+      "assurance",
+      "scary-face"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Celosia",
+    "de": "Calluna",
+    "fr": "Cyane",
+    "es": "Caléndula",
+    "it": "Cytisia"
+   },
+   "class": {
+    "en": "Team Flare",
+    "de": "Team Flare",
+    "fr": "Team Flare",
+    "es": "Team Flare",
+    "it": "Team Flare"
+   },
+   "levelCapId": 17,
+   "team": [
+    {
+     "pokemonId": 310,
+     "level": 41,
+     "moves": [
+      "spark",
+      "odor-sleuth",
+      "bite",
+      "thunder-fang"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Bryony",
+    "de": "Begonia",
+    "fr": "Brasénie",
+    "es": "Begonia",
+    "it": "Bromelia"
+   },
+   "class": {
+    "en": "Team Flare",
+    "de": "Team Flare",
+    "fr": "Team Flare",
+    "es": "Team Flare",
+    "it": "Team Flare"
+   },
+   "levelCapId": 17,
+   "team": [
+    {
+     "pokemonId": 510,
+     "level": 41,
+     "moves": [
+      "hone-claws",
+      "assurance",
+      "slash",
+      "taunt"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Serena",
+    "en": "Serena",
+    "fr": "Serena",
+    "es": "Serena",
+    "it": "Serena"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenadora",
+    "it": "Allenatrice"
+   },
+   "levelCapId": 11,
+   "variant": "starter-grass",
+   "team": [
+    {
+     "pokemonId": 678,
+     "level": 31,
+     "moves": [
+      "psybeam",
+      "fake-out",
+      "disarming-voice",
+      "light-screen"
+     ],
+     "ability": "keen-eye"
+    },
+    {
+     "pokemonId": 359,
+     "level": 31,
+     "moves": [
+      "slash",
+      "bite",
+      "quick-attack"
+     ],
+     "ability": "super-luck"
+    },
+    {
+     "pokemonId": 654,
+     "level": 33,
+     "moves": [
+      "psybeam",
+      "fire-spin"
+     ],
+     "ability": "blaze"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Serena",
+    "en": "Serena",
+    "fr": "Serena",
+    "es": "Serena",
+    "it": "Serena"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenadora",
+    "it": "Allenatrice"
+   },
+   "levelCapId": 11,
+   "variant": "starter-fire",
+   "team": [
+    {
+     "pokemonId": 678,
+     "level": 31,
+     "moves": [
+      "psybeam",
+      "fake-out",
+      "disarming-voice",
+      "light-screen"
+     ],
+     "ability": "keen-eye"
+    },
+    {
+     "pokemonId": 359,
+     "level": 31,
+     "moves": [
+      "slash",
+      "bite",
+      "quick-attack"
+     ],
+     "ability": "super-luck"
+    },
+    {
+     "pokemonId": 657,
+     "level": 33,
+     "moves": [
+      "water-pulse",
+      "quick-attack"
+     ],
+     "ability": "torrent"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Serena",
+    "en": "Serena",
+    "fr": "Serena",
+    "es": "Serena",
+    "it": "Serena"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenadora",
+    "it": "Allenatrice"
+   },
+   "levelCapId": 11,
+   "variant": "starter-water",
+   "team": [
+    {
+     "pokemonId": 678,
+     "level": 31,
+     "moves": [
+      "psybeam",
+      "fake-out",
+      "disarming-voice",
+      "light-screen"
+     ],
+     "ability": "keen-eye"
+    },
+    {
+     "pokemonId": 359,
+     "level": 31,
+     "moves": [
+      "slash",
+      "bite",
+      "quick-attack"
+     ],
+     "ability": "super-luck"
+    },
+    {
+     "pokemonId": 651,
+     "level": 33,
+     "moves": [
+      "needle-arm",
+      "bite"
+     ],
+     "ability": "overgrow"
+    }
+   ]
+  }
+ ],
+ "26": [
+  {
+   "name": {
+    "de": "Serena",
+    "en": "Serena",
+    "fr": "Serena",
+    "es": "Serena",
+    "it": "Serena"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenadora",
+    "it": "Allenatrice"
+   },
+   "levelCapId": 15,
+   "variant": "starter-grass",
+   "team": [
+    {
+     "pokemonId": 678,
+     "level": 35,
+     "moves": [
+      "psychic",
+      "fake-out",
+      "disarming-voice",
+      "light-screen"
+     ],
+     "ability": "keen-eye"
+    },
+    {
+     "pokemonId": 359,
+     "level": 35,
+     "moves": [
+      "slash",
+      "swords-dance",
+      "quick-attack",
+      "bite"
+     ],
+     "ability": "super-luck"
+    },
+    {
+     "pokemonId": 655,
+     "level": 37,
+     "moves": [
+      "mystical-fire",
+      "psybeam"
+     ],
+     "ability": "blaze"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Serena",
+    "en": "Serena",
+    "fr": "Serena",
+    "es": "Serena",
+    "it": "Serena"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenadora",
+    "it": "Allenatrice"
+   },
+   "levelCapId": 15,
+   "variant": "starter-fire",
+   "team": [
+    {
+     "pokemonId": 678,
+     "level": 35,
+     "moves": [
+      "psychic",
+      "fake-out",
+      "disarming-voice",
+      "light-screen"
+     ],
+     "ability": "keen-eye"
+    },
+    {
+     "pokemonId": 359,
+     "level": 35,
+     "moves": [
+      "slash",
+      "swords-dance",
+      "quick-attack",
+      "bite"
+     ],
+     "ability": "super-luck"
+    },
+    {
+     "pokemonId": 658,
+     "level": 37,
+     "moves": [
+      "water-shuriken",
+      "quick-attack"
+     ],
+     "ability": "torrent"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Serena",
+    "en": "Serena",
+    "fr": "Serena",
+    "es": "Serena",
+    "it": "Serena"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenadora",
+    "it": "Allenatrice"
+   },
+   "levelCapId": 15,
+   "variant": "starter-water",
+   "team": [
+    {
+     "pokemonId": 678,
+     "level": 35,
+     "moves": [
+      "psychic",
+      "fake-out",
+      "disarming-voice",
+      "light-screen"
+     ],
+     "ability": "keen-eye"
+    },
+    {
+     "pokemonId": 359,
+     "level": 35,
+     "moves": [
+      "slash",
+      "swords-dance",
+      "quick-attack",
+      "bite"
+     ],
+     "ability": "super-luck"
+    },
+    {
+     "pokemonId": 652,
+     "level": 37,
+     "moves": [
+      "seed-bomb",
+      "bite"
+     ],
+     "ability": "overgrow"
+    }
+   ]
+  }
+ ],
+ "27": [
+  {
+   "name": {
+    "de": "Valerie",
+    "en": "Valerie",
+    "fr": "Valériane",
+    "es": "Valeria",
+    "it": "Valérie"
+   },
+   "class": {
+    "en": "Leader",
+    "de": "Arenaleiterin",
+    "fr": "Championne",
+    "es": "Líder",
+    "it": "Capopalestra"
+   },
+   "levelCapId": 16,
+   "team": [
+    {
+     "pokemonId": 303,
+     "level": 38,
+     "moves": [
+      "feint-attack",
+      "crunch",
+      "iron-defense"
+     ]
+    },
+    {
+     "pokemonId": 122,
+     "level": 39,
+     "moves": [
+      "light-screen",
+      "reflect",
+      "psychic",
+      "dazzling-gleam"
+     ]
+    },
+    {
+     "pokemonId": 700,
+     "level": 42,
+     "moves": [
+      "dazzling-gleam",
+      "quick-attack",
+      "swift",
+      "charm"
+     ],
+     "ability": "cute-charm"
+    }
+   ]
+  }
+ ],
+ "31": [
+  {
+   "name": {
+    "de": "Magnolia",
+    "en": "Mable",
+    "fr": "Myosotis",
+    "es": "Melia",
+    "it": "Martynia"
+   },
+   "class": {
+    "en": "Team Flare",
+    "de": "Team Flare",
+    "fr": "Team Flare",
+    "es": "Team Flare",
+    "it": "Team Flare"
+   },
+   "levelCapId": 18,
+   "team": [
+    {
+     "pokemonId": 229,
+     "level": 48,
+     "moves": [
+      "fire-fang",
+      "feint-attack",
+      "embargo",
+      "foul-play"
+     ]
+    }
+   ]
+  }
+ ],
+ "32": [
+  {
+   "name": {
+    "de": "Astrid",
+    "en": "Olympia",
+    "fr": "Astera",
+    "es": "Ástrid",
+    "it": "Astra"
+   },
+   "class": {
+    "en": "Leader",
+    "de": "Arenaleiterin",
+    "fr": "Championne",
+    "es": "Líder",
+    "it": "Capopalestra"
+   },
+   "levelCapId": 20,
+   "team": [
+    {
+     "pokemonId": 561,
+     "level": 44,
+     "moves": [
+      "psychic",
+      "air-slash",
+      "light-screen",
+      "reflect"
+     ]
+    },
+    {
+     "pokemonId": 199,
+     "level": 45,
+     "moves": [
+      "psychic",
+      "calm-mind",
+      "power-gem",
+      "yawn"
+     ]
+    },
+    {
+     "pokemonId": 678,
+     "level": 48,
+     "moves": [
+      "psychic",
+      "calm-mind",
+      "fake-out",
+      "shadow-ball"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Serena",
+    "en": "Serena",
+    "fr": "Serena",
+    "es": "Serena",
+    "it": "Serena"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenadora",
+    "it": "Allenatrice"
+   },
+   "levelCapId": 19,
+   "variant": "starter-grass",
+   "team": [
+    {
+     "pokemonId": 678,
+     "level": 44,
+     "moves": [
+      "psychic",
+      "fake-out",
+      "disarming-voice",
+      "shadow-ball"
+     ],
+     "ability": "keen-eye"
+    },
+    {
+     "pokemonId": 135,
+     "level": 44,
+     "moves": [
+      "discharge",
+      "double-kick",
+      "quick-attack"
+     ],
+     "ability": "volt-absorb"
+    },
+    {
+     "pokemonId": 359,
+     "level": 44,
+     "moves": [
+      "slash",
+      "swords-dance",
+      "quick-attack",
+      "night-slash"
+     ],
+     "ability": "super-luck"
+    },
+    {
+     "pokemonId": 655,
+     "level": 46,
+     "moves": [
+      "flamethrower",
+      "psychic"
+     ],
+     "ability": "blaze"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Serena",
+    "en": "Serena",
+    "fr": "Serena",
+    "es": "Serena",
+    "it": "Serena"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenadora",
+    "it": "Allenatrice"
+   },
+   "levelCapId": 19,
+   "variant": "starter-fire",
+   "team": [
+    {
+     "pokemonId": 678,
+     "level": 44,
+     "moves": [
+      "psychic",
+      "fake-out",
+      "disarming-voice",
+      "shadow-ball"
+     ],
+     "ability": "keen-eye"
+    },
+    {
+     "pokemonId": 136,
+     "level": 44,
+     "moves": [
+      "lava-plume",
+      "bite",
+      "quick-attack"
+     ],
+     "ability": "flash-fire"
+    },
+    {
+     "pokemonId": 359,
+     "level": 44,
+     "moves": [
+      "slash",
+      "swords-dance",
+      "quick-attack",
+      "night-slash"
+     ],
+     "ability": "super-luck"
+    },
+    {
+     "pokemonId": 658,
+     "level": 46,
+     "moves": [
+      "water-shuriken",
+      "dark-pulse"
+     ],
+     "ability": "torrent"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Serena",
+    "en": "Serena",
+    "fr": "Serena",
+    "es": "Serena",
+    "it": "Serena"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenadora",
+    "it": "Allenatrice"
+   },
+   "levelCapId": 19,
+   "variant": "starter-water",
+   "team": [
+    {
+     "pokemonId": 678,
+     "level": 44,
+     "moves": [
+      "psychic",
+      "fake-out",
+      "disarming-voice",
+      "shadow-ball"
+     ],
+     "ability": "keen-eye"
+    },
+    {
+     "pokemonId": 134,
+     "level": 44,
+     "moves": [
+      "muddy-water",
+      "aurora-beam",
+      "quick-attack"
+     ],
+     "ability": "water-absorb"
+    },
+    {
+     "pokemonId": 359,
+     "level": 44,
+     "moves": [
+      "slash",
+      "swords-dance",
+      "quick-attack",
+      "night-slash"
+     ],
+     "ability": "super-luck"
+    },
+    {
+     "pokemonId": 652,
+     "level": 46,
+     "moves": [
+      "seed-bomb",
+      "brick-break"
+     ],
+     "ability": "overgrow"
+    }
+   ]
+  }
+ ],
+ "33": [
+  {
+   "name": {
+    "de": "Flordelis",
+    "en": "Lysandre",
+    "fr": "Lysandre",
+    "es": "Lysson",
+    "it": "Elisio"
+   },
+   "class": {
+    "en": "Team Flare",
+    "de": "Team Flare",
+    "fr": "Team Flare",
+    "es": "Team Flare",
+    "it": "Team Flare"
+   },
+   "levelCapId": 27,
+   "team": [
+    {
+     "pokemonId": 620,
+     "level": 47,
+     "moves": [
+      "swords-dance",
+      "high-jump-kick",
+      "acrobatics"
+     ]
+    },
+    {
+     "pokemonId": 430,
+     "level": 47,
+     "moves": [
+      "night-slash",
+      "aerial-ace",
+      "retaliate",
+      "steel-wing"
+     ]
+    },
+    {
+     "pokemonId": 668,
+     "level": 49,
+     "moves": [
+      "hyper-voice",
+      "fire-blast",
+      "dark-pulse"
+     ]
+    },
+    {
+     "pokemonId": 130,
+     "level": 51,
+     "moves": [
+      "aqua-tail",
+      "earthquake",
+      "iron-head",
+      "outrage"
+     ],
+     "ability": "intimidate"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Flordelis",
+    "en": "Lysandre",
+    "fr": "Lysandre",
+    "es": "Lysson",
+    "it": "Elisio"
+   },
+   "class": {
+    "en": "Team Flare Boss",
+    "de": "Team-Flare-Boss",
+    "fr": "Boss Team Flare",
+    "es": "Jefe del Team Flare",
+    "it": "Capo del Team Flare"
+   },
+   "levelCapId": 28,
+   "team": [
+    {
+     "pokemonId": 620,
+     "level": 49,
+     "moves": [
+      "swords-dance",
+      "high-jump-kick",
+      "acrobatics"
+     ]
+    },
+    {
+     "pokemonId": 430,
+     "level": 49,
+     "moves": [
+      "night-slash",
+      "aerial-ace",
+      "retaliate",
+      "steel-wing"
+     ]
+    },
+    {
+     "pokemonId": 668,
+     "level": 51,
+     "moves": [
+      "hyper-voice",
+      "fire-blast",
+      "dark-pulse"
+     ]
+    },
+    {
+     "pokemonId": 130,
+     "level": 53,
+     "moves": [
+      "aqua-tail",
+      "earthquake",
+      "iron-head",
+      "outrage"
+     ],
+     "item": "gyaradosite",
+     "ability": "intimidate"
+    }
+   ]
+  }
+ ],
+ "35": [
+  {
+   "name": {
+    "de": "Professor Platan",
+    "en": "Sycamore",
+    "fr": "Professeur Platane",
+    "es": "Profesor Ciprés",
+    "it": "Professor Platan"
+   },
+   "class": {
+    "en": "Pokémon Professor",
+    "de": "Pokémon-Professor",
+    "fr": "Professeur Pokémon",
+    "es": "Profesor Pokémon",
+    "it": "Professore Pokémon"
+   },
+   "levelCapId": 29,
+   "team": [
+    {
+     "pokemonId": 3,
+     "level": 50,
+     "moves": [
+      "petal-dance",
+      "worry-seed",
+      "synthesis",
+      "petal-blizzard"
+     ],
+     "ability": "overgrow"
+    },
+    {
+     "pokemonId": 6,
+     "level": 50,
+     "moves": [
+      "flame-burst",
+      "wing-attack",
+      "slash",
+      "flamethrower"
+     ],
+     "ability": "blaze"
+    },
+    {
+     "pokemonId": 9,
+     "level": 50,
+     "moves": [
+      "water-pulse",
+      "aqua-tail",
+      "skull-bash",
+      "iron-defense"
+     ],
+     "ability": "torrent"
+    }
+   ]
+  }
+ ],
+ "36": [
+  {
+   "name": {
+    "de": "Sannah",
+    "en": "Shauna",
+    "fr": "Sannah",
+    "es": "Xana",
+    "it": "Shana"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenadora",
+    "it": "Allenatrice"
+   },
+   "levelCapId": 30,
+   "variant": "starter-grass",
+   "team": [
+    {
+     "pokemonId": 301,
+     "level": 49,
+     "moves": [
+      "charm",
+      "play-rough",
+      "feint-attack",
+      "return"
+     ],
+     "ability": "cute-charm"
+    },
+    {
+     "pokemonId": 706,
+     "level": 49,
+     "moves": [
+      "dragon-pulse",
+      "sludge-wave",
+      "body-slam",
+      "earthquake"
+     ],
+     "ability": "sap-sipper"
+    },
+    {
+     "pokemonId": 658,
+     "level": 51,
+     "moves": [
+      "water-shuriken",
+      "extrasensory",
+      "double-team"
+     ],
+     "ability": "torrent"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Sannah",
+    "en": "Shauna",
+    "fr": "Sannah",
+    "es": "Xana",
+    "it": "Shana"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenadora",
+    "it": "Allenatrice"
+   },
+   "levelCapId": 30,
+   "variant": "starter-fire",
+   "team": [
+    {
+     "pokemonId": 301,
+     "level": 49,
+     "moves": [
+      "charm",
+      "play-rough",
+      "feint-attack",
+      "return"
+     ],
+     "ability": "cute-charm"
+    },
+    {
+     "pokemonId": 706,
+     "level": 49,
+     "moves": [
+      "dragon-pulse",
+      "sludge-wave",
+      "body-slam",
+      "earthquake"
+     ],
+     "ability": "sap-sipper"
+    },
+    {
+     "pokemonId": 652,
+     "level": 51,
+     "moves": [
+      "brick-break",
+      "seed-bomb",
+      "spiky-shield"
+     ],
+     "ability": "overgrow"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Sannah",
+    "en": "Shauna",
+    "fr": "Sannah",
+    "es": "Xana",
+    "it": "Shana"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenadora",
+    "it": "Allenatrice"
+   },
+   "levelCapId": 30,
+   "variant": "starter-water",
+   "team": [
+    {
+     "pokemonId": 301,
+     "level": 49,
+     "moves": [
+      "charm",
+      "play-rough",
+      "feint-attack",
+      "return"
+     ],
+     "ability": "cute-charm"
+    },
+    {
+     "pokemonId": 706,
+     "level": 49,
+     "moves": [
+      "dragon-pulse",
+      "sludge-wave",
+      "body-slam",
+      "earthquake"
+     ],
+     "ability": "sap-sipper"
+    },
+    {
+     "pokemonId": 655,
+     "level": 51,
+     "moves": [
+      "psychic",
+      "mystical-fire",
+      "calm-mind"
+     ],
+     "ability": "blaze"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Tierno",
+    "en": "Tierno",
+    "fr": "Tierno",
+    "es": "Benigno",
+    "it": "Tierno"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenador",
+    "it": "Allenatore"
+   },
+   "levelCapId": 31,
+   "team": [
+    {
+     "pokemonId": 663,
+     "level": 48,
+     "moves": [
+      "swords-dance",
+      "acrobatics",
+      "quick-attack"
+     ],
+     "ability": "flame-body"
+    },
+    {
+     "pokemonId": 407,
+     "level": 49,
+     "moves": [
+      "petal-dance"
+     ],
+     "ability": "poison-point"
+    },
+    {
+     "pokemonId": 342,
+     "level": 52,
+     "moves": [
+      "swords-dance",
+      "crabhammer",
+      "night-slash"
+     ],
+     "ability": "shell-armor"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Trovato",
+    "en": "Trevor",
+    "fr": "Trovato",
+    "es": "Trovato",
+    "it": "Trovato"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenador",
+    "it": "Allenatore"
+   },
+   "levelCapId": 32,
+   "team": [
+    {
+     "pokemonId": 26,
+     "level": 49,
+     "moves": [
+      "thunderbolt",
+      "quick-attack",
+      "nuzzle",
+      "slam"
+     ],
+     "ability": "static"
+    },
+    {
+     "pokemonId": 142,
+     "level": 49,
+     "moves": [
+      "crunch",
+      "ancient-power",
+      "sky-drop",
+      "supersonic"
+     ],
+     "ability": "rock-head"
+    },
+    {
+     "pokemonId": 671,
+     "level": 51,
+     "moves": [
+      "moonblast",
+      "energy-ball",
+      "confide",
+      "misty-terrain"
+     ],
+     "ability": "flower-veil"
+    }
+   ]
+  }
+ ],
+ "37": [
+  {
+   "name": {
+    "de": "Galantho",
+    "en": "Wulfric",
+    "fr": "Urup",
+    "es": "Édel",
+    "it": "Edel"
+   },
+   "class": {
+    "en": "Leader",
+    "de": "Arenaleiter",
+    "fr": "Champion",
+    "es": "Líder",
+    "it": "Capopalestra"
+   },
+   "levelCapId": 33,
+   "team": [
+    {
+     "pokemonId": 460,
+     "level": 56,
+     "moves": [
+      "ice-beam",
+      "ice-shard",
+      "energy-ball"
+     ],
+     "ability": "snow-warning"
+    },
+    {
+     "pokemonId": 615,
+     "level": 55,
+     "moves": [
+      "ice-beam",
+      "confuse-ray",
+      "flash-cannon",
+      "hail"
+     ],
+     "ability": "levitate"
+    },
+    {
+     "pokemonId": 713,
+     "level": 59,
+     "moves": [
+      "avalanche",
+      "crunch",
+      "curse",
+      "gyro-ball"
+     ]
+    }
+   ]
+  }
+ ],
+ "40": [
+  {
+   "name": {
+    "de": "Thymelot",
+    "en": "Wikstrom",
+    "fr": "Thyméo",
+    "es": "Tileo",
+    "it": "Timeus"
+   },
+   "class": {
+    "en": "Elite Four",
+    "de": "Top Vier",
+    "fr": "Conseil 4",
+    "es": "Alto Mando",
+    "it": "Superquattro"
+   },
+   "levelCapId": 37,
+   "team": [
+    {
+     "pokemonId": 707,
+     "level": 63,
+     "moves": [
+      "dazzling-gleam",
+      "flash-cannon",
+      "torment",
+      "spikes"
+     ],
+     "ability": "prankster"
+    },
+    {
+     "pokemonId": 212,
+     "level": 63,
+     "moves": [
+      "bullet-punch",
+      "x-scissor",
+      "iron-head",
+      "night-slash"
+     ],
+     "ability": "technician"
+    },
+    {
+     "pokemonId": 476,
+     "level": 63,
+     "moves": [
+      "earth-power",
+      "power-gem",
+      "discharge",
+      "flash-cannon"
+     ],
+     "ability": "sturdy"
+    },
+    {
+     "pokemonId": 681,
+     "level": 65,
+     "moves": [
+      "kings-shield",
+      "sacred-sword",
+      "shadow-claw",
+      "iron-head"
+     ],
+     "ability": "stance-change"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Pachira",
+    "en": "Malva",
+    "fr": "Malva",
+    "es": "Malva",
+    "it": "Malva"
+   },
+   "class": {
+    "en": "Elite Four",
+    "de": "Top Vier",
+    "fr": "Conseil 4",
+    "es": "Alto Mando",
+    "it": "Superquattro"
+   },
+   "levelCapId": 35,
+   "team": [
+    {
+     "pokemonId": 668,
+     "level": 63,
+     "moves": [
+      "hyper-voice",
+      "flamethrower",
+      "wild-charge",
+      "noble-roar"
+     ],
+     "ability": "rivalry"
+    },
+    {
+     "pokemonId": 324,
+     "level": 63,
+     "moves": [
+      "curse",
+      "earthquake",
+      "stone-edge",
+      "flame-wheel"
+     ],
+     "ability": "white-smoke"
+    },
+    {
+     "pokemonId": 609,
+     "level": 63,
+     "moves": [
+      "flamethrower",
+      "shadow-ball",
+      "confuse-ray",
+      "confide"
+     ],
+     "ability": "flame-body"
+    },
+    {
+     "pokemonId": 663,
+     "level": 65,
+     "moves": [
+      "brave-bird",
+      "quick-attack",
+      "flare-blitz",
+      "flail"
+     ],
+     "ability": "flame-body"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Dracena",
+    "en": "Drasna",
+    "fr": "Dracéna",
+    "es": "Drácena",
+    "it": "Lilia"
+   },
+   "class": {
+    "en": "Elite Four",
+    "de": "Top Vier",
+    "fr": "Conseil 4",
+    "es": "Alto Mando",
+    "it": "Superquattro"
+   },
+   "levelCapId": 38,
+   "team": [
+    {
+     "pokemonId": 691,
+     "level": 63,
+     "moves": [
+      "dragon-pulse",
+      "surf",
+      "sludge-bomb",
+      "thunderbolt"
+     ],
+     "ability": "poison-point"
+    },
+    {
+     "pokemonId": 621,
+     "level": 63,
+     "moves": [
+      "dragon-tail",
+      "revenge",
+      "retaliate",
+      "chip-away"
+     ],
+     "ability": "rough-skin"
+    },
+    {
+     "pokemonId": 334,
+     "level": 63,
+     "moves": [
+      "moonblast",
+      "dragon-pulse",
+      "cotton-guard",
+      "sing"
+     ],
+     "ability": "natural-cure"
+    },
+    {
+     "pokemonId": 715,
+     "level": 65,
+     "moves": [
+      "air-slash",
+      "dragon-pulse",
+      "flamethrower",
+      "super-fang"
+     ],
+     "ability": "frisk"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Narcisse",
+    "en": "Siebold",
+    "fr": "Narcisse",
+    "es": "Narciso",
+    "it": "Narciso"
+   },
+   "class": {
+    "en": "Elite Four",
+    "de": "Top Vier",
+    "fr": "Conseil 4",
+    "es": "Alto Mando",
+    "it": "Superquattro"
+   },
+   "levelCapId": 36,
+   "team": [
+    {
+     "pokemonId": 693,
+     "level": 63,
+     "moves": [
+      "water-pulse",
+      "dark-pulse",
+      "dragon-pulse",
+      "aura-sphere"
+     ],
+     "ability": "mega-launcher"
+    },
+    {
+     "pokemonId": 130,
+     "level": 63,
+     "moves": [
+      "waterfall",
+      "ice-fang",
+      "earthquake",
+      "dragon-dance"
+     ],
+     "ability": "intimidate"
+    },
+    {
+     "pokemonId": 121,
+     "level": 63,
+     "moves": [
+      "dazzling-gleam",
+      "psychic",
+      "surf",
+      "light-screen"
+     ],
+     "ability": "illuminate"
+    },
+    {
+     "pokemonId": 689,
+     "level": 65,
+     "moves": [
+      "cross-chop",
+      "stone-edge",
+      "razor-shell",
+      "x-scissor"
+     ],
+     "ability": "tough-claws"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Diantha",
+    "en": "Diantha",
+    "fr": "Dianthéa",
+    "es": "Dianta",
+    "it": "Diantha"
+   },
+   "class": {
+    "en": "Champion",
+    "de": "Champ",
+    "fr": "Maître",
+    "es": "Campeona",
+    "it": "Campionessa"
+   },
+   "levelCapId": 39,
+   "team": [
+    {
+     "pokemonId": 701,
+     "level": 64,
+     "moves": [
+      "swords-dance",
+      "flying-press",
+      "x-scissor",
+      "poison-jab"
+     ],
+     "ability": "limber"
+    },
+    {
+     "pokemonId": 697,
+     "level": 65,
+     "moves": [
+      "head-smash",
+      "earthquake",
+      "dragon-claw",
+      "crunch"
+     ],
+     "ability": "strong-jaw"
+    },
+    {
+     "pokemonId": 699,
+     "level": 65,
+     "moves": [
+      "thunder",
+      "blizzard",
+      "light-screen",
+      "reflect"
+     ],
+     "ability": "refrigerate"
+    },
+    {
+     "pokemonId": 711,
+     "level": 65,
+     "moves": [
+      "trick-or-treat",
+      "phantom-force",
+      "seed-bomb",
+      "shadow-sneak"
+     ],
+     "ability": "pickup"
+    },
+    {
+     "pokemonId": 706,
+     "level": 66,
+     "moves": [
+      "dragon-pulse",
+      "muddy-water",
+      "fire-blast",
+      "focus-blast"
+     ],
+     "ability": "sap-sipper"
+    },
+    {
+     "pokemonId": 282,
+     "level": 68,
+     "moves": [
+      "moonblast",
+      "psychic",
+      "shadow-ball",
+      "thunderbolt"
+     ],
+     "item": "gardevoirite",
+     "ability": "trace"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Serena",
+    "en": "Serena",
+    "fr": "Serena",
+    "es": "Serena",
+    "it": "Serena"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenadora",
+    "it": "Allenatrice"
+   },
+   "levelCapId": 34,
+   "variant": "starter-grass",
+   "team": [
+    {
+     "pokemonId": 678,
+     "level": 57,
+     "moves": [
+      "psychic",
+      "fake-out",
+      "disarming-voice",
+      "shadow-ball"
+     ],
+     "ability": "keen-eye"
+    },
+    {
+     "pokemonId": 135,
+     "level": 57,
+     "moves": [
+      "discharge",
+      "double-kick",
+      "quick-attack"
+     ],
+     "ability": "volt-absorb"
+    },
+    {
+     "pokemonId": 334,
+     "level": 58,
+     "moves": [
+      "dragon-pulse",
+      "dazzling-gleam",
+      "confide"
+     ],
+     "ability": "natural-cure"
+    },
+    {
+     "pokemonId": 359,
+     "level": 59,
+     "moves": [
+      "slash",
+      "swords-dance",
+      "quick-attack",
+      "night-slash"
+     ],
+     "ability": "super-luck"
+    },
+    {
+     "pokemonId": 655,
+     "level": 61,
+     "moves": [
+      "psychic",
+      "flamethrower",
+      "shadow-ball"
+     ],
+     "ability": "blaze"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Serena",
+    "en": "Serena",
+    "fr": "Serena",
+    "es": "Serena",
+    "it": "Serena"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenadora",
+    "it": "Allenatrice"
+   },
+   "levelCapId": 34,
+   "variant": "starter-fire",
+   "team": [
+    {
+     "pokemonId": 678,
+     "level": 57,
+     "moves": [
+      "psychic",
+      "fake-out",
+      "disarming-voice",
+      "shadow-ball"
+     ],
+     "ability": "keen-eye"
+    },
+    {
+     "pokemonId": 136,
+     "level": 57,
+     "moves": [
+      "lava-plume",
+      "bite",
+      "quick-attack"
+     ],
+     "ability": "flash-fire"
+    },
+    {
+     "pokemonId": 334,
+     "level": 58,
+     "moves": [
+      "dragon-pulse",
+      "dazzling-gleam",
+      "confide"
+     ],
+     "ability": "natural-cure"
+    },
+    {
+     "pokemonId": 359,
+     "level": 59,
+     "moves": [
+      "slash",
+      "swords-dance",
+      "quick-attack",
+      "night-slash"
+     ],
+     "ability": "super-luck"
+    },
+    {
+     "pokemonId": 658,
+     "level": 61,
+     "moves": [
+      "water-shuriken",
+      "dark-pulse",
+      "ice-beam"
+     ],
+     "ability": "torrent"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Serena",
+    "en": "Serena",
+    "fr": "Serena",
+    "es": "Serena",
+    "it": "Serena"
+   },
+   "class": {
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur",
+    "es": "Entrenadora",
+    "it": "Allenatrice"
+   },
+   "levelCapId": 34,
+   "variant": "starter-water",
+   "team": [
+    {
+     "pokemonId": 678,
+     "level": 57,
+     "moves": [
+      "psychic",
+      "fake-out",
+      "disarming-voice",
+      "shadow-ball"
+     ],
+     "ability": "keen-eye"
+    },
+    {
+     "pokemonId": 134,
+     "level": 57,
+     "moves": [
+      "muddy-water",
+      "aurora-beam",
+      "quick-attack"
+     ],
+     "ability": "water-absorb"
+    },
+    {
+     "pokemonId": 334,
+     "level": 58,
+     "moves": [
+      "dragon-pulse",
+      "dazzling-gleam",
+      "confide"
+     ],
+     "ability": "natural-cure"
+    },
+    {
+     "pokemonId": 359,
+     "level": 59,
+     "moves": [
+      "slash",
+      "swords-dance",
+      "quick-attack",
+      "night-slash"
+     ],
+     "ability": "super-luck"
+    },
+    {
+     "pokemonId": 652,
+     "level": 61,
+     "moves": [
+      "seed-bomb",
+      "brick-break",
+      "body-slam"
+     ],
+     "ability": "overgrow"
+    }
+   ]
+  }
+ ]
+}
