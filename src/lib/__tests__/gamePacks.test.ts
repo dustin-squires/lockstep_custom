@@ -56,6 +56,7 @@ describe("game packs in data/games", () => {
           evolutionOverrides: optional("evolution-overrides.json"),
           encounters: optional("encounters.json"),
           trainers: optional("trainers.json"),
+          locations: optional("locations.json"),
         },
         packContext(dir, game),
       );

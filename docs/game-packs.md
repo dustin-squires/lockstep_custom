@@ -24,6 +24,7 @@ There are two ways to add a game:
 | `evolution-overrides.json` | no | Evolutions a ROM hack or randomizer changes |
 | `encounters.json` | no | The wild Pokémon of each place, from the game data |
 | `trainers.json` | no | The trainers of each place and their teams, from the game data |
+| `locations.json` | no | The game's own location numbers mapped to route ids, for the auto-tracking from RetroArch |
 
 ### game.json
 
@@ -136,6 +137,16 @@ What each place offers and who fights there, keyed by the route id of `routes.js
 - **Optional:** `class`, `double`, `optional` (can be skipped), `partner` (a multi battle's ally). Per Pokémon: `moves` (up to 4), `item`, `ability`, `nature` - slugs as in `data/moves.json`, `data/items.json`, `data/abilities.json`, `data/natures.json` - and `bodyId` for an Infinite Fusion fusion (`pokemonId` is then its head). Leave out what the game does not have.
 - **Ticks:** a run ticks a trainer as beaten by its class, name, variant and team. A pack update that leaves a trainer as it was keeps its tick; a changed trainer starts unticked.
 - Names need English; other languages are optional.
+
+### locations.json
+
+Only Generation 3 and 4 packs need it, for the [auto-tracking](auto-tracking.md). A caught Pokémon carries the number of the place it was met (Gen 3: the map section, Gen 4: the location name's index); this file says which of the pack's routes that is:
+
+```json
+{ "source": "game data: HeartGold (German)", "sourceVersion": "game-data", "locations": { "177": [3], "180": [10, 11] } }
+```
+
+A number with several routes (a place with floors, a town with two gifts) lets the app pick by the caught species, or ask. The local tool that reads the names from the game data and matches them against `routes.json` lives outside the repository; a pack without the file simply has no auto-tracking.
 
 ### ROM hacks: their own stats, types and moves
 

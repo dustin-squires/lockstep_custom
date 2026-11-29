@@ -103,7 +103,7 @@ export type GamePackBundle = {
   trainers?: Record<string, unknown>;
 };
 
-export type PackFile = "bundle" | "game" | "routes" | "levelcaps" | "evolution-overrides" | "encounters" | "trainers";
+export type PackFile = "bundle" | "game" | "routes" | "levelcaps" | "evolution-overrides" | "encounters" | "trainers" | "locations";
 
 export type PackIssue = {
   level: "error" | "warning";
@@ -465,7 +465,26 @@ export type PackParts = {
   evolutionOverrides?: unknown;
   encounters?: unknown;
   trainers?: unknown;
+  locations?: unknown;
 };
+
+// locations.json (auto-tracking): the game's own location numbers -> the
+// pack's route ids, { "source", "locations": { "<number>": [routeId, ...] } }
+function checkLocations(c: Collector, file: unknown, routeIds: Set<number>) {
+  if (file === undefined) return;
+  if (!isObj(file) || !isObj(file.locations)) {
+    c.error("locations", "locations", "must be an object of location numbers");
+    return;
+  }
+  for (const [key, ids] of Object.entries(file.locations)) {
+    if (!/^\d+$/.test(key)) c.error("locations", key, "must be a location number");
+    if (!Array.isArray(ids) || ids.length === 0) {
+      c.error("locations", key, "must be a non-empty list of route ids");
+      continue;
+    }
+    for (const id of ids) if (!isInt(id) || !routeIds.has(id)) c.error("locations", key, `${String(id)} is not a route id of routes.json`);
+  }
+}
 
 export function validatePackParts(parts: PackParts, ctx: PackContext): PackIssue[] {
   const c = new Collector();
@@ -476,6 +495,7 @@ export function validatePackParts(parts: PackParts, ctx: PackContext): PackIssue
   const routeIds = idsOf(parts.routes);
   checkEncounters(c, parts.encounters, routeIds, ctx);
   checkTrainers(c, parts.trainers, routeIds, idsOf(parts.levelcaps), ctx);
+  checkLocations(c, parts.locations, routeIds);
   return c.issues;
 }
 
