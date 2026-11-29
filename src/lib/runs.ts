@@ -27,6 +27,8 @@ export type ResolvedRun = {
   gameId: string;
   settings: RunSettings;
   canonical: boolean;
+  // A public instance's demo copy (src/lib/demo.ts): pages say it will be deleted.
+  demo: boolean;
 };
 
 function resolved(run: Run, canonical: boolean): ResolvedRun {
@@ -39,6 +41,7 @@ function resolved(run: Run, canonical: boolean): ResolvedRun {
     gameId: run.gameId,
     settings: parseRunSettings(run.settingsJson),
     canonical,
+    demo: run.demoExpiresAt !== null,
   };
 }
 

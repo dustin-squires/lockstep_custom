@@ -43,3 +43,10 @@ export async function deleteAbandonedRuns(now: number = Date.now()): Promise<num
   });
   return count;
 }
+
+// Demo copies (/demo, src/lib/demo.ts) once their day is over - whatever was
+// done with them. The cron runs once a day, so one lives one to two days.
+export async function deleteExpiredDemoRuns(now: number = Date.now()): Promise<number> {
+  const { count } = await prisma.run.deleteMany({ where: { demoExpiresAt: { lt: new Date(now) } } });
+  return count;
+}

@@ -1,6 +1,6 @@
 import { timingSafeEqual } from "node:crypto";
 import { IS_PUBLIC_INSTANCE } from "@/lib/instance";
-import { deleteAbandonedRuns } from "@/lib/runHousekeeping";
+import { deleteAbandonedRuns, deleteExpiredDemoRuns } from "@/lib/runHousekeeping";
 
 export const dynamic = "force-dynamic";
 
@@ -21,5 +21,6 @@ export async function GET(request: Request) {
   if (!IS_PUBLIC_INSTANCE) return new Response(null, { status: 404 });
   if (!isAuthorized(request)) return new Response(null, { status: 401 });
   const deleted = await deleteAbandonedRuns();
-  return Response.json({ deleted }, { headers: { "Cache-Control": "no-store" } });
+  const demos = await deleteExpiredDemoRuns();
+  return Response.json({ deleted, demos }, { headers: { "Cache-Control": "no-store" } });
 }

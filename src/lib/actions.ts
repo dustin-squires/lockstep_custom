@@ -10,6 +10,8 @@ import { randomBytes } from "node:crypto";
 import { parseOverlaySettings, serializeOverlaySettings } from "@/lib/overlay";
 import { IS_PUBLIC_INSTANCE } from "@/lib/instance";
 import { tooManyNewRuns } from "@/lib/runHousekeeping";
+import { redirect } from "next/navigation";
+import { createDemoRun } from "@/lib/demo";
 import {
   DEFAULT_GAME_ID,
   getGameById,
@@ -2086,4 +2088,21 @@ export async function saveOverlayNumbers(
   await prisma.run.update({ where: { id: run.id }, data: { overlayJson } });
   await markRunChanged(run.id);
   return { success: true };
+}
+
+// A public instance's demo (/demo): a copy of the example run of the
+// visitor's own, then straight to its Overview. Counts as a new run for the
+// site-wide throttle. Only a public instance has it (src/lib/demo.ts).
+export async function startDemo(): Promise<ActionResult> {
+  if (!IS_PUBLIC_INSTANCE) return { success: false, error: { key: "notAllowed" } };
+  if (await tooManyNewRuns()) return { success: false, error: { key: "tooManyNewRuns" } };
+  let key: string;
+  try {
+    key = await createDemoRun();
+  } catch (error) {
+    console.error("startDemo failed:", error);
+    return { success: false, error: { key: "backupInvalid" } };
+  }
+  // Outside the try: redirect() works by throwing.
+  redirect(`/overview?run=${key}`);
 }

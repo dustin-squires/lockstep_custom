@@ -85,6 +85,9 @@ model Run {
   // The overlay's own numbers and defaults as JSON (attempt, best, chosen
   // widgets); parsed and defaulted by src/lib/overlay.ts. Travels in backups.
   overlayJson      String             @default("{}")
+  // Set on a public instance's demo copies (/demo): when the daily cleanup
+  // deletes the run. Null for every real run. Not part of backups.
+  demoExpiresAt    DateTime?
   soulLinks        SoulLink[]
   encounters       Encounter[]
   levelCapProgress LevelCapProgress[]

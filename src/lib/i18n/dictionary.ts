@@ -316,6 +316,14 @@ const de = {
   // shares with the old dialog stay in runSwitcher.
   // Does the run play a randomized copy? (runSettings.ts randomized)
   // Encounter tables and opponent teams of the game data (RouteKnowledge, Journey).
+  demo: {
+    title: "Lockstep ausprobieren",
+    intro: "Du bekommst eine eigene Kopie eines Beispielruns: ein SoulLink durch Feuerrot mit zwei Spielern, ein paar Fängen, Toden und gewonnenen Orden. Klick dich durch alles und ändere, was du willst. Niemand sonst sieht deine Kopie.",
+    lifetime: "Die Kopie wird nach etwa einem Tag gelöscht. Einen eigenen Run legst du jederzeit über „Neuer Run“ an.",
+    start: "Demo starten",
+    banner: "Das ist ein Demo-Run. Er wird nach etwa einem Tag gelöscht.",
+    ownRun: "Eigenen Run anlegen",
+  },
   stream: {
     title: "Stream-Overlay",
     description: "Zeigt Team, Tode, Orden und Zähler dieses Runs live in OBS.",
@@ -1559,6 +1567,14 @@ const en: Dictionary = {
     imagesLabel: "Images",
   },
   // Encounter tables and opponent teams of the game data (RouteKnowledge, Journey).
+  demo: {
+    title: "Try Lockstep",
+    intro: "You get a copy of an example run of your own: a two-player SoulLink through FireRed with some catches, deaths and badges won. Click through everything and change whatever you like. Nobody else sees your copy.",
+    lifetime: "The copy is deleted after about a day. You can start a run of your own at any time with \"New run\".",
+    start: "Start the demo",
+    banner: "This is a demo run. It is deleted after about a day.",
+    ownRun: "Start your own run",
+  },
   stream: {
     title: "Stream overlay",
     description: "Shows this run's team, deaths, badges and counters live in OBS.",
@@ -2792,6 +2808,14 @@ const fr: Dictionary = {
     imagesLabel: "Images",
   },
   // Encounter tables and opponent teams of the game data (RouteKnowledge, Journey).
+  demo: {
+    title: "Essayer Lockstep",
+    intro: "Vous recevez votre propre copie d’un run d’exemple : un SoulLink à deux joueurs dans Rouge Feu, avec quelques captures, des morts et des badges gagnés. Explorez tout et modifiez ce que vous voulez. Personne d’autre ne voit votre copie.",
+    lifetime: "La copie est supprimée au bout d’un jour environ. Vous pouvez créer votre propre run à tout moment avec « Nouveau run ».",
+    start: "Lancer la démo",
+    banner: "Ceci est un run de démonstration. Il sera supprimé au bout d’un jour environ.",
+    ownRun: "Créer mon propre run",
+  },
   stream: {
     title: "Overlay de stream",
     description: "Affiche en direct dans OBS l’équipe, les morts, les badges et les compteurs de ce run.",
@@ -4030,6 +4054,14 @@ const es: Dictionary = {
     imagesLabel: "Imágenes",
   },
   // Encounter tables and opponent teams of the game data (RouteKnowledge, Journey).
+  demo: {
+    title: "Prueba Lockstep",
+    intro: "Recibes tu propia copia de una partida de ejemplo: un SoulLink de dos jugadores en Rojo Fuego con algunas capturas, muertes y medallas ganadas. Explora todo y cambia lo que quieras. Nadie más ve tu copia.",
+    lifetime: "La copia se borra después de un día aproximadamente. Puedes crear tu propia partida cuando quieras con «Nueva partida».",
+    start: "Iniciar la demo",
+    banner: "Esta es una partida de demostración. Se borra después de un día aproximadamente.",
+    ownRun: "Crear mi propia partida",
+  },
   stream: {
     title: "Overlay para stream",
     description: "Muestra en directo en OBS el equipo, las muertes, las medallas y los contadores de esta partida.",
@@ -5268,6 +5300,14 @@ const it: Dictionary = {
     imagesLabel: "Immagini",
   },
   // Encounter tables and opponent teams of the game data (RouteKnowledge, Journey).
+  demo: {
+    title: "Prova Lockstep",
+    intro: "Ricevi una copia tutta tua di una run di esempio: un SoulLink a due giocatori in Rosso Fuoco con alcune catture, morti e medaglie vinte. Esplora tutto e cambia ciò che vuoi. Nessun altro vede la tua copia.",
+    lifetime: "La copia viene eliminata dopo circa un giorno. Puoi creare una run tua in qualsiasi momento con «Nuova run».",
+    start: "Avvia la demo",
+    banner: "Questa è una run dimostrativa. Viene eliminata dopo circa un giorno.",
+    ownRun: "Crea la tua run",
+  },
   stream: {
     title: "Overlay per lo stream",
     description: "Mostra in diretta in OBS squadra, morti, medaglie e contatori di questa run.",

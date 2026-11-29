@@ -1,3 +1,5 @@
+import { translations } from "@/lib/i18n/dictionary";
+import Link from "next/link";
 import { getEvolutions, getMoveTypeHistory, type GameInfo, type Pokemon } from "@/lib/data";
 import {
   getDataGenerationForGame,
@@ -94,6 +96,14 @@ export async function RunProviders({
     <BlindflugProvider on={settings.blindflug} hideTypes={settings.blindflugTypes}>
       <SpriteSetProvider spriteSet={game.spriteSet} fusion={getFusionSpriteConfigForGame(game)}>
         <CanonicalRun runKey={run.runKey} version={run.version} solo={run.players.length < 2} />
+        {run.demo && (
+          <p role="status" className="mb-4 flex flex-wrap items-center gap-x-3 gap-y-1 rounded-md border border-line bg-panel px-3 py-2 text-sm text-ink">
+            {translations[lang].demo.banner}
+            <Link href="/new" className="font-semibold underline underline-offset-2 hover:text-ink-muted">
+              {translations[lang].demo.ownRun}
+            </Link>
+          </p>
+        )}
         {/* Only worth asking when the game has something to show for an answer. */}
         {settings.randomized === null && (getEncountersForGame(game) || getTrainersForGame(game)) && (
           <RandomizedPrompt runKey={run.runKey} lang={lang} />
