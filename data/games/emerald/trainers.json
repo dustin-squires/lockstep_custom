@@ -39,7 +39,11 @@
     "en": "Miguel"
    },
    "class": {
-    "en": "Pokéfan"
+    "en": "Pokéfan",
+    "de": "Pokéfan",
+    "fr": "Pokéfan",
+    "es": "Pokéfan",
+    "it": "Pokéfan"
    },
    "team": [
     {
@@ -132,7 +136,11 @@
     "en": "Brendan"
    },
    "class": {
-    "en": "Pokémon Trainer"
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur de Pokémon",
+    "es": "Entrenador Pokémon",
+    "it": "Allenatore"
    },
    "levelCapId": 1,
    "variant": "starter-water",
@@ -152,7 +160,11 @@
     "en": "Brendan"
    },
    "class": {
-    "en": "Pokémon Trainer"
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur de Pokémon",
+    "es": "Entrenador Pokémon",
+    "it": "Allenatore"
    },
    "levelCapId": 1,
    "variant": "starter-grass",
@@ -172,7 +184,11 @@
     "en": "Brendan"
    },
    "class": {
-    "en": "Pokémon Trainer"
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur de Pokémon",
+    "es": "Entrenador Pokémon",
+    "it": "Allenatore"
    },
    "levelCapId": 1,
    "variant": "starter-fire",
@@ -192,7 +208,11 @@
     "en": "May"
    },
    "class": {
-    "en": "Pokémon Trainer"
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur de Pokémon",
+    "es": "Entrenador Pokémon",
+    "it": "Allenatore"
    },
    "levelCapId": 1,
    "variant": "starter-water",
@@ -212,7 +232,11 @@
     "en": "May"
    },
    "class": {
-    "en": "Pokémon Trainer"
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur de Pokémon",
+    "es": "Entrenador Pokémon",
+    "it": "Allenatore"
    },
    "levelCapId": 1,
    "variant": "starter-grass",
@@ -232,7 +256,11 @@
     "en": "May"
    },
    "class": {
-    "en": "Pokémon Trainer"
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur de Pokémon",
+    "es": "Entrenador Pokémon",
+    "it": "Allenatore"
    },
    "levelCapId": 1,
    "variant": "starter-fire",
@@ -609,7 +637,11 @@
     "en": "Brendan"
    },
    "class": {
-    "en": "Pokémon Trainer"
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur de Pokémon",
+    "es": "Entrenador Pokémon",
+    "it": "Allenatore"
    },
    "levelCapId": 22,
    "variant": "starter-grass",
@@ -641,7 +673,11 @@
     "en": "Brendan"
    },
    "class": {
-    "en": "Pokémon Trainer"
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur de Pokémon",
+    "es": "Entrenador Pokémon",
+    "it": "Allenatore"
    },
    "levelCapId": 22,
    "variant": "starter-water",
@@ -673,7 +709,11 @@
     "en": "Brendan"
    },
    "class": {
-    "en": "Pokémon Trainer"
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur de Pokémon",
+    "es": "Entrenador Pokémon",
+    "it": "Allenatore"
    },
    "levelCapId": 22,
    "variant": "starter-fire",
@@ -704,7 +744,11 @@
     "en": "May"
    },
    "class": {
-    "en": "Pokémon Trainer"
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur de Pokémon",
+    "es": "Entrenador Pokémon",
+    "it": "Allenatore"
    },
    "levelCapId": 22,
    "variant": "starter-water",
@@ -787,7 +831,11 @@
     "en": "May"
    },
    "class": {
-    "en": "Pokémon Trainer"
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur de Pokémon",
+    "es": "Entrenador Pokémon",
+    "it": "Allenatore"
    },
    "levelCapId": 22,
    "variant": "starter-grass",
@@ -819,7 +867,11 @@
     "en": "May"
    },
    "class": {
-    "en": "Pokémon Trainer"
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur de Pokémon",
+    "es": "Entrenador Pokémon",
+    "it": "Allenatore"
    },
    "levelCapId": 22,
    "variant": "starter-fire",
@@ -1328,7 +1380,8 @@
     "en": "Leader",
     "de": "Arenaleiter",
     "fr": "Champion",
-    "it": "Capopalestra"
+    "it": "Capopalestra",
+    "es": "Líder de Gimnasio"
    },
    "levelCapId": 3,
    "team": [
@@ -1654,7 +1707,8 @@
     "en": "Leader",
     "de": "Arenaleiter",
     "fr": "Champion",
-    "it": "Capopalestra"
+    "it": "Capopalestra",
+    "es": "Líder de Gimnasio"
    },
    "levelCapId": 8,
    "team": [
@@ -2887,7 +2941,11 @@
     "en": "Colton"
    },
    "class": {
-    "en": "Pokéfan"
+    "en": "Pokéfan",
+    "de": "Pokéfan",
+    "fr": "Pokéfan",
+    "es": "Pokéfan",
+    "it": "Pokéfan"
    },
    "team": [
     {
@@ -3490,7 +3548,11 @@
     "en": "Isabel"
    },
    "class": {
-    "en": "Pokéfan"
+    "en": "Pokéfan",
+    "de": "Pokéfan",
+    "fr": "Pokéfan",
+    "es": "Pokéfan",
+    "it": "Pokéfan"
    },
    "team": [
     {
@@ -3964,7 +4026,11 @@
     "en": "Brendan"
    },
    "class": {
-    "en": "Pokémon Trainer"
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur de Pokémon",
+    "es": "Entrenador Pokémon",
+    "it": "Allenatore"
    },
    "levelCapId": 4,
    "variant": "starter-water",
@@ -4006,7 +4072,11 @@
     "en": "Brendan"
    },
    "class": {
-    "en": "Pokémon Trainer"
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur de Pokémon",
+    "es": "Entrenador Pokémon",
+    "it": "Allenatore"
    },
    "levelCapId": 4,
    "variant": "starter-grass",
@@ -4048,7 +4118,11 @@
     "en": "Brendan"
    },
    "class": {
-    "en": "Pokémon Trainer"
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur de Pokémon",
+    "es": "Entrenador Pokémon",
+    "it": "Allenatore"
    },
    "levelCapId": 4,
    "variant": "starter-fire",
@@ -4090,7 +4164,11 @@
     "en": "May"
    },
    "class": {
-    "en": "Pokémon Trainer"
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur de Pokémon",
+    "es": "Entrenador Pokémon",
+    "it": "Allenatore"
    },
    "levelCapId": 4,
    "variant": "starter-water",
@@ -4132,7 +4210,11 @@
     "en": "May"
    },
    "class": {
-    "en": "Pokémon Trainer"
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur de Pokémon",
+    "es": "Entrenador Pokémon",
+    "it": "Allenatore"
    },
    "levelCapId": 4,
    "variant": "starter-grass",
@@ -4174,7 +4256,11 @@
     "en": "May"
    },
    "class": {
-    "en": "Pokémon Trainer"
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur de Pokémon",
+    "es": "Entrenador Pokémon",
+    "it": "Allenatore"
    },
    "levelCapId": 4,
    "variant": "starter-fire",
@@ -4386,7 +4472,11 @@
     "en": "Kaleb"
    },
    "class": {
-    "en": "Pokéfan"
+    "en": "Pokéfan",
+    "de": "Pokéfan",
+    "fr": "Pokéfan",
+    "es": "Pokéfan",
+    "it": "Pokéfan"
    },
    "team": [
     {
@@ -4629,7 +4719,8 @@
     "en": "Leader",
     "de": "Arenaleiter",
     "fr": "Champion",
-    "it": "Capopalestra"
+    "it": "Capopalestra",
+    "es": "Líder de Gimnasio"
    },
    "levelCapId": 5,
    "team": [
@@ -4749,7 +4840,11 @@
     "en": "Wally"
    },
    "class": {
-    "en": "Pokémon Trainer"
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur de Pokémon",
+    "es": "Entrenador Pokémon",
+    "it": "Allenatore"
    },
    "levelCapId": 23,
    "team": [
@@ -5624,7 +5719,11 @@
     "en": "Wyatt"
    },
    "class": {
-    "en": "Pokémaniac"
+    "en": "Pokémaniac",
+    "de": "Pokémaniac",
+    "fr": "Pokémaniac",
+    "es": "Pokémaníaco",
+    "it": "Pokéfanatico"
    },
    "team": [
     {
@@ -5656,7 +5755,11 @@
     "en": "Steve"
    },
    "class": {
-    "en": "Pokémaniac"
+    "en": "Pokémaniac",
+    "de": "Pokémaniac",
+    "fr": "Pokémaniac",
+    "es": "Pokémaníaco",
+    "it": "Pokéfanatico"
    },
    "team": [
     {
@@ -6099,7 +6202,11 @@
     "en": "Steven"
    },
    "class": {
-    "en": "Pokémon Trainer"
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur de Pokémon",
+    "es": "Entrenador Pokémon",
+    "it": "Allenatore"
    },
    "levelCapId": 29,
    "team": [
@@ -6836,7 +6943,8 @@
     "en": "Magma Admin",
     "de": "Magma-Vorstand",
     "fr": "Admin Magma",
-    "it": "Magmatenente"
+    "it": "Magmatenente",
+    "es": "Admin. Magma"
    },
    "levelCapId": 6,
    "team": [
@@ -6887,7 +6995,10 @@
    },
    "class": {
     "en": "Magma Leader",
-    "fr": "Leader Magma"
+    "fr": "Leader Magma",
+    "de": "Magma Boss",
+    "es": "Líder Magma",
+    "it": "Capo Magma"
    },
    "levelCapId": 30,
    "team": [
@@ -6967,7 +7078,8 @@
     "en": "Leader",
     "de": "Arenaleiter",
     "fr": "Champion",
-    "it": "Capopalestra"
+    "it": "Capopalestra",
+    "es": "Líder de Gimnasio"
    },
    "levelCapId": 7,
    "team": [
@@ -7680,7 +7792,8 @@
     "en": "Leader",
     "de": "Arenaleiter",
     "fr": "Champion",
-    "it": "Capopalestra"
+    "it": "Capopalestra",
+    "es": "Líder de Gimnasio"
    },
    "levelCapId": 2,
    "team": [
@@ -8187,7 +8300,8 @@
     "en": "Aqua Admin",
     "de": "Aqua-Vorstand",
     "fr": "Admin Aqua",
-    "it": "Idrotenente"
+    "it": "Idrotenente",
+    "es": "Admin. Aqua"
    },
    "levelCapId": 24,
    "team": [
@@ -8325,7 +8439,8 @@
     "en": "Leader",
     "de": "Arenaleiter",
     "fr": "Champion",
-    "it": "Capopalestra"
+    "it": "Capopalestra",
+    "es": "Líder de Gimnasio"
    },
    "levelCapId": 10,
    "team": [
@@ -8605,7 +8720,11 @@
     "en": "Brendan"
    },
    "class": {
-    "en": "Pokémon Trainer"
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur de Pokémon",
+    "es": "Entrenador Pokémon",
+    "it": "Allenatore"
    },
    "levelCapId": 9,
    "variant": "starter-water",
@@ -8647,7 +8766,11 @@
     "en": "Brendan"
    },
    "class": {
-    "en": "Pokémon Trainer"
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur de Pokémon",
+    "es": "Entrenador Pokémon",
+    "it": "Allenatore"
    },
    "levelCapId": 9,
    "variant": "starter-grass",
@@ -8689,7 +8812,11 @@
     "en": "Brendan"
    },
    "class": {
-    "en": "Pokémon Trainer"
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur de Pokémon",
+    "es": "Entrenador Pokémon",
+    "it": "Allenatore"
    },
    "levelCapId": 9,
    "variant": "starter-fire",
@@ -8731,7 +8858,11 @@
     "en": "May"
    },
    "class": {
-    "en": "Pokémon Trainer"
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur de Pokémon",
+    "es": "Entrenador Pokémon",
+    "it": "Allenatore"
    },
    "levelCapId": 9,
    "variant": "starter-water",
@@ -8773,7 +8904,11 @@
     "en": "May"
    },
    "class": {
-    "en": "Pokémon Trainer"
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur de Pokémon",
+    "es": "Entrenador Pokémon",
+    "it": "Allenatore"
    },
    "levelCapId": 9,
    "variant": "starter-grass",
@@ -8815,7 +8950,11 @@
     "en": "May"
    },
    "class": {
-    "en": "Pokémon Trainer"
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur de Pokémon",
+    "es": "Entrenador Pokémon",
+    "it": "Allenatore"
    },
    "levelCapId": 9,
    "variant": "starter-fire",
@@ -9915,7 +10054,11 @@
     "en": "Vanessa"
    },
    "class": {
-    "en": "Pokéfan"
+    "en": "Pokéfan",
+    "de": "Pokéfan",
+    "fr": "Pokéfan",
+    "es": "Pokéfan",
+    "it": "Pokéfan"
    },
    "team": [
     {
@@ -10406,7 +10549,11 @@
     "en": "Mark"
    },
    "class": {
-    "en": "Pokémaniac"
+    "en": "Pokémaniac",
+    "de": "Pokémaniac",
+    "fr": "Pokémaniac",
+    "es": "Pokémaníaco",
+    "it": "Pokéfanatico"
    },
    "team": [
     {
@@ -10634,7 +10781,10 @@
    },
    "class": {
     "en": "Magma Leader",
-    "fr": "Leader Magma"
+    "fr": "Leader Magma",
+    "de": "Magma Boss",
+    "es": "Líder Magma",
+    "it": "Capo Magma"
    },
    "levelCapId": 12,
    "team": [
@@ -11082,7 +11232,8 @@
     "en": "Magma Admin",
     "de": "Magma-Vorstand",
     "fr": "Admin Magma",
-    "it": "Magmatenente"
+    "it": "Magmatenente",
+    "es": "Admin. Magma"
    },
    "levelCapId": 25,
    "team": [
@@ -11638,7 +11789,11 @@
     "en": "Brendan"
    },
    "class": {
-    "en": "Pokémon Trainer"
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur de Pokémon",
+    "es": "Entrenador Pokémon",
+    "it": "Allenatore"
    },
    "levelCapId": 11,
    "variant": "starter-water",
@@ -11690,7 +11845,11 @@
     "en": "Brendan"
    },
    "class": {
-    "en": "Pokémon Trainer"
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur de Pokémon",
+    "es": "Entrenador Pokémon",
+    "it": "Allenatore"
    },
    "levelCapId": 11,
    "variant": "starter-grass",
@@ -11742,7 +11901,11 @@
     "en": "Brendan"
    },
    "class": {
-    "en": "Pokémon Trainer"
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur de Pokémon",
+    "es": "Entrenador Pokémon",
+    "it": "Allenatore"
    },
    "levelCapId": 11,
    "variant": "starter-fire",
@@ -11794,7 +11957,11 @@
     "en": "May"
    },
    "class": {
-    "en": "Pokémon Trainer"
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur de Pokémon",
+    "es": "Entrenador Pokémon",
+    "it": "Allenatore"
    },
    "levelCapId": 11,
    "variant": "starter-water",
@@ -11846,7 +12013,11 @@
     "en": "May"
    },
    "class": {
-    "en": "Pokémon Trainer"
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur de Pokémon",
+    "es": "Entrenador Pokémon",
+    "it": "Allenatore"
    },
    "levelCapId": 11,
    "variant": "starter-grass",
@@ -11898,7 +12069,11 @@
     "en": "May"
    },
    "class": {
-    "en": "Pokémon Trainer"
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur de Pokémon",
+    "es": "Entrenador Pokémon",
+    "it": "Allenatore"
    },
    "levelCapId": 11,
    "variant": "starter-fire",
@@ -12109,7 +12284,8 @@
     "en": "Aqua Admin",
     "de": "Aqua-Vorstand",
     "fr": "Admin Aqua",
-    "it": "Idrotenente"
+    "it": "Idrotenente",
+    "es": "Admin. Aqua"
    },
    "levelCapId": 26,
    "team": [
@@ -12640,7 +12816,8 @@
     "en": "Leader",
     "de": "Arenaleiter",
     "fr": "Champion",
-    "it": "Capopalestra"
+    "it": "Capopalestra",
+    "es": "Líder de Gimnasio"
    },
    "double": true,
    "team": [
@@ -12696,7 +12873,8 @@
     "en": "Magma Admin",
     "de": "Magma-Vorstand",
     "fr": "Admin Magma",
-    "it": "Magmatenente"
+    "it": "Magmatenente",
+    "es": "Admin. Magma"
    },
    "team": [
     {
@@ -13011,7 +13189,10 @@
    },
    "class": {
     "en": "Magma Leader",
-    "fr": "Leader Magma"
+    "fr": "Leader Magma",
+    "de": "Magma Boss",
+    "es": "Líder Magma",
+    "it": "Capo Magma"
    },
    "levelCapId": 27,
    "team": [
@@ -13875,7 +14056,8 @@
     "en": "Aqua Admin",
     "de": "Aqua-Vorstand",
     "fr": "Admin Aqua",
-    "it": "Idrotenente"
+    "it": "Idrotenente",
+    "es": "Admin. Aqua"
    },
    "levelCapId": 28,
    "team": [
@@ -13907,7 +14089,10 @@
    },
    "class": {
     "en": "Aqua Leader",
-    "fr": "Leader Aqua"
+    "fr": "Leader Aqua",
+    "de": "Aqua Boss",
+    "es": "Líder Aqua",
+    "it": "Capo Idro"
    },
    "levelCapId": 14,
    "team": [
@@ -14417,7 +14602,8 @@
     "en": "Leader",
     "de": "Arenaleiter",
     "fr": "Champion",
-    "it": "Capopalestra"
+    "it": "Capopalestra",
+    "es": "Líder de Gimnasio"
    },
    "levelCapId": 15,
    "team": [
@@ -14479,7 +14665,11 @@
     "en": "Bethany"
    },
    "class": {
-    "en": "Pokéfan"
+    "en": "Pokéfan",
+    "de": "Pokéfan",
+    "fr": "Pokéfan",
+    "es": "Pokéfan",
+    "it": "Pokéfan"
    },
    "team": [
     {
@@ -14522,7 +14712,11 @@
     "en": "Annika"
    },
    "class": {
-    "en": "Pokéfan"
+    "en": "Pokéfan",
+    "de": "Pokéfan",
+    "fr": "Pokéfan",
+    "es": "Pokéfan",
+    "it": "Pokéfan"
    },
    "team": [
     {
@@ -16216,7 +16410,8 @@
     "en": "Elite Four",
     "de": "Top Vier",
     "fr": "Conseil 4",
-    "it": "Superquattro"
+    "it": "Superquattro",
+    "es": "Alto Mando"
    },
    "levelCapId": 17,
    "team": [
@@ -16281,7 +16476,8 @@
     "en": "Elite Four",
     "de": "Top Vier",
     "fr": "Conseil 4",
-    "it": "Superquattro"
+    "it": "Superquattro",
+    "es": "Alto Mando"
    },
    "levelCapId": 18,
    "team": [
@@ -16346,7 +16542,8 @@
     "en": "Elite Four",
     "de": "Top Vier",
     "fr": "Conseil 4",
-    "it": "Superquattro"
+    "it": "Superquattro",
+    "es": "Alto Mando"
    },
    "levelCapId": 19,
    "team": [
@@ -16411,7 +16608,8 @@
     "en": "Elite Four",
     "de": "Top Vier",
     "fr": "Conseil 4",
-    "it": "Superquattro"
+    "it": "Superquattro",
+    "es": "Alto Mando"
    },
    "levelCapId": 20,
    "team": [
@@ -16476,7 +16674,8 @@
     "en": "Champion",
     "de": "Champ",
     "fr": "Maître",
-    "it": "Campione"
+    "it": "Campione",
+    "es": "Campeón"
    },
    "levelCapId": 21,
    "team": [
@@ -17058,7 +17257,11 @@
     "en": "Wally"
    },
    "class": {
-    "en": "Pokémon Trainer"
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur de Pokémon",
+    "es": "Entrenador Pokémon",
+    "it": "Allenatore"
    },
    "levelCapId": 16,
    "team": [
@@ -17187,7 +17390,11 @@
     "en": "Wally"
    },
    "class": {
-    "en": "Pokémon Trainer"
+    "en": "Pokémon Trainer",
+    "de": "Pokémon-Trainer",
+    "fr": "Dresseur de Pokémon",
+    "es": "Entrenador Pokémon",
+    "it": "Allenatore"
    },
    "team": [
     {

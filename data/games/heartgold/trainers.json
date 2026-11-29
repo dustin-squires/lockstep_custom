@@ -192,7 +192,8 @@
     "en": "Medium",
     "de": "Medium",
     "fr": "Médium",
-    "es": "Mentalista"
+    "es": "Mentalista",
+    "it": "Sensitiva"
    },
    "team": [
     {
@@ -794,7 +795,10 @@
    },
    "class": {
     "en": "Elder",
-    "de": "Weisester"
+    "de": "Weisester",
+    "fr": "Ancien",
+    "es": "Anciano",
+    "it": "Anziano"
    },
    "levelCapId": 2,
    "team": [
@@ -1702,7 +1706,10 @@
    },
    "class": {
     "en": "Rival",
-    "de": "Rivale"
+    "de": "Rivale",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
    },
    "levelCapId": 6,
    "variant": "starter-water",
@@ -1755,7 +1762,10 @@
    },
    "class": {
     "en": "Rival",
-    "de": "Rivale"
+    "de": "Rivale",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
    },
    "levelCapId": 6,
    "variant": "starter-grass",
@@ -1808,7 +1818,10 @@
    },
    "class": {
     "en": "Rival",
-    "de": "Rivale"
+    "de": "Rivale",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
    },
    "levelCapId": 6,
    "variant": "starter-fire",
@@ -3387,7 +3400,10 @@
    },
    "class": {
     "en": "Rival",
-    "de": "Rivale"
+    "de": "Rivale",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
    },
    "levelCapId": 16,
    "variant": "starter-water",
@@ -3464,7 +3480,10 @@
    },
    "class": {
     "en": "Rival",
-    "de": "Rivale"
+    "de": "Rivale",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
    },
    "levelCapId": 16,
    "variant": "starter-grass",
@@ -3541,7 +3560,10 @@
    },
    "class": {
     "en": "Rival",
-    "de": "Rivale"
+    "de": "Rivale",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
    },
    "levelCapId": 16,
    "variant": "starter-fire",
@@ -4134,7 +4156,8 @@
     "en": "Medium",
     "de": "Medium",
     "fr": "Médium",
-    "es": "Mentalista"
+    "es": "Mentalista",
+    "it": "Sensitiva"
    },
    "team": [
     {
@@ -4612,7 +4635,10 @@
    },
    "class": {
     "en": "Rival",
-    "de": "Rivale"
+    "de": "Rivale",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
    },
    "levelCapId": 1,
    "variant": "starter-grass",
@@ -4639,7 +4665,10 @@
    },
    "class": {
     "en": "Rival",
-    "de": "Rivale"
+    "de": "Rivale",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
    },
    "levelCapId": 1,
    "variant": "starter-fire",
@@ -4666,7 +4695,10 @@
    },
    "class": {
     "en": "Rival",
-    "de": "Rivale"
+    "de": "Rivale",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
    },
    "levelCapId": 1,
    "variant": "starter-water",
@@ -4842,7 +4874,8 @@
     "en": "Medium",
     "de": "Medium",
     "fr": "Médium",
-    "es": "Mentalista"
+    "es": "Mentalista",
+    "it": "Sensitiva"
    },
    "team": [
     {
@@ -5126,7 +5159,10 @@
    },
    "class": {
     "en": "Rival",
-    "de": "Rivale"
+    "de": "Rivale",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
    },
    "levelCapId": 8,
    "variant": "starter-water",
@@ -5191,7 +5227,10 @@
    },
    "class": {
     "en": "Rival",
-    "de": "Rivale"
+    "de": "Rivale",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
    },
    "levelCapId": 8,
    "variant": "starter-grass",
@@ -5256,7 +5295,10 @@
    },
    "class": {
     "en": "Rival",
-    "de": "Rivale"
+    "de": "Rivale",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
    },
    "levelCapId": 8,
    "variant": "starter-fire",
@@ -7450,7 +7492,8 @@
     "en": "Medium",
     "de": "Medium",
     "fr": "Médium",
-    "es": "Mentalista"
+    "es": "Mentalista",
+    "it": "Sensitiva"
    },
    "team": [
     {
@@ -8053,7 +8096,9 @@
    },
    "class": {
     "en": "Mystery Man",
-    "de": "Unbekannter"
+    "de": "Unbekannter",
+    "fr": "Mec Mystère",
+    "it": "Fantallenatore"
    },
    "levelCapId": 10,
    "team": [
@@ -8559,7 +8604,8 @@
     "en": "Boarder",
     "de": "Snowboarder",
     "es": "Snow-boarder",
-    "it": "Snowboarder"
+    "it": "Snowboarder",
+    "fr": "Surfeur"
    },
    "team": [
     {
@@ -8608,7 +8654,8 @@
     "en": "Boarder",
     "de": "Snowboarder",
     "es": "Snow-boarder",
-    "it": "Snowboarder"
+    "it": "Snowboarder",
+    "fr": "Surfeur"
    },
    "team": [
     {
@@ -10769,7 +10816,10 @@
    },
    "class": {
     "en": "Rival",
-    "de": "Rivale"
+    "de": "Rivale",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
    },
    "variant": "starter-grass",
    "team": [
@@ -11032,7 +11082,10 @@
    },
    "class": {
     "en": "Rival",
-    "de": "Rivale"
+    "de": "Rivale",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
    },
    "levelCapId": 23,
    "variant": "starter-water",
@@ -11121,7 +11174,10 @@
    },
    "class": {
     "en": "Rival",
-    "de": "Rivale"
+    "de": "Rivale",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
    },
    "levelCapId": 23,
    "variant": "starter-grass",
@@ -11210,7 +11266,10 @@
    },
    "class": {
     "en": "Rival",
-    "de": "Rivale"
+    "de": "Rivale",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
    },
    "levelCapId": 23,
    "variant": "starter-fire",
@@ -12108,7 +12167,8 @@
     "en": "Medium",
     "de": "Medium",
     "fr": "Médium",
-    "es": "Mentalista"
+    "es": "Mentalista",
+    "it": "Sensitiva"
    },
    "team": [
     {
@@ -14557,7 +14617,10 @@
    },
    "class": {
     "en": "Rival",
-    "de": "Rivale"
+    "de": "Rivale",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
    },
    "variant": "starter-fire",
    "team": [
@@ -16975,7 +17038,10 @@
    },
    "class": {
     "en": "Rival",
-    "de": "Rivale"
+    "de": "Rivale",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
    },
    "levelCapId": 35,
    "variant": "starter-water",
@@ -17064,7 +17130,10 @@
    },
    "class": {
     "en": "Rival",
-    "de": "Rivale"
+    "de": "Rivale",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
    },
    "levelCapId": 35,
    "variant": "starter-grass",
@@ -17153,7 +17222,10 @@
    },
    "class": {
     "en": "Rival",
-    "de": "Rivale"
+    "de": "Rivale",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
    },
    "levelCapId": 35,
    "variant": "starter-fire",
@@ -18839,7 +18911,8 @@
     "en": "Medium",
     "de": "Medium",
     "fr": "Médium",
-    "es": "Mentalista"
+    "es": "Mentalista",
+    "it": "Sensitiva"
    },
    "team": [
     {
@@ -18966,7 +19039,8 @@
     "en": "Boarder",
     "de": "Snowboarder",
     "es": "Snow-boarder",
-    "it": "Snowboarder"
+    "it": "Snowboarder",
+    "fr": "Surfeur"
    },
    "team": [
     {
@@ -19003,7 +19077,8 @@
     "en": "Boarder",
     "de": "Snowboarder",
     "es": "Snow-boarder",
-    "it": "Snowboarder"
+    "it": "Snowboarder",
+    "fr": "Surfeur"
    },
    "team": [
     {

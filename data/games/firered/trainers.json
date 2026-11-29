@@ -5,7 +5,11 @@
     "en": "Terry"
    },
    "class": {
-    "en": "Rival"
+    "en": "Rival",
+    "de": "Rivale",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
    },
    "levelCapId": 15,
    "variant": "starter-fire",
@@ -33,7 +37,11 @@
     "en": "Terry"
    },
    "class": {
-    "en": "Rival"
+    "en": "Rival",
+    "de": "Rivale",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
    },
    "levelCapId": 15,
    "variant": "starter-water",
@@ -61,7 +69,11 @@
     "en": "Terry"
    },
    "class": {
-    "en": "Rival"
+    "en": "Rival",
+    "de": "Rivale",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
    },
    "levelCapId": 15,
    "variant": "starter-grass",
@@ -89,7 +101,11 @@
     "en": "Terry"
    },
    "class": {
-    "en": "Rival"
+    "en": "Rival",
+    "de": "Rivale",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
    },
    "levelCapId": 22,
    "variant": "starter-fire",
@@ -161,7 +177,11 @@
     "en": "Terry"
    },
    "class": {
-    "en": "Rival"
+    "en": "Rival",
+    "de": "Rivale",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
    },
    "levelCapId": 22,
    "variant": "starter-water",
@@ -233,7 +253,11 @@
     "en": "Terry"
    },
    "class": {
-    "en": "Rival"
+    "en": "Rival",
+    "de": "Rivale",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
    },
    "levelCapId": 22,
    "variant": "starter-grass",
@@ -1951,7 +1975,8 @@
     "en": "Leader",
     "de": "Arenaleiter",
     "fr": "Champion",
-    "it": "Capopalestra"
+    "it": "Capopalestra",
+    "es": "Líder de Gimnasio"
    },
    "levelCapId": 3,
    "team": [
@@ -2495,7 +2520,11 @@
     "en": "Terry"
    },
    "class": {
-    "en": "Rival"
+    "en": "Rival",
+    "de": "Rivale",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
    },
    "levelCapId": 17,
    "variant": "starter-fire",
@@ -2547,7 +2576,11 @@
     "en": "Terry"
    },
    "class": {
-    "en": "Rival"
+    "en": "Rival",
+    "de": "Rivale",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
    },
    "levelCapId": 17,
    "variant": "starter-water",
@@ -2599,7 +2632,11 @@
     "en": "Terry"
    },
    "class": {
-    "en": "Rival"
+    "en": "Rival",
+    "de": "Rivale",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
    },
    "levelCapId": 17,
    "variant": "starter-grass",
@@ -2915,7 +2952,11 @@
     "en": "Hugo"
    },
    "class": {
-    "en": "Gamer"
+    "en": "Gamer",
+    "de": "Spieler",
+    "fr": "Croupier",
+    "es": "Jugón",
+    "it": "Rischiatutto"
    },
    "team": [
     {
@@ -2943,7 +2984,11 @@
     "en": "Jasper"
    },
    "class": {
-    "en": "Gamer"
+    "en": "Gamer",
+    "de": "Spieler",
+    "fr": "Croupier",
+    "es": "Jugón",
+    "it": "Rischiatutto"
    },
    "team": [
     {
@@ -2973,7 +3018,11 @@
     "en": "Dirk"
    },
    "class": {
-    "en": "Gamer"
+    "en": "Gamer",
+    "de": "Spieler",
+    "fr": "Croupier",
+    "es": "Jugón",
+    "it": "Rischiatutto"
    },
    "team": [
     {
@@ -3003,7 +3052,11 @@
     "en": "Darian"
    },
    "class": {
-    "en": "Gamer"
+    "en": "Gamer",
+    "de": "Spieler",
+    "fr": "Croupier",
+    "es": "Jugón",
+    "it": "Rischiatutto"
    },
    "team": [
     {
@@ -3035,7 +3088,11 @@
     "en": "Terry"
    },
    "class": {
-    "en": "Rival"
+    "en": "Rival",
+    "de": "Rivale",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
    },
    "levelCapId": 14,
    "variant": "starter-fire",
@@ -3055,7 +3112,11 @@
     "en": "Terry"
    },
    "class": {
-    "en": "Rival"
+    "en": "Rival",
+    "de": "Rivale",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
    },
    "levelCapId": 14,
    "variant": "starter-water",
@@ -3075,7 +3136,11 @@
     "en": "Terry"
    },
    "class": {
-    "en": "Rival"
+    "en": "Rival",
+    "de": "Rivale",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
    },
    "levelCapId": 14,
    "variant": "starter-grass",
@@ -3266,7 +3331,8 @@
     "en": "Leader",
     "de": "Arenaleiter",
     "fr": "Champion",
-    "it": "Capopalestra"
+    "it": "Capopalestra",
+    "es": "Líder de Gimnasio"
    },
    "levelCapId": 8,
    "team": [
@@ -3905,7 +3971,11 @@
     "en": "Mark"
    },
    "class": {
-    "en": "Pokémaniac"
+    "en": "Pokémaniac",
+    "de": "Pokémaniac",
+    "fr": "Pokémaniac",
+    "es": "Pokémaníaco",
+    "it": "Pokéfanatico"
    },
    "team": [
     {
@@ -3935,7 +4005,11 @@
     "en": "Herman"
    },
    "class": {
-    "en": "Pokémaniac"
+    "en": "Pokémaniac",
+    "de": "Pokémaniac",
+    "fr": "Pokémaniac",
+    "es": "Pokémaníaco",
+    "it": "Pokéfanatico"
    },
    "team": [
     {
@@ -4113,7 +4187,11 @@
     "en": "Cooper"
    },
    "class": {
-    "en": "Pokémaniac"
+    "en": "Pokémaniac",
+    "de": "Pokémaniac",
+    "fr": "Pokémaniac",
+    "es": "Pokémaníaco",
+    "it": "Pokéfanatico"
    },
    "team": [
     {
@@ -4153,7 +4231,11 @@
     "en": "Steve"
    },
    "class": {
-    "en": "Pokémaniac"
+    "en": "Pokémaniac",
+    "de": "Pokémaniac",
+    "fr": "Pokémaniac",
+    "es": "Pokémaníaco",
+    "it": "Pokéfanatico"
    },
    "team": [
     {
@@ -4183,7 +4265,11 @@
     "en": "Winston"
    },
    "class": {
-    "en": "Pokémaniac"
+    "en": "Pokémaniac",
+    "de": "Pokémaniac",
+    "fr": "Pokémaniac",
+    "es": "Pokémaníaco",
+    "it": "Pokéfanatico"
    },
    "team": [
     {
@@ -4203,7 +4289,11 @@
     "en": "Ashton"
    },
    "class": {
-    "en": "Pokémaniac"
+    "en": "Pokémaniac",
+    "de": "Pokémaniac",
+    "fr": "Pokémaniac",
+    "es": "Pokémaníaco",
+    "it": "Pokéfanatico"
    },
    "team": [
     {
@@ -5189,7 +5279,11 @@
     "en": "Stan"
    },
    "class": {
-    "en": "Gamer"
+    "en": "Gamer",
+    "de": "Spieler",
+    "fr": "Croupier",
+    "es": "Jugón",
+    "it": "Rischiatutto"
    },
    "team": [
     {
@@ -5560,7 +5654,8 @@
    "class": {
     "en": "Boss",
     "fr": "Boss",
-    "it": "Boss"
+    "it": "Boss",
+    "de": "Boss"
    },
    "levelCapId": 18,
    "team": [
@@ -6163,7 +6258,8 @@
     "en": "Leader",
     "de": "Arenaleiter",
     "fr": "Champion",
-    "it": "Capopalestra"
+    "it": "Capopalestra",
+    "es": "Líder de Gimnasio"
    },
    "levelCapId": 4,
    "team": [
@@ -6565,7 +6661,11 @@
     "en": "Terry"
    },
    "class": {
-    "en": "Rival"
+    "en": "Rival",
+    "de": "Rivale",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
    },
    "levelCapId": 19,
    "variant": "starter-fire",
@@ -6627,7 +6727,11 @@
     "en": "Terry"
    },
    "class": {
-    "en": "Rival"
+    "en": "Rival",
+    "de": "Rivale",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
    },
    "levelCapId": 19,
    "variant": "starter-water",
@@ -6687,7 +6791,11 @@
     "en": "Terry"
    },
    "class": {
-    "en": "Rival"
+    "en": "Rival",
+    "de": "Rivale",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
    },
    "levelCapId": 19,
    "variant": "starter-grass",
@@ -9182,7 +9290,8 @@
     "en": "Leader",
     "de": "Arenaleiter",
     "fr": "Champion",
-    "it": "Capopalestra"
+    "it": "Capopalestra",
+    "es": "Líder de Gimnasio"
    },
    "levelCapId": 5,
    "team": [
@@ -9292,7 +9401,11 @@
     "en": "Terry"
    },
    "class": {
-    "en": "Rival"
+    "en": "Rival",
+    "de": "Rivale",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
    },
    "levelCapId": 16,
    "variant": "starter-fire",
@@ -9340,7 +9453,11 @@
     "en": "Terry"
    },
    "class": {
-    "en": "Rival"
+    "en": "Rival",
+    "de": "Rivale",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
    },
    "levelCapId": 16,
    "variant": "starter-water",
@@ -9388,7 +9505,11 @@
     "en": "Terry"
    },
    "class": {
-    "en": "Rival"
+    "en": "Rival",
+    "de": "Rivale",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
    },
    "levelCapId": 16,
    "variant": "starter-grass",
@@ -9473,7 +9594,8 @@
     "en": "Leader",
     "de": "Arenaleiter",
     "fr": "Champion",
-    "it": "Capopalestra"
+    "it": "Capopalestra",
+    "es": "Líder de Gimnasio"
    },
    "levelCapId": 2,
    "team": [
@@ -10309,7 +10431,8 @@
    "class": {
     "en": "Boss",
     "fr": "Boss",
-    "it": "Boss"
+    "it": "Boss",
+    "de": "Boss"
    },
    "levelCapId": 21,
    "team": [
@@ -11149,7 +11272,8 @@
     "en": "Leader",
     "de": "Arenaleiter",
     "fr": "Champion",
-    "it": "Capopalestra"
+    "it": "Capopalestra",
+    "es": "Líder de Gimnasio"
    },
    "levelCapId": 6,
    "team": [
@@ -11200,7 +11324,11 @@
     "en": "Terry"
    },
    "class": {
-    "en": "Rival"
+    "en": "Rival",
+    "de": "Rivale",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
    },
    "levelCapId": 20,
    "variant": "starter-fire",
@@ -11262,7 +11390,11 @@
     "en": "Terry"
    },
    "class": {
-    "en": "Rival"
+    "en": "Rival",
+    "de": "Rivale",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
    },
    "levelCapId": 20,
    "variant": "starter-water",
@@ -11324,7 +11456,11 @@
     "en": "Terry"
    },
    "class": {
-    "en": "Rival"
+    "en": "Rival",
+    "de": "Rivale",
+    "fr": "Rival",
+    "es": "Rival",
+    "it": "Rivale"
    },
    "levelCapId": 20,
    "variant": "starter-grass",
@@ -12977,7 +13113,8 @@
     "en": "Leader",
     "de": "Arenaleiter",
     "fr": "Champion",
-    "it": "Capopalestra"
+    "it": "Capopalestra",
+    "es": "Líder de Gimnasio"
    },
    "levelCapId": 7,
    "team": [
@@ -13064,7 +13201,8 @@
     "en": "Leader",
     "de": "Arenaleiter",
     "fr": "Champion",
-    "it": "Capopalestra"
+    "it": "Capopalestra",
+    "es": "Líder de Gimnasio"
    },
    "levelCapId": 1,
    "team": [
@@ -14436,7 +14574,11 @@
     "en": "Dawson"
    },
    "class": {
-    "en": "Pokémaniac"
+    "en": "Pokémaniac",
+    "de": "Pokémaniac",
+    "fr": "Pokémaniac",
+    "es": "Pokémaníaco",
+    "it": "Pokéfanatico"
    },
    "team": [
     {
@@ -15022,7 +15164,8 @@
     "en": "Elite Four",
     "de": "Top Vier",
     "fr": "Conseil 4",
-    "it": "Superquattro"
+    "it": "Superquattro",
+    "es": "Alto Mando"
    },
    "levelCapId": 9,
    "team": [
@@ -15087,7 +15230,8 @@
     "en": "Elite Four",
     "de": "Top Vier",
     "fr": "Conseil 4",
-    "it": "Superquattro"
+    "it": "Superquattro",
+    "es": "Alto Mando"
    },
    "levelCapId": 10,
    "team": [
@@ -15152,7 +15296,8 @@
     "en": "Elite Four",
     "de": "Top Vier",
     "fr": "Conseil 4",
-    "it": "Superquattro"
+    "it": "Superquattro",
+    "es": "Alto Mando"
    },
    "levelCapId": 11,
    "team": [
@@ -15217,7 +15362,8 @@
     "en": "Elite Four",
     "de": "Top Vier",
     "fr": "Conseil 4",
-    "it": "Superquattro"
+    "it": "Superquattro",
+    "es": "Alto Mando"
    },
    "levelCapId": 12,
    "team": [
@@ -15282,7 +15428,8 @@
     "en": "Champion",
     "de": "Champ",
     "fr": "Maître",
-    "it": "Campione"
+    "it": "Campione",
+    "es": "Campeón"
    },
    "levelCapId": 13,
    "team": [
@@ -15357,7 +15504,8 @@
     "en": "Champion",
     "de": "Champ",
     "fr": "Maître",
-    "it": "Campione"
+    "it": "Campione",
+    "es": "Campeón"
    },
    "levelCapId": 13,
    "team": [
@@ -15432,7 +15580,8 @@
     "en": "Champion",
     "de": "Champ",
     "fr": "Maître",
-    "it": "Campione"
+    "it": "Campione",
+    "es": "Campeón"
    },
    "levelCapId": 13,
    "team": [
@@ -15504,7 +15653,11 @@
     "en": "Ray & Tyra"
    },
    "class": {
-    "en": "Cool Couple"
+    "en": "Cool Couple",
+    "de": "Primapaar",
+    "fr": "Couple Cool",
+    "es": "Pareja guay",
+    "it": "Coppiagiusta"
    },
    "double": true,
    "team": [
@@ -15538,7 +15691,8 @@
     "en": "Elite Four",
     "de": "Top Vier",
     "fr": "Conseil 4",
-    "it": "Superquattro"
+    "it": "Superquattro",
+    "es": "Alto Mando"
    },
    "team": [
     {
@@ -15602,7 +15756,8 @@
     "en": "Elite Four",
     "de": "Top Vier",
     "fr": "Conseil 4",
-    "it": "Superquattro"
+    "it": "Superquattro",
+    "es": "Alto Mando"
    },
    "team": [
     {
@@ -15666,7 +15821,8 @@
     "en": "Elite Four",
     "de": "Top Vier",
     "fr": "Conseil 4",
-    "it": "Superquattro"
+    "it": "Superquattro",
+    "es": "Alto Mando"
    },
    "team": [
     {
@@ -15730,7 +15886,8 @@
     "en": "Elite Four",
     "de": "Top Vier",
     "fr": "Conseil 4",
-    "it": "Superquattro"
+    "it": "Superquattro",
+    "es": "Alto Mando"
    },
    "team": [
     {
@@ -15794,7 +15951,8 @@
     "en": "Champion",
     "de": "Champ",
     "fr": "Maître",
-    "it": "Campione"
+    "it": "Campione",
+    "es": "Campeón"
    },
    "team": [
     {
@@ -15868,7 +16026,8 @@
     "en": "Champion",
     "de": "Champ",
     "fr": "Maître",
-    "it": "Campione"
+    "it": "Campione",
+    "es": "Campeón"
    },
    "team": [
     {
@@ -15942,7 +16101,8 @@
     "en": "Champion",
     "de": "Champ",
     "fr": "Maître",
-    "it": "Campione"
+    "it": "Campione",
+    "es": "Campeón"
    },
    "team": [
     {
@@ -16143,7 +16303,8 @@
    "class": {
     "en": "Painter",
     "fr": "Peintre",
-    "es": "Pintora"
+    "es": "Pintora",
+    "de": "Malerin"
    },
    "team": [
     {
@@ -16395,7 +16556,8 @@
    "class": {
     "en": "Painter",
     "fr": "Peintre",
-    "es": "Pintora"
+    "es": "Pintora",
+    "de": "Malerin"
    },
    "team": [
     {
@@ -16417,7 +16579,8 @@
    "class": {
     "en": "Painter",
     "fr": "Peintre",
-    "es": "Pintora"
+    "es": "Pintora",
+    "de": "Malerin"
    },
    "team": [
     {
@@ -17468,7 +17631,11 @@
     "en": "Hector"
    },
    "class": {
-    "en": "Pokémaniac"
+    "en": "Pokémaniac",
+    "de": "Pokémaniac",
+    "fr": "Pokémaniac",
+    "es": "Pokémaníaco",
+    "it": "Pokéfanatico"
    },
    "team": [
     {
@@ -18504,7 +18671,11 @@
     "en": "Lex & Nya"
    },
    "class": {
-    "en": "Cool Couple"
+    "en": "Cool Couple",
+    "de": "Primapaar",
+    "fr": "Couple Cool",
+    "es": "Pareja guay",
+    "it": "Coppiagiusta"
    },
    "double": true,
    "team": [
@@ -18605,7 +18776,8 @@
    "class": {
     "en": "Painter",
     "fr": "Peintre",
-    "es": "Pintora"
+    "es": "Pintora",
+    "de": "Malerin"
    },
    "team": [
     {

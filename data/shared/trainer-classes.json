@@ -1,5 +1,5 @@
 {
- "source": "trainer class names in French, Spanish and Italian (Generation 4, keyed by the English class) and in all five languages (Generations 1-3, keyed \"<generation>|<in-game English class>\"), from WikiDex, Poképédia and Pokémon Central; German for Generation 4 and for Ruby/Sapphire comes from the games themselves",
+ "source": "trainer class names in French, Spanish and Italian (Generation 4, keyed by the English class) and in all five languages (Generations 1-3, keyed \"<generation>|<in-game English class>\"), from WikiDex, Poképédia and Pokémon Central; German for Generation 4 and for Ruby/Sapphire comes from the games themselves; further classes (generations 2-5, keyed by the English class) from the same wikis",
  "generatedAt": "2026-11-28T20:23:07.000Z",
  "classes": {
   "Ace Trainer": {
@@ -60,7 +60,8 @@
   "Champion": {
    "fr": "Maître",
    "es": "Campeón",
-   "it": "Campione"
+   "it": "Campione",
+   "de": "Champ"
   },
   "Clown": {
    "fr": "Bouffon",
@@ -100,7 +101,8 @@
   "Elite Four": {
    "fr": "Conseil 4",
    "es": "Alto Mando",
-   "it": "Superquattro"
+   "it": "Superquattro",
+   "de": "Top Vier"
   },
   "Fisherman": {
    "fr": "Pêcheur",
@@ -155,7 +157,8 @@
   "Leader": {
    "fr": "Champion d'Arène",
    "es": "Líder de Gimnasio",
-   "it": "Capopalestra"
+   "it": "Capopalestra",
+   "de": "Arenaleiter"
   },
   "Ninja Boy": {
    "fr": "Ninja Fan",
@@ -180,7 +183,8 @@
   "Pokéfan": {
    "fr": "Pokéfan",
    "es": "Pokéfan",
-   "it": "Pokéfan"
+   "it": "Pokéfan",
+   "de": "Pokéfan"
   },
   "Pokémon Breeder": {
    "fr": "Éleveur",
@@ -195,7 +199,8 @@
   "Pokémon Trainer": {
    "fr": "Dresseur de Pokémon",
    "es": "Entrenador Pokémon",
-   "it": "Allenatore"
+   "it": "Allenatore",
+   "de": "Pokémon-Trainer"
   },
   "Policeman": {
    "fr": "Agent",
@@ -1288,6 +1293,255 @@
    "fr": "Stratège",
    "es": "Familia Estratega",
    "it": "Famiglia Vinci"
+  },
+  "Aqua Admin": {
+   "de": "Aqua-Vorstand",
+   "fr": "Admin Aqua",
+   "es": "Admin. Aqua",
+   "it": "Idrotenente"
+  },
+  "Aqua Leader": {
+   "de": "Aqua Boss",
+   "fr": "Leader Aqua",
+   "es": "Líder Aqua",
+   "it": "Capo Idro"
+  },
+  "Magma Admin": {
+   "de": "Magma-Vorstand",
+   "fr": "Admin Magma",
+   "es": "Admin. Magma",
+   "it": "Magmatenente"
+  },
+  "Magma Leader": {
+   "de": "Magma Boss",
+   "fr": "Leader Magma",
+   "es": "Líder Magma",
+   "it": "Capo Magma"
+  },
+  "Boss": {
+   "de": "Boss",
+   "fr": "Boss",
+   "it": "Capo"
+  },
+  "Cool Couple": {
+   "de": "Primapaar",
+   "fr": "Couple Cool",
+   "es": "Pareja guay",
+   "it": "Coppiagiusta"
+  },
+  "Gamer": {
+   "de": "Spieler",
+   "fr": "Croupier",
+   "es": "Jugón",
+   "it": "Rischiatutto"
+  },
+  "Painter": {
+   "de": "Malerin",
+   "fr": "Peintre",
+   "es": "Pintora"
+  },
+  "Rival": {
+   "de": "Rivale",
+   "fr": "Rival",
+   "es": "Rival",
+   "it": "Rivale"
+  },
+  "Pokémaniac": {
+   "de": "Pokémaniac",
+   "fr": "Pokémaniac",
+   "es": "Poké Maníaco",
+   "it": "Pokéfanatico"
+  },
+  "Boarder": {
+   "de": "Snowboarder",
+   "fr": "Surfeur",
+   "es": "Snow-boarder",
+   "it": "Snowboarder"
+  },
+  "Medium": {
+   "de": "Medium",
+   "fr": "Médium",
+   "es": "Mentalista",
+   "it": "Sensitiva"
+  },
+  "Mysticalman": {
+   "de": "Mystiker",
+   "fr": "Mystique",
+   "it": "Uomomito"
+  },
+  "Executive": {
+   "de": "Rocket-Vorstand",
+   "fr": "Commandant",
+   "it": "Generale Team Rocket"
+  },
+  "Elder": {
+   "de": "Weisester",
+   "fr": "Ancien",
+   "es": "Anciano",
+   "it": "Anziano"
+  },
+  "Mystery Man": {
+   "de": "Unbekannter",
+   "fr": "Mec Mystère",
+   "it": "Fantallenatore"
+  },
+  "Backers": {
+   "de": "Anhänger",
+   "fr": "Supporters",
+   "es": "Hinchas",
+   "it": "Fan"
+  },
+  "Backpacker": {
+   "de": "Backpacker",
+   "fr": "Randonneur",
+   "es": "Mochilero",
+   "it": "Giramondo"
+  },
+  "Baker": {
+   "de": "Bäckerin",
+   "fr": "Boulangère",
+   "es": "Pastelera",
+   "it": "Panettiera"
+  },
+  "Clerk ♂": {
+   "de": "Angestellter",
+   "fr": "Employé",
+   "es": "Empresario",
+   "it": "Affarista"
+  },
+  "Clerk ♀": {
+   "de": "Angestellte",
+   "fr": "Employée",
+   "es": "Oficinista",
+   "it": "Donna in carriera"
+  },
+  "Dancer": {
+   "de": "Tänzer",
+   "fr": "Danseur",
+   "es": "Breakdancer",
+   "it": "Ballerino"
+  },
+  "Depot Agent": {
+   "de": "Eisenbahner",
+   "fr": "Cheminot",
+   "es": "Ferroviario",
+   "it": "Ferroviario"
+  },
+  "Doctor": {
+   "de": "Doktor",
+   "fr": "Docteur",
+   "es": "Doctor",
+   "it": "Medico"
+  },
+  "GAME FREAK": {
+   "de": "GAME FREAK",
+   "fr": "GAME FREAK",
+   "it": "GAME FREAK"
+  },
+  "Harlequin": {
+   "de": "Kasper",
+   "fr": "Arlequin",
+   "es": "Arlequín",
+   "it": "Buffone"
+  },
+  "Hooligans": {
+   "de": "Rabauken",
+   "fr": "Loubards",
+   "es": "Pandilleros",
+   "it": "Teppisti"
+  },
+  "Hoopster": {
+   "de": "Basketballer",
+   "fr": "Basketteur",
+   "es": "Pívot",
+   "it": "Cestista"
+  },
+  "Infielder": {
+   "de": "Baseballer",
+   "fr": "Baseballeur",
+   "es": "Pitcher",
+   "it": "Battitore"
+  },
+  "Janitor": {
+   "de": "Hausmeister",
+   "fr": "Nettoyeur",
+   "es": "Limpiador",
+   "it": "Netturbino"
+  },
+  "Linebacker": {
+   "de": "Footballer",
+   "fr": "Quarterback",
+   "es": "Quarterback",
+   "it": "Quarterback"
+  },
+  "Motorcyclist": {
+   "de": "Bleifuß",
+   "fr": "Fan de Moto"
+  },
+  "Musician": {
+   "de": "Musiker",
+   "fr": "Musicien",
+   "es": "Cantautor",
+   "it": "Musicista"
+  },
+  "Nurse": {
+   "de": "Pflegerin",
+   "fr": "Infirmière",
+   "es": "Enfermera",
+   "it": "Infermiera"
+  },
+  "Nursery Aide": {
+   "de": "Erzieherin",
+   "fr": "Maîtresse",
+   "es": "Seño",
+   "it": "Maestrina"
+  },
+  "Pilot": {
+   "de": "Pilot",
+   "fr": "Pilote",
+   "es": "Piloto",
+   "it": "Pilota"
+  },
+  "Preschooler": {
+   "de": "Vorschüler",
+   "fr": "Petit",
+   "es": "Preescolar",
+   "it": "Bimbo"
+  },
+  "Smasher": {
+   "de": "Tennis-Ass",
+   "fr": "Tenniswoman",
+   "es": "Tenista",
+   "it": "Tennista"
+  },
+  "Socialite": {
+   "de": "Dame",
+   "fr": "Mondaine",
+   "es": "Marquesa",
+   "it": "Madame"
+  },
+  "Striker": {
+   "de": "Fußballer",
+   "fr": "Footballeur",
+   "es": "Delantero",
+   "it": "Calciatore"
+  },
+  "Subway Boss": {
+   "de": "Metromeister",
+   "fr": "Chef Métro",
+   "es": "Jefe Metro",
+   "it": "Capometrò"
+  },
+  "Team Plasma": {
+   "de": "Team Plasma Rüpel",
+   "fr": "Sbire de la Team Plasma",
+   "es": "Recluta del Equipo Plasma",
+   "it": "Seguace Plasma"
+  },
+  "The Riches": {
+   "de": "von Zaster",
+   "fr": "Colay-Monthé",
+   "it": "Borghese"
   }
  }
 }

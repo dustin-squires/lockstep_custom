@@ -205,7 +205,10 @@
    },
    "class": {
     "en": "Preschooler",
-    "de": "Vorschüler"
+    "de": "Vorschüler",
+    "fr": "Petit",
+    "es": "Preescolar",
+    "it": "Bimbo"
    },
    "team": [
     {
@@ -226,7 +229,10 @@
    },
    "class": {
     "en": "Preschooler",
-    "de": "Vorschülerin"
+    "de": "Vorschülerin",
+    "fr": "Petit",
+    "es": "Preescolar",
+    "it": "Bimbo"
    },
    "team": [
     {
@@ -282,7 +288,10 @@
    },
    "class": {
     "en": "Nursery Aide",
-    "de": "Erzieherin"
+    "de": "Erzieherin",
+    "fr": "Maîtresse",
+    "es": "Seño",
+    "it": "Maestrina"
    },
    "team": [
     {
@@ -507,7 +516,10 @@
    },
    "class": {
     "en": "Janitor",
-    "de": "Hausmeister"
+    "de": "Hausmeister",
+    "fr": "Nettoyeur",
+    "es": "Limpiador",
+    "it": "Netturbino"
    },
    "team": [
     {
@@ -768,7 +780,10 @@
    },
    "class": {
     "en": "Clerk ♀",
-    "de": "Angestellte"
+    "de": "Angestellte",
+    "fr": "Employé",
+    "es": "Empresario",
+    "it": "Affarista"
    },
    "team": [
     {
@@ -789,7 +804,10 @@
    },
    "class": {
     "en": "Infielder",
-    "de": "Baseballer"
+    "de": "Baseballer",
+    "fr": "Baseballeur",
+    "es": "Pitcher",
+    "it": "Battitore"
    },
    "team": [
     {
@@ -820,7 +838,9 @@
    },
    "class": {
     "en": "GAME FREAK",
-    "de": "GAME FREAK"
+    "de": "GAME FREAK",
+    "fr": "GAME FREAK",
+    "it": "GAME FREAK"
    },
    "team": [
     {
@@ -932,7 +952,9 @@
    },
    "class": {
     "en": "GAME FREAK",
-    "de": "GAME FREAK"
+    "de": "GAME FREAK",
+    "fr": "GAME FREAK",
+    "it": "GAME FREAK"
    },
    "team": [
     {
@@ -976,7 +998,10 @@
    },
    "class": {
     "en": "Clerk ♀",
-    "de": "Angestellte"
+    "de": "Angestellte",
+    "fr": "Employé",
+    "es": "Empresario",
+    "it": "Affarista"
    },
    "team": [
     {
@@ -997,7 +1022,10 @@
    },
    "class": {
     "en": "Clerk ♂",
-    "de": "Angestellter"
+    "de": "Angestellter",
+    "fr": "Employé",
+    "es": "Empresario",
+    "it": "Affarista"
    },
    "team": [
     {
@@ -1018,7 +1046,10 @@
    },
    "class": {
     "en": "Harlequin",
-    "de": "Kasper"
+    "de": "Kasper",
+    "fr": "Arlequin",
+    "es": "Arlequín",
+    "it": "Buffone"
    },
    "team": [
     {
@@ -1049,7 +1080,10 @@
    },
    "class": {
     "en": "Harlequin",
-    "de": "Kasper"
+    "de": "Kasper",
+    "fr": "Arlequin",
+    "es": "Arlequín",
+    "it": "Buffone"
    },
    "team": [
     {
@@ -1080,7 +1114,10 @@
    },
    "class": {
     "en": "Harlequin",
-    "de": "Kasper"
+    "de": "Kasper",
+    "fr": "Arlequin",
+    "es": "Arlequín",
+    "it": "Buffone"
    },
    "team": [
     {
@@ -1121,7 +1158,10 @@
    },
    "class": {
     "en": "Harlequin",
-    "de": "Kasper"
+    "de": "Kasper",
+    "fr": "Arlequin",
+    "es": "Arlequín",
+    "it": "Buffone"
    },
    "team": [
     {
@@ -1228,7 +1268,10 @@
    },
    "class": {
     "en": "Janitor",
-    "de": "Hausmeister"
+    "de": "Hausmeister",
+    "fr": "Nettoyeur",
+    "es": "Limpiador",
+    "it": "Netturbino"
    },
    "team": [
     {
@@ -1259,7 +1302,10 @@
    },
    "class": {
     "en": "Janitor",
-    "de": "Hausmeister"
+    "de": "Hausmeister",
+    "fr": "Nettoyeur",
+    "es": "Limpiador",
+    "it": "Netturbino"
    },
    "team": [
     {
@@ -1386,7 +1432,10 @@
    },
    "class": {
     "en": "Doctor",
-    "de": "Doktor"
+    "de": "Doktor",
+    "fr": "Docteur",
+    "es": "Doctor",
+    "it": "Medico"
    },
    "team": [
     {
@@ -1479,7 +1528,10 @@
    },
    "class": {
     "en": "Backpacker",
-    "de": "Backpacker"
+    "de": "Backpacker",
+    "fr": "Randonneur",
+    "es": "Mochilero",
+    "it": "Giramondo"
    },
    "team": [
     {
@@ -1500,7 +1552,10 @@
    },
    "class": {
     "en": "Backpacker",
-    "de": "Backpacker"
+    "de": "Backpacker",
+    "fr": "Randonneur",
+    "es": "Mochilero",
+    "it": "Giramondo"
    },
    "team": [
     {
@@ -1521,7 +1576,10 @@
    },
    "class": {
     "en": "Backpacker",
-    "de": "Backpackerin"
+    "de": "Backpackerin",
+    "fr": "Randonneur",
+    "es": "Mochilero",
+    "it": "Giramondo"
    },
    "team": [
     {
@@ -1542,7 +1600,10 @@
    },
    "class": {
     "en": "Backpacker",
-    "de": "Backpackerin"
+    "de": "Backpackerin",
+    "fr": "Randonneur",
+    "es": "Mochilero",
+    "it": "Giramondo"
    },
    "team": [
     {
@@ -1803,7 +1864,10 @@
    },
    "class": {
     "en": "Backpacker",
-    "de": "Backpacker"
+    "de": "Backpacker",
+    "fr": "Randonneur",
+    "es": "Mochilero",
+    "it": "Giramondo"
    },
    "team": [
     {
@@ -1988,7 +2052,10 @@
    },
    "class": {
     "en": "Hooligans",
-    "de": "Rabauken"
+    "de": "Rabauken",
+    "fr": "Loubards",
+    "es": "Pandilleros",
+    "it": "Teppisti"
    },
    "double": true,
    "team": [
@@ -2045,7 +2112,10 @@
    },
    "class": {
     "en": "Backpacker",
-    "de": "Backpacker"
+    "de": "Backpacker",
+    "fr": "Randonneur",
+    "es": "Mochilero",
+    "it": "Giramondo"
    },
    "team": [
     {
@@ -2076,7 +2146,10 @@
    },
    "class": {
     "en": "Backpacker",
-    "de": "Backpackerin"
+    "de": "Backpackerin",
+    "fr": "Randonneur",
+    "es": "Mochilero",
+    "it": "Giramondo"
    },
    "team": [
     {
@@ -2303,7 +2376,10 @@
    },
    "class": {
     "en": "Backpacker",
-    "de": "Backpacker"
+    "de": "Backpacker",
+    "fr": "Randonneur",
+    "es": "Mochilero",
+    "it": "Giramondo"
    },
    "team": [
     {
@@ -2324,7 +2400,10 @@
    },
    "class": {
     "en": "Backpacker",
-    "de": "Backpacker"
+    "de": "Backpacker",
+    "fr": "Randonneur",
+    "es": "Mochilero",
+    "it": "Giramondo"
    },
    "team": [
     {
@@ -2345,7 +2424,10 @@
    },
    "class": {
     "en": "Backpacker",
-    "de": "Backpackerin"
+    "de": "Backpackerin",
+    "fr": "Randonneur",
+    "es": "Mochilero",
+    "it": "Giramondo"
    },
    "team": [
     {
@@ -2366,7 +2448,10 @@
    },
    "class": {
     "en": "Backpacker",
-    "de": "Backpackerin"
+    "de": "Backpackerin",
+    "fr": "Randonneur",
+    "es": "Mochilero",
+    "it": "Giramondo"
    },
    "team": [
     {
@@ -2497,7 +2582,10 @@
    },
    "class": {
     "en": "Nurse",
-    "de": "Pflegerin"
+    "de": "Pflegerin",
+    "fr": "Infirmière",
+    "es": "Enfermera",
+    "it": "Infermiera"
    },
    "team": [
     {
@@ -2595,7 +2683,10 @@
    },
    "class": {
     "en": "Smasher",
-    "de": "Tennis-Ass"
+    "de": "Tennis-Ass",
+    "fr": "Tenniswoman",
+    "es": "Tenista",
+    "it": "Tennista"
    },
    "team": [
     {
@@ -2626,7 +2717,10 @@
    },
    "class": {
     "en": "Smasher",
-    "de": "Tennis-Ass"
+    "de": "Tennis-Ass",
+    "fr": "Tenniswoman",
+    "es": "Tenista",
+    "it": "Tennista"
    },
    "team": [
     {
@@ -2658,7 +2752,10 @@
    },
    "class": {
     "en": "Smasher",
-    "de": "Tennis-Ass"
+    "de": "Tennis-Ass",
+    "fr": "Tenniswoman",
+    "es": "Tenista",
+    "it": "Tennista"
    },
    "team": [
     {
@@ -2689,7 +2786,10 @@
    },
    "class": {
     "en": "Infielder",
-    "de": "Baseballer"
+    "de": "Baseballer",
+    "fr": "Baseballeur",
+    "es": "Pitcher",
+    "it": "Battitore"
    },
    "team": [
     {
@@ -2720,7 +2820,10 @@
    },
    "class": {
     "en": "Infielder",
-    "de": "Baseballer"
+    "de": "Baseballer",
+    "fr": "Baseballeur",
+    "es": "Pitcher",
+    "it": "Battitore"
    },
    "team": [
     {
@@ -2764,7 +2867,10 @@
    },
    "class": {
     "en": "Infielder",
-    "de": "Baseballer"
+    "de": "Baseballer",
+    "fr": "Baseballeur",
+    "es": "Pitcher",
+    "it": "Battitore"
    },
    "team": [
     {
@@ -2795,7 +2901,10 @@
    },
    "class": {
     "en": "Striker",
-    "de": "Fußballer"
+    "de": "Fußballer",
+    "fr": "Footballeur",
+    "es": "Delantero",
+    "it": "Calciatore"
    },
    "team": [
     {
@@ -2826,7 +2935,10 @@
    },
    "class": {
     "en": "Striker",
-    "de": "Fußballer"
+    "de": "Fußballer",
+    "fr": "Footballeur",
+    "es": "Delantero",
+    "it": "Calciatore"
    },
    "team": [
     {
@@ -2858,7 +2970,10 @@
    },
    "class": {
     "en": "Striker",
-    "de": "Fußballer"
+    "de": "Fußballer",
+    "fr": "Footballeur",
+    "es": "Delantero",
+    "it": "Calciatore"
    },
    "team": [
     {
@@ -2900,7 +3015,10 @@
    },
    "class": {
     "en": "Linebacker",
-    "de": "Footballer"
+    "de": "Footballer",
+    "fr": "Quarterback",
+    "es": "Quarterback",
+    "it": "Quarterback"
    },
    "team": [
     {
@@ -2922,7 +3040,10 @@
    },
    "class": {
     "en": "Linebacker",
-    "de": "Footballer"
+    "de": "Footballer",
+    "fr": "Quarterback",
+    "es": "Quarterback",
+    "it": "Quarterback"
    },
    "team": [
     {
@@ -2964,7 +3085,10 @@
    },
    "class": {
     "en": "Linebacker",
-    "de": "Footballer"
+    "de": "Footballer",
+    "fr": "Quarterback",
+    "es": "Quarterback",
+    "it": "Quarterback"
    },
    "team": [
     {
@@ -3005,7 +3129,10 @@
    },
    "class": {
     "en": "Hoopster",
-    "de": "Basketballer"
+    "de": "Basketballer",
+    "fr": "Basketteur",
+    "es": "Pívot",
+    "it": "Cestista"
    },
    "team": [
     {
@@ -3037,7 +3164,10 @@
    },
    "class": {
     "en": "Hoopster",
-    "de": "Basketballer"
+    "de": "Basketballer",
+    "fr": "Basketteur",
+    "es": "Pívot",
+    "it": "Cestista"
    },
    "team": [
     {
@@ -3068,7 +3198,10 @@
    },
    "class": {
     "en": "Hoopster",
-    "de": "Basketballer"
+    "de": "Basketballer",
+    "fr": "Basketteur",
+    "es": "Pívot",
+    "it": "Cestista"
    },
    "team": [
     {
@@ -3100,7 +3233,10 @@
    },
    "class": {
     "en": "Backers",
-    "de": "Anhänger"
+    "de": "Anhänger",
+    "fr": "Supporters",
+    "es": "Hinchas",
+    "it": "Fan"
    },
    "double": true,
    "team": [
@@ -3134,7 +3270,10 @@
    },
    "class": {
     "en": "Backers",
-    "de": "Anhänger"
+    "de": "Anhänger",
+    "fr": "Supporters",
+    "es": "Hinchas",
+    "it": "Fan"
    },
    "double": true,
    "team": [
@@ -3166,7 +3305,10 @@
    },
    "class": {
     "en": "Backers",
-    "de": "Anhänger"
+    "de": "Anhänger",
+    "fr": "Supporters",
+    "es": "Hinchas",
+    "it": "Fan"
    },
    "double": true,
    "team": [
@@ -3199,7 +3341,10 @@
    },
    "class": {
     "en": "Backers",
-    "de": "Anhänger"
+    "de": "Anhänger",
+    "fr": "Supporters",
+    "es": "Hinchas",
+    "it": "Fan"
    },
    "double": true,
    "team": [
@@ -3231,7 +3376,10 @@
    },
    "class": {
     "en": "Backers",
-    "de": "Anhänger"
+    "de": "Anhänger",
+    "fr": "Supporters",
+    "es": "Hinchas",
+    "it": "Fan"
    },
    "double": true,
    "team": [
@@ -3264,7 +3412,10 @@
    },
    "class": {
     "en": "Backers",
-    "de": "Anhänger"
+    "de": "Anhänger",
+    "fr": "Supporters",
+    "es": "Hinchas",
+    "it": "Fan"
    },
    "double": true,
    "team": [
@@ -3296,7 +3447,10 @@
    },
    "class": {
     "en": "Backers",
-    "de": "Anhänger"
+    "de": "Anhänger",
+    "fr": "Supporters",
+    "es": "Hinchas",
+    "it": "Fan"
    },
    "double": true,
    "team": [
@@ -3330,7 +3484,10 @@
    },
    "class": {
     "en": "Backers",
-    "de": "Anhänger"
+    "de": "Anhänger",
+    "fr": "Supporters",
+    "es": "Hinchas",
+    "it": "Fan"
    },
    "double": true,
    "team": [
@@ -3362,7 +3519,10 @@
    },
    "class": {
     "en": "Backers",
-    "de": "Anhänger"
+    "de": "Anhänger",
+    "fr": "Supporters",
+    "es": "Hinchas",
+    "it": "Fan"
    },
    "double": true,
    "team": [
@@ -3394,7 +3554,10 @@
    },
    "class": {
     "en": "Backers",
-    "de": "Anhänger"
+    "de": "Anhänger",
+    "fr": "Supporters",
+    "es": "Hinchas",
+    "it": "Fan"
    },
    "double": true,
    "team": [
@@ -3544,7 +3707,10 @@
    },
    "class": {
     "en": "Backers",
-    "de": "Anhänger"
+    "de": "Anhänger",
+    "fr": "Supporters",
+    "es": "Hinchas",
+    "it": "Fan"
    },
    "double": true,
    "team": [
@@ -3576,7 +3742,10 @@
    },
    "class": {
     "en": "Backpacker",
-    "de": "Backpacker"
+    "de": "Backpacker",
+    "fr": "Randonneur",
+    "es": "Mochilero",
+    "it": "Giramondo"
    },
    "team": [
     {
@@ -3597,7 +3766,10 @@
    },
    "class": {
     "en": "Backpacker",
-    "de": "Backpackerin"
+    "de": "Backpackerin",
+    "fr": "Randonneur",
+    "es": "Mochilero",
+    "it": "Giramondo"
    },
    "team": [
     {
@@ -3666,7 +3838,10 @@
    },
    "class": {
     "en": "Depot Agent",
-    "de": "Eisenbahner"
+    "de": "Eisenbahner",
+    "fr": "Cheminot",
+    "es": "Ferroviario",
+    "it": "Ferroviario"
    },
    "team": [
     {
@@ -3687,7 +3862,10 @@
    },
    "class": {
     "en": "Team Plasma",
-    "de": "Team Plasma"
+    "de": "Team Plasma",
+    "fr": "Sbire de la Team Plasma",
+    "es": "Recluta del Equipo Plasma",
+    "it": "Seguace Plasma"
    },
    "team": [
     {
@@ -3732,7 +3910,10 @@
    },
    "class": {
     "en": "Subway Boss",
-    "de": "Metromeister"
+    "de": "Metromeister",
+    "fr": "Chef Métro",
+    "es": "Jefe Metro",
+    "it": "Capometrò"
    },
    "levelCapId": 7,
    "team": [
@@ -3755,7 +3936,10 @@
    },
    "class": {
     "en": "Subway Boss",
-    "de": "Metromeister"
+    "de": "Metromeister",
+    "fr": "Chef Métro",
+    "es": "Jefe Metro",
+    "it": "Capometrò"
    },
    "levelCapId": 7,
    "team": [
@@ -3984,7 +4168,10 @@
    },
    "class": {
     "en": "Backers",
-    "de": "Anhänger"
+    "de": "Anhänger",
+    "fr": "Supporters",
+    "es": "Hinchas",
+    "it": "Fan"
    },
    "double": true,
    "team": [
@@ -4016,7 +4203,10 @@
    },
    "class": {
     "en": "Baker",
-    "de": "Bäckerin"
+    "de": "Bäckerin",
+    "fr": "Boulangère",
+    "es": "Pastelera",
+    "it": "Panettiera"
    },
    "team": [
     {
@@ -4071,7 +4261,10 @@
    },
    "class": {
     "en": "Dancer",
-    "de": "Tänzer"
+    "de": "Tänzer",
+    "fr": "Danseur",
+    "es": "Breakdancer",
+    "it": "Ballerino"
    },
    "team": [
     {
@@ -4092,7 +4285,10 @@
    },
    "class": {
     "en": "Musician",
-    "de": "Musiker"
+    "de": "Musiker",
+    "fr": "Musicien",
+    "es": "Cantautor",
+    "it": "Musicista"
    },
    "team": [
     {
@@ -4149,7 +4345,8 @@
    },
    "class": {
     "en": "Motorcyclist",
-    "de": "Bleifuß"
+    "de": "Bleifuß",
+    "fr": "Fan de Moto"
    },
    "team": [
     {
@@ -4449,7 +4646,8 @@
    },
    "class": {
     "en": "Motorcyclist",
-    "de": "Bleifuß"
+    "de": "Bleifuß",
+    "fr": "Fan de Moto"
    },
    "team": [
     {
@@ -5370,7 +5568,10 @@
    },
    "class": {
     "en": "Team Plasma",
-    "de": "Team Plasma"
+    "de": "Team Plasma",
+    "fr": "Sbire de la Team Plasma",
+    "es": "Recluta del Equipo Plasma",
+    "it": "Seguace Plasma"
    },
    "team": [
     {
@@ -5482,7 +5683,10 @@
    },
    "class": {
     "en": "Pilot",
-    "de": "Pilot"
+    "de": "Pilot",
+    "fr": "Pilote",
+    "es": "Piloto",
+    "it": "Pilota"
    },
    "team": [
     {
@@ -5503,7 +5707,10 @@
    },
    "class": {
     "en": "Pilot",
-    "de": "Pilot"
+    "de": "Pilot",
+    "fr": "Pilote",
+    "es": "Piloto",
+    "it": "Pilota"
    },
    "team": [
     {
@@ -5524,7 +5731,10 @@
    },
    "class": {
     "en": "Pilot",
-    "de": "Pilot"
+    "de": "Pilot",
+    "fr": "Pilote",
+    "es": "Piloto",
+    "it": "Pilota"
    },
    "team": [
     {
@@ -5545,7 +5755,10 @@
    },
    "class": {
     "en": "Pilot",
-    "de": "Pilot"
+    "de": "Pilot",
+    "fr": "Pilote",
+    "es": "Piloto",
+    "it": "Pilota"
    },
    "team": [
     {
@@ -5576,7 +5789,10 @@
    },
    "class": {
     "en": "Pilot",
-    "de": "Pilot"
+    "de": "Pilot",
+    "fr": "Pilote",
+    "es": "Piloto",
+    "it": "Pilota"
    },
    "team": [
     {
@@ -6180,7 +6396,10 @@
    },
    "class": {
     "en": "Doctor",
-    "de": "Doktor"
+    "de": "Doktor",
+    "fr": "Docteur",
+    "es": "Doctor",
+    "it": "Medico"
    },
    "team": [
     {
@@ -6302,7 +6521,10 @@
    },
    "class": {
     "en": "Nursery Aide",
-    "de": "Erzieherin"
+    "de": "Erzieherin",
+    "fr": "Maîtresse",
+    "es": "Seño",
+    "it": "Maestrina"
    },
    "team": [
     {
@@ -6333,7 +6555,10 @@
    },
    "class": {
     "en": "Preschooler",
-    "de": "Vorschüler"
+    "de": "Vorschüler",
+    "fr": "Petit",
+    "es": "Preescolar",
+    "it": "Bimbo"
    },
    "team": [
     {
@@ -6354,7 +6579,10 @@
    },
    "class": {
     "en": "Preschooler",
-    "de": "Vorschülerin"
+    "de": "Vorschülerin",
+    "fr": "Petit",
+    "es": "Preescolar",
+    "it": "Bimbo"
    },
    "team": [
     {
@@ -6413,7 +6641,10 @@
    },
    "class": {
     "en": "Harlequin",
-    "de": "Kasper"
+    "de": "Kasper",
+    "fr": "Arlequin",
+    "es": "Arlequín",
+    "it": "Buffone"
    },
    "team": [
     {
@@ -6435,7 +6666,10 @@
    },
    "class": {
     "en": "Harlequin",
-    "de": "Kasper"
+    "de": "Kasper",
+    "fr": "Arlequin",
+    "es": "Arlequín",
+    "it": "Buffone"
    },
    "team": [
     {
@@ -6518,7 +6752,10 @@
    },
    "class": {
     "en": "Nursery Aide",
-    "de": "Erzieherin"
+    "de": "Erzieherin",
+    "fr": "Maîtresse",
+    "es": "Seño",
+    "it": "Maestrina"
    },
    "team": [
     {
@@ -6573,7 +6810,10 @@
    },
    "class": {
     "en": "Clerk ♀",
-    "de": "Angestellte"
+    "de": "Angestellte",
+    "fr": "Employé",
+    "es": "Empresario",
+    "it": "Affarista"
    },
    "team": [
     {
@@ -6713,7 +6953,10 @@
    },
    "class": {
     "en": "Socialite",
-    "de": "Dame"
+    "de": "Dame",
+    "fr": "Mondaine",
+    "es": "Marquesa",
+    "it": "Madame"
    },
    "team": [
     {
@@ -6853,7 +7096,10 @@
    },
    "class": {
     "en": "Nurse",
-    "de": "Pflegerin"
+    "de": "Pflegerin",
+    "fr": "Infirmière",
+    "es": "Enfermera",
+    "it": "Infermiera"
    },
    "team": [
     {
@@ -6924,7 +7170,10 @@
    },
    "class": {
     "en": "Backpacker",
-    "de": "Backpacker"
+    "de": "Backpacker",
+    "fr": "Randonneur",
+    "es": "Mochilero",
+    "it": "Giramondo"
    },
    "team": [
     {
@@ -6956,7 +7205,10 @@
    },
    "class": {
     "en": "Backpacker",
-    "de": "Backpackerin"
+    "de": "Backpackerin",
+    "fr": "Randonneur",
+    "es": "Mochilero",
+    "it": "Giramondo"
    },
    "team": [
     {
@@ -7351,7 +7603,10 @@
    },
    "class": {
     "en": "Doctor",
-    "de": "Doktor"
+    "de": "Doktor",
+    "fr": "Docteur",
+    "es": "Doctor",
+    "it": "Medico"
    },
    "team": [
     {
@@ -7441,7 +7696,10 @@
    },
    "class": {
     "en": "Backpacker",
-    "de": "Backpacker"
+    "de": "Backpacker",
+    "fr": "Randonneur",
+    "es": "Mochilero",
+    "it": "Giramondo"
    },
    "team": [
     {
@@ -7473,7 +7731,10 @@
    },
    "class": {
     "en": "Backpacker",
-    "de": "Backpackerin"
+    "de": "Backpackerin",
+    "fr": "Randonneur",
+    "es": "Mochilero",
+    "it": "Giramondo"
    },
    "team": [
     {
@@ -7508,7 +7769,10 @@
    },
    "class": {
     "en": "Backpacker",
-    "de": "Backpacker"
+    "de": "Backpacker",
+    "fr": "Randonneur",
+    "es": "Mochilero",
+    "it": "Giramondo"
    },
    "team": [
     {
@@ -8602,7 +8866,10 @@
    },
    "class": {
     "en": "Team Plasma",
-    "de": "Team Plasma"
+    "de": "Team Plasma",
+    "fr": "Sbire de la Team Plasma",
+    "es": "Recluta del Equipo Plasma",
+    "it": "Seguace Plasma"
    },
    "levelCapId": 15,
    "team": [
@@ -8637,7 +8904,10 @@
    },
    "class": {
     "en": "Backers",
-    "de": "Anhänger"
+    "de": "Anhänger",
+    "fr": "Supporters",
+    "es": "Hinchas",
+    "it": "Fan"
    },
    "double": true,
    "team": [
@@ -8729,7 +8999,10 @@
    },
    "class": {
     "en": "Baker",
-    "de": "Bäckerin"
+    "de": "Bäckerin",
+    "fr": "Boulangère",
+    "es": "Pastelera",
+    "it": "Panettiera"
    },
    "team": [
     {
@@ -8825,7 +9098,10 @@
    },
    "class": {
     "en": "Hoopster",
-    "de": "Basketballer"
+    "de": "Basketballer",
+    "fr": "Basketteur",
+    "es": "Pívot",
+    "it": "Cestista"
    },
    "team": [
     {
@@ -8869,7 +9145,10 @@
    },
    "class": {
     "en": "Smasher",
-    "de": "Tennis-Ass"
+    "de": "Tennis-Ass",
+    "fr": "Tenniswoman",
+    "es": "Tenista",
+    "it": "Tennista"
    },
    "team": [
     {
@@ -8890,7 +9169,10 @@
    },
    "class": {
     "en": "Smasher",
-    "de": "Tennis-Ass"
+    "de": "Tennis-Ass",
+    "fr": "Tenniswoman",
+    "es": "Tenista",
+    "it": "Tennista"
    },
    "team": [
     {
@@ -8911,7 +9193,10 @@
    },
    "class": {
     "en": "Hoopster",
-    "de": "Basketballer"
+    "de": "Basketballer",
+    "fr": "Basketteur",
+    "es": "Pívot",
+    "it": "Cestista"
    },
    "team": [
     {
@@ -9148,7 +9433,10 @@
    },
    "class": {
     "en": "Hooligans",
-    "de": "Rabauken"
+    "de": "Rabauken",
+    "fr": "Loubards",
+    "es": "Pandilleros",
+    "it": "Teppisti"
    },
    "double": true,
    "team": [
@@ -9608,7 +9896,10 @@
    },
    "class": {
     "en": "Doctor",
-    "de": "Doktor"
+    "de": "Doktor",
+    "fr": "Docteur",
+    "es": "Doctor",
+    "it": "Medico"
    },
    "team": [
     {
@@ -9950,7 +10241,10 @@
    },
    "class": {
     "en": "Backpacker",
-    "de": "Backpackerin"
+    "de": "Backpackerin",
+    "fr": "Randonneur",
+    "es": "Mochilero",
+    "it": "Giramondo"
    },
    "team": [
     {
@@ -9982,7 +10276,10 @@
    },
    "class": {
     "en": "Backpacker",
-    "de": "Backpacker"
+    "de": "Backpacker",
+    "fr": "Randonneur",
+    "es": "Mochilero",
+    "it": "Giramondo"
    },
    "team": [
     {
@@ -10084,7 +10381,10 @@
    },
    "class": {
     "en": "Team Plasma",
-    "de": "Team Plasma"
+    "de": "Team Plasma",
+    "fr": "Sbire de la Team Plasma",
+    "es": "Recluta del Equipo Plasma",
+    "it": "Seguace Plasma"
    },
    "team": [
     {
@@ -10115,7 +10415,10 @@
    },
    "class": {
     "en": "Team Plasma",
-    "de": "Team Plasma"
+    "de": "Team Plasma",
+    "fr": "Sbire de la Team Plasma",
+    "es": "Recluta del Equipo Plasma",
+    "it": "Seguace Plasma"
    },
    "team": [
     {
@@ -10159,7 +10462,10 @@
    },
    "class": {
     "en": "Team Plasma",
-    "de": "Team Plasma"
+    "de": "Team Plasma",
+    "fr": "Sbire de la Team Plasma",
+    "es": "Recluta del Equipo Plasma",
+    "it": "Seguace Plasma"
    },
    "team": [
     {
@@ -10190,7 +10496,10 @@
    },
    "class": {
     "en": "Team Plasma",
-    "de": "Team Plasma"
+    "de": "Team Plasma",
+    "fr": "Sbire de la Team Plasma",
+    "es": "Recluta del Equipo Plasma",
+    "it": "Seguace Plasma"
    },
    "team": [
     {
@@ -10211,7 +10520,10 @@
    },
    "class": {
     "en": "Team Plasma",
-    "de": "Team Plasma"
+    "de": "Team Plasma",
+    "fr": "Sbire de la Team Plasma",
+    "es": "Recluta del Equipo Plasma",
+    "it": "Seguace Plasma"
    },
    "team": [
     {
@@ -10233,7 +10545,10 @@
    },
    "class": {
     "en": "Team Plasma",
-    "de": "Team Plasma"
+    "de": "Team Plasma",
+    "fr": "Sbire de la Team Plasma",
+    "es": "Recluta del Equipo Plasma",
+    "it": "Seguace Plasma"
    },
    "team": [
     {
@@ -10264,7 +10579,10 @@
    },
    "class": {
     "en": "Team Plasma",
-    "de": "Team Plasma"
+    "de": "Team Plasma",
+    "fr": "Sbire de la Team Plasma",
+    "es": "Recluta del Equipo Plasma",
+    "it": "Seguace Plasma"
    },
    "team": [
     {
@@ -10285,7 +10603,10 @@
    },
    "class": {
     "en": "Team Plasma",
-    "de": "Team Plasma"
+    "de": "Team Plasma",
+    "fr": "Sbire de la Team Plasma",
+    "es": "Recluta del Equipo Plasma",
+    "it": "Seguace Plasma"
    },
    "team": [
     {
@@ -10326,7 +10647,10 @@
    },
    "class": {
     "en": "Team Plasma",
-    "de": "Team Plasma"
+    "de": "Team Plasma",
+    "fr": "Sbire de la Team Plasma",
+    "es": "Recluta del Equipo Plasma",
+    "it": "Seguace Plasma"
    },
    "team": [
     {
@@ -10369,7 +10693,10 @@
    },
    "class": {
     "en": "Team Plasma",
-    "de": "Team Plasma"
+    "de": "Team Plasma",
+    "fr": "Sbire de la Team Plasma",
+    "es": "Recluta del Equipo Plasma",
+    "it": "Seguace Plasma"
    },
    "team": [
     {
@@ -10412,7 +10739,10 @@
    },
    "class": {
     "en": "Team Plasma",
-    "de": "Team Plasma"
+    "de": "Team Plasma",
+    "fr": "Sbire de la Team Plasma",
+    "es": "Recluta del Equipo Plasma",
+    "it": "Seguace Plasma"
    },
    "team": [
     {
@@ -10433,7 +10763,10 @@
    },
    "class": {
     "en": "Team Plasma",
-    "de": "Team Plasma"
+    "de": "Team Plasma",
+    "fr": "Sbire de la Team Plasma",
+    "es": "Recluta del Equipo Plasma",
+    "it": "Seguace Plasma"
    },
    "team": [
     {
@@ -10454,7 +10787,10 @@
    },
    "class": {
     "en": "Team Plasma",
-    "de": "Team Plasma"
+    "de": "Team Plasma",
+    "fr": "Sbire de la Team Plasma",
+    "es": "Recluta del Equipo Plasma",
+    "it": "Seguace Plasma"
    },
    "team": [
     {
@@ -10487,7 +10823,10 @@
    },
    "class": {
     "en": "Team Plasma",
-    "de": "Team Plasma"
+    "de": "Team Plasma",
+    "fr": "Sbire de la Team Plasma",
+    "es": "Recluta del Equipo Plasma",
+    "it": "Seguace Plasma"
    },
    "team": [
     {
@@ -10519,7 +10858,10 @@
    },
    "class": {
     "en": "Team Plasma",
-    "de": "Team Plasma"
+    "de": "Team Plasma",
+    "fr": "Sbire de la Team Plasma",
+    "es": "Recluta del Equipo Plasma",
+    "it": "Seguace Plasma"
    },
    "team": [
     {
@@ -10562,7 +10904,10 @@
    },
    "class": {
     "en": "Team Plasma",
-    "de": "Team Plasma"
+    "de": "Team Plasma",
+    "fr": "Sbire de la Team Plasma",
+    "es": "Recluta del Equipo Plasma",
+    "it": "Seguace Plasma"
    },
    "team": [
     {
@@ -10583,7 +10928,10 @@
    },
    "class": {
     "en": "Team Plasma",
-    "de": "Team Plasma"
+    "de": "Team Plasma",
+    "fr": "Sbire de la Team Plasma",
+    "es": "Recluta del Equipo Plasma",
+    "it": "Seguace Plasma"
    },
    "team": [
     {
@@ -10615,7 +10963,10 @@
    },
    "class": {
     "en": "Team Plasma",
-    "de": "Team Plasma"
+    "de": "Team Plasma",
+    "fr": "Sbire de la Team Plasma",
+    "es": "Recluta del Equipo Plasma",
+    "it": "Seguace Plasma"
    },
    "team": [
     {
@@ -10636,7 +10987,10 @@
    },
    "class": {
     "en": "Team Plasma",
-    "de": "Team Plasma"
+    "de": "Team Plasma",
+    "fr": "Sbire de la Team Plasma",
+    "es": "Recluta del Equipo Plasma",
+    "it": "Seguace Plasma"
    },
    "team": [
     {
@@ -10657,7 +11011,10 @@
    },
    "class": {
     "en": "Team Plasma",
-    "de": "Team Plasma"
+    "de": "Team Plasma",
+    "fr": "Sbire de la Team Plasma",
+    "es": "Recluta del Equipo Plasma",
+    "it": "Seguace Plasma"
    },
    "team": [
     {
@@ -10678,7 +11035,10 @@
    },
    "class": {
     "en": "Team Plasma",
-    "de": "Team Plasma"
+    "de": "Team Plasma",
+    "fr": "Sbire de la Team Plasma",
+    "es": "Recluta del Equipo Plasma",
+    "it": "Seguace Plasma"
    },
    "team": [
     {
@@ -10720,7 +11080,10 @@
    },
    "class": {
     "en": "Team Plasma",
-    "de": "Team Plasma"
+    "de": "Team Plasma",
+    "fr": "Sbire de la Team Plasma",
+    "es": "Recluta del Equipo Plasma",
+    "it": "Seguace Plasma"
    },
    "team": [
     {
@@ -10751,7 +11114,10 @@
    },
    "class": {
     "en": "Team Plasma",
-    "de": "Team Plasma"
+    "de": "Team Plasma",
+    "fr": "Sbire de la Team Plasma",
+    "es": "Recluta del Equipo Plasma",
+    "it": "Seguace Plasma"
    },
    "team": [
     {
@@ -10792,7 +11158,10 @@
    },
    "class": {
     "en": "Team Plasma",
-    "de": "Team Plasma"
+    "de": "Team Plasma",
+    "fr": "Sbire de la Team Plasma",
+    "es": "Recluta del Equipo Plasma",
+    "it": "Seguace Plasma"
    },
    "team": [
     {
@@ -10823,7 +11192,10 @@
    },
    "class": {
     "en": "Doctor",
-    "de": "Doktor"
+    "de": "Doktor",
+    "fr": "Docteur",
+    "es": "Doctor",
+    "it": "Medico"
    },
    "team": [
     {
@@ -10844,7 +11216,10 @@
    },
    "class": {
     "en": "Team Plasma",
-    "de": "Team Plasma"
+    "de": "Team Plasma",
+    "fr": "Sbire de la Team Plasma",
+    "es": "Recluta del Equipo Plasma",
+    "it": "Seguace Plasma"
    },
    "team": [
     {
@@ -10886,7 +11261,10 @@
    },
    "class": {
     "en": "Team Plasma",
-    "de": "Team Plasma"
+    "de": "Team Plasma",
+    "fr": "Sbire de la Team Plasma",
+    "es": "Recluta del Equipo Plasma",
+    "it": "Seguace Plasma"
    },
    "levelCapId": 20,
    "team": [
@@ -10935,7 +11313,10 @@
    },
    "class": {
     "en": "Team Plasma",
-    "de": "Team Plasma"
+    "de": "Team Plasma",
+    "fr": "Sbire de la Team Plasma",
+    "es": "Recluta del Equipo Plasma",
+    "it": "Seguace Plasma"
    },
    "levelCapId": 21,
    "team": [
@@ -10984,7 +11365,10 @@
    },
    "class": {
     "en": "Team Plasma",
-    "de": "Team Plasma"
+    "de": "Team Plasma",
+    "fr": "Sbire de la Team Plasma",
+    "es": "Recluta del Equipo Plasma",
+    "it": "Seguace Plasma"
    },
    "levelCapId": 22,
    "team": [
@@ -11056,7 +11440,10 @@
    },
    "class": {
     "en": "Team Plasma",
-    "de": "Team Plasma"
+    "de": "Team Plasma",
+    "fr": "Sbire de la Team Plasma",
+    "es": "Recluta del Equipo Plasma",
+    "it": "Seguace Plasma"
    },
    "levelCapId": 23,
    "team": [
@@ -12052,7 +12439,10 @@
    },
    "class": {
     "en": "Doctor",
-    "de": "Doktor"
+    "de": "Doktor",
+    "fr": "Docteur",
+    "es": "Doctor",
+    "it": "Medico"
    },
    "team": [
     {
@@ -12498,7 +12888,10 @@
    },
    "class": {
     "en": "Backpacker",
-    "de": "Backpackerin"
+    "de": "Backpackerin",
+    "fr": "Randonneur",
+    "es": "Mochilero",
+    "it": "Giramondo"
    },
    "team": [
     {
@@ -14032,7 +14425,10 @@
    },
    "class": {
     "en": "Backpacker",
-    "de": "Backpacker"
+    "de": "Backpacker",
+    "fr": "Randonneur",
+    "es": "Mochilero",
+    "it": "Giramondo"
    },
    "team": [
     {
@@ -14074,7 +14470,10 @@
    },
    "class": {
     "en": "Backpacker",
-    "de": "Backpackerin"
+    "de": "Backpackerin",
+    "fr": "Randonneur",
+    "es": "Mochilero",
+    "it": "Giramondo"
    },
    "team": [
     {
@@ -14143,7 +14542,10 @@
    },
    "class": {
     "en": "Socialite",
-    "de": "Dame"
+    "de": "Dame",
+    "fr": "Mondaine",
+    "es": "Marquesa",
+    "it": "Madame"
    },
    "team": [
     {
@@ -14356,7 +14758,10 @@
    },
    "class": {
     "en": "Backpacker",
-    "de": "Backpacker"
+    "de": "Backpacker",
+    "fr": "Randonneur",
+    "es": "Mochilero",
+    "it": "Giramondo"
    },
    "team": [
     {
@@ -14962,7 +15367,10 @@
    },
    "class": {
     "en": "Team Plasma",
-    "de": "Team Plasma"
+    "de": "Team Plasma",
+    "fr": "Sbire de la Team Plasma",
+    "es": "Recluta del Equipo Plasma",
+    "it": "Seguace Plasma"
    },
    "team": [
     {
@@ -15008,7 +15416,10 @@
    },
    "class": {
     "en": "Team Plasma",
-    "de": "Team Plasma"
+    "de": "Team Plasma",
+    "fr": "Sbire de la Team Plasma",
+    "es": "Recluta del Equipo Plasma",
+    "it": "Seguace Plasma"
    },
    "team": [
     {
@@ -15098,7 +15509,10 @@
    },
    "class": {
     "en": "Team Plasma",
-    "de": "Team Plasma"
+    "de": "Team Plasma",
+    "fr": "Sbire de la Team Plasma",
+    "es": "Recluta del Equipo Plasma",
+    "it": "Seguace Plasma"
    },
    "levelCapId": 17,
    "team": [
@@ -15147,7 +15561,10 @@
    },
    "class": {
     "en": "Team Plasma",
-    "de": "Team Plasma"
+    "de": "Team Plasma",
+    "fr": "Sbire de la Team Plasma",
+    "es": "Recluta del Equipo Plasma",
+    "it": "Seguace Plasma"
    },
    "levelCapId": 18,
    "team": [
@@ -15702,7 +16119,10 @@
    },
    "class": {
     "en": "Nurse",
-    "de": "Pflegerin"
+    "de": "Pflegerin",
+    "fr": "Infirmière",
+    "es": "Enfermera",
+    "it": "Infermiera"
    },
    "team": [
     {
@@ -16727,7 +17147,10 @@
    },
    "class": {
     "en": "Nursery Aide",
-    "de": "Erzieherin"
+    "de": "Erzieherin",
+    "fr": "Maîtresse",
+    "es": "Seño",
+    "it": "Maestrina"
    },
    "team": [
     {
@@ -16759,7 +17182,10 @@
    },
    "class": {
     "en": "Preschooler",
-    "de": "Vorschüler"
+    "de": "Vorschüler",
+    "fr": "Petit",
+    "es": "Preescolar",
+    "it": "Bimbo"
    },
    "team": [
     {
@@ -16790,7 +17216,10 @@
    },
    "class": {
     "en": "Preschooler",
-    "de": "Vorschüler"
+    "de": "Vorschüler",
+    "fr": "Petit",
+    "es": "Preescolar",
+    "it": "Bimbo"
    },
    "team": [
     {
@@ -16832,7 +17261,10 @@
    },
    "class": {
     "en": "Preschooler",
-    "de": "Vorschülerin"
+    "de": "Vorschülerin",
+    "fr": "Petit",
+    "es": "Preescolar",
+    "it": "Bimbo"
    },
    "team": [
     {
@@ -16913,7 +17345,10 @@
    },
    "class": {
     "en": "Nursery Aide",
-    "de": "Erzieherin"
+    "de": "Erzieherin",
+    "fr": "Maîtresse",
+    "es": "Seño",
+    "it": "Maestrina"
    },
    "team": [
     {
@@ -16944,7 +17379,10 @@
    },
    "class": {
     "en": "Preschooler",
-    "de": "Vorschüler"
+    "de": "Vorschüler",
+    "fr": "Petit",
+    "es": "Preescolar",
+    "it": "Bimbo"
    },
    "team": [
     {
@@ -17189,7 +17627,10 @@
    },
    "class": {
     "en": "Nursery Aide",
-    "de": "Erzieherin"
+    "de": "Erzieherin",
+    "fr": "Maîtresse",
+    "es": "Seño",
+    "it": "Maestrina"
    },
    "team": [
     {
@@ -17231,7 +17672,10 @@
    },
    "class": {
     "en": "Preschooler",
-    "de": "Vorschüler"
+    "de": "Vorschüler",
+    "fr": "Petit",
+    "es": "Preescolar",
+    "it": "Bimbo"
    },
    "team": [
     {
@@ -17262,7 +17706,10 @@
    },
    "class": {
     "en": "Preschooler",
-    "de": "Vorschülerin"
+    "de": "Vorschülerin",
+    "fr": "Petit",
+    "es": "Preescolar",
+    "it": "Bimbo"
    },
    "team": [
     {
@@ -17294,7 +17741,10 @@
    },
    "class": {
     "en": "Preschooler",
-    "de": "Vorschüler"
+    "de": "Vorschüler",
+    "fr": "Petit",
+    "es": "Preescolar",
+    "it": "Bimbo"
    },
    "team": [
     {
@@ -17442,7 +17892,10 @@
    },
    "class": {
     "en": "Backers",
-    "de": "Anhänger"
+    "de": "Anhänger",
+    "fr": "Supporters",
+    "es": "Hinchas",
+    "it": "Fan"
    },
    "double": true,
    "team": [
@@ -18444,7 +18897,10 @@
    },
    "class": {
     "en": "Backpacker",
-    "de": "Backpacker"
+    "de": "Backpacker",
+    "fr": "Randonneur",
+    "es": "Mochilero",
+    "it": "Giramondo"
    },
    "team": [
     {
@@ -18497,7 +18953,10 @@
    },
    "class": {
     "en": "Backpacker",
-    "de": "Backpackerin"
+    "de": "Backpackerin",
+    "fr": "Randonneur",
+    "es": "Mochilero",
+    "it": "Giramondo"
    },
    "team": [
     {
