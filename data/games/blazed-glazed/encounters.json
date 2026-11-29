@@ -1937,52 +1937,12 @@
   },
   {
    "method": "walk",
-   "pokemonId": 487,
-   "minLevel": 22,
-   "maxLevel": 26,
-   "chance": 49,
-   "area": {
-    "en": "Area 4"
-   }
-  },
-  {
-   "method": "walk",
-   "pokemonId": 81,
-   "minLevel": 22,
-   "maxLevel": 26,
-   "chance": 49,
-   "area": {
-    "en": "Area 4"
-   }
-  },
-  {
-   "method": "walk",
-   "pokemonId": 485,
-   "minLevel": 26,
-   "maxLevel": 26,
-   "chance": 1,
-   "area": {
-    "en": "Area 4"
-   }
-  },
-  {
-   "method": "walk",
-   "pokemonId": 82,
-   "minLevel": 26,
-   "maxLevel": 26,
-   "chance": 1,
-   "area": {
-    "en": "Area 4"
-   }
-  },
-  {
-   "method": "walk",
    "pokemonId": 353,
    "minLevel": 22,
    "maxLevel": 29,
    "chance": 90,
    "area": {
-    "en": "Area 5"
+    "en": "Area 4"
    }
   },
   {
@@ -1992,7 +1952,7 @@
    "maxLevel": 29,
    "chance": 10,
    "area": {
-    "en": "Area 5"
+    "en": "Area 4"
    }
   },
   {
@@ -2002,7 +1962,7 @@
    "maxLevel": 28,
    "chance": 40,
    "area": {
-    "en": "Area 6"
+    "en": "Area 5"
    }
   },
   {
@@ -2012,7 +1972,7 @@
    "maxLevel": 29,
    "chance": 30,
    "area": {
-    "en": "Area 6"
+    "en": "Area 5"
    }
   },
   {
@@ -2022,7 +1982,7 @@
    "maxLevel": 24,
    "chance": 15,
    "area": {
-    "en": "Area 6"
+    "en": "Area 5"
    }
   },
   {
@@ -2032,7 +1992,7 @@
    "maxLevel": 22,
    "chance": 5,
    "area": {
-    "en": "Area 6"
+    "en": "Area 5"
    }
   },
   {
@@ -2042,7 +2002,7 @@
    "maxLevel": 27,
    "chance": 5,
    "area": {
-    "en": "Area 6"
+    "en": "Area 5"
    }
   },
   {
@@ -2052,7 +2012,7 @@
    "maxLevel": 29,
    "chance": 5,
    "area": {
-    "en": "Area 6"
+    "en": "Area 5"
    }
   },
   {
@@ -2062,7 +2022,7 @@
    "maxLevel": 45,
    "chance": 34,
    "area": {
-    "en": "Area 7"
+    "en": "Area 6"
    }
   },
   {
@@ -2072,7 +2032,7 @@
    "maxLevel": 45,
    "chance": 34,
    "area": {
-    "en": "Area 7"
+    "en": "Area 6"
    }
   },
   {
@@ -2082,7 +2042,7 @@
    "maxLevel": 45,
    "chance": 32,
    "area": {
-    "en": "Area 7"
+    "en": "Area 6"
    }
   },
   {
@@ -2092,7 +2052,7 @@
    "maxLevel": 35,
    "chance": 30,
    "area": {
-    "en": "Area 8"
+    "en": "Area 7"
    }
   },
   {
@@ -2102,7 +2062,7 @@
    "maxLevel": 35,
    "chance": 25,
    "area": {
-    "en": "Area 8"
+    "en": "Area 7"
    }
   },
   {
@@ -2112,7 +2072,7 @@
    "maxLevel": 35,
    "chance": 20,
    "area": {
-    "en": "Area 8"
+    "en": "Area 7"
    }
   },
   {
@@ -2122,7 +2082,7 @@
    "maxLevel": 36,
    "chance": 10,
    "area": {
-    "en": "Area 8"
+    "en": "Area 7"
    }
   },
   {
@@ -2132,7 +2092,7 @@
    "maxLevel": 35,
    "chance": 10,
    "area": {
-    "en": "Area 8"
+    "en": "Area 7"
    }
   },
   {
@@ -2142,7 +2102,7 @@
    "maxLevel": 34,
    "chance": 5,
    "area": {
-    "en": "Area 8"
+    "en": "Area 7"
    }
   },
   {
@@ -2152,7 +2112,7 @@
    "maxLevel": 35,
    "chance": 60,
    "area": {
-    "en": "Area 8"
+    "en": "Area 7"
    }
   },
   {
@@ -2162,7 +2122,7 @@
    "maxLevel": 35,
    "chance": 35,
    "area": {
-    "en": "Area 8"
+    "en": "Area 7"
    }
   },
   {
@@ -2172,7 +2132,7 @@
    "maxLevel": 35,
    "chance": 5,
    "area": {
-    "en": "Area 8"
+    "en": "Area 7"
    }
   },
   {
@@ -2182,7 +2142,7 @@
    "maxLevel": 36,
    "chance": 35,
    "area": {
-    "en": "Area 9"
+    "en": "Area 8"
    }
   },
   {
@@ -2192,7 +2152,7 @@
    "maxLevel": 30,
    "chance": 20,
    "area": {
-    "en": "Area 9"
+    "en": "Area 8"
    }
   },
   {
@@ -2202,7 +2162,7 @@
    "maxLevel": 35,
    "chance": 10,
    "area": {
-    "en": "Area 9"
+    "en": "Area 8"
    }
   },
   {
@@ -2212,7 +2172,7 @@
    "maxLevel": 35,
    "chance": 5,
    "area": {
-    "en": "Area 9"
+    "en": "Area 8"
    }
   },
   {
@@ -2222,7 +2182,7 @@
    "maxLevel": 30,
    "chance": 5,
    "area": {
-    "en": "Area 9"
+    "en": "Area 8"
    }
   },
   {
@@ -2232,7 +2192,7 @@
    "maxLevel": 30,
    "chance": 60,
    "area": {
-    "en": "Area 9"
+    "en": "Area 8"
    }
   },
   {
@@ -2242,7 +2202,7 @@
    "maxLevel": 35,
    "chance": 30,
    "area": {
-    "en": "Area 9"
+    "en": "Area 8"
    }
   },
   {
@@ -2252,7 +2212,7 @@
    "maxLevel": 35,
    "chance": 10,
    "area": {
-    "en": "Area 9"
+    "en": "Area 8"
    }
   },
   {
@@ -2262,7 +2222,7 @@
    "maxLevel": 28,
    "chance": 50,
    "area": {
-    "en": "Area 10"
+    "en": "Area 9"
    }
   },
   {
@@ -2272,7 +2232,7 @@
    "maxLevel": 25,
    "chance": 30,
    "area": {
-    "en": "Area 10"
+    "en": "Area 9"
    }
   },
   {
@@ -2282,7 +2242,7 @@
    "maxLevel": 30,
    "chance": 14,
    "area": {
-    "en": "Area 10"
+    "en": "Area 9"
    }
   },
   {
@@ -2292,7 +2252,7 @@
    "maxLevel": 30,
    "chance": 6,
    "area": {
-    "en": "Area 10"
+    "en": "Area 9"
    }
   },
   {
@@ -2302,7 +2262,7 @@
    "maxLevel": 35,
    "chance": 90,
    "area": {
-    "en": "Area 11"
+    "en": "Area 10"
    }
   },
   {
@@ -2312,7 +2272,7 @@
    "maxLevel": 36,
    "chance": 10,
    "area": {
-    "en": "Area 11"
+    "en": "Area 10"
    }
   },
   {
@@ -2322,7 +2282,7 @@
    "maxLevel": 34,
    "chance": 60,
    "area": {
-    "en": "Area 12"
+    "en": "Area 11"
    }
   },
   {
@@ -2332,7 +2292,7 @@
    "maxLevel": 34,
    "chance": 30,
    "area": {
-    "en": "Area 12"
+    "en": "Area 11"
    }
   },
   {
@@ -2342,7 +2302,7 @@
    "maxLevel": 36,
    "chance": 10,
    "area": {
-    "en": "Area 12"
+    "en": "Area 11"
    }
   },
   {
@@ -2352,7 +2312,7 @@
    "maxLevel": 32,
    "chance": 50,
    "area": {
-    "en": "Area 13"
+    "en": "Area 12"
    }
   },
   {
@@ -2362,7 +2322,7 @@
    "maxLevel": 32,
    "chance": 45,
    "area": {
-    "en": "Area 13"
+    "en": "Area 12"
    }
   },
   {
@@ -2372,7 +2332,7 @@
    "maxLevel": 32,
    "chance": 5,
    "area": {
-    "en": "Area 13"
+    "en": "Area 12"
    }
   }
  ],
@@ -5165,42 +5125,12 @@
  "34": [
   {
    "method": "walk",
-   "pokemonId": 41,
-   "minLevel": 30,
-   "maxLevel": 34,
-   "chance": 60,
-   "area": {
-    "en": "Area 1"
-   }
-  },
-  {
-   "method": "walk",
-   "pokemonId": 302,
-   "minLevel": 30,
-   "maxLevel": 34,
-   "chance": 30,
-   "area": {
-    "en": "Area 1"
-   }
-  },
-  {
-   "method": "walk",
-   "pokemonId": 42,
-   "minLevel": 33,
-   "maxLevel": 36,
-   "chance": 10,
-   "area": {
-    "en": "Area 1"
-   }
-  },
-  {
-   "method": "walk",
    "pokemonId": 10011,
    "minLevel": 26,
    "maxLevel": 32,
    "chance": 50,
    "area": {
-    "en": "Area 2"
+    "en": "Area 1"
    }
   },
   {
@@ -5210,7 +5140,7 @@
    "maxLevel": 32,
    "chance": 25,
    "area": {
-    "en": "Area 2"
+    "en": "Area 1"
    }
   },
   {
@@ -5220,7 +5150,7 @@
    "maxLevel": 26,
    "chance": 20,
    "area": {
-    "en": "Area 2"
+    "en": "Area 1"
    }
   },
   {
@@ -5230,7 +5160,7 @@
    "maxLevel": 32,
    "chance": 5,
    "area": {
-    "en": "Area 2"
+    "en": "Area 1"
    }
   },
   {
@@ -5240,7 +5170,7 @@
    "maxLevel": 35,
    "chance": 60,
    "area": {
-    "en": "Area 2"
+    "en": "Area 1"
    }
   },
   {
@@ -5250,7 +5180,7 @@
    "maxLevel": 35,
    "chance": 30,
    "area": {
-    "en": "Area 2"
+    "en": "Area 1"
    }
   },
   {
@@ -5260,7 +5190,7 @@
    "maxLevel": 35,
    "chance": 10,
    "area": {
-    "en": "Area 2"
+    "en": "Area 1"
    }
   },
   {
@@ -5270,7 +5200,7 @@
    "maxLevel": 10,
    "chance": 70,
    "area": {
-    "en": "Area 2"
+    "en": "Area 1"
    }
   },
   {
@@ -5280,7 +5210,7 @@
    "maxLevel": 10,
    "chance": 30,
    "area": {
-    "en": "Area 2"
+    "en": "Area 1"
    }
   },
   {
@@ -5290,7 +5220,7 @@
    "maxLevel": 30,
    "chance": 60,
    "area": {
-    "en": "Area 2"
+    "en": "Area 1"
    }
   },
   {
@@ -5300,7 +5230,7 @@
    "maxLevel": 30,
    "chance": 20,
    "area": {
-    "en": "Area 2"
+    "en": "Area 1"
    }
   },
   {
@@ -5310,7 +5240,7 @@
    "maxLevel": 30,
    "chance": 20,
    "area": {
-    "en": "Area 2"
+    "en": "Area 1"
    }
   },
   {
@@ -5320,7 +5250,7 @@
    "maxLevel": 45,
    "chance": 100,
    "area": {
-    "en": "Area 2"
+    "en": "Area 1"
    }
   },
   {
@@ -5330,7 +5260,7 @@
    "maxLevel": 35,
    "chance": 100,
    "area": {
-    "en": "Area 3"
+    "en": "Area 2"
    }
   },
   {
@@ -5340,7 +5270,7 @@
    "maxLevel": 10,
    "chance": 70,
    "area": {
-    "en": "Area 3"
+    "en": "Area 2"
    }
   },
   {
@@ -5350,7 +5280,7 @@
    "maxLevel": 10,
    "chance": 30,
    "area": {
-    "en": "Area 3"
+    "en": "Area 2"
    }
   },
   {
@@ -5360,7 +5290,7 @@
    "maxLevel": 30,
    "chance": 100,
    "area": {
-    "en": "Area 3"
+    "en": "Area 2"
    }
   },
   {
@@ -5370,7 +5300,7 @@
    "maxLevel": 35,
    "chance": 80,
    "area": {
-    "en": "Area 3"
+    "en": "Area 2"
    }
   },
   {
@@ -5380,7 +5310,7 @@
    "maxLevel": 45,
    "chance": 20,
    "area": {
-    "en": "Area 3"
+    "en": "Area 2"
    }
   }
  ],
@@ -6312,31 +6242,113 @@
  "43": [
   {
    "method": "walk",
+   "pokemonId": 487,
+   "minLevel": 22,
+   "maxLevel": 26,
+   "chance": 49,
+   "area": {
+    "en": "Area 1"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 81,
+   "minLevel": 22,
+   "maxLevel": 26,
+   "chance": 49,
+   "area": {
+    "en": "Area 1"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 485,
+   "minLevel": 26,
+   "maxLevel": 26,
+   "chance": 1,
+   "area": {
+    "en": "Area 1"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 82,
+   "minLevel": 26,
+   "maxLevel": 26,
+   "chance": 1,
+   "area": {
+    "en": "Area 1"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 41,
+   "minLevel": 30,
+   "maxLevel": 34,
+   "chance": 60,
+   "area": {
+    "en": "Area 2"
+   }
+  },
+  {
+   "method": "walk",
    "pokemonId": 302,
    "minLevel": 30,
    "maxLevel": 34,
-   "chance": 40
+   "chance": 30,
+   "area": {
+    "en": "Area 2"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 42,
+   "minLevel": 33,
+   "maxLevel": 36,
+   "chance": 10,
+   "area": {
+    "en": "Area 2"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 302,
+   "minLevel": 30,
+   "maxLevel": 34,
+   "chance": 40,
+   "area": {
+    "en": "Area 3"
+   }
   },
   {
    "method": "walk",
    "pokemonId": 354,
    "minLevel": 31,
    "maxLevel": 34,
-   "chance": 35
+   "chance": 35,
+   "area": {
+    "en": "Area 3"
+   }
   },
   {
    "method": "walk",
    "pokemonId": 41,
    "minLevel": 30,
    "maxLevel": 30,
-   "chance": 20
+   "chance": 20,
+   "area": {
+    "en": "Area 3"
+   }
   },
   {
    "method": "walk",
    "pokemonId": 42,
    "minLevel": 35,
    "maxLevel": 36,
-   "chance": 5
+   "chance": 5,
+   "area": {
+    "en": "Area 3"
+   }
   }
  ],
  "44": [
@@ -11681,58 +11693,7 @@
    "chance": 2
   }
  ],
- "101": [
-  {
-   "method": "walk",
-   "pokemonId": 362,
-   "minLevel": 60,
-   "maxLevel": 60,
-   "chance": 20
-  },
-  {
-   "method": "walk",
-   "pokemonId": 478,
-   "minLevel": 60,
-   "maxLevel": 60,
-   "chance": 20
-  },
-  {
-   "method": "walk",
-   "pokemonId": 221,
-   "minLevel": 58,
-   "maxLevel": 58,
-   "chance": 20
-  },
-  {
-   "method": "walk",
-   "pokemonId": 42,
-   "minLevel": 50,
-   "maxLevel": 55,
-   "chance": 20
-  },
-  {
-   "method": "walk",
-   "pokemonId": 124,
-   "minLevel": 50,
-   "maxLevel": 55,
-   "chance": 10
-  },
-  {
-   "method": "walk",
-   "pokemonId": 473,
-   "minLevel": 59,
-   "maxLevel": 59,
-   "chance": 5
-  },
-  {
-   "method": "walk",
-   "pokemonId": 306,
-   "minLevel": 60,
-   "maxLevel": 60,
-   "chance": 5
-  }
- ],
- "102": [
+ "100": [
   {
    "method": "walk",
    "pokemonId": 454,
@@ -11824,44 +11785,185 @@
    }
   },
   {
+   "method": "walk",
+   "pokemonId": 623,
+   "minLevel": 70,
+   "maxLevel": 70,
+   "chance": 20,
+   "area": {
+    "en": "Area 2"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 28,
+   "minLevel": 70,
+   "maxLevel": 70,
+   "chance": 20,
+   "area": {
+    "en": "Area 2"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 42,
+   "minLevel": 55,
+   "maxLevel": 70,
+   "chance": 20,
+   "area": {
+    "en": "Area 2"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 612,
+   "minLevel": 70,
+   "maxLevel": 70,
+   "chance": 15,
+   "area": {
+    "en": "Area 2"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 208,
+   "minLevel": 65,
+   "maxLevel": 65,
+   "chance": 15,
+   "area": {
+    "en": "Area 2"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 169,
+   "minLevel": 60,
+   "maxLevel": 60,
+   "chance": 5,
+   "area": {
+    "en": "Area 2"
+   }
+  },
+  {
+   "method": "walk",
+   "pokemonId": 635,
+   "minLevel": 60,
+   "maxLevel": 60,
+   "chance": 5,
+   "area": {
+    "en": "Area 2"
+   }
+  },
+  {
+   "method": "surf",
+   "pokemonId": 130,
+   "minLevel": 60,
+   "maxLevel": 65,
+   "chance": 90,
+   "area": {
+    "en": "Area 2"
+   }
+  },
+  {
+   "method": "surf",
+   "pokemonId": 148,
+   "minLevel": 65,
+   "maxLevel": 65,
+   "chance": 9,
+   "area": {
+    "en": "Area 2"
+   }
+  },
+  {
+   "method": "surf",
+   "pokemonId": 149,
+   "minLevel": 65,
+   "maxLevel": 65,
+   "chance": 1,
+   "area": {
+    "en": "Area 2"
+   }
+  }
+ ],
+ "101": [
+  {
+   "method": "walk",
+   "pokemonId": 362,
+   "minLevel": 60,
+   "maxLevel": 60,
+   "chance": 20
+  },
+  {
+   "method": "walk",
+   "pokemonId": 478,
+   "minLevel": 60,
+   "maxLevel": 60,
+   "chance": 20
+  },
+  {
+   "method": "walk",
+   "pokemonId": 221,
+   "minLevel": 58,
+   "maxLevel": 58,
+   "chance": 20
+  },
+  {
+   "method": "walk",
+   "pokemonId": 42,
+   "minLevel": 50,
+   "maxLevel": 55,
+   "chance": 20
+  },
+  {
+   "method": "walk",
+   "pokemonId": 124,
+   "minLevel": 50,
+   "maxLevel": 55,
+   "chance": 10
+  },
+  {
+   "method": "walk",
+   "pokemonId": 473,
+   "minLevel": 59,
+   "maxLevel": 59,
+   "chance": 5
+  },
+  {
+   "method": "walk",
+   "pokemonId": 306,
+   "minLevel": 60,
+   "maxLevel": 60,
+   "chance": 5
+  }
+ ],
+ "102": [
+  {
    "method": "surf",
    "pokemonId": 55,
    "minLevel": 60,
    "maxLevel": 60,
-   "chance": 60,
-   "area": {
-    "en": "Area 2"
-   }
+   "chance": 60
   },
   {
    "method": "surf",
    "pokemonId": 119,
    "minLevel": 60,
    "maxLevel": 60,
-   "chance": 30,
-   "area": {
-    "en": "Area 2"
-   }
+   "chance": 30
   },
   {
    "method": "surf",
    "pokemonId": 367,
    "minLevel": 60,
    "maxLevel": 60,
-   "chance": 5,
-   "area": {
-    "en": "Area 2"
-   }
+   "chance": 5
   },
   {
    "method": "surf",
    "pokemonId": 368,
    "minLevel": 60,
    "maxLevel": 60,
-   "chance": 5,
-   "area": {
-    "en": "Area 2"
-   }
+   "chance": 5
   }
  ],
  "103": [
@@ -11957,112 +12059,12 @@
   },
   {
    "method": "walk",
-   "pokemonId": 623,
-   "minLevel": 70,
-   "maxLevel": 70,
-   "chance": 20,
-   "area": {
-    "en": "Area 10"
-   }
-  },
-  {
-   "method": "walk",
-   "pokemonId": 28,
-   "minLevel": 70,
-   "maxLevel": 70,
-   "chance": 20,
-   "area": {
-    "en": "Area 10"
-   }
-  },
-  {
-   "method": "walk",
-   "pokemonId": 42,
-   "minLevel": 55,
-   "maxLevel": 70,
-   "chance": 20,
-   "area": {
-    "en": "Area 10"
-   }
-  },
-  {
-   "method": "walk",
-   "pokemonId": 612,
-   "minLevel": 70,
-   "maxLevel": 70,
-   "chance": 15,
-   "area": {
-    "en": "Area 10"
-   }
-  },
-  {
-   "method": "walk",
-   "pokemonId": 208,
-   "minLevel": 65,
-   "maxLevel": 65,
-   "chance": 15,
-   "area": {
-    "en": "Area 10"
-   }
-  },
-  {
-   "method": "walk",
-   "pokemonId": 169,
-   "minLevel": 60,
-   "maxLevel": 60,
-   "chance": 5,
-   "area": {
-    "en": "Area 10"
-   }
-  },
-  {
-   "method": "walk",
-   "pokemonId": 635,
-   "minLevel": 60,
-   "maxLevel": 60,
-   "chance": 5,
-   "area": {
-    "en": "Area 10"
-   }
-  },
-  {
-   "method": "surf",
-   "pokemonId": 130,
-   "minLevel": 60,
-   "maxLevel": 65,
-   "chance": 90,
-   "area": {
-    "en": "Area 10"
-   }
-  },
-  {
-   "method": "surf",
-   "pokemonId": 148,
-   "minLevel": 65,
-   "maxLevel": 65,
-   "chance": 9,
-   "area": {
-    "en": "Area 10"
-   }
-  },
-  {
-   "method": "surf",
-   "pokemonId": 149,
-   "minLevel": 65,
-   "maxLevel": 65,
-   "chance": 1,
-   "area": {
-    "en": "Area 10"
-   }
-  },
-  {
-   "method": "walk",
    "pokemonId": 359,
    "minLevel": 60,
    "maxLevel": 65,
    "chance": 30,
    "area": {
-    "en": "Area 11"
+    "en": "Area 10"
    }
   },
   {
@@ -12072,7 +12074,7 @@
    "maxLevel": 65,
    "chance": 20,
    "area": {
-    "en": "Area 11"
+    "en": "Area 10"
    }
   },
   {
@@ -12082,7 +12084,7 @@
    "maxLevel": 65,
    "chance": 20,
    "area": {
-    "en": "Area 11"
+    "en": "Area 10"
    }
   },
   {
@@ -12092,7 +12094,7 @@
    "maxLevel": 60,
    "chance": 20,
    "area": {
-    "en": "Area 11"
+    "en": "Area 10"
    }
   },
   {
@@ -12102,7 +12104,7 @@
    "maxLevel": 60,
    "chance": 8,
    "area": {
-    "en": "Area 11"
+    "en": "Area 10"
    }
   },
   {
@@ -12112,7 +12114,7 @@
    "maxLevel": 60,
    "chance": 2,
    "area": {
-    "en": "Area 11"
+    "en": "Area 10"
    }
   }
  ],

@@ -25524,6 +25524,82 @@
   },
   {
    "name": {
+    "en": "Steven"
+   },
+   "class": {
+    "en": "Champion"
+   },
+   "team": [
+    {
+     "pokemonId": 376,
+     "level": 100,
+     "moves": [
+      "agility",
+      "meteor-mash",
+      "earthquake",
+      "explosion"
+     ],
+     "item": "lum-berry"
+    },
+    {
+     "pokemonId": 121,
+     "level": 100,
+     "moves": [
+      "psychic",
+      "hydro-pump",
+      "thunderbolt",
+      "ice-beam"
+     ],
+     "item": "lum-berry"
+    },
+    {
+     "pokemonId": 385,
+     "level": 100,
+     "moves": [
+      "meteor-mash",
+      "extrasensory",
+      "fire-punch",
+      "thunderbolt"
+     ],
+     "item": "lum-berry"
+    },
+    {
+     "pokemonId": 150,
+     "level": 100,
+     "moves": [
+      "psychic",
+      "shadow-ball",
+      "brick-break",
+      "flamethrower"
+     ],
+     "item": "lum-berry"
+    },
+    {
+     "pokemonId": 142,
+     "level": 100,
+     "moves": [
+      "sky-attack",
+      "earthquake",
+      "flamethrower",
+      "ancient-power"
+     ],
+     "item": "lum-berry"
+    },
+    {
+     "pokemonId": 386,
+     "level": 100,
+     "moves": [
+      "psycho-boost",
+      "superpower",
+      "shadow-ball",
+      "fire-punch"
+     ],
+     "item": "lum-berry"
+    }
+   ]
+  },
+  {
+   "name": {
     "en": "Dianne"
    },
    "class": {
@@ -26176,83 +26252,6 @@
       "recover"
      ],
      "item": "soul-dew"
-    }
-   ]
-  },
-  {
-   "name": {
-    "en": "Steven"
-   },
-   "class": {
-    "en": "Champion"
-   },
-   "levelCapId": 37,
-   "team": [
-    {
-     "pokemonId": 376,
-     "level": 100,
-     "moves": [
-      "agility",
-      "meteor-mash",
-      "earthquake",
-      "explosion"
-     ],
-     "item": "lum-berry"
-    },
-    {
-     "pokemonId": 121,
-     "level": 100,
-     "moves": [
-      "psychic",
-      "hydro-pump",
-      "thunderbolt",
-      "ice-beam"
-     ],
-     "item": "lum-berry"
-    },
-    {
-     "pokemonId": 385,
-     "level": 100,
-     "moves": [
-      "meteor-mash",
-      "extrasensory",
-      "fire-punch",
-      "thunderbolt"
-     ],
-     "item": "lum-berry"
-    },
-    {
-     "pokemonId": 150,
-     "level": 100,
-     "moves": [
-      "psychic",
-      "shadow-ball",
-      "brick-break",
-      "flamethrower"
-     ],
-     "item": "lum-berry"
-    },
-    {
-     "pokemonId": 142,
-     "level": 100,
-     "moves": [
-      "sky-attack",
-      "earthquake",
-      "flamethrower",
-      "ancient-power"
-     ],
-     "item": "lum-berry"
-    },
-    {
-     "pokemonId": 386,
-     "level": 100,
-     "moves": [
-      "psycho-boost",
-      "superpower",
-      "shadow-ball",
-      "fire-punch"
-     ],
-     "item": "lum-berry"
     }
    ]
   },

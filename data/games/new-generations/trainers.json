@@ -84,6 +84,79 @@
   },
   {
    "name": {
+    "en": "Giovanni"
+   },
+   "class": {
+    "en": "Leader"
+   },
+   "team": [
+    {
+     "pokemonId": 111,
+     "level": 77,
+     "moves": [
+      "take-down",
+      "rock-blast",
+      "scary-face",
+      "earthquake"
+     ],
+     "item": "sitrus-berry"
+    },
+    {
+     "pokemonId": 76,
+     "level": 80,
+     "moves": [
+      "head-smash"
+     ],
+     "item": "choice-band"
+    },
+    {
+     "pokemonId": 31,
+     "level": 78,
+     "moves": [
+      "body-slam",
+      "double-kick",
+      "sludge-bomb",
+      "earthquake"
+     ],
+     "item": "lum-berry"
+    },
+    {
+     "pokemonId": 34,
+     "level": 77,
+     "moves": [
+      "thrash",
+      "double-kick",
+      "sludge-bomb",
+      "earthquake"
+     ],
+     "item": "lum-berry"
+    },
+    {
+     "pokemonId": 51,
+     "level": 75,
+     "moves": [
+      "slash",
+      "mud-slap",
+      "head-smash",
+      "earthquake"
+     ],
+     "item": "lum-berry"
+    },
+    {
+     "pokemonId": 112,
+     "level": 80,
+     "moves": [
+      "take-down",
+      "rock-blast",
+      "hidden-power-grass",
+      "earthquake"
+     ],
+     "item": "leftovers"
+    }
+   ]
+  },
+  {
+   "name": {
     "en": "Samuel"
    },
    "class": {
@@ -436,132 +509,6 @@
   },
   {
    "name": {
-    "en": "Giovanni"
-   },
-   "class": {
-    "en": "Boss"
-   },
-   "levelCapId": 26,
-   "double": true,
-   "team": [
-    {
-     "pokemonId": 53,
-     "level": 80,
-     "moves": [
-      "fury-swipes",
-      "slash",
-      "fake-out",
-      "swagger"
-     ]
-    },
-    {
-     "pokemonId": 33,
-     "level": 65,
-     "moves": [
-      "helping-hand",
-      "fury-attack",
-      "flatter",
-      "shadow-rage"
-     ]
-    },
-    {
-     "pokemonId": 30,
-     "level": 65,
-     "moves": [
-      "sludge",
-      "fury-swipes",
-      "flatter",
-      "crunch"
-     ]
-    },
-    {
-     "pokemonId": 111,
-     "level": 65,
-     "moves": [
-      "shadow-rage",
-      "take-down",
-      "earthquake",
-      "megahorn"
-     ]
-    }
-   ]
-  },
-  {
-   "name": {
-    "en": "Giovanni"
-   },
-   "class": {
-    "en": "Leader"
-   },
-   "levelCapId": 26,
-   "team": [
-    {
-     "pokemonId": 111,
-     "level": 77,
-     "moves": [
-      "take-down",
-      "rock-blast",
-      "scary-face",
-      "earthquake"
-     ],
-     "item": "sitrus-berry"
-    },
-    {
-     "pokemonId": 76,
-     "level": 80,
-     "moves": [
-      "head-smash"
-     ],
-     "item": "choice-band"
-    },
-    {
-     "pokemonId": 31,
-     "level": 78,
-     "moves": [
-      "body-slam",
-      "double-kick",
-      "sludge-bomb",
-      "earthquake"
-     ],
-     "item": "lum-berry"
-    },
-    {
-     "pokemonId": 34,
-     "level": 77,
-     "moves": [
-      "thrash",
-      "double-kick",
-      "sludge-bomb",
-      "earthquake"
-     ],
-     "item": "lum-berry"
-    },
-    {
-     "pokemonId": 51,
-     "level": 75,
-     "moves": [
-      "slash",
-      "mud-slap",
-      "head-smash",
-      "earthquake"
-     ],
-     "item": "lum-berry"
-    },
-    {
-     "pokemonId": 112,
-     "level": 80,
-     "moves": [
-      "take-down",
-      "rock-blast",
-      "hidden-power-grass",
-      "earthquake"
-     ],
-     "item": "leftovers"
-    }
-   ]
-  },
-  {
-   "name": {
     "en": "Terry"
    },
    "class": {
@@ -631,159 +578,6 @@
       "spore",
       "recover",
       "submission"
-     ],
-     "item": "leftovers"
-    }
-   ]
-  },
-  {
-   "name": {
-    "en": "Terry"
-   },
-   "class": {
-    "en": "Rival"
-   },
-   "levelCapId": 29,
-   "team": [
-    {
-     "pokemonId": 210,
-     "level": 85,
-     "moves": [
-      "strength",
-      "brick-break",
-      "double-edge",
-      "curse"
-     ],
-     "item": "silk-scarf"
-    },
-    {
-     "pokemonId": 215,
-     "level": 85,
-     "moves": [
-      "feint-attack",
-      "ice-punch",
-      "cut",
-      "protect"
-     ],
-     "item": "black-glasses"
-    },
-    {
-     "pokemonId": 245,
-     "level": 85,
-     "moves": [
-      "surf",
-      "calm-mind",
-      "ice-beam",
-      "substitute"
-     ],
-     "item": "lum-berry"
-    },
-    {
-     "pokemonId": 248,
-     "level": 85,
-     "moves": [
-      "earthquake",
-      "rock-slide",
-      "facade",
-      "brick-break"
-     ],
-     "item": "hard-stone"
-    },
-    {
-     "pokemonId": 208,
-     "level": 85,
-     "moves": [
-      "strength",
-      "earthquake",
-      "sandstorm",
-      "iron-defense"
-     ],
-     "item": "leftovers"
-    },
-    {
-     "pokemonId": 251,
-     "level": 85,
-     "moves": [
-      "leech-seed",
-      "ancient-power",
-      "giga-drain",
-      "psychic"
-     ],
-     "item": "leftovers"
-    }
-   ]
-  },
-  {
-   "name": {
-    "en": "Terry"
-   },
-   "class": {
-    "en": "Rival"
-   },
-   "levelCapId": 29,
-   "team": [
-    {
-     "pokemonId": 289,
-     "level": 85,
-     "moves": [
-      "slash",
-      "strength",
-      "slack-off",
-      "submission"
-     ],
-     "item": "silk-scarf"
-    },
-    {
-     "pokemonId": 362,
-     "level": 85,
-     "moves": [
-      "head-smash",
-      "blizzard",
-      "double-team",
-      "hail"
-     ],
-     "item": "bright-powder"
-    },
-    {
-     "pokemonId": 310,
-     "level": 85,
-     "moves": [
-      "petal-dance",
-      "thunderbolt",
-      "quick-attack"
-     ],
-     "item": "magnet"
-    },
-    {
-     "pokemonId": 382,
-     "level": 85,
-     "moves": [
-      "water-spout",
-      "water-pulse",
-      "ice-beam",
-      "amnesia"
-     ],
-     "item": "mystic-water"
-    },
-    {
-     "pokemonId": 373,
-     "level": 85,
-     "moves": [
-      "dragon-claw",
-      "double-edge",
-      "fly",
-      "protect"
-     ],
-     "item": "leftovers"
-    },
-    {
-     "pokemonId": 385,
-     "level": 85,
-     "moves": [
-      "doom-desire",
-      "future-sight",
-      "wish",
-      "cosmic-power"
      ],
      "item": "leftovers"
     }
@@ -1051,6 +845,157 @@
       "scratch",
       "growl"
      ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Terry"
+   },
+   "class": {
+    "en": "Rival"
+   },
+   "team": [
+    {
+     "pokemonId": 210,
+     "level": 85,
+     "moves": [
+      "strength",
+      "brick-break",
+      "double-edge",
+      "curse"
+     ],
+     "item": "silk-scarf"
+    },
+    {
+     "pokemonId": 215,
+     "level": 85,
+     "moves": [
+      "feint-attack",
+      "ice-punch",
+      "cut",
+      "protect"
+     ],
+     "item": "black-glasses"
+    },
+    {
+     "pokemonId": 245,
+     "level": 85,
+     "moves": [
+      "surf",
+      "calm-mind",
+      "ice-beam",
+      "substitute"
+     ],
+     "item": "lum-berry"
+    },
+    {
+     "pokemonId": 248,
+     "level": 85,
+     "moves": [
+      "earthquake",
+      "rock-slide",
+      "facade",
+      "brick-break"
+     ],
+     "item": "hard-stone"
+    },
+    {
+     "pokemonId": 208,
+     "level": 85,
+     "moves": [
+      "strength",
+      "earthquake",
+      "sandstorm",
+      "iron-defense"
+     ],
+     "item": "leftovers"
+    },
+    {
+     "pokemonId": 251,
+     "level": 85,
+     "moves": [
+      "leech-seed",
+      "ancient-power",
+      "giga-drain",
+      "psychic"
+     ],
+     "item": "leftovers"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Terry"
+   },
+   "class": {
+    "en": "Rival"
+   },
+   "team": [
+    {
+     "pokemonId": 289,
+     "level": 85,
+     "moves": [
+      "slash",
+      "strength",
+      "slack-off",
+      "submission"
+     ],
+     "item": "silk-scarf"
+    },
+    {
+     "pokemonId": 362,
+     "level": 85,
+     "moves": [
+      "head-smash",
+      "blizzard",
+      "double-team",
+      "hail"
+     ],
+     "item": "bright-powder"
+    },
+    {
+     "pokemonId": 310,
+     "level": 85,
+     "moves": [
+      "petal-dance",
+      "thunderbolt",
+      "quick-attack"
+     ],
+     "item": "magnet"
+    },
+    {
+     "pokemonId": 382,
+     "level": 85,
+     "moves": [
+      "water-spout",
+      "water-pulse",
+      "ice-beam",
+      "amnesia"
+     ],
+     "item": "mystic-water"
+    },
+    {
+     "pokemonId": 373,
+     "level": 85,
+     "moves": [
+      "dragon-claw",
+      "double-edge",
+      "fly",
+      "protect"
+     ],
+     "item": "leftovers"
+    },
+    {
+     "pokemonId": 385,
+     "level": 85,
+     "moves": [
+      "doom-desire",
+      "future-sight",
+      "wish",
+      "cosmic-power"
+     ],
+     "item": "leftovers"
     }
    ]
   }
@@ -1582,7 +1527,11 @@
    "team": [
     {
      "pokemonId": 36,
-     "level": 26
+     "level": 26,
+     "moves": [
+      "double-slap",
+      "sing"
+     ]
     }
    ]
   },
@@ -1864,6 +1813,114 @@
   }
  ],
  "11": [
+  {
+   "name": {
+    "en": "Terry"
+   },
+   "class": {
+    "en": "Rival"
+   },
+   "team": [
+    {
+     "pokemonId": 164,
+     "level": 30,
+     "moves": [
+      "reflect",
+      "take-down",
+      "air-cutter",
+      "growl"
+     ],
+     "item": "black-glasses"
+    },
+    {
+     "pokemonId": 192,
+     "level": 30,
+     "moves": [
+      "sunny-day",
+      "flame-wheel",
+      "synthesis",
+      "mega-drain"
+     ],
+     "item": "charcoal"
+    },
+    {
+     "pokemonId": 204,
+     "level": 30,
+     "moves": [
+      "tackle",
+      "tail-whip",
+      "rock-tomb",
+      "self-destruct"
+     ],
+     "item": "hard-stone"
+    },
+    {
+     "pokemonId": 162,
+     "level": 30,
+     "moves": [
+      "slam",
+      "quick-attack",
+      "defense-curl",
+      "water-pulse"
+     ],
+     "item": "silk-scarf"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Terry"
+   },
+   "class": {
+    "en": "Rival"
+   },
+   "team": [
+    {
+     "pokemonId": 277,
+     "level": 30,
+     "moves": [
+      "double-team",
+      "endeavor",
+      "quick-attack",
+      "wing-attack"
+     ],
+     "item": "sharp-beak"
+    },
+    {
+     "pokemonId": 274,
+     "level": 30,
+     "moves": [
+      "fake-out",
+      "synthesis",
+      "nature-power",
+      "bullet-seed"
+     ],
+     "item": "miracle-seed"
+    },
+    {
+     "pokemonId": 299,
+     "level": 30,
+     "moves": [
+      "metal-claw",
+      "thunder-wave",
+      "rock-slide",
+      "mega-punch"
+     ],
+     "item": "metal-coat"
+    },
+    {
+     "pokemonId": 264,
+     "level": 30,
+     "moves": [
+      "headbutt",
+      "sand-attack",
+      "water-pulse",
+      "tail-whip"
+     ],
+     "item": "silk-scarf"
+    }
+   ]
+  },
   {
    "name": {
     "en": "Grunt"
@@ -2447,116 +2504,6 @@
       "tail-whip",
       "quick-attack",
       "water-pulse"
-     ],
-     "item": "silk-scarf"
-    }
-   ]
-  },
-  {
-   "name": {
-    "en": "Terry"
-   },
-   "class": {
-    "en": "Rival"
-   },
-   "levelCapId": 7,
-   "team": [
-    {
-     "pokemonId": 164,
-     "level": 30,
-     "moves": [
-      "reflect",
-      "take-down",
-      "air-cutter",
-      "growl"
-     ],
-     "item": "black-glasses"
-    },
-    {
-     "pokemonId": 192,
-     "level": 30,
-     "moves": [
-      "sunny-day",
-      "flame-wheel",
-      "synthesis",
-      "mega-drain"
-     ],
-     "item": "charcoal"
-    },
-    {
-     "pokemonId": 204,
-     "level": 30,
-     "moves": [
-      "tackle",
-      "tail-whip",
-      "rock-tomb",
-      "self-destruct"
-     ],
-     "item": "hard-stone"
-    },
-    {
-     "pokemonId": 162,
-     "level": 30,
-     "moves": [
-      "slam",
-      "quick-attack",
-      "defense-curl",
-      "water-pulse"
-     ],
-     "item": "silk-scarf"
-    }
-   ]
-  },
-  {
-   "name": {
-    "en": "Terry"
-   },
-   "class": {
-    "en": "Rival"
-   },
-   "levelCapId": 7,
-   "team": [
-    {
-     "pokemonId": 277,
-     "level": 30,
-     "moves": [
-      "double-team",
-      "endeavor",
-      "quick-attack",
-      "wing-attack"
-     ],
-     "item": "sharp-beak"
-    },
-    {
-     "pokemonId": 274,
-     "level": 30,
-     "moves": [
-      "fake-out",
-      "synthesis",
-      "nature-power",
-      "bullet-seed"
-     ],
-     "item": "miracle-seed"
-    },
-    {
-     "pokemonId": 299,
-     "level": 30,
-     "moves": [
-      "metal-claw",
-      "thunder-wave",
-      "rock-slide",
-      "mega-punch"
-     ],
-     "item": "metal-coat"
-    },
-    {
-     "pokemonId": 264,
-     "level": 30,
-     "moves": [
-      "headbutt",
-      "sand-attack",
-      "water-pulse",
-      "tail-whip"
      ],
      "item": "silk-scarf"
     }
@@ -3473,6 +3420,157 @@
   },
   {
    "name": {
+    "en": "Terry"
+   },
+   "class": {
+    "en": "Rival"
+   },
+   "team": [
+    {
+     "pokemonId": 164,
+     "level": 40,
+     "moves": [
+      "dark-pulse",
+      "reflect",
+      "hypnosis"
+     ],
+     "item": "black-glasses"
+    },
+    {
+     "pokemonId": 192,
+     "level": 40,
+     "moves": [
+      "sunny-day",
+      "flame-wheel",
+      "mega-drain",
+      "synthesis"
+     ],
+     "item": "charcoal"
+    },
+    {
+     "pokemonId": 205,
+     "level": 40,
+     "moves": [
+      "rock-tomb",
+      "explosion",
+      "protect",
+      "zap-cannon"
+     ],
+     "item": "hard-stone"
+    },
+    {
+     "pokemonId": 180,
+     "level": 40,
+     "moves": [
+      "cotton-spore",
+      "light-screen",
+      "thunder",
+      "thunder-wave"
+     ],
+     "item": "magnet"
+    },
+    {
+     "pokemonId": 195,
+     "level": 40,
+     "moves": [
+      "yawn",
+      "earthquake",
+      "water-pulse",
+      "amnesia"
+     ],
+     "item": "mystic-water"
+    },
+    {
+     "pokemonId": 162,
+     "level": 40,
+     "moves": [
+      "slash",
+      "rest",
+      "defense-curl",
+      "power-up-punch"
+     ],
+     "item": "silk-scarf"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Terry"
+   },
+   "class": {
+    "en": "Rival"
+   },
+   "team": [
+    {
+     "pokemonId": 277,
+     "level": 40,
+     "moves": [
+      "aerial-ace",
+      "submission",
+      "double-team",
+      "facade"
+     ],
+     "item": "black-belt"
+    },
+    {
+     "pokemonId": 275,
+     "level": 40,
+     "moves": [
+      "synthesis",
+      "fake-out",
+      "nature-power",
+      "razor-wind"
+     ],
+     "item": "sharp-beak"
+    },
+    {
+     "pokemonId": 299,
+     "level": 40,
+     "moves": [
+      "metal-claw",
+      "sandstorm",
+      "rest",
+      "rock-slide"
+     ],
+     "item": "metal-coat"
+    },
+    {
+     "pokemonId": 310,
+     "level": 40,
+     "moves": [
+      "thunder",
+      "mega-drain",
+      "bite",
+      "quick-attack"
+     ],
+     "item": "magnet"
+    },
+    {
+     "pokemonId": 321,
+     "level": 40,
+     "moves": [
+      "water-pulse",
+      "rest",
+      "mist",
+      "rollout"
+     ],
+     "item": "mystic-water"
+    },
+    {
+     "pokemonId": 264,
+     "level": 40,
+     "moves": [
+      "curse",
+      "rest",
+      "magnitude",
+      "headbutt"
+     ],
+     "item": "silk-scarf"
+    }
+   ]
+  },
+  {
+   "name": {
     "en": "Brooks"
    },
    "class": {
@@ -3757,159 +3855,6 @@
       "hyper-fang",
       "quick-attack",
       "hidden-power-ground"
-     ],
-     "item": "silk-scarf"
-    }
-   ]
-  },
-  {
-   "name": {
-    "en": "Terry"
-   },
-   "class": {
-    "en": "Rival"
-   },
-   "levelCapId": 8,
-   "team": [
-    {
-     "pokemonId": 164,
-     "level": 40,
-     "moves": [
-      "dark-pulse",
-      "reflect",
-      "hypnosis"
-     ],
-     "item": "black-glasses"
-    },
-    {
-     "pokemonId": 192,
-     "level": 40,
-     "moves": [
-      "sunny-day",
-      "flame-wheel",
-      "mega-drain",
-      "synthesis"
-     ],
-     "item": "charcoal"
-    },
-    {
-     "pokemonId": 205,
-     "level": 40,
-     "moves": [
-      "rock-tomb",
-      "explosion",
-      "protect",
-      "zap-cannon"
-     ],
-     "item": "hard-stone"
-    },
-    {
-     "pokemonId": 180,
-     "level": 40,
-     "moves": [
-      "cotton-spore",
-      "light-screen",
-      "thunder",
-      "thunder-wave"
-     ],
-     "item": "magnet"
-    },
-    {
-     "pokemonId": 195,
-     "level": 40,
-     "moves": [
-      "yawn",
-      "earthquake",
-      "water-pulse",
-      "amnesia"
-     ],
-     "item": "mystic-water"
-    },
-    {
-     "pokemonId": 162,
-     "level": 40,
-     "moves": [
-      "slash",
-      "rest",
-      "defense-curl",
-      "power-up-punch"
-     ],
-     "item": "silk-scarf"
-    }
-   ]
-  },
-  {
-   "name": {
-    "en": "Terry"
-   },
-   "class": {
-    "en": "Rival"
-   },
-   "levelCapId": 8,
-   "team": [
-    {
-     "pokemonId": 277,
-     "level": 40,
-     "moves": [
-      "aerial-ace",
-      "submission",
-      "double-team",
-      "facade"
-     ],
-     "item": "black-belt"
-    },
-    {
-     "pokemonId": 275,
-     "level": 40,
-     "moves": [
-      "synthesis",
-      "fake-out",
-      "nature-power",
-      "razor-wind"
-     ],
-     "item": "sharp-beak"
-    },
-    {
-     "pokemonId": 299,
-     "level": 40,
-     "moves": [
-      "metal-claw",
-      "sandstorm",
-      "rest",
-      "rock-slide"
-     ],
-     "item": "metal-coat"
-    },
-    {
-     "pokemonId": 310,
-     "level": 40,
-     "moves": [
-      "thunder",
-      "mega-drain",
-      "bite",
-      "quick-attack"
-     ],
-     "item": "magnet"
-    },
-    {
-     "pokemonId": 321,
-     "level": 40,
-     "moves": [
-      "water-pulse",
-      "rest",
-      "mist",
-      "rollout"
-     ],
-     "item": "mystic-water"
-    },
-    {
-     "pokemonId": 264,
-     "level": 40,
-     "moves": [
-      "curse",
-      "rest",
-      "magnitude",
-      "headbutt"
      ],
      "item": "silk-scarf"
     }
@@ -10174,6 +10119,57 @@
   },
   {
    "name": {
+    "en": "Giovanni"
+   },
+   "class": {
+    "en": "Boss"
+   },
+   "double": true,
+   "team": [
+    {
+     "pokemonId": 53,
+     "level": 80,
+     "moves": [
+      "fury-swipes",
+      "slash",
+      "fake-out",
+      "swagger"
+     ]
+    },
+    {
+     "pokemonId": 33,
+     "level": 65,
+     "moves": [
+      "helping-hand",
+      "fury-attack",
+      "flatter",
+      "shadow-rage"
+     ]
+    },
+    {
+     "pokemonId": 30,
+     "level": 65,
+     "moves": [
+      "sludge",
+      "fury-swipes",
+      "flatter",
+      "crunch"
+     ]
+    },
+    {
+     "pokemonId": 111,
+     "level": 65,
+     "moves": [
+      "shadow-rage",
+      "take-down",
+      "earthquake",
+      "megahorn"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
     "en": "Grunt"
    },
    "class": {
@@ -10920,6 +10916,157 @@
   },
   {
    "name": {
+    "en": "Terry"
+   },
+   "class": {
+    "en": "Rival"
+   },
+   "team": [
+    {
+     "pokemonId": 210,
+     "level": 65,
+     "moves": [
+      "strength",
+      "brick-break",
+      "double-edge",
+      "curse"
+     ],
+     "item": "silk-scarf"
+    },
+    {
+     "pokemonId": 215,
+     "level": 65,
+     "moves": [
+      "feint-attack",
+      "cut",
+      "protect",
+      "ice-punch"
+     ],
+     "item": "black-glasses"
+    },
+    {
+     "pokemonId": 184,
+     "level": 65,
+     "moves": [
+      "surf",
+      "body-slam",
+      "submission",
+      "substitute"
+     ],
+     "item": "black-belt"
+    },
+    {
+     "pokemonId": 181,
+     "level": 65,
+     "moves": [
+      "thunder-punch",
+      "ultra-punch",
+      "thunder-wave",
+      "fire-punch"
+     ],
+     "item": "magnet"
+    },
+    {
+     "pokemonId": 208,
+     "level": 65,
+     "moves": [
+      "strength",
+      "earthquake",
+      "sandstorm",
+      "iron-defense"
+     ],
+     "item": "leftovers"
+    },
+    {
+     "pokemonId": 251,
+     "level": 65,
+     "moves": [
+      "leech-seed",
+      "psychic",
+      "giga-drain",
+      "ancient-power"
+     ],
+     "item": "leftovers"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Terry"
+   },
+   "class": {
+    "en": "Rival"
+   },
+   "team": [
+    {
+     "pokemonId": 289,
+     "level": 65,
+     "moves": [
+      "slash",
+      "strength",
+      "submission",
+      "slack-off"
+     ],
+     "item": "silk-scarf"
+    },
+    {
+     "pokemonId": 362,
+     "level": 65,
+     "moves": [
+      "head-smash",
+      "blizzard",
+      "double-team",
+      "hail"
+     ],
+     "item": "bright-powder"
+    },
+    {
+     "pokemonId": 310,
+     "level": 65,
+     "moves": [
+      "petal-dance",
+      "thunderbolt",
+      "quick-attack"
+     ],
+     "item": "magnet"
+    },
+    {
+     "pokemonId": 368,
+     "level": 65,
+     "moves": [
+      "surf",
+      "amnesia",
+      "iron-defense",
+      "baton-pass"
+     ],
+     "item": "mystic-water"
+    },
+    {
+     "pokemonId": 344,
+     "level": 65,
+     "moves": [
+      "earthquake",
+      "psychic",
+      "light-screen",
+      "reflect"
+     ],
+     "item": "leftovers"
+    },
+    {
+     "pokemonId": 385,
+     "level": 65,
+     "moves": [
+      "doom-desire",
+      "wish",
+      "future-sight",
+      "cosmic-power"
+     ],
+     "item": "leftovers"
+    }
+   ]
+  },
+  {
+   "name": {
     "en": "Amanda"
    },
    "class": {
@@ -11310,159 +11457,6 @@
       "spore",
       "recover",
       "submission"
-     ],
-     "item": "leftovers"
-    }
-   ]
-  },
-  {
-   "name": {
-    "en": "Terry"
-   },
-   "class": {
-    "en": "Rival"
-   },
-   "levelCapId": 19,
-   "team": [
-    {
-     "pokemonId": 210,
-     "level": 65,
-     "moves": [
-      "strength",
-      "brick-break",
-      "double-edge",
-      "curse"
-     ],
-     "item": "silk-scarf"
-    },
-    {
-     "pokemonId": 215,
-     "level": 65,
-     "moves": [
-      "feint-attack",
-      "cut",
-      "protect",
-      "ice-punch"
-     ],
-     "item": "black-glasses"
-    },
-    {
-     "pokemonId": 184,
-     "level": 65,
-     "moves": [
-      "surf",
-      "body-slam",
-      "submission",
-      "substitute"
-     ],
-     "item": "black-belt"
-    },
-    {
-     "pokemonId": 181,
-     "level": 65,
-     "moves": [
-      "thunder-punch",
-      "ultra-punch",
-      "thunder-wave",
-      "fire-punch"
-     ],
-     "item": "magnet"
-    },
-    {
-     "pokemonId": 208,
-     "level": 65,
-     "moves": [
-      "strength",
-      "earthquake",
-      "sandstorm",
-      "iron-defense"
-     ],
-     "item": "leftovers"
-    },
-    {
-     "pokemonId": 251,
-     "level": 65,
-     "moves": [
-      "leech-seed",
-      "psychic",
-      "giga-drain",
-      "ancient-power"
-     ],
-     "item": "leftovers"
-    }
-   ]
-  },
-  {
-   "name": {
-    "en": "Terry"
-   },
-   "class": {
-    "en": "Rival"
-   },
-   "levelCapId": 19,
-   "team": [
-    {
-     "pokemonId": 289,
-     "level": 65,
-     "moves": [
-      "slash",
-      "strength",
-      "submission",
-      "slack-off"
-     ],
-     "item": "silk-scarf"
-    },
-    {
-     "pokemonId": 362,
-     "level": 65,
-     "moves": [
-      "head-smash",
-      "blizzard",
-      "double-team",
-      "hail"
-     ],
-     "item": "bright-powder"
-    },
-    {
-     "pokemonId": 310,
-     "level": 65,
-     "moves": [
-      "petal-dance",
-      "thunderbolt",
-      "quick-attack"
-     ],
-     "item": "magnet"
-    },
-    {
-     "pokemonId": 368,
-     "level": 65,
-     "moves": [
-      "surf",
-      "amnesia",
-      "iron-defense",
-      "baton-pass"
-     ],
-     "item": "mystic-water"
-    },
-    {
-     "pokemonId": 344,
-     "level": 65,
-     "moves": [
-      "earthquake",
-      "psychic",
-      "light-screen",
-      "reflect"
-     ],
-     "item": "leftovers"
-    },
-    {
-     "pokemonId": 385,
-     "level": 65,
-     "moves": [
-      "doom-desire",
-      "wish",
-      "future-sight",
-      "cosmic-power"
      ],
      "item": "leftovers"
     }
@@ -15081,6 +15075,157 @@
  "47": [
   {
    "name": {
+    "en": "Terry"
+   },
+   "class": {
+    "en": "Champion"
+   },
+   "team": [
+    {
+     "pokemonId": 244,
+     "level": 100,
+     "moves": [
+      "heat-wave",
+      "substitute",
+      "calm-mind",
+      "hidden-power-grass"
+     ],
+     "item": "leftovers"
+    },
+    {
+     "pokemonId": 243,
+     "level": 100,
+     "moves": [
+      "thunderbolt",
+      "substitute",
+      "calm-mind"
+     ],
+     "item": "leftovers"
+    },
+    {
+     "pokemonId": 245,
+     "level": 100,
+     "moves": [
+      "muddy-water",
+      "substitute",
+      "calm-mind",
+      "protect"
+     ],
+     "item": "leftovers"
+    },
+    {
+     "pokemonId": 251,
+     "level": 100,
+     "moves": [
+      "frenzy-plant",
+      "psychic",
+      "ancient-power",
+      "recover"
+     ],
+     "item": "scope-lens"
+    },
+    {
+     "pokemonId": 249,
+     "level": 100,
+     "moves": [
+      "surf",
+      "psychic",
+      "recover",
+      "protect"
+     ],
+     "item": "twisted-spoon"
+    },
+    {
+     "pokemonId": 250,
+     "level": 100,
+     "moves": [
+      "sacred-fire",
+      "aeroblast",
+      "earthquake",
+      "psychic"
+     ],
+     "item": "charcoal"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Terry"
+   },
+   "class": {
+    "en": "Champion"
+   },
+   "team": [
+    {
+     "pokemonId": 377,
+     "level": 100,
+     "moves": [
+      "rock-slide",
+      "explosion",
+      "brick-break",
+      "thunder-wave"
+     ],
+     "item": "hard-stone"
+    },
+    {
+     "pokemonId": 379,
+     "level": 100,
+     "moves": [
+      "metal-claw",
+      "explosion",
+      "seismic-toss",
+      "rest"
+     ],
+     "item": "metal-coat"
+    },
+    {
+     "pokemonId": 378,
+     "level": 100,
+     "moves": [
+      "ice-beam",
+      "explosion",
+      "thunderbolt",
+      "protect"
+     ],
+     "item": "never-melt-ice"
+    },
+    {
+     "pokemonId": 384,
+     "level": 100,
+     "moves": [
+      "outrage",
+      "extreme-speed",
+      "fly",
+      "dragon-dance"
+     ],
+     "item": "dragon-fang"
+    },
+    {
+     "pokemonId": 385,
+     "level": 100,
+     "moves": [
+      "ancient-power",
+      "thunder-wave",
+      "headbutt",
+      "wish"
+     ],
+     "item": "leftovers"
+    },
+    {
+     "pokemonId": 386,
+     "level": 100,
+     "moves": [
+      "psycho-boost",
+      "ice-beam",
+      "thunderbolt",
+      "extreme-speed"
+     ],
+     "item": "silk-scarf"
+    }
+   ]
+  },
+  {
+   "name": {
     "en": "Lorelei"
    },
    "class": {
@@ -15920,159 +16065,6 @@
       "ice-beam"
      ],
      "item": "lum-berry"
-    }
-   ]
-  },
-  {
-   "name": {
-    "en": "Terry"
-   },
-   "class": {
-    "en": "Champion"
-   },
-   "levelCapId": 50,
-   "team": [
-    {
-     "pokemonId": 244,
-     "level": 100,
-     "moves": [
-      "heat-wave",
-      "substitute",
-      "calm-mind",
-      "hidden-power-grass"
-     ],
-     "item": "leftovers"
-    },
-    {
-     "pokemonId": 243,
-     "level": 100,
-     "moves": [
-      "thunderbolt",
-      "substitute",
-      "calm-mind"
-     ],
-     "item": "leftovers"
-    },
-    {
-     "pokemonId": 245,
-     "level": 100,
-     "moves": [
-      "muddy-water",
-      "substitute",
-      "calm-mind",
-      "protect"
-     ],
-     "item": "leftovers"
-    },
-    {
-     "pokemonId": 251,
-     "level": 100,
-     "moves": [
-      "frenzy-plant",
-      "psychic",
-      "ancient-power",
-      "recover"
-     ],
-     "item": "scope-lens"
-    },
-    {
-     "pokemonId": 249,
-     "level": 100,
-     "moves": [
-      "surf",
-      "psychic",
-      "recover",
-      "protect"
-     ],
-     "item": "twisted-spoon"
-    },
-    {
-     "pokemonId": 250,
-     "level": 100,
-     "moves": [
-      "sacred-fire",
-      "aeroblast",
-      "earthquake",
-      "psychic"
-     ],
-     "item": "charcoal"
-    }
-   ]
-  },
-  {
-   "name": {
-    "en": "Terry"
-   },
-   "class": {
-    "en": "Champion"
-   },
-   "levelCapId": 50,
-   "team": [
-    {
-     "pokemonId": 377,
-     "level": 100,
-     "moves": [
-      "rock-slide",
-      "explosion",
-      "brick-break",
-      "thunder-wave"
-     ],
-     "item": "hard-stone"
-    },
-    {
-     "pokemonId": 379,
-     "level": 100,
-     "moves": [
-      "metal-claw",
-      "explosion",
-      "seismic-toss",
-      "rest"
-     ],
-     "item": "metal-coat"
-    },
-    {
-     "pokemonId": 378,
-     "level": 100,
-     "moves": [
-      "ice-beam",
-      "explosion",
-      "thunderbolt",
-      "protect"
-     ],
-     "item": "never-melt-ice"
-    },
-    {
-     "pokemonId": 384,
-     "level": 100,
-     "moves": [
-      "outrage",
-      "extreme-speed",
-      "fly",
-      "dragon-dance"
-     ],
-     "item": "dragon-fang"
-    },
-    {
-     "pokemonId": 385,
-     "level": 100,
-     "moves": [
-      "ancient-power",
-      "thunder-wave",
-      "headbutt",
-      "wish"
-     ],
-     "item": "leftovers"
-    },
-    {
-     "pokemonId": 386,
-     "level": 100,
-     "moves": [
-      "psycho-boost",
-      "ice-beam",
-      "thunderbolt",
-      "extreme-speed"
-     ],
-     "item": "silk-scarf"
     }
    ]
   }
