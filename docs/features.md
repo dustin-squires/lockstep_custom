@@ -22,7 +22,15 @@ Catch one Pokémon per route and player.
   - the *i* opens the Pokémon's detail card;
   - the sparkle marks a catch as shiny when the Shiny Clause is on. A shiny is exempt from the Species Clause and does not lock its family for others.
 - **Custom routes** add places a game pack does not list.
-- **What a place offers and who fights there** (wild encounters for the official games of generations 1-7, the ROM hacks read from their own game data and Infinite Fusion; trainers for generations 1-5 and those hacks, for generations 6-7, the 3DS hacks and Infinite Fusion the level-cap fights so far, a fused opponent shown as its fusion; only for a run that plays without a randomizer - asked when the run is created, changeable on the Rules tab): under each route, "Found here" lists the wild Pokémon by method (grass, surf, rods, swarm, Poké Radar, gifts ...) with levels, chances and time of day, a species the Species Clause has used up greyed out; "Trainers" lists the route's trainers with their teams, opening to item, ability, nature and moves; each trainer can be ticked as beaten (one tick for the whole run, kept in backups) and the list counts beaten/all. Blindflug hides moves and abilities.
+- **What a place offers and who fights there**, under each route, for a run that plays without a randomizer (asked when the run is created, changeable on the Rules tab):
+  - "Found here" lists the wild Pokémon by method (grass, surf, rods, swarm, Poké Radar, HeartGold/SoulSilver's radio, gifts ...) with levels, chances and time of day; a species the Species Clause has used up is greyed out.
+  - "Trainers" lists the route's trainers with their teams, opening to item, ability, nature and moves. Each trainer can be ticked as beaten (one tick for the whole run, kept in backups); the list counts beaten/all ("Trainer · 1/3"). Blindflug hides moves and abilities.
+  - Which games have which lists:
+    - wild Pokémon: every official game of generations 1-7, the ROM hacks and Infinite Fusion;
+    - every trainer: generations 1-5 and the ROM hacks on the GBA and DS;
+    - **only the level-cap fights** (gyms, rivals, villains, League): generations 6-7 (X/Y to Ultra Sun/Ultra Moon), Rising Ruby, Sinking Sapphire and Infinite Fusion, where a fused opponent shows as its fusion;
+    - nothing yet: Sword, Shield, Brilliant Diamond/Shining Pearl, Scarlet/Violet.
+  - Natures are missing for Generation 3 and 5 games, which derive them in a way the app does not reproduce.
 
 ## Team
 
@@ -89,7 +97,7 @@ Boss battles with their level caps and trainer pictures, laid out as a route: gy
 - Click a station to mark it as defeated, or to undo that. The app notes when, and with which team, for the Statistics page.
 - By default only gym leaders and the League set a level cap; rivals and villains stay on the route as stations to tick off, with their level small and in brackets. The rule and the team's distance to the cap are on the Rules tab.
 - Every entry that grants a badge lights it up on the Overview tab.
-- For a run without a randomizer whose pack knows the teams (the official games of generations 1-7 and the ROM hacks read from their own game data), the next fight shows the opponent's team below it; a rival's team follows the players' starters.
+- For a run without a randomizer whose pack knows the teams (the official games of generations 1-7, the ROM hacks and Infinite Fusion), the next fight shows the opponent's team below it; a rival's team follows the players' starters. A few fights of some hacks have no team, where the copy the data was read from does not have them.
 
 ## Overview
 
@@ -130,9 +138,9 @@ On top of the toggles:
 
 - **Start page:** the house icon next to the logo opens the collection: every run as a card with its game's cover, its team, route progress, badges, next level cap and deaths, played-last first. Each card can mark its run as won - it becomes a Hall of Fame entry with a gold seal, frame and label dated the day it was won - or lost (greyed out, struck through, a red frame and a red "Lost" stamp across its team). Either way it keeps its place in the list, "Open only" at the top hides both, and "Resume" takes the mark back. Deleting a run takes two clicks on its card: Delete, then Delete for good. A fresh install starts there with a short welcome instead of an empty run. A link without a run (and the installed app) opens the run played last.
 - **Runs and players:** any number of runs, each a SoulLink for 2, 3 or 4 players or a solo run, chosen at creation.
-- **New Run page:** the games as a grid of covers, grouped into official games, ROM hacks, fan games and your own, with a search field and a generation filter. Beside it the run's name, mode, players and the run whose rules it starts with (or the default rules).
+- **New Run page:** the games as a grid of covers, grouped into official games, ROM hacks, fan games and your own, with a search field and a generation filter. Beside it the run's name, mode, players and the run whose rules it starts with (or the default rules). Every new run answers whether the game is randomized: the route lists and opponent teams are shown only for a run that plays it unrandomized, and an older run is asked once when its game has such lists.
 - **Guided tour:** a device that has not seen it is offered a short tour through the tabs, and a second one about fusions once an Infinite Fusion run is open. Both can be declined and started again from Settings.
-- **Game covers** show in the game picker, on the start page and on the Overview. They are downloaded on the first start; a ROM hack without a cover shows a drawn tile, or your own picture (see [self-hosting](self-hosting.md#game-covers)).
+- **Game covers** show in the game picker, on the start page and on the Overview. A pack of two games (Red/Blue, X/Y, Scarlet/Violet, ...) shows both covers in one, split diagonally. They are downloaded on the first start; a ROM hack without a cover shows a drawn tile, or your own picture (see [self-hosting](self-hosting.md#game-covers)).
 - **Game packs:** each run plays one game pack: every main-series game from Red/Blue/Yellow to Scarlet/Violet, 17 ROM hack packs (Blazing Emerald as v1.5.1 and v1.6), and the fan game Pokémon Infinite Fusion (Classic and Remix). The full list is in the [README](../README.md#supported-games).
 - **Your own games:** New Run → *Import your own game* adds a ROM hack or any other game from a pack file (route list + boss level caps, see [game packs](game-packs.md)). It is checked before it is saved, appears under *Your own games*, and travels inside the backups of runs that play it.
 - **Checked against the games:** route lists (statics, gifts and legendaries included; places with only water or fishing encounters come after the rod or Surf), level caps, and each ROM hack's species data, evolutions, moves, level-up moves, TMs and tutors were checked against the games' own data where it was available. A hack's own moves show with the game's own description, in English.

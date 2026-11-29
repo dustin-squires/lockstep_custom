@@ -123,7 +123,7 @@ What each place offers and who fights there, keyed by the route id of `routes.js
 { "12": [ { "method": "walk", "pokemonId": 16, "minLevel": 3, "maxLevel": 5, "chance": 20, "time": "day", "version": "firered" } ] }
 ```
 
-- **`method`:** `walk`, `dark-grass`, `rustling`, `surf`, `rippling-surf`, `old-rod`, `good-rod`, `super-rod`, `rippling-fish`, `rock-smash`, `headbutt`, `honey`, `swarm`, `radar`, `hidden-grotto`, `horde`, `sos`, `roaming`, `static`, `gift`, `egg`, `trade` or `other`.
+- **`method`:** `walk`, `dark-grass`, `rustling`, `surf`, `rippling-surf`, `old-rod`, `good-rod`, `super-rod`, `rippling-fish`, `rock-smash`, `headbutt`, `honey`, `swarm`, `radar`, `radio` (HeartGold/SoulSilver's Hoenn/Sinnoh sound), `hidden-grotto`, `horde`, `sos`, `roaming`, `static`, `gift`, `egg`, `trade` or `other`.
 - **Optional:** `chance` (percent of that method's encounters), `time` (`morning`, `day`, `night`), `season` (`spring`, `summer`, `autumn`, `winter`), `version` (a version-exclusive in a two-version pack) and `area` (`{ "en": "1F" }`, a part of a merged route).
 
 ```json
@@ -133,7 +133,8 @@ What each place offers and who fights there, keyed by the route id of `routes.js
 
 - **`levelCapId`:** the fight in `levelcaps.json` this trainer is (bosses only).
 - **`variant`:** `starter-grass`, `starter-fire` or `starter-water` for a rival whose team depends on the player's starter (the team for the player who picked that starter); anything else names a hack's difficulty or split.
-- **Optional:** `class`, `double`, `optional` (can be skipped), `partner` (a multi battle's ally). Per Pokémon: `moves` (up to 4), `item`, `ability`, `nature` - slugs as in `data/moves.json`, `data/items.json`, `data/abilities.json`, `data/natures.json`. Leave out what the game does not have.
+- **Optional:** `class`, `double`, `optional` (can be skipped), `partner` (a multi battle's ally). Per Pokémon: `moves` (up to 4), `item`, `ability`, `nature` - slugs as in `data/moves.json`, `data/items.json`, `data/abilities.json`, `data/natures.json` - and `bodyId` for an Infinite Fusion fusion (`pokemonId` is then its head). Leave out what the game does not have.
+- **Ticks:** a run ticks a trainer as beaten by its class, name, variant and team. A pack update that leaves a trainer as it was keeps its tick; a changed trainer starts unticked.
 - Names need English; other languages are optional.
 
 ### ROM hacks: their own stats, types and moves

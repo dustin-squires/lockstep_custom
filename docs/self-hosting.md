@@ -254,9 +254,9 @@ To skip the download entirely, set `TRAINER_SPRITES=off`. A read-only mount also
 
 ## Game covers
 
-The game picker, the start page and the Overview show each game's cover. On the first start the app downloads them into `public/covers/` (about 1 MB in all): box art from [libretro-thumbnails](https://github.com/libretro-thumbnails), and for Sword/Shield, Brilliant Diamond/Shining Pearl and Scarlet/Violet the cover image of their English Wikipedia article. Only missing files are fetched. The covers are © Nintendo / GAME FREAK / The Pokémon Company and never enter the repository or the Docker image.
+The game picker, the start page and the Overview show each game's cover. On the first start the app downloads them into `public/covers/` (about 1 MB in all): box art from [libretro-thumbnails](https://github.com/libretro-thumbnails), and for Sword/Shield, Brilliant Diamond/Shining Pearl and Scarlet/Violet the cover image of their English Wikipedia article. Only missing files are fetched. A pack of two games (Red/Blue, Gold/Silver, Diamond/Pearl, Black 2/White 2, X/Y, Brilliant Diamond/Shining Pearl, Scarlet/Violet) gets both games' covers in one picture, split diagonally. The covers are © Nintendo / GAME FREAK / The Pokémon Company and never enter the repository or the Docker image.
 
-Most ROM hacks have no source we may use, so they show a drawn tile with the game's name. **Your own covers always win:** put `<game id>.webp` or `<game id>.png` into `public/covers/` (with Docker, the folder mounted at `/app/public/covers`), e.g. `radical-red.png`. The game ids are the folder names under `data/games/`. A file of yours is never overwritten.
+Most ROM hacks have no source we may use, so they show a drawn tile with the game's name. **Your own covers always win:** put `<game id>.webp` or `<game id>.png` into `public/covers/` (with Docker, the folder mounted at `/app/public/covers`), e.g. `radical-red.png`. The game ids are the folder names under `data/games/`. A file of yours is never overwritten. (The one exception: on the first start of 6.1 the covers of the two-game packs and of Sword and Shield are made once more; a `.webp` of yours for one of those nine games would be replaced then, a `.png` stays.)
 
 To skip the download, set `COVERS=off`.
 
