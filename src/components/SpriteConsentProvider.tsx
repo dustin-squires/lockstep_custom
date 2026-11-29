@@ -48,6 +48,16 @@ export function SpriteConsentProvider({ children }: { children: ReactNode }) {
   return <SpriteConsentContext.Provider value={value}>{children}</SpriteConsentContext.Provider>;
 }
 
+// The stream overlay runs in OBS, where nobody can answer a banner: its
+// address carries the choice made on the overlay settings page instead.
+export function SpriteConsentOverride({ allowed, children }: { allowed: boolean; children: ReactNode }) {
+  const value = useMemo<SpriteConsentValue>(
+    () => ({ allowed: externalImagesAllowed(IS_PUBLIC_INSTANCE, allowed ? "granted" : "denied"), consent: allowed ? "granted" : "denied", ready: true, set: () => {} }),
+    [allowed],
+  );
+  return <SpriteConsentContext.Provider value={value}>{children}</SpriteConsentContext.Provider>;
+}
+
 export function useSpriteConsent(): SpriteConsentValue {
   return useContext(SpriteConsentContext);
 }

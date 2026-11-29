@@ -34,6 +34,8 @@ import { runtimeConfigFromEnv, runtimeConfigScript } from "@/lib/runtimeConfig";
 import { getViewer, isLockedOut } from "@/lib/auth";
 import { ACCOUNTS_ENV, accountsForcedByEnv } from "@/lib/accountRules";
 import { AccountGate } from "@/components/AccountGate";
+import { headers } from "next/headers";
+import { OVERLAY_SURFACE, SURFACE_HEADER } from "@/lib/surface";
 import "./globals.css";
 
 // The interface face and the label face of the collection world (DESIGN.md):
@@ -88,6 +90,21 @@ export default async function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  // The stream overlay draws itself on a transparent page, without the shell
+  // and the account window: its own key is its access (src/lib/surface.ts).
+  if ((await headers()).get(SURFACE_HEADER) === OVERLAY_SURFACE) {
+    return (
+      <html
+        lang="de"
+        className={`${familjen.variable} ${redHatMono.variable} dark overlay-surface antialiased`}
+        suppressHydrationWarning
+      >
+        <body>
+          <LanguageProvider>{children}</LanguageProvider>
+        </body>
+      </html>
+    );
+  }
   // Optional accounts (src/lib/auth.ts): while nobody may see run data - the
   // first start is undecided, or accounts are on and this browser is not
   // logged in - the window stands in for the whole app. The data layer

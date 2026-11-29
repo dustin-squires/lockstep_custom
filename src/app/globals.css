@@ -815,3 +815,10 @@ body {
     animation: none;
   }
 }
+
+/* The stream overlay (/overlay/<key>) sits on top of a stream in OBS: the page
+   itself is see-through, only its widgets are drawn. */
+html.overlay-surface,
+html.overlay-surface body {
+  background: transparent;
+}

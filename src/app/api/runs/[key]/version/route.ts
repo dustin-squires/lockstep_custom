@@ -13,8 +13,10 @@ export async function GET(_request: Request, { params }: { params: Promise<{ key
   const { key } = await params;
   // With accounts on, a visitor who is not logged in learns nothing.
   const locked = isLockedOut(await getViewer());
-  const run = !locked && isRunKeyShaped(key)
-    ? await prisma.run.findUnique({ where: { accessKey: key }, select: { version: true } })
+  // A stream overlay asks with its read-only key, which needs no login.
+  const run = isRunKeyShaped(key)
+    ? ((!locked ? await prisma.run.findUnique({ where: { accessKey: key }, select: { version: true } }) : null) ??
+      (await prisma.run.findUnique({ where: { overlayKey: key }, select: { version: true } })))
     : null;
   if (!run) {
     return Response.json({ error: "runNotFound" }, { status: 404, headers: { "Cache-Control": "no-store" } });

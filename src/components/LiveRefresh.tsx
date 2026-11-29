@@ -48,7 +48,8 @@ const FAILURES_BEFORE_SESSION_CHECK = 3;
 const SILENCE_LIMIT_MS = 70_000;
 const WATCHDOG_INTERVAL_MS = 15_000;
 
-function EventStreamRefresh() {
+// `url` lets the stream overlay listen with its own read-only key.
+export function EventStreamRefresh({ url = "/api/events" }: { url?: string } = {}) {
   const router = useRouter();
 
   useEffect(() => {
@@ -63,7 +64,7 @@ function EventStreamRefresh() {
     function connect() {
       if (stopped) return;
       current?.close();
-      const source = new EventSource("/api/events");
+      const source = new EventSource(url);
       current = source;
       lastSeen = Date.now();
 
@@ -130,7 +131,7 @@ function EventStreamRefresh() {
       document.removeEventListener("visibilitychange", onVisible);
       current?.close();
     };
-  }, [router]);
+  }, [router, url]);
 
   return null;
 }

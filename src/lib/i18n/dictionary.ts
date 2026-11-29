@@ -316,6 +316,18 @@ const de = {
   // shares with the old dialog stay in runSwitcher.
   // Does the run play a randomized copy? (runSettings.ts randomized)
   // Encounter tables and opponent teams of the game data (RouteKnowledge, Journey).
+  overlay: {
+    missing: "Dieser Overlay-Link gilt nicht mehr.",
+    team: "Team",
+    deaths: "Tode",
+    caught: "Gefangen",
+    routes: "Routen",
+    next: "Nächster Kampf",
+    allWon: "Alle Kämpfe gewonnen",
+    attempt: "Run",
+    best: "Best",
+    level: "Lv.",
+  },
   knowledge: {
     methods: {
       walk: "Gras / Höhle", "dark-grass": "Dunkles Gras", rustling: "Raschelndes Gras", surf: "Surfer",
@@ -1510,6 +1522,18 @@ const en: Dictionary = {
     imagesLabel: "Images",
   },
   // Encounter tables and opponent teams of the game data (RouteKnowledge, Journey).
+  overlay: {
+    missing: "This overlay link is no longer valid.",
+    team: "Team",
+    deaths: "Deaths",
+    caught: "Caught",
+    routes: "Routes",
+    next: "Next fight",
+    allWon: "Every fight won",
+    attempt: "Run",
+    best: "Best",
+    level: "Lv.",
+  },
   knowledge: {
     methods: {
       walk: "Grass / cave", "dark-grass": "Dark grass", rustling: "Rustling grass", surf: "Surf",
@@ -2694,6 +2718,18 @@ const fr: Dictionary = {
     imagesLabel: "Images",
   },
   // Encounter tables and opponent teams of the game data (RouteKnowledge, Journey).
+  overlay: {
+    missing: "Ce lien d'overlay n'est plus valide.",
+    team: "Équipe",
+    deaths: "Morts",
+    caught: "Capturés",
+    routes: "Routes",
+    next: "Prochain combat",
+    allWon: "Tous les combats gagnés",
+    attempt: "Run",
+    best: "Record",
+    level: "N.",
+  },
   knowledge: {
     methods: {
       walk: "Herbe / grotte", "dark-grass": "Herbe sombre", rustling: "Herbe qui bouge", surf: "Surf",
@@ -3883,6 +3919,18 @@ const es: Dictionary = {
     imagesLabel: "Imágenes",
   },
   // Encounter tables and opponent teams of the game data (RouteKnowledge, Journey).
+  overlay: {
+    missing: "Este enlace de overlay ya no es válido.",
+    team: "Equipo",
+    deaths: "Muertes",
+    caught: "Capturados",
+    routes: "Rutas",
+    next: "Próximo combate",
+    allWon: "Todos los combates ganados",
+    attempt: "Run",
+    best: "Récord",
+    level: "Nv.",
+  },
   knowledge: {
     methods: {
       walk: "Hierba / cueva", "dark-grass": "Hierba oscura", rustling: "Hierba que se mueve", surf: "Surf",
@@ -5072,6 +5120,18 @@ const it: Dictionary = {
     imagesLabel: "Immagini",
   },
   // Encounter tables and opponent teams of the game data (RouteKnowledge, Journey).
+  overlay: {
+    missing: "Questo link dell'overlay non è più valido.",
+    team: "Squadra",
+    deaths: "Morti",
+    caught: "Catturati",
+    routes: "Percorsi",
+    next: "Prossima lotta",
+    allWon: "Tutte le lotte vinte",
+    attempt: "Run",
+    best: "Record",
+    level: "Liv.",
+  },
   knowledge: {
     methods: {
       walk: "Erba / grotta", "dark-grass": "Erba scura", rustling: "Erba che si muove", surf: "Surf",
