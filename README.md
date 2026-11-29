@@ -218,7 +218,7 @@ Which games list the wild Pokémon and trainers per route:
 | Rising Ruby, Sinking Sapphire | yes | **only the level-cap fights** |
 | Infinite Fusion (Classic, Remix) | yes | **only the level-cap fights**, fusions included |
 
-Generations 1–5 and the ROM hacks are read from the games' own data. The 3DS games' route trainers and everything about the Switch games come from [PokéWiki](https://www.pokewiki.de/) and [pokemondb.net](https://pokemondb.net/), as the app does not read those games' files. Sword/Shield's Wild Area lists its Pokémon without the weather. Some level-cap fights of a few hacks have no team, where the copy the data was read from does not have that fight.
+Generations 1–5 and the ROM hacks are read from the games' own data. The 3DS games' route trainers and everything about the Switch games come from [PokéWiki](https://www.pokewiki.de/) and [pokemondb.net](https://pokemondb.net/), as the app does not read those games' files. Sword/Shield's Wild Area lists its Pokémon without the weather. Some level-cap fights of a few hacks have no team, where the copy the data was read from does not have that fight. The details are in [known limitations](docs/known-limitations.md).
 
 **Playing a ROM hack or another game?** A pack is the route list and the boss level caps; encounter and trainer lists are optional. You can import your own in the app or contribute it for everyone; see [game packs](docs/game-packs.md).
 
@@ -228,6 +228,7 @@ Generations 1–5 and the ROM hacks are read from the games' own data. The 3DS g
 - [Features in detail](docs/features.md) — every tab and rule explained
 - [Self-hosting](docs/self-hosting.md) — Windows app, Docker, Pinokio, Node.js, updates, backups, HTTPS
 - [Development](docs/development.md) — local setup, scripts, data, migrations, releasing
+- [Known limitations](docs/known-limitations.md) — what the route lists and opponent teams do not cover, and where their data comes from
 - [Game packs](docs/game-packs.md) — add a game or ROM hack, in the app or as a contribution ([CONTRIBUTING](CONTRIBUTING.md))
 
 ## Version history
