@@ -103,6 +103,12 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
 
+### pret decompilations (pokered, pokeyellow, pokegold, pokecrystal, pokeruby, pokeemerald, pokefirered, pokeplatinum, pokeheartgold)
+
+- **What:** the opponent teams of the Generation 1-3 packs (`data/games/<pack>/trainers.json`: parties, moves, items, where each trainer is fought) were read from these decompilations' data and map scripts, which match the games' own data; pokeplatinum's and pokeheartgold's party builder told how the Generation 4 games derive their trainers' natures and abilities. Only facts were taken; no code is part of this project.
+- **Source:** [github.com/pret](https://github.com/pret).
+- **License:** the projects state none for their data; the games' content belongs to its owners (see the top of this file).
+
 ### Platinum Kaizo documentation (SinisterHoodedFigure and Mr. Keating)
 
 - **What:** the order and names of the places in the Platinum Kaizo pack (`data/games/platinum-kaizo/routes.json`) follow the hack authors' own nuzlocke list (the "Encounter Tracker" sheet of their public Encounter Document); their public Mastersheet and Trainer Docs were used to check the boss order and the values read from the game data (stats, moves, evolutions, teams). Only facts are taken, no text.
