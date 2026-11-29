@@ -168,9 +168,11 @@ export function TrainerCard({
 }) {
   const t = translations[lang].knowledge;
   const blind = useBlindflug();
-  const title = [trainer.class ? (trainer.class[lang] ?? trainer.class.en) : null, trainer.name[lang] ?? trainer.name.en]
-    .filter(Boolean)
-    .join(" ");
+  // Class and name; once when the game names a trainer after its class (HeartGold's "Rivale")
+  const className = trainer.class ? (trainer.class[lang] ?? trainer.class.en) : null;
+  const personName = trainer.name[lang] ?? trainer.name.en;
+  const title =
+    className && className.toLowerCase() !== personName.toLowerCase() ? `${className} ${personName}` : personName;
   const variant = trainer.forPlayers
     ? trainer.forPlayers.length === 0
       ? t.variants[trainer.variant as keyof typeof t.variants]
