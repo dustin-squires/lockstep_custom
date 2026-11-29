@@ -161,6 +161,12 @@ On top of the toggles:
 - **SoulLink:** a pairing stays tied to the route.
 - **Game data:** stats, types, catch rates, move lists, TM compatibility, level caps and the capture formula with the game's 40 balls all come from the game's own data files.
 
+## Stream overlay
+
+- **For OBS:** team, graveyard with a death counter per player, badges with the next fight, counters and "Run / Best", live, on a see-through page. Made for one to three players.
+- **Its own link:** a read-only key per run that works without logging in; replacing it makes the old one stop working.
+- **Builder:** pick widgets, players, layout, size and language with a live preview; each widget can be its own browser source. Details: [stream overlay](overlay.md).
+
 ## Installable app (PWA)
 
 - **Install:** add it to the home screen on Android and iOS, or install it on the desktop. It gets its own icon and no browser chrome.
