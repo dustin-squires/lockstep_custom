@@ -37,7 +37,9 @@ export const BACKUP_FORMAT = "nuzlocke-tracker-backup";
 // missing = false, the old meaning, which is right for every older file.
 // 8 added `trainerChecks`: the route trainers the run has ticked as beaten
 // (Encounter tab); missing = none ticked.
-export const BACKUP_VERSION = 8;
+// 9 added `overlayJson`: the stream overlay's own numbers (attempt, best);
+// missing = '{}', nothing set.
+export const BACKUP_VERSION = 9;
 
 export type BackupRulePreset = {
   name: string;
@@ -147,6 +149,8 @@ export type BackupRun = {
   // When the run was marked as lost or won; absent in files from before 5.4.
   lostAt: string | null;
   wonAt: string | null;
+  // The overlay's attempt/best (src/lib/overlay.ts); absent before version 9.
+  overlayJson: string;
   soulLinks: BackupSoulLink[];
   encounters: BackupEncounter[];
   levelCapProgress: BackupLevelCapProgress[];
@@ -245,6 +249,7 @@ export function parseBackup(json: string): BackupFile | null {
       createdAt: isoString(rawRun.createdAt),
       lostAt: isoStringOrNull(rawRun.lostAt),
       wonAt: isoStringOrNull(rawRun.wonAt),
+      overlayJson: typeof rawRun.overlayJson === "string" ? rawRun.overlayJson : "{}",
       soulLinks: Array.isArray(rawRun.soulLinks)
         ? rawRun.soulLinks.filter(isRecord).map((sl) => ({
             routeId: num(sl.routeId),

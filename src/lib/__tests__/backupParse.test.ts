@@ -180,8 +180,31 @@ describe("rulePresets (v6)", () => {
     expect(withPresets([])?.rulePresets).toBeUndefined();
   });
 
-  it("is version 8", () => {
-    expect(BACKUP_VERSION).toBe(8);
+  it("is version 9", () => {
+    expect(BACKUP_VERSION).toBe(9);
+  });
+});
+
+describe("overlay numbers (v9)", () => {
+  const run = (extra: Record<string, unknown>) =>
+    envelope([
+      {
+        name: "Overlay Run",
+        mode: "CLASSIC",
+        gameId: "firered",
+        rulesMarkdown: "",
+        settingsJson: "{}",
+        createdAt: "2026-01-01T00:00:00.000Z",
+        soulLinks: [],
+        encounters: [],
+        levelCapProgress: [],
+        ...extra,
+      },
+    ]);
+
+  it("keeps the overlay settings and defaults them for older files", () => {
+    expect(parseBackup(run({ overlayJson: '{"attempt":2,"best":3}' }))?.runs[0].overlayJson).toBe('{"attempt":2,"best":3}');
+    expect(parseBackup(run({}))?.runs[0].overlayJson).toBe("{}");
   });
 });
 

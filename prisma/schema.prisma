@@ -78,6 +78,13 @@ model Run {
   // label - nothing is locked. Travel in backups.
   lostAt           DateTime?
   wonAt            DateTime?
+  // The stream overlay's read-only address (/overlay/<key>): shows the run,
+  // never edits it, works without a login. Created when the overlay settings
+  // are first opened and replaceable there; like accessKey never in backups.
+  overlayKey       String?            @unique
+  // The overlay's own numbers and defaults as JSON (attempt, best, chosen
+  // widgets); parsed and defaulted by src/lib/overlay.ts. Travels in backups.
+  overlayJson      String             @default("{}")
   soulLinks        SoulLink[]
   encounters       Encounter[]
   levelCapProgress LevelCapProgress[]

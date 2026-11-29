@@ -33,3 +33,12 @@ export async function markRunChanged(runId: number): Promise<void> {
   }
   publishChange(runId);
 }
+
+// The stream overlay's read-only address (Run.overlayKey). Deliberately no
+// login check: the overlay runs in OBS, where nobody logs in, and the key only
+// ever shows a run, never edits it. Whoever holds it sees what the stream
+// shows anyway; the run's own key (accessKey) stays the only way to edit.
+export async function findRunByOverlayKey(key: unknown): Promise<Run | null> {
+  if (!isRunKeyShaped(key)) return null;
+  return prisma.run.findUnique({ where: { overlayKey: key } });
+}
