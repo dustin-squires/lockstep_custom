@@ -26,10 +26,10 @@ Catch one Pokémon per route and player.
   - "Found here" lists the wild Pokémon by method (grass, surf, rods, swarm, Poké Radar, HeartGold/SoulSilver's radio, gifts ...) with levels, chances and time of day; a species the Species Clause has used up is greyed out.
   - "Trainers" lists the route's trainers with their teams, opening to item, ability, nature and moves. Each trainer can be ticked as beaten (one tick for the whole run, kept in backups); the list counts beaten/all ("Trainer · 1/3"). Blindflug hides moves and abilities.
   - Which games have which lists:
-    - wild Pokémon: every official game of generations 1-7, the ROM hacks and Infinite Fusion;
-    - every trainer: generations 1-5 and the ROM hacks on the GBA and DS;
-    - **only the level-cap fights** (gyms, rivals, villains, League): generations 6-7 (X/Y to Ultra Sun/Ultra Moon), Rising Ruby, Sinking Sapphire and Infinite Fusion, where a fused opponent shows as its fusion;
-    - nothing yet: Sword, Shield, Brilliant Diamond/Shining Pearl, Scarlet/Violet.
+    - wild Pokémon: every main game, the ROM hacks and Infinite Fusion (Scarlet/Violet by biome; Sword/Shield's Wild Area without its weather);
+    - every trainer: generations 1-7 and the ROM hacks on the GBA and DS;
+    - **only the level-cap fights** (gyms, rivals, villains, League): Sword, Shield, Brilliant Diamond/Shining Pearl, Scarlet/Violet, Rising Ruby, Sinking Sapphire and Infinite Fusion, where a fused opponent shows as its fusion.
+  - Generations 1-5 and the ROM hacks come from the games' own data; the 3DS games' route trainers and the Switch games' lists from PokéWiki and pokemondb.net.
   - Natures are missing for Generation 3 and 5 games, which derive them in a way the app does not reproduce.
 
 ## Team
@@ -97,7 +97,7 @@ Boss battles with their level caps and trainer pictures, laid out as a route: gy
 - Click a station to mark it as defeated, or to undo that. The app notes when, and with which team, for the Statistics page.
 - By default only gym leaders and the League set a level cap; rivals and villains stay on the route as stations to tick off, with their level small and in brackets. The rule and the team's distance to the cap are on the Rules tab.
 - Every entry that grants a badge lights it up on the Overview tab.
-- For a run without a randomizer whose pack knows the teams (the official games of generations 1-7, the ROM hacks and Infinite Fusion), the next fight shows the opponent's team below it; a rival's team follows the players' starters. A few fights of some hacks have no team, where the copy the data was read from does not have them.
+- For a run without a randomizer whose pack knows the teams (every main game, the ROM hacks and Infinite Fusion), the next fight shows the opponent's team below it; a rival's team follows the players' starters. A few fights of some hacks have no team, where the copy the data was read from does not have them.
 
 ## Overview
 
