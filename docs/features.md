@@ -164,6 +164,7 @@ On top of the toggles:
 ## Auto-tracking from the game
 
 - **From the emulator:** RetroArch (mGBA and melonDS DS cores), or a Lua script in mGBA, BizHawk or DeSmuME; Generation 3 and 4, every Western language version: catches, evolutions, nicknames, the team and badges are entered from the running game; deaths and catches it cannot place come as notes to confirm.
+- **Your choice per run:** catches, badges and deaths each automatically, only as a suggestion, or not at all. Scripts download filled in; BizHawk gets a starter file. Switching on mid-run matches what you entered by hand.
 - **Only reads**, on a self-hosted Lockstep only; addresses limited to this computer, the home network and Tailscale. Details: [auto-tracking](auto-tracking.md).
 
 ## Stream overlay
