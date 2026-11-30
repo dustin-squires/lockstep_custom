@@ -29,6 +29,8 @@ type Source = {
 
 const DEFAULT_PORT = 55355;
 
+type SourceMode = "retroarch" | "script";
+
 // The auto-tracking's settings page (/sync): one card per player with the
 // address of the device running RetroArch, a test, and the connection's state.
 export function SyncSettingsView({
@@ -47,6 +49,13 @@ export function SyncSettingsView({
   policy: SyncPolicy;
 }) {
   const t = translations[lang].sync;
+  // RetroArch or a Lua script, per player: chosen in the player's card, and the
+  // guide at the bottom follows it (both guides when players differ)
+  const [modes, setModes] = useState<Record<string, SourceMode>>(() =>
+    Object.fromEntries(players.map((p) => [p.player, p.source?.kind === "script" ? "script" : "retroarch"])),
+  );
+  const shown = new Set(Object.values(modes));
+  const guide = `https://smiei.github.io/lockstep/${lang === "de" ? "de/" : ""}tracking/`;
   return (
     <div className="max-w-3xl space-y-6">
       <PageHeader title={t.title} description={t.description} />
@@ -57,19 +66,47 @@ export function SyncSettingsView({
         </Card>
       ) : (
         players.map((p) => (
-          <PlayerSource key={p.player} lang={lang} runKey={runKey} bridgePort={bridgePort} {...p} showName={players.length > 1} />
+          <PlayerSource
+            key={p.player}
+            lang={lang}
+            runKey={runKey}
+            bridgePort={bridgePort}
+            {...p}
+            showName={players.length > 1}
+            mode={modes[p.player] ?? "retroarch"}
+            onMode={(mode) => setModes((m) => ({ ...m, [p.player]: mode }))}
+          />
         ))
       )}
       {!off && <PolicyCard lang={lang} runKey={runKey} policy={policy} />}
-      <Card>
-        <h2 className="mb-2 text-sm font-semibold text-ink">{t.howTitle}</h2>
-        <ol className="list-decimal space-y-1 pl-5 text-sm text-ink">
-          <li>{t.how1}</li>
-          <li>{t.how2}</li>
-          <li>{t.how3}</li>
-        </ol>
-        <p className="mt-3 text-xs text-ink-muted">{t.howSafety}</p>
-      </Card>
+      {shown.has("retroarch") && (
+        <Card>
+          <h2 className="mb-2 text-sm font-semibold text-ink">{t.howTitle}</h2>
+          <ol className="list-decimal space-y-1 pl-5 text-sm text-ink">
+            <li>{t.how1}</li>
+            <li>{t.how2}</li>
+            <li>{t.how3}</li>
+            <li>{t.how4}</li>
+          </ol>
+          <p className="mt-3 text-xs text-ink-muted">{t.howSafety}</p>
+        </Card>
+      )}
+      {shown.has("script") && (
+        <Card>
+          <h2 className="mb-2 text-sm font-semibold text-ink">{t.scriptHowTitle}</h2>
+          <ol className="list-decimal space-y-1 pl-5 text-sm text-ink">
+            <li>{t.scriptHow1}</li>
+            <li>{t.scriptHow2}</li>
+            <li>{t.scriptHow3}</li>
+            <li>{t.scriptHow4}</li>
+          </ol>
+        </Card>
+      )}
+      <p className="text-sm">
+        <a href={guide} target="_blank" rel="noreferrer" className="font-semibold text-ink underline underline-offset-2">
+          {t.guideLink}
+        </a>
+      </p>
     </div>
   );
 }
@@ -164,6 +201,8 @@ function PlayerSource({
   label,
   source,
   showName,
+  mode,
+  onMode,
 }: {
   lang: Lang;
   runKey: string;
@@ -172,9 +211,11 @@ function PlayerSource({
   label: string;
   source: Source | null;
   showName: boolean;
+  mode: SourceMode;
+  onMode: (mode: SourceMode) => void;
 }) {
   const t = translations[lang].sync;
-  const [mode, setMode] = useState<"retroarch" | "script">(source?.kind === "script" ? "script" : "retroarch");
+  const setMode = onMode;
   // BizHawk only takes an IPv4 address, so "localhost" is offered as 127.0.0.1
   const hostname = useSyncExternalStore(
     noSubscription,
