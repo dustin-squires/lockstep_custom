@@ -149,6 +149,12 @@ export function reconcile(input: ReconcileInput, ctx: ReconcileContext): Step[] 
       steps.push({ kind: "linkKey", encounterId: unkeyed[0].id, gameKey: mon.gameKey });
       continue;
     }
+    // An entry of this family typed in by hand on a route the game does not
+    // name (a wrong route, or entered before switching on): never a second
+    // entry beside it - a note lets the player sort it out
+    const typedElsewhere = ctx.encounters.some(
+      (e) => !e.gameKey && !linkedNow.has(e.id) && ctx.familyOf(e.currentPokemonId) === family,
+    );
 
     // A player's very first Pokémon is their starter in every supported game
     // (some packs list the starters as gifts of the hometown, not the starter route)
@@ -160,7 +166,7 @@ export function reconcile(input: ReconcileInput, ctx: ReconcileContext): Step[] 
     const free = candidates.filter((r) => !usedRoutes.has(r));
     const preferred = free.length > 1 ? bySpecies(free) : free;
     const pick = preferred.length === 1 ? preferred : free.length === 1 ? free : [];
-    if (pick.length === 1 && unkeyed.length === 0) {
+    if (pick.length === 1 && unkeyed.length === 0 && !typedElsewhere) {
       usedRoutes.add(pick[0]);
       enter(pick[0], mon, nickname);
     } else if (!ctx.openCatchKeys.has(mon.gameKey)) {

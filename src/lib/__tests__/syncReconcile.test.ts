@@ -95,6 +95,15 @@ describe("reconcile: catches", () => {
     expect(steps).toEqual([{ kind: "linkKey", encounterId: 7, gameKey: "c" }]);
   });
 
+  it("never enters a twin beside an entry typed in by hand on another route", () => {
+    // Pidgey typed in on route 20 by hand; the game says it was met at place 100 (route 10)
+    const steps = reconcile(
+      { party: [mon({ gameKey: "w", species: 16, metLocation: 100 })], box: [], badges: null },
+      ctx({ encounters: [enc({ id: 9, routeId: 20, pokemonId: 16, currentPokemonId: 16 })] }),
+    );
+    expect(steps).toEqual([{ kind: "proposeCatch", gameKey: "w", pokemonId: 16, nickname: null, shiny: false, routeIds: [10] }]);
+  });
+
   it("ignores eggs and does not propose twice", () => {
     expect(reconcile({ party: [mon({ gameKey: "e", species: 16, metLocation: 100, isEgg: true })], box: [], badges: null }, ctx())).toEqual([]);
     const again = reconcile(
