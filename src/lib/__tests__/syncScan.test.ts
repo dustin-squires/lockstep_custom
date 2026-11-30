@@ -182,3 +182,23 @@ describe("finding the team in memory", () => {
     expect(gen4Badges(mem, "ffffffff")).toBeNull();
   });
 });
+
+describe("Gen 3 save blocks before the first save", () => {
+  it("finds SaveBlock1 through the player's name and id, past a look-alike", async () => {
+    const { findSaveBlocks } = await import("@/lib/sync/badges");
+    const spec = profileFor("BPRE")!.badgeFlags!;
+    const mem = new Uint8Array(0x4000);
+    const name = Uint8Array.from([0xbb, 0xbb, 0xbb, 0xff, 0xff, 0xff, 0xff]);
+    const id = 0xadfc71a7;
+    const place = (at: number, hasPokemon: boolean) => {
+      mem.set(name, at);
+      new DataView(mem.buffer).setUint32(at + 0x0a, id, true);
+      const flags = at + spec.saveBlock2ToSaveBlock1! + spec.flagsInSaveBlock1!;
+      if (hasPokemon) mem[flags + (spec.hasPokemonFlag! >> 3)] |= 1 << (spec.hasPokemonFlag! & 7);
+    };
+    place(0x100, false); // a look-alike: name and id, but no flags behind it
+    place(0x400, true);
+    expect(findSaveBlocks(mem, 0x02000000, id, name, spec)).toEqual({ saveBlock1: 0x02000400 + 0xfa4, saveBlock2: 0x02000400 });
+    expect(findSaveBlocks(mem, 0x02000000, 0x1234, name, spec)).toBeNull();
+  });
+});

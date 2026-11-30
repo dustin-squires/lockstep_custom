@@ -21,7 +21,20 @@ export type Profile = {
   // save block keeps (SaveBlock1 + 0x38 in FireRed/LeafGreen, + 0x238 in
   // Ruby/Sapphire/Emerald), the badge flags, and where the trainer flags start
   // ("defeated trainer n" is flag trainerFlags + n; FireRed checked 2026-11-30)
-  badgeFlags?: { flagsFromParty: number; firstFlag: number; count: number; trainerFlags?: number };
+  badgeFlags?: {
+    flagsFromParty: number;
+    firstFlag: number;
+    count: number;
+    trainerFlags?: number;
+    // The route that needs no save: SaveBlock2 (player name, trainer id at
+    // +0x0A) is found by the player's id and name, SaveBlock1 sits this far
+    // behind it, its flags at flagsInSaveBlock1, and "has a Pokémon" (set
+    // from the starter on) tells the real block from look-alikes. FireRed
+    // (0xFA4) and Emerald (0xFAC) measured on 2026-11-30; Ruby/Sapphire from the sources.
+    saveBlock2ToSaveBlock1?: number;
+    flagsInSaveBlock1?: number;
+    hasPokemonFlag?: number;
+  };
 };
 
 const EWRAM: [number, number] = [0x02000000, 0x40000];
@@ -34,11 +47,11 @@ const SAVE_PARTY_RSE = 0x238;
 const SAVE_PARTY_FRLG = 0x38;
 
 const PROFILES: Record<string, Profile> = {
-  AXV: { engine: "rs", generation: 3, regions: [IWRAM, EWRAM], playerPartyFirst: true, badgeFlags: { flagsFromParty: 0x1220 - SAVE_PARTY_RSE, firstFlag: 0x807, count: 8, trainerFlags: 0x500 } },
-  AXP: { engine: "rs", generation: 3, regions: [IWRAM, EWRAM], playerPartyFirst: true, badgeFlags: { flagsFromParty: 0x1220 - SAVE_PARTY_RSE, firstFlag: 0x807, count: 8, trainerFlags: 0x500 } },
-  BPE: { engine: "e", generation: 3, regions: [EWRAM], playerPartyFirst: true, badgeFlags: { flagsFromParty: 0x1270 - SAVE_PARTY_RSE, firstFlag: 0x867, count: 8, trainerFlags: 0x500 } },
-  BPR: { engine: "frlg", generation: 3, regions: [EWRAM], playerPartyFirst: false, badgeFlags: { flagsFromParty: 0x0ee0 - SAVE_PARTY_FRLG, firstFlag: 0x820, count: 8, trainerFlags: 0x500 } },
-  BPG: { engine: "frlg", generation: 3, regions: [EWRAM], playerPartyFirst: false, badgeFlags: { flagsFromParty: 0x0ee0 - SAVE_PARTY_FRLG, firstFlag: 0x820, count: 8, trainerFlags: 0x500 } },
+  AXV: { engine: "rs", generation: 3, regions: [IWRAM, EWRAM], playerPartyFirst: true, badgeFlags: { flagsFromParty: 0x1220 - SAVE_PARTY_RSE, firstFlag: 0x807, count: 8, trainerFlags: 0x500, saveBlock2ToSaveBlock1: 0x890, flagsInSaveBlock1: 0x1220, hasPokemonFlag: 0x800 } },
+  AXP: { engine: "rs", generation: 3, regions: [IWRAM, EWRAM], playerPartyFirst: true, badgeFlags: { flagsFromParty: 0x1220 - SAVE_PARTY_RSE, firstFlag: 0x807, count: 8, trainerFlags: 0x500, saveBlock2ToSaveBlock1: 0x890, flagsInSaveBlock1: 0x1220, hasPokemonFlag: 0x800 } },
+  BPE: { engine: "e", generation: 3, regions: [EWRAM], playerPartyFirst: true, badgeFlags: { flagsFromParty: 0x1270 - SAVE_PARTY_RSE, firstFlag: 0x867, count: 8, trainerFlags: 0x500, saveBlock2ToSaveBlock1: 0xfac, flagsInSaveBlock1: 0x1270, hasPokemonFlag: 0x860 } },
+  BPR: { engine: "frlg", generation: 3, regions: [EWRAM], playerPartyFirst: false, badgeFlags: { flagsFromParty: 0x0ee0 - SAVE_PARTY_FRLG, firstFlag: 0x820, count: 8, trainerFlags: 0x500, saveBlock2ToSaveBlock1: 0xfa4, flagsInSaveBlock1: 0x0ee0, hasPokemonFlag: 0x828 } },
+  BPG: { engine: "frlg", generation: 3, regions: [EWRAM], playerPartyFirst: false, badgeFlags: { flagsFromParty: 0x0ee0 - SAVE_PARTY_FRLG, firstFlag: 0x820, count: 8, trainerFlags: 0x500, saveBlock2ToSaveBlock1: 0xfa4, flagsInSaveBlock1: 0x0ee0, hasPokemonFlag: 0x828 } },
   ADA: { engine: "dp", generation: 4, regions: [DS_MAIN], playerPartyFirst: true },
   APA: { engine: "dp", generation: 4, regions: [DS_MAIN], playerPartyFirst: true },
   CPU: { engine: "pt", generation: 4, regions: [DS_MAIN], playerPartyFirst: true },

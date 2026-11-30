@@ -66,3 +66,30 @@ export function gen4RecordBadges(record: Uint8Array): boolean[] | null {
   const badges = record[0x1a];
   return Array.from({ length: 8 }, (_, i) => (badges & (1 << i)) !== 0);
 }
+
+// Gen 3 without a save: SaveBlock2 starts with the player's name (7 bytes, as
+// every own Pokémon carries it as OT name) and has their trainer id at +0x0A.
+// Look-alikes exist (FireRed had three), so a candidate counts only when the
+// SaveBlock1 it implies has the "has a Pokémon" flag set. Returns SaveBlock1's
+// address and SaveBlock2's, or null.
+export function findSaveBlocks(
+  mem: Uint8Array,
+  base: number,
+  otId: number,
+  otName: Uint8Array,
+  spec: { saveBlock2ToSaveBlock1?: number; flagsInSaveBlock1?: number; hasPokemonFlag?: number },
+): { saveBlock1: number; saveBlock2: number } | null {
+  const { saveBlock2ToSaveBlock1: dist, flagsInSaveBlock1: flagsIn, hasPokemonFlag: probe } = spec;
+  if (dist === undefined || flagsIn === undefined || probe === undefined || otName.length < 7) return null;
+  const view = new DataView(mem.buffer, mem.byteOffset, mem.byteLength);
+  for (let at = 0; at + 0x0e <= mem.length; at += 2) {
+    if (view.getUint32(at + 0x0a, true) >>> 0 !== otId >>> 0) continue;
+    let same = true;
+    for (let i = 0; i < 7 && same; i++) same = mem[at + i] === otName[i];
+    if (!same) continue;
+    const flags = at + dist + flagsIn;
+    if (flags + (probe >> 3) >= mem.length || !flagSet(mem.subarray(flags), probe)) continue;
+    return { saveBlock1: base + at + dist, saveBlock2: base + at };
+  }
+  return null;
+}

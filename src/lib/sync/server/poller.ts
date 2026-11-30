@@ -24,7 +24,7 @@ import {
   trainerOf,
   type PartyWindow,
 } from "@/lib/sync/scan";
-import { flagSet, gen3Badges, gen4Badges, gen4RecordBadges } from "@/lib/sync/badges";
+import { findSaveBlocks, flagSet, gen3Badges, gen4Badges, gen4RecordBadges } from "@/lib/sync/badges";
 import { parseSyncPolicy } from "@/lib/sync/policy";
 import { battleSpan, findBattleMons, readOpponent, type Opponent } from "@/lib/sync/battle";
 import { setOpponent } from "@/lib/sync/server/opponents";
@@ -357,7 +357,37 @@ async function locateIn(l: Live, pause: () => Promise<void>): Promise<boolean> {
 function anchorGen3Badges(l: Live, mem: Uint8Array, base: number, windows: PartyWindow[], player: PartyWindow): void {
   const profile = l.profile!;
   const spec = profile.badgeFlags;
-  if (!spec || !gen3Badges(mem, base, windows, player, profile)) return;
+  if (!spec) return;
+  // First the route that needs no save: SaveBlock2 by the player's id and name
+  const at = player.address - base;
+  if (at >= 0 && at + GEN3_PARTY_SIZE <= mem.length && spec.flagsInSaveBlock1 !== undefined && spec.hasPokemonFlag !== undefined) {
+    const otId = new DataView(mem.buffer, mem.byteOffset + at + 4, 4).getUint32(0, true);
+    const otName = mem.slice(at + 0x14, at + 0x14 + 7);
+    const blocks = findSaveBlocks(mem, base, otId, otName, spec);
+    if (blocks) {
+      const flagsAt = blocks.saveBlock1 + spec.flagsInSaveBlock1;
+      const probe = spec.hasPokemonFlag;
+      l.badgeRead = async () => {
+        // Still there? (FireRed/LeafGreen and Emerald move the save blocks on warps)
+        const head = await l.client.read(blocks.saveBlock2 + 0x0a, 4);
+        const flags = head ? await l.client.read(flagsAt, 0x200) : null;
+        const ok = head && flags && new DataView(head.buffer, head.byteOffset, 4).getUint32(0, true) >>> 0 === otId >>> 0 && flagSet(flags, probe);
+        if (!ok) {
+          if (head) {
+            l.badgeRead = null; // moved: look for the blocks again on the next round
+            l.badgeRetryAt = 0;
+          }
+          l.flags = null;
+          return null;
+        }
+        l.flags = flags;
+        return Array.from({ length: spec.count }, (_, i) => flagSet(flags!, spec.firstFlag + i));
+      };
+      return;
+    }
+  }
+  // Otherwise through the save's copy of the team (exists after the first save)
+  if (!gen3Badges(mem, base, windows, player, profile)) return;
   const copy = windows.find((w) => {
     if (w.address === player.address || w.address - base < 4) return false;
     const count = new DataView(mem.buffer, mem.byteOffset + w.address - base - 4, 4).getUint32(0, true);
