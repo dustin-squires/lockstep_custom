@@ -9,6 +9,7 @@ services:
     image: ghcr.io/smiei/lockstep:latest
     ports:
       - "3000:3000"
+      - "55356:55356" # auto-tracking: Lua scripts in mGBA, BizHawk, DeSmuME connect here
     volumes:
       - db-data:/app/db
       - ./data:/app/data:ro

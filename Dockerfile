@@ -74,7 +74,8 @@ RUN chmod +x docker-entrypoint.sh
 RUN addgroup --system --gid 1001 nodejs \
   && adduser --system --uid 1001 nextjs
 
-EXPOSE 3000
+# 55356: the auto-tracking bridge for Lua scripts in mGBA, BizHawk and DeSmuME
+EXPOSE 3000 55356
 ENV PORT=3000
 ENTRYPOINT ["./docker-entrypoint.sh"]
 CMD ["npm", "run", "start"]

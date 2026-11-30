@@ -130,7 +130,8 @@ Everything else is optional and usually best left out:
 | `TRAINER_SPRITES` | Optional. `off` skips the trainer-picture download (see [Trainer pictures](#trainer-pictures)). |
 | `COVERS` | Optional. `off` skips the game-cover download (see [Game covers](#game-covers)). |
 | `LOCKSTEP_ACCOUNTS` | Optional. `off`: no accounts, and the first-start question is skipped. `on`: accounts are required. Unset (or `ask`, which the Unraid template sends): the app asks once on its first start (see [Accounts](#accounts-optional)). |
-| `LOCKSTEP_SYNC` | Optional. `off` switches off the [auto-tracking from RetroArch](auto-tracking.md) for the whole installation. |
+| `LOCKSTEP_SYNC` | Optional. `off` switches off the [auto-tracking from the game](auto-tracking.md) for the whole installation. |
+| `LOCKSTEP_BRIDGE_PORT` | Optional. The TCP port the auto-tracking's emulator scripts (mGBA, BizHawk, DeSmuME) connect to, default `55356`. Publish it from the container if you use the scripts. |
 | `DEFAULT_LANGUAGE` | Optional. The language a **browser tab** starts in: `de`, `en`, `fr`, `es` or `it`. The **installed app** (home screen) follows the phone's language instead. Without this variable, browser tabs follow the device language too, with English as the last fallback. A language picked in the app always wins. |
 
 Light and dark mode follow the device until someone switches them by hand. Switching back to the mode the device itself uses makes the app follow the device again.

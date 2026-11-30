@@ -163,7 +163,7 @@ On top of the toggles:
 
 ## Auto-tracking from the game
 
-- **From RetroArch:** Generation 3 (mGBA core) and 4 (melonDS DS), every Western language version: catches, evolutions, nicknames, the team and badges are entered from the running game; deaths and catches it cannot place come as notes to confirm.
+- **From the emulator:** RetroArch (mGBA and melonDS DS cores), or a Lua script in mGBA, BizHawk or DeSmuME; Generation 3 and 4, every Western language version: catches, evolutions, nicknames, the team and badges are entered from the running game; deaths and catches it cannot place come as notes to confirm.
 - **Only reads**, on a self-hosted Lockstep only; addresses limited to this computer, the home network and Tailscale. Details: [auto-tracking](auto-tracking.md).
 
 ## Stream overlay
