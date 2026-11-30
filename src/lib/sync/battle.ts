@@ -30,9 +30,11 @@ export function battleSpan(engine: Engine): number | null {
 }
 
 export type Opponent = {
-  // The Pokémon's personality value: tells two of the same species apart
-  // (a card follows exactly this one)
+  // The Pokémon's personality value, and the fight's: the opponent's whole
+  // team (a card follows one fight - every Pokémon the opponent sends out in
+  // it - and not the next fight, even with the same species)
   pid: number;
+  battle: string;
   species: number; // national dex number
   level: number;
   hp: number;
@@ -83,6 +85,10 @@ export function readOpponent(battle: Uint8Array, engine: Engine, enemyPids: numb
   if (species === null) return null;
   return {
     pid: view.getUint32(at + PERSONALITY, true) >>> 0,
+    battle: enemyPids
+      .map((p) => (p >>> 0).toString(16))
+      .sort()
+      .join("."),
     species,
     level: battle[at + LEVEL],
     hp: view.getUint16(at + HP, true),
