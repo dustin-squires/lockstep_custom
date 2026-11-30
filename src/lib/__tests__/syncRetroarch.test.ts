@@ -24,7 +24,7 @@ beforeAll(async () => {
       const at = address - BASE;
       reply =
         at < 0 || at + length > memory.length
-          ? `READ_CORE_MEMORY ${a} -1 no memory map defined`
+          ? `READ_CORE_MEMORY ${a} -1 no descriptor for address`
           : `READ_CORE_MEMORY ${a} ${[...memory.subarray(at, at + length)].map((x) => x.toString(16).padStart(2, "0")).join(" ")}`;
     }
     if (reply) server.send(reply + "\n", from.port, from.address);
@@ -48,6 +48,36 @@ describe("RetroArch client", () => {
       expect(await client.read(BASE - 0x100, 4)).toBeNull();
     } finally {
       client.close();
+    }
+  });
+
+  it("reads a DS core without a memory map through READ_CORE_RAM", async () => {
+    // melonDS DS: READ_CORE_MEMORY is refused outright, READ_CORE_RAM counts main RAM from 0
+    const ram = new Uint8Array(0x400000);
+    ram.set([0x49, 0x50, 0x4b, 0x44], 0x3ffe0c); // "IPKD" at the header copy
+    const ds = createSocket("udp4");
+    ds.on("message", (msg, from) => {
+      const [command, a, b] = msg.toString().trim().split(/\s+/);
+      let reply = "";
+      if (command === "GET_STATUS") reply = "GET_STATUS PLAYING nds,HeartGold,crc32=13ffe9d9";
+      else if (command === "READ_CORE_MEMORY") reply = `READ_CORE_MEMORY ${a} -1 no memory map defined`;
+      else if (command === "READ_CORE_RAM") {
+        const at = parseInt(a, 16);
+        const length = Number(b);
+        reply = at + length > ram.length ? `READ_CORE_RAM ${a} -1` : `READ_CORE_RAM ${a} ${[...ram.subarray(at, at + length)].map((x) => x.toString(16).toUpperCase().padStart(2, "0")).join(" ")}`;
+      }
+      if (reply) ds.send(reply + "\n", from.port, from.address);
+    });
+    await new Promise<void>((resolve) => ds.bind(0, "127.0.0.1", resolve));
+    const client = new RetroArchClient("127.0.0.1", (ds.address() as AddressInfo).port);
+    try {
+      expect(await client.status()).toMatch(/^PLAYING nds/);
+      expect(await client.read(0x080000ac, 4)).toBeNull(); // a GBA cartridge address: not there
+      expect(String.fromCharCode(...(await client.read(0x027ffe0c, 4))!)).toBe("IPKD"); // the mirror
+      expect(String.fromCharCode(...(await client.read(0x023ffe0c, 4))!)).toBe("IPKD");
+    } finally {
+      client.close();
+      ds.close();
     }
   });
 
