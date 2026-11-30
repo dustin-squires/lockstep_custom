@@ -10,6 +10,7 @@ import { getEncountersForGame, isInDex } from "@/lib/gameData";
 import { getRoutesForRun } from "@/lib/runRoutes";
 import { applySyncSteps, applySyncTeam } from "@/lib/actions";
 import { RetroArchClient } from "@/lib/sync/server/retroarch";
+import { BridgeClient, DEFAULT_BRIDGE_PORT, startBridge } from "@/lib/sync/server/bridge";
 import { syncToken } from "@/lib/sync/server/token";
 import { GAME_CODE_ADDRESS, PACKS_BY_ENGINE, profileFor, type Profile } from "@/lib/sync/profiles";
 import { choosePlayerParty, findBoxMons, findPartyWindows, likelyPlayerId, trainerOf } from "@/lib/sync/scan";
@@ -24,10 +25,18 @@ const BACKOFF_MAX_MS = 60_000;
 // PC shows up within about a minute without slowing the team's reads
 const BOX_SLICE = { 3: 0x10000, 4: 0x20000 } as const;
 
+// What the poller reads a game through: RetroArch's network commands, or a
+// Lua script connected to the bridge
+type MemoryClient = {
+  status(): Promise<string | null>;
+  read(address: number, length: number): Promise<Uint8Array | null>;
+  close(): void;
+};
+
 type Live = {
-  client: RetroArchClient;
-  host: string;
-  port: number;
+  client: MemoryClient;
+  // What the client was made for: a changed address or code makes a new one
+  target: string;
   profile: (Profile & { language: string | null }) | null;
   gameCode: string | null;
   partyAddress: number | null;
@@ -49,6 +58,8 @@ const holder = globalThis as typeof globalThis & { __lockstepSync?: { timer: Nod
 export function startSyncPoller(): void {
   if (holder.__lockstepSync) return;
   const live = new Map<string, Live>();
+  const port = Number(process.env.LOCKSTEP_BRIDGE_PORT) || DEFAULT_BRIDGE_PORT;
+  startBridge(port, async (code) => (await prisma.syncSource.count({ where: { pairCode: code, kind: "script" } })) > 0);
   const timer = setInterval(() => void tick(live), TICK_MS);
   timer.unref?.();
   holder.__lockstepSync = { timer, live };
@@ -73,9 +84,10 @@ async function tick(live: Map<string, Live>): Promise<void> {
     sources.map(async (source) => {
       const key = `${source.runId}:${source.player}`;
       let l = live.get(key);
-      if (!l || l.host !== source.host || l.port !== source.port) {
+      const target = source.kind === "script" ? `script:${source.pairCode}` : `retroarch:${source.host}:${source.port}`;
+      if (!l || l.target !== target) {
         l?.client.close();
-        l = fresh(source.host, source.port);
+        l = fresh(target, source.kind === "script" ? new BridgeClient(source.pairCode) : new RetroArchClient(source.host, source.port));
         live.set(key, l);
       }
       if (!partiesByRun.has(source.runId)) partiesByRun.set(source.runId, new Map());
@@ -96,11 +108,10 @@ async function tick(live: Map<string, Live>): Promise<void> {
   for (const [runId, parties] of partiesByRun) await followTeam(runId, parties);
 }
 
-function fresh(host: string, port: number): Live {
+function fresh(target: string, client: MemoryClient): Live {
   return {
-    client: new RetroArchClient(host, port),
-    host,
-    port,
+    client,
+    target,
     profile: null,
     gameCode: null,
     partyAddress: null,
@@ -138,12 +149,12 @@ async function readGameCode(l: Live): Promise<string | null> {
 
 // One round for one player's game. Returns the team as read (for the shared
 // team rule), or null when nothing could be read.
-async function poll(source: { runId: number; player: Player; stateJson: string }, l: Live): Promise<GameMon[] | null> {
+async function poll(source: { runId: number; player: Player; stateJson: string; kind: string }, l: Live): Promise<GameMon[] | null> {
   const run = await prisma.run.findUnique({ where: { id: source.runId } });
   if (!run) return null;
   if (!l.profile) {
     const status = await l.client.status();
-    if (status === null) return fail(source, l, "unreachable");
+    if (status === null) return fail(source, l, source.kind === "script" ? "scriptOffline" : "unreachable");
     if (!/PLAYING|PAUSED/i.test(status)) return fail(source, l, "noGame");
     const code = await readGameCode(l);
     const profile = code ? profileFor(code) : null;

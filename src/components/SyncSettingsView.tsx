@@ -71,6 +71,7 @@ function errorText(t: (typeof translations)["de"]["sync"], error: string): strin
     unknownGame: t.err_unknownGame,
     wrongGame: t.err_wrongGame,
     teamNotFound: t.err_teamNotFound,
+    scriptOffline: t.err_scriptOffline,
   };
   return known[key] ?? error;
 }

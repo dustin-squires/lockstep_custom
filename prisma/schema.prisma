@@ -384,6 +384,10 @@ model RunMember {
 model SyncSource {
   runId      Int
   player     Player
+  // "retroarch": Lockstep asks RetroArch at host:port. "script": a Lua script
+  // in mGBA, BizHawk or DeSmuME connects to Lockstep and names pairCode.
+  kind       String    @default("retroarch")
+  pairCode   String?   @unique
   host       String
   port       Int       @default(55355)
   enabled    Boolean   @default(true)
