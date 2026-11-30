@@ -13,7 +13,17 @@ import { RetroArchClient } from "@/lib/sync/server/retroarch";
 import { BridgeClient, DEFAULT_BRIDGE_PORT, startBridge } from "@/lib/sync/server/bridge";
 import { syncToken } from "@/lib/sync/server/token";
 import { GAME_CODE_ADDRESS, PACKS_BY_ENGINE, profileFor, type Profile } from "@/lib/sync/profiles";
-import { choosePlayerParty, findBoxMons, findPartyWindows, isEmptySlot, likelyPlayerId, trainerOf, type PartyWindow } from "@/lib/sync/scan";
+import {
+  choosePlayerParty,
+  findBoxMons,
+  findBoxMonsPaced,
+  findPartyWindows,
+  findPartyWindowsPaced,
+  isEmptySlot,
+  likelyPlayerId,
+  trainerOf,
+  type PartyWindow,
+} from "@/lib/sync/scan";
 import { flagSet, gen3Badges, gen4Badges, gen4RecordBadges } from "@/lib/sync/badges";
 import { parseSyncPolicy } from "@/lib/sync/policy";
 import { decodeGen3Mon, decodeGen4Mon, GEN3_BOX_SIZE, GEN3_PARTY_SIZE, GEN4_BOX_SIZE, GEN4_PARTY_SIZE, type GameMon } from "@/lib/sync/gameMon";
@@ -234,7 +244,36 @@ function parseStored(json: string): Stored {
 }
 
 // The whole of the game's memory once: where the team is, the badges, the boxes
+// A pause for the paced searches that also keeps the longest stretch the
+// server was busy without a break; over SLOW_PIECE_MS it is worth a log line
+// (a slow home server, or a search grown too big)
+const SLOW_PIECE_MS = 100;
+function pacer() {
+  let since = performance.now();
+  let worst = 0;
+  return {
+    pause: async () => {
+      worst = Math.max(worst, performance.now() - since);
+      await new Promise<void>((resolve) => setImmediate(resolve));
+      since = performance.now();
+    },
+    report: (what: string) => {
+      worst = Math.max(worst, performance.now() - since);
+      if (worst > SLOW_PIECE_MS) console.warn(`auto-tracking: ${what} kept the server busy for ${Math.round(worst)} ms at a stretch`);
+    },
+  };
+}
+
 async function locate(l: Live): Promise<boolean> {
+  const pace = pacer();
+  try {
+    return await locateIn(l, pace.pause);
+  } finally {
+    pace.report(`searching ${l.gameCode ?? "the game"}`);
+  }
+}
+
+async function locateIn(l: Live, pause: () => Promise<void>): Promise<boolean> {
   const profile = l.profile!;
   const regions: { base: number; mem: Uint8Array }[] = [];
   for (const [base, length] of profile.regions) {
@@ -242,7 +281,7 @@ async function locate(l: Live): Promise<boolean> {
     if (mem) regions.push({ base, mem });
   }
   for (const { base, mem } of regions) {
-    const windows = findPartyWindows(mem, base, profile.generation);
+    const windows = await findPartyWindowsPaced(mem, base, profile.generation, pause);
     const isTeamOrEmptyAt = (address: number) => {
       const at = address - base;
       if (at < 0 || at + (profile.generation === 3 ? 600 : 1416) > mem.length) return false;
@@ -286,7 +325,7 @@ async function locate(l: Live): Promise<boolean> {
         }
       }
     }
-    for (const mon of findBoxMons(mem, profile.generation)) if (trainerOf(mon) === l.playerId) l.box.set(mon.gameKey, mon);
+    for (const mon of await findBoxMonsPaced(mem, profile.generation, pause)) if (trainerOf(mon) === l.playerId) l.box.set(mon.gameKey, mon);
     return true;
   }
   return false;

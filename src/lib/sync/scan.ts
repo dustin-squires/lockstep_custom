@@ -149,3 +149,45 @@ export function findBoxMons(mem: Uint8Array, generation: 3 | 4, limit = mem.leng
   }
   return out;
 }
+
+// The same searches over a big stretch (a DS's 4 MB) in pieces, with `pause`
+// awaited between them. The poller shares its process with the web pages: one
+// search over 4 MB kept the server busy for a quarter of a second (more on a
+// small home server), a piece for a few milliseconds. Each piece reaches one
+// team (or two box slots) into the next, so nothing that spans the border is
+// missed, and what two pieces both see counts once.
+export const SCAN_PIECE = 0x40000;
+
+export async function findPartyWindowsPaced(
+  mem: Uint8Array,
+  base: number,
+  generation: 3 | 4,
+  pause: () => Promise<void>,
+  piece = SCAN_PIECE,
+): Promise<PartyWindow[]> {
+  const span = SLOTS * (generation === 3 ? GEN3_PARTY_SIZE : GEN4_PARTY_SIZE);
+  const found = new Map<number, PartyWindow>();
+  for (let start = 0; start < mem.length; start += piece) {
+    const part = mem.subarray(start, Math.min(mem.length, start + piece + span));
+    for (const w of findPartyWindows(part, base + start, generation)) if (!found.has(w.address)) found.set(w.address, w);
+    await pause();
+  }
+  return [...found.values()].sort((a, b) => a.address - b.address);
+}
+
+export async function findBoxMonsPaced(
+  mem: Uint8Array,
+  generation: 3 | 4,
+  pause: () => Promise<void>,
+  limit = mem.length,
+  piece = SCAN_PIECE,
+): Promise<GameMon[]> {
+  const size = generation === 3 ? GEN3_BOX_SIZE : GEN4_BOX_SIZE;
+  const found = new Map<string, GameMon>();
+  for (let start = 0; start < limit; start += piece) {
+    const part = mem.subarray(start, Math.min(mem.length, start + piece + 2 * size));
+    for (const mon of findBoxMons(part, generation, Math.min(piece, limit - start))) if (!found.has(mon.gameKey)) found.set(mon.gameKey, mon);
+    await pause();
+  }
+  return [...found.values()];
+}

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { choosePlayerParty, findBoxMons, findPartyWindows, isEmptySlot } from "@/lib/sync/scan";
+import { choosePlayerParty, findBoxMons, findBoxMonsPaced, findPartyWindows, findPartyWindowsPaced, isEmptySlot } from "@/lib/sync/scan";
 import { gen4Crypt } from "@/lib/sync/gameMon";
 import { profileFor } from "@/lib/sync/profiles";
 import { gen3Badges, gen4Badges, gen4RecordBadges } from "@/lib/sync/badges";
@@ -115,6 +115,30 @@ describe("finding the team in memory", () => {
     for (let i = 1; i < 4; i++) mem.set(empty, 0x400 + i * 136);
     placeParty(mem, 0x1000, [{ pid: 0x0cafe000, ...PLAYER, species: 399 }], encodeGen4Mon, 236);
     expect(findBoxMons(mem, 4).map((m) => m.species)).toEqual([393]);
+  });
+
+  it("finds the same in pieces as in one go, also across a piece's border", async () => {
+    const mem = memory(0x6000, 11);
+    // A Gen 4 team straddling the border at 0x2000 (pieces of 0x2000 bytes), and box Pokémon on both sides of 0x4000
+    placeParty(mem, 0x2000 - 300, [{ pid: 0x0a0a0a0a, ...PLAYER, species: 393 }, { pid: 0x0b0b0b0b, ...PLAYER, species: 396 }], encodeGen4Mon, 236);
+    const empty = emptySlot(236).subarray(0, 136);
+    mem.set(encodeGen4Mon({ pid: 0x0c0c0c0c, ...PLAYER, species: 399 }).subarray(0, 136), 0x4000 - 136);
+    mem.set(encodeGen4Mon({ pid: 0x0d0d0d0d, ...PLAYER, species: 403 }).subarray(0, 136), 0x4000);
+    mem.set(empty, 0x4000 + 136);
+    let pauses = 0;
+    const pause = async () => {
+      pauses++;
+    };
+    const keyOf = (w: { address: number; mons: { gameKey: string }[] }) => `${w.address}:${w.mons.map((m) => m.gameKey).join(",")}`;
+    const whole = findPartyWindows(mem, 0x02000000, 4).map(keyOf);
+    const paced = (await findPartyWindowsPaced(mem, 0x02000000, 4, pause, 0x2000)).map(keyOf);
+    expect(paced).toEqual(whole);
+    expect(whole.length).toBeGreaterThan(0);
+    expect(pauses).toBe(3);
+    const boxWhole = findBoxMons(mem, 4).map((m) => m.gameKey).sort();
+    const boxPaced = (await findBoxMonsPaced(mem, 4, pause, mem.length, 0x2000)).map((m) => m.gameKey).sort();
+    expect(boxPaced).toEqual(boxWhole);
+    expect(boxWhole).toHaveLength(2);
   });
 
   it("finds a Diamond/Pearl team and ignores noise", () => {
