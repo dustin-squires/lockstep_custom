@@ -39,18 +39,27 @@ type SubView = "wild" | "trainer";
 // that one Pokémon, the whole fight (every Pokémon the opponent sends out),
 // or every fight of that player from now on
 type FollowScope = "pokemon" | "fight" | "always";
-const FOLLOW_SCOPES: FollowScope[] = ["pokemon", "fight", "always"];
 
-// What a card follows, as stored on it: "<scope>|<player>|<id>"
-function followKeyFor(f: { player: Player; pid: number; battle: string }, scope: FollowScope): string {
-  return `${scope}|${f.player}|${scope === "pokemon" ? f.pid : scope === "fight" ? f.battle : ""}`;
+// What a card follows, as stored on it: "<player>|<pid>|<opponent's team>".
+// How far that reaches is the device's current choice, applied when matching,
+// so switching to "always" carries an existing link on to the next fight.
+function followKeyFor(f: { player: Player; pid: number; battle: string }): string {
+  return `${f.player}|${f.pid}|${f.battle}`;
 }
 
-// The fight a stored follow key matches right now, if any
-function followedFight<T extends { player: Player; pid: number; battle: string }>(key: string, fights: T[]): T | undefined {
-  const [scope, player] = key.split("|");
-  if (!FOLLOW_SCOPES.includes(scope as FollowScope)) return undefined; // an older key shape
-  return fights.find((f) => f.player === player && followKeyFor(f, scope as FollowScope) === key);
+function followedPlayer(key: string): Player | null {
+  const [player] = key.split("|");
+  return /^PLAYER\d$/.test(player) ? (player as Player) : null; // an older key shape follows nothing
+}
+
+// The fight a stored follow key matches right now under a scope, if any
+function followedFight<T extends { player: Player; pid: number; battle: string }>(key: string, fights: T[], scope: FollowScope): T | undefined {
+  const player = followedPlayer(key);
+  if (!player) return undefined;
+  const [, pid, battle] = key.split("|");
+  return fights.find(
+    (f) => f.player === player && (scope === "always" || (scope === "fight" ? f.battle === battle : String(f.pid) === pid)),
+  );
 }
 
 // A fight's HP as the catch calculator's share (1-100)
@@ -373,6 +382,8 @@ export function AnalyzeView({
   const [followScope, setFollowScope] = usePersistentState<FollowScope>("nuzlocke:analyze:followScope", "fight");
   const [handStops, setHandStops] = usePersistentState<boolean>("nuzlocke:analyze:followHandStops", true);
 
+  const playerName = (player: Player) => settings.playerNames[player]?.trim() || translations[lang].player[player];
+
   function takeFight(f: Fight) {
     setCards((cs) => {
       const [first, ...rest] = cs.length > 0 ? cs : [newAnalyzeCard(0)];
@@ -385,7 +396,7 @@ export function AnalyzeView({
           view: f.wild ? "wild" : "trainer",
           battleLevel: f.level,
           wild: { ...first.wild, level: f.level, hpPercent, status: f.status ?? "none" },
-          followKey: followKeyFor(f, followScope),
+          followKey: followKeyFor(f),
         },
         ...rest,
       ];
@@ -424,7 +435,7 @@ export function AnalyzeView({
                     {t.fightRow(f.label, name, f.level, f.wild)}{" "}
                     <span className="text-ink-muted">{t.fightHp(f.hp, f.maxHp)}</span>
                   </span>
-                  {cards[0]?.followKey && followedFight(cards[0].followKey, [f]) ? (
+                  {cards[0]?.followKey && followedFight(cards[0].followKey, [f], followScope) ? (
                     <span className="flex items-center gap-2">
                       <span className="text-xs font-semibold text-success">{t.followingFight}</span>
                       <Button size="sm" variant="ghost" onClick={() => setCards((cs) => cs.map((c, i) => (i === 0 ? { ...c, followKey: null } : c)))}>
@@ -446,11 +457,23 @@ export function AnalyzeView({
           </label>
         </Card>
       )}
+      {/* "Always" between fights: the link waits for the next one; it can be ended here too */}
+      {followScope === "always" &&
+        cards[0]?.followKey &&
+        followedPlayer(cards[0].followKey) &&
+        !followedFight(cards[0].followKey, fights, followScope) && (
+          <div className="mb-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-ink-muted">
+            <span className="flex-1">{t.followIdle(playerName(followedPlayer(cards[0].followKey)!))}</span>
+            <Button size="sm" variant="ghost" onClick={() => setCards((cs) => cs.map((c, i) => (i === 0 ? { ...c, followKey: null } : c)))}>
+              {t.stopFollow}
+            </Button>
+          </div>
+        )}
       <div className="flex flex-col gap-6">
         {cards.map((card) => {
           // A card following a fight shows the fight's HP, status and level
           // (derived here, never copied by an effect); a hand change ends it
-          const live = card.followKey ? followedFight(card.followKey, fights) : undefined;
+          const live = card.followKey ? followedFight(card.followKey, fights, followScope) : undefined;
           const shown: AnalyzeCardState = live
             ? {
                 ...card,

@@ -1170,6 +1170,7 @@ const de = {
     scopeAlways: "Immer",
     handStopsFollow: "Eigene Änderungen beenden das Folgen",
     stopFollow: "Beenden",
+    followIdle: (player: string) => `Folgt dem nächsten Kampf von ${player}`,
   },
   tms: {
     heading: "TM-Kompatibilität",
@@ -2506,6 +2507,7 @@ const en: Dictionary = {
     scopeAlways: "Always",
     handStopsFollow: "My own changes stop following",
     stopFollow: "Stop",
+    followIdle: (player: string) => `Following ${player}'s next fight`,
   },
   tms: {
     heading: "TM compatibility",
@@ -3844,6 +3846,7 @@ const fr: Dictionary = {
     scopeAlways: "Toujours",
     handStopsFollow: "Mes propres changements arrêtent le suivi",
     stopFollow: "Arrêter",
+    followIdle: (player: string) => `Suit le prochain combat de ${player}`,
   },
   tms: {
     heading: "Compatibilité CT",
@@ -5183,6 +5186,7 @@ const es: Dictionary = {
     scopeAlways: "Siempre",
     handStopsFollow: "Mis propios cambios detienen el seguimiento",
     stopFollow: "Detener",
+    followIdle: (player: string) => `Sigue el próximo combate de ${player}`,
   },
   tms: {
     heading: "Compatibilidad MT",
@@ -6522,6 +6526,7 @@ const it: Dictionary = {
     scopeAlways: "Sempre",
     handStopsFollow: "Le mie modifiche interrompono il seguimento",
     stopFollow: "Interrompi",
+    followIdle: (player: string) => `Segue la prossima lotta di ${player}`,
   },
   tms: {
     heading: "Compatibilità MT",
