@@ -408,7 +408,8 @@ function ScriptSource({
     try {
       const response = await fetch(`/emulators/${file}`);
       if (!response.ok) throw new Error(String(response.status));
-      save(file, fillScript(await response.text(), scriptHost, bridgePort, source.pairCode));
+      // The code in the name: an older download for another run stays told apart
+      save(file.replace(/\.lua$/, `-${source.pairCode}.lua`), fillScript(await response.text(), scriptHost, bridgePort, source.pairCode));
     } catch {
       toast.error(t.downloadFailed);
     } finally {
