@@ -33,6 +33,7 @@ export default defineConfig({
         group("Getting started", "Erste Schritte", "start"),
         group("Rules", "Regeln", "rules"),
         group("The app", "Die App", "app"),
+        group("Auto-tracking", "Aus dem Spiel übernehmen", "tracking"),
         group("Help", "Hilfe", "help"),
       ],
       editLink: { baseUrl: "https://github.com/smiei/lockstep/edit/master/website/" },

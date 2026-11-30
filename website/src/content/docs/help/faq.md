@@ -21,6 +21,14 @@ No. One person runs Lockstep; everybody else opens the run's link in a browser o
 
 Yes, in the browser. With HTTPS you can also install it as an app on the home screen.
 
+## Can I try it without installing anything?
+
+Yes, once the public demo is online: the "Try the demo" button on the start page gives you a copy of an example run (FireRed, Radical Red or Infinite Fusion) of your own for a day.
+
+## Can Lockstep read my game?
+
+For Generation 3 and 4 games, yes: from RetroArch, mGBA, BizHawk or DeSmuME. See [auto-tracking](../../tracking/overview/).
+
 ## Does Lockstep enforce the rules?
 
 No. The rule switches only warn and decide what the app shows. It never refuses to save something because of a rule: your group decides.

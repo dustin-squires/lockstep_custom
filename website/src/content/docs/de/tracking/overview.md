@@ -2,7 +2,7 @@
 title: Aus dem Spiel übernehmen
 description: Lockstep liest das Spiel in RetroArch und füllt den Run selbst aus.
 sidebar:
-  order: 9
+  order: 1
 ---
 
 Bei einem selbst gehosteten Lockstep kann die App das Spiel lesen, das du in **RetroArch**, **mGBA**, **BizHawk** oder **DeSmuME** spielst, und selbst eintragen, was passiert: Fänge, Entwicklungen, Spitznamen, das Team und die Orden. Tode schlägt sie nur vor, damit ein Beleber oder ein neu geladener Spielstand nie aus Versehen ein Pokémon tötet.
@@ -16,13 +16,14 @@ Statt der RetroArch-Kerne geht auch ein **Lua-Skript** in mGBA (Gen 3), BizHawk 
 
 ## Einrichten
 
-1. In RetroArch die **Netzwerk-Befehle** einschalten (Einstellungen → Netzwerk, Port 55355).
-2. Das Spiel mit dem passenden Kern laden.
-3. In Lockstep den Run öffnen, dann **Einstellungen → Aus dem Spiel übernehmen**. Für jeden Spieler die Adresse seines Geräts eintragen (zum Beispiel `192.168.1.30`), **Verbindung testen**, dann **Speichern**.
+Wähle die Seite für deinen Emulator; jede dauert etwa fünf Minuten:
 
-Erlaubt sind nur Adressen dieses Rechners, des Heimnetzes und von Tailscale.
+- [RetroArch](../retroarch/): Gen 3 und 4, ohne Skript.
+- [mGBA](../mgba/): Gen 3, mit dem Lua-Skript.
+- [BizHawk](../bizhawk/): Gen 3 und 4, mit dem Lua-Skript.
+- [DeSmuME](../desmume/): Gen 4 unter Windows, mit dem Lua-Skript und LuaSocket.
 
-**Mit einem Lua-Skript:** für deinen Spieler *Lua-Skript* wählen und *Skript-Verbindung einrichten* drücken. Auf derselben Seite das Skript für deinen Emulator herunterladen, die drei angezeigten Zeilen oben im Skript eintragen und es im Skript-Fenster des Emulators laden. Das Skript verbindet sich über Port 55356 mit Lockstep.
+Erlaubt sind nur Adressen dieses Rechners, des Heimnetzes und von Tailscale. Wenn etwas nicht klappt: [Fehlersuche](../troubleshooting/).
 
 ## Was passiert
 

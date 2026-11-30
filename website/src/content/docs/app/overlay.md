@@ -18,6 +18,29 @@ Lockstep can show a run live on stream: the **team**, the **graveyard** with a d
 
 **Run and Best** are two numbers you type in on the same page; left empty, they are hidden.
 
+## Step by step in OBS
+
+1. In OBS, select your scene and press **+** under *Sources*, then **Browser**.
+2. Name it, for example "Lockstep badges", and press **OK**.
+3. Paste the overlay link into **URL**. Set **Width** and **Height**: the whole scene (1920 × 1080) for one source with everything, or roughly the widget's size for a single widget.
+4. Leave "Use custom frame rate" off and tick **Refresh browser when scene becomes active** if you switch scenes often.
+5. Press **OK**, then drag and resize the source in the preview.
+
+## Example layouts
+
+**Two players, side by side** (two game screens, two cameras):
+
+| Widget | Link settings | Where |
+|---|---|---|
+| Team | widget *Team*, layout *Stacked* | a column between the two game screens; the pairs line up |
+| Badges and next fight | widget *Badges and next fight* | centred under the game screens |
+| Graveyard | widget *Graveyard*, player 1 only (and a second one for player 2) | each next to its player's camera |
+| Run and best | widget *Run and best*, layout *Stacked* | between the cameras |
+
+**Solo:** one source with *Team* (side by side) above the game, one with *Badges and next fight* and *Counters* below it.
+
+**Three players:** the team stacked as three columns works best beside the game screens; graveyards per player by each camera.
+
 ## Good to know
 
 - The overlay updates by itself as soon as anybody changes the run.

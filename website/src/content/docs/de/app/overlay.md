@@ -18,6 +18,29 @@ Lockstep kann einen Run live im Stream zeigen: das **Team**, den **Friedhof** mi
 
 **Run und Best** sind zwei Zahlen, die du auf derselben Seite einträgst; leer bleiben sie unsichtbar.
 
+## Schritt für Schritt in OBS
+
+1. In OBS die Szene wählen und unter *Quellen* auf **+** drücken, dann **Browser**.
+2. Einen Namen vergeben, zum Beispiel „Lockstep Orden“, und **OK** drücken.
+3. Den Overlay-Link bei **URL** einfügen. **Breite** und **Höhe** setzen: die ganze Szene (1920 × 1080) für eine Quelle mit allem, oder ungefähr die Größe des Bausteins für einen einzelnen.
+4. „Benutzerdefinierte Bildrate“ aus lassen und **Browser aktualisieren, wenn Szene aktiv wird** anhaken, wenn du oft die Szene wechselst.
+5. **OK** drücken und die Quelle in der Vorschau verschieben und skalieren.
+
+## Beispiel-Layouts
+
+**Zwei Spieler nebeneinander** (zwei Spielbildschirme, zwei Kameras):
+
+| Baustein | Link-Einstellungen | Wo |
+|---|---|---|
+| Team | Baustein *Team*, Anordnung *Untereinander* | als Spalte zwischen den beiden Spielbildschirmen; die Paare stehen nebeneinander |
+| Orden und nächster Kampf | Baustein *Orden und nächster Kampf* | mittig unter den Spielbildschirmen |
+| Friedhof | Baustein *Friedhof*, nur Spieler 1 (und eine zweite Quelle für Spieler 2) | jeweils neben der Kamera des Spielers |
+| Run und Best | Baustein *Run und Best*, Anordnung *Untereinander* | zwischen den Kameras |
+
+**Solo:** eine Quelle mit *Team* (nebeneinander) über dem Spiel, eine mit *Orden und nächster Kampf* und *Zähler* darunter.
+
+**Drei Spieler:** das Team untereinander als drei Spalten neben den Spielbildschirmen; den Friedhof je Spieler an seiner Kamera.
+
 ## Gut zu wissen
 
 - Das Overlay aktualisiert sich selbst, sobald jemand den Run ändert.

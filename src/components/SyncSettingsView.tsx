@@ -103,7 +103,12 @@ function PlayerSource({
 }) {
   const t = translations[lang].sync;
   const [mode, setMode] = useState<"retroarch" | "script">(source?.kind === "script" ? "script" : "retroarch");
-  const hostname = useSyncExternalStore(noSubscription, () => window.location.hostname, () => "");
+  // BizHawk only takes an IPv4 address, so "localhost" is offered as 127.0.0.1
+  const hostname = useSyncExternalStore(
+    noSubscription,
+    () => (window.location.hostname === "localhost" ? "127.0.0.1" : window.location.hostname),
+    () => "",
+  );
   const ids = useId();
   const router = useRouter();
   const toast = useToast();

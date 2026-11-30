@@ -2,7 +2,7 @@
 title: Auto-tracking from the game
 description: Let Lockstep read the game running in RetroArch and fill in the run.
 sidebar:
-  order: 9
+  order: 1
 ---
 
 On a self-hosted Lockstep, the app can read the game you play in **RetroArch**, **mGBA**, **BizHawk** or **DeSmuME** and enter what happens itself: catches, evolutions, nicknames, the team and badges. Deaths it only proposes, so a revive or a reloaded save never kills a Pokémon by mistake.
@@ -16,13 +16,14 @@ Instead of RetroArch's cores you can use a **Lua script** in mGBA (Gen 3), BizHa
 
 ## Setting it up
 
-1. In RetroArch, turn on **Network Commands** (Settings → Network, port 55355).
-2. Load the game with the core above.
-3. In Lockstep, open the run, then **Settings → Auto-tracking from the game**. Enter each player's device address (for example `192.168.1.30`) and press **Test connection**, then **Save**.
+Pick the page for your emulator; each takes about five minutes:
 
-Only addresses on this computer, your home network or Tailscale are accepted.
+- [RetroArch](../retroarch/): Gen 3 and 4, no script needed.
+- [mGBA](../mgba/): Gen 3, with the Lua script.
+- [BizHawk](../bizhawk/): Gen 3 and 4, with the Lua script.
+- [DeSmuME](../desmume/): Gen 4 on Windows, with the Lua script and LuaSocket.
 
-**With a Lua script:** choose *Lua script* for your player and press *Set up a script connection*. Download the script for your emulator from the same page, put the three lines it shows at the top of the script, and load it in the emulator's scripting window. The script connects to Lockstep on port 55356.
+Only addresses on this computer, your home network or Tailscale are accepted. If something does not work, see [troubleshooting](../troubleshooting/).
 
 ## What happens
 

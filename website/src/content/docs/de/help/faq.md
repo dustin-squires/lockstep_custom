@@ -21,6 +21,14 @@ Nein. Einer betreibt Lockstep; alle anderen öffnen den Link des Runs im Browser
 
 Ja, im Browser. Mit HTTPS lässt es sich auch als App auf den Startbildschirm legen.
 
+## Kann ich es ohne Installation ausprobieren?
+
+Ja, sobald die öffentliche Demo online ist: Der Knopf „Demo ausprobieren“ auf der Startseite gibt dir für einen Tag eine eigene Kopie eines Beispielruns (Feuerrot, Radical Red oder Infinite Fusion).
+
+## Kann Lockstep mein Spiel auslesen?
+
+Bei Spielen der Generationen 3 und 4 ja: aus RetroArch, mGBA, BizHawk oder DeSmuME. Siehe [Aus dem Spiel übernehmen](../../tracking/overview/).
+
 ## Setzt Lockstep die Regeln durch?
 
 Nein. Die Regel-Schalter warnen nur und entscheiden, was die App zeigt. Sie verweigert nie das Speichern wegen einer Regel: Eure Gruppe entscheidet.
