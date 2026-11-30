@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { choosePlayerParty, findPartyWindows } from "@/lib/sync/scan";
+import { choosePlayerParty, findBoxMons, findPartyWindows, isEmptySlot } from "@/lib/sync/scan";
+import { gen4Crypt } from "@/lib/sync/gameMon";
 import { profileFor } from "@/lib/sync/profiles";
 import { gen3Badges, gen4Badges } from "@/lib/sync/badges";
 import { encodeGen4 } from "@/lib/sync/charmaps";
@@ -19,11 +20,37 @@ function memory(size: number, seed = 1): Uint8Array {
   return mem;
 }
 
+// An empty team slot as the games leave it (read from FireRed's memory on
+// 2026-11-30): Gen 3 marks "no mail" with 0xFF at 0x55, Gen 4 encrypts the zeros.
+function emptySlot(size: number): Uint8Array {
+  const slot = new Uint8Array(size);
+  if (size === 100) slot[0x55] = 0xff;
+  else {
+    gen4Crypt(new DataView(slot.buffer), 0x08, 136, 0);
+    gen4Crypt(new DataView(slot.buffer, 136), 0, size - 136, 0);
+  }
+  return slot;
+}
+
 function placeParty(mem: Uint8Array, at: number, mons: MonSpec[], encode: (s: MonSpec) => Uint8Array, size: number) {
-  for (let i = 0; i < 6; i++) mem.set(i < mons.length ? encode(mons[i]) : new Uint8Array(size), at + i * size);
+  for (let i = 0; i < 6; i++) mem.set(i < mons.length ? encode(mons[i]) : emptySlot(size), at + i * size);
 }
 
 describe("finding the team in memory", () => {
+  it("knows an empty slot as the games leave it, and nothing else", () => {
+    const gen3 = emptySlot(100);
+    expect(isEmptySlot(gen3, 0, 3)).toBe(true);
+    expect(isEmptySlot(new Uint8Array(100), 0, 3)).toBe(true);
+    gen3[0x10] = 1;
+    expect(isEmptySlot(gen3, 0, 3)).toBe(false);
+    const gen4 = emptySlot(236);
+    expect(gen4.some((b) => b !== 0)).toBe(true);
+    expect(isEmptySlot(gen4, 0, 4)).toBe(true);
+    expect(isEmptySlot(new Uint8Array(236), 0, 4)).toBe(true);
+    gen4[0x20] ^= 1;
+    expect(isEmptySlot(gen4, 0, 4)).toBe(false);
+  });
+
   it("finds FireRed's team behind the opponent's, at any address", () => {
     const mem = memory(0x8000);
     const enemyAt = 0x1234;
@@ -46,9 +73,31 @@ describe("finding the team in memory", () => {
     placeParty(mem, 0x24000, [{ pid: 901, ...RIVAL, species: 16 }], encodeGen3Mon, 100);
     placeParty(mem, 0x24000 + 600, team, encodeGen3Mon, 100);
     const windows = findPartyWindows(mem, 0, 3);
-    const empty = (address: number) => windows.some((w) => w.address === address) || mem.subarray(address, address + 100).every((x) => x === 0);
+    const empty = (address: number) => windows.some((w) => w.address === address) || isEmptySlot(mem, address, 3);
     const isCopy = (w: { address: number; mons: unknown[] }) => w.address >= 4 && new DataView(mem.buffer).getUint32(w.address - 4, true) === w.mons.length;
     expect(choosePlayerParty(windows, profileFor("BPRE")!, empty, isCopy)?.address).toBe(0x24000 + 600);
+  });
+
+  it("reads the PC boxes but not a team member, nor the wild opponent of the last fight", () => {
+    const mem = memory(0x4000, 3);
+    // A box: two Pokémon back to back, then empty slots
+    mem.set(encodeGen3Mon({ pid: 501, ...PLAYER, species: 19 }).subarray(0, 80), 0x1000);
+    mem.set(encodeGen3Mon({ pid: 502, ...PLAYER, species: 10 }).subarray(0, 80), 0x1000 + 80);
+    mem.fill(0, 0x1000 + 160, 0x1000 + 400);
+    // FireRed's opponent party after a wild fight: one Pokémon with the player's id, then empty slots
+    placeParty(mem, 0x2000, [{ pid: 503, ...PLAYER, species: 16, level: 3, hp: 14 }], encodeGen3Mon, 100);
+    expect(findBoxMons(mem, 3).map((m) => m.species)).toEqual([19, 10]);
+    // A Pokémon whose neighbour lies past the end cannot be checked, so it waits for the next read
+    expect(findBoxMons(mem.subarray(0, 0x1000 + 200), 3).map((m) => m.species)).toEqual([19]);
+  });
+
+  it("reads Gen 4 boxes with their encrypted empty slots", () => {
+    const mem = memory(0x2000, 5);
+    const empty = emptySlot(236).subarray(0, 136);
+    mem.set(encodeGen4Mon({ pid: 0x0badf00d, ...PLAYER, species: 393 }).subarray(0, 136), 0x400);
+    for (let i = 1; i < 4; i++) mem.set(empty, 0x400 + i * 136);
+    placeParty(mem, 0x1000, [{ pid: 0x0cafe000, ...PLAYER, species: 399 }], encodeGen4Mon, 236);
+    expect(findBoxMons(mem, 4).map((m) => m.species)).toEqual([393]);
   });
 
   it("finds a Diamond/Pearl team and ignores noise", () => {

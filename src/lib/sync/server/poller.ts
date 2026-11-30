@@ -13,9 +13,9 @@ import { RetroArchClient } from "@/lib/sync/server/retroarch";
 import { BridgeClient, DEFAULT_BRIDGE_PORT, startBridge } from "@/lib/sync/server/bridge";
 import { syncToken } from "@/lib/sync/server/token";
 import { GAME_CODE_ADDRESS, PACKS_BY_ENGINE, profileFor, type Profile } from "@/lib/sync/profiles";
-import { choosePlayerParty, findBoxMons, findPartyWindows, likelyPlayerId, trainerOf } from "@/lib/sync/scan";
+import { choosePlayerParty, findBoxMons, findPartyWindows, isEmptySlot, likelyPlayerId, trainerOf } from "@/lib/sync/scan";
 import { gen3Badges, gen4Badges } from "@/lib/sync/badges";
-import { decodeGen3Mon, decodeGen4Mon, GEN3_PARTY_SIZE, GEN4_PARTY_SIZE, type GameMon } from "@/lib/sync/gameMon";
+import { decodeGen3Mon, decodeGen4Mon, GEN3_BOX_SIZE, GEN3_PARTY_SIZE, GEN4_BOX_SIZE, GEN4_PARTY_SIZE, type GameMon } from "@/lib/sync/gameMon";
 import { reconcile, teamTarget, type KnownEncounter, type Step } from "@/lib/sync/reconcile";
 import { isStarterRoute } from "@/lib/battleKnowledge";
 
@@ -233,7 +233,7 @@ async function locate(l: Live): Promise<boolean> {
     const isTeamOrEmptyAt = (address: number) => {
       const at = address - base;
       if (at < 0 || at + (profile.generation === 3 ? 600 : 1416) > mem.length) return false;
-      return windows.some((w) => w.address === address) || mem.subarray(at, at + 100).every((b) => b === 0);
+      return windows.some((w) => w.address === address) || isEmptySlot(mem, at, profile.generation);
     };
     const isSaveCopy = (w: { address: number; mons: unknown[] }) => {
       const at = w.address - base;
@@ -290,8 +290,10 @@ async function readBoxSlice(l: Live): Promise<void> {
   const profile = l.profile!;
   const [base, length] = profile.regions[l.cursor.region % profile.regions.length];
   const slice = Math.min(BOX_SLICE[profile.generation], length - l.cursor.offset);
-  const mem = await l.client.read(base + l.cursor.offset, slice);
-  if (mem) for (const mon of findBoxMons(mem, profile.generation)) if (trainerOf(mon) === l.playerId) l.box.set(mon.gameKey, mon);
+  // Two slots more than the slice, so a Pokémon at its end can be checked against its neighbour
+  const extra = Math.min(2 * (profile.generation === 3 ? GEN3_BOX_SIZE : GEN4_BOX_SIZE), length - l.cursor.offset - slice);
+  const mem = await l.client.read(base + l.cursor.offset, slice + extra);
+  if (mem) for (const mon of findBoxMons(mem, profile.generation, slice)) if (trainerOf(mon) === l.playerId) l.box.set(mon.gameKey, mon);
   l.cursor.offset += slice;
   if (l.cursor.offset >= length) l.cursor = { region: l.cursor.region + 1, offset: 0 };
 }
