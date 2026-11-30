@@ -5,7 +5,9 @@
 import {
   decodeGen3Mon,
   decodeGen4Mon,
+  GEN3_BOX_SIZE,
   GEN3_PARTY_SIZE,
+  GEN4_BOX_SIZE,
   GEN4_PARTY_SIZE,
   type GameMon,
 } from "@/lib/sync/gameMon";
@@ -92,15 +94,37 @@ export function choosePlayerParty(
   windows: PartyWindow[],
   profile: Pick<Profile, "generation" | "playerPartyFirst">,
   isTeamOrEmptyAt: (address: number) => boolean,
+  // Gen 3's save block keeps a copy of the team behind a 32-bit count: that
+  // copy only changes when the game saves, so it is never the live team
+  isSaveCopy: (window: PartyWindow) => boolean = () => false,
 ): PartyWindow | null {
   if (windows.length === 0) return null;
   const pairSpan = SLOTS * (profile.generation === 3 ? GEN3_PARTY_SIZE : GEN4_PARTY_SIZE);
-  const candidates =
-    profile.generation === 3
-      ? windows.filter((w) => isTeamOrEmptyAt(profile.playerPartyFirst ? w.address + pairSpan : w.address - pairSpan))
-      : windows;
-  const pool = candidates.length > 0 ? candidates : windows;
+  const partnerOf = (w: PartyWindow) => (profile.playerPartyFirst ? w.address + pairSpan : w.address - pairSpan);
+  const live = windows.filter((w) => !isSaveCopy(w));
+  const base = live.length > 0 ? live : windows;
+  const candidates = profile.generation === 3 ? base.filter((w) => isTeamOrEmptyAt(partnerOf(w))) : base;
+  const pool = candidates.length > 0 ? candidates : base;
   const player = likelyPlayerId(windows);
-  const score = (w: PartyWindow) => w.mons.filter((m) => trainerOf(m) === player).length;
+  // The player's own catches first; then a real team as the neighbour beats an empty stretch
+  const pairedWithTeam = new Set(windows.map((w) => w.address));
+  const score = (w: PartyWindow) => w.mons.filter((m) => trainerOf(m) === player).length * 2 + (pairedWithTeam.has(partnerOf(w)) ? 1 : 0);
   return pool.reduce((a, b) => (score(b) > score(a) ? b : a));
+}
+
+// Every stored Pokémon in a stretch of memory, box-sized (Gen 3: 80 bytes,
+// Gen 4: 136): the PC boxes, where catches go once the team is full.
+export function findBoxMons(mem: Uint8Array, generation: 3 | 4): GameMon[] {
+  const size = generation === 3 ? GEN3_BOX_SIZE : GEN4_BOX_SIZE;
+  const out: GameMon[] = [];
+  for (let at = 0; at + size <= mem.length; at += 4) {
+    if (!plausible(mem, at, generation)) continue;
+    const slot = mem.subarray(at, at + size);
+    const mon = generation === 3 ? decodeGen3Mon(slot) : decodeGen4Mon(slot);
+    if (mon) {
+      out.push(mon);
+      at += size - 4;
+    }
+  }
+  return out;
 }

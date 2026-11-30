@@ -1,0 +1,81 @@
+import { afterAll, beforeAll, describe, expect, it } from "vitest";
+import { createSocket, type Socket } from "node:dgram";
+import type { AddressInfo } from "node:net";
+import { parseReadReply, RetroArchClient } from "@/lib/sync/server/retroarch";
+import { ipAllowed, hostShaped } from "@/lib/sync/hosts";
+
+// A stand-in for RetroArch's network commands: answers the three commands the
+// client uses, from a fake memory starting at 0x02000000.
+const BASE = 0x02000000;
+const memory = Uint8Array.from({ length: 0x3000 }, (_, i) => (i * 7) & 0xff);
+let server: Socket;
+let port = 0;
+
+beforeAll(async () => {
+  server = createSocket("udp4");
+  server.on("message", (msg, from) => {
+    const [command, a, b] = msg.toString().trim().split(/\s+/);
+    let reply = "";
+    if (command === "VERSION") reply = "1.19.1";
+    else if (command === "GET_STATUS") reply = "GET_STATUS PLAYING mgba,Pokemon FireRed,crc32=dd88761c";
+    else if (command === "READ_CORE_MEMORY") {
+      const address = parseInt(a, 16);
+      const length = Number(b);
+      const at = address - BASE;
+      reply =
+        at < 0 || at + length > memory.length
+          ? `READ_CORE_MEMORY ${a} -1 no memory map defined`
+          : `READ_CORE_MEMORY ${a} ${[...memory.subarray(at, at + length)].map((x) => x.toString(16).padStart(2, "0")).join(" ")}`;
+    }
+    if (reply) server.send(reply + "\n", from.port, from.address);
+  });
+  await new Promise<void>((resolve) => server.bind(0, "127.0.0.1", resolve));
+  port = (server.address() as AddressInfo).port;
+});
+
+afterAll(() => server.close());
+
+describe("RetroArch client", () => {
+  it("reads the version, the status and memory in chunks", async () => {
+    const client = new RetroArchClient("127.0.0.1", port);
+    try {
+      expect(await client.version()).toBe("1.19.1");
+      expect(await client.status()).toMatch(/^PLAYING/);
+      const bytes = await client.read(BASE + 0x10, 0x2400); // more than one chunk
+      expect(bytes).not.toBeNull();
+      expect([...bytes!.subarray(0, 4)]).toEqual([...memory.subarray(0x10, 0x14)]);
+      expect(bytes![0x23ff]).toBe(memory[0x10 + 0x23ff]);
+      expect(await client.read(BASE - 0x100, 4)).toBeNull();
+    } finally {
+      client.close();
+    }
+  });
+
+  it("gives up quietly on an address nobody answers", async () => {
+    const client = new RetroArchClient("127.0.0.1", 1);
+    try {
+      expect(await client.status()).toBeNull();
+    } finally {
+      client.close();
+    }
+  });
+
+  it("parses replies strictly", () => {
+    expect(parseReadReply("READ_CORE_MEMORY 2000000 0a ff", 0x2000000, 2)).toEqual(Uint8Array.from([10, 255]));
+    expect(parseReadReply("READ_CORE_MEMORY 2000000 -1 no memory", 0x2000000, 2)).toBeNull();
+    expect(parseReadReply("READ_CORE_MEMORY 2000004 0a ff", 0x2000000, 2)).toBeNull();
+    expect(parseReadReply("READ_CORE_MEMORY 2000000 0a", 0x2000000, 2)).toBeNull();
+    expect(parseReadReply("READ_CORE_MEMORY 2000000 0a zz", 0x2000000, 2)).toBeNull();
+  });
+});
+
+describe("allowed addresses", () => {
+  it("lets in this computer, home networks and Tailscale, nothing public", () => {
+    for (const ip of ["127.0.0.1", "192.168.1.20", "10.0.0.5", "172.20.1.1", "100.101.102.103", "::1", "fd7a:115c:a1e0::1"]) {
+      expect(ipAllowed(ip)).toBe(true);
+    }
+    for (const ip of ["8.8.8.8", "172.32.0.1", "100.128.0.1", "1.1.1.1", "2001:4860::8888"]) expect(ipAllowed(ip)).toBe(false);
+    expect(hostShaped("my-pc.local")).toBe(true);
+    expect(hostShaped("x;rm -rf")).toBe(false);
+  });
+});

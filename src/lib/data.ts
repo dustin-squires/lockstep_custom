@@ -418,6 +418,16 @@ export function getGameOrDefault(gameId: string): GameInfo {
   return game;
 }
 
+// The auto-tracking's location table (data/games/<id>/locations.json): the
+// game's own location numbers -> route ids. Null when the pack has none (no
+// fallback to another pack: numbers belong to one game).
+export function getPackLocations(gameId: string): Record<string, number[]> | null {
+  const file = path.join(gameDir(gameId), "locations.json");
+  if (!fs.existsSync(file)) return null;
+  const parsed = parseFileCached(file) as { locations?: Record<string, number[]> };
+  return parsed.locations ?? null;
+}
+
 export function getRoutes(gameId: string): Route[] {
   return readGameJson<Route[]>(gameId, "routes.json");
 }

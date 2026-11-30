@@ -12,6 +12,8 @@ import { IS_PUBLIC_INSTANCE } from "@/lib/instance";
 import { tooManyNewRuns } from "@/lib/runHousekeeping";
 import { redirect } from "next/navigation";
 import { createDemoRun } from "@/lib/demo";
+import { isSyncToken } from "@/lib/sync/server/token";
+import type { Step } from "@/lib/sync/reconcile";
 import {
   DEFAULT_GAME_ID,
   getGameById,
@@ -56,6 +58,17 @@ import { getViewer, isLockedOut, joinRun, mayDeleteRun, visibleRunsWhere } from 
 
 // Every run-scoped action takes the run's access key, never its numeric id
 // (see src/lib/runKey.ts), and answers an unknown key with this.
+// Run pages are dynamic and refresh through live sync anyway; outside a
+// request (the auto-tracking's poller) revalidatePath has no page cache to
+// touch and would throw, so it is skipped there.
+function revalidate(path: string, type?: "layout" | "page"): void {
+  try {
+    revalidatePath(path, type);
+  } catch {
+    // not inside a request
+  }
+}
+
 const RUN_NOT_FOUND = { success: false, error: { key: "runNotFound" } } as const;
 
 // What a public instance answers for the few actions that reach beyond one
@@ -71,11 +84,11 @@ const LOGIN_REQUIRED = { success: false, error: { key: "loginRequired" } } as co
 // Spelled out once instead of at each call site, which is how the list drifted
 // before.
 function revalidateRunViews() {
-  revalidatePath("/rules");
-  revalidatePath("/tracker");
-  revalidatePath("/links");
-  revalidatePath("/typen");
-  revalidatePath("/overview");
+  revalidate("/rules");
+  revalidate("/tracker");
+  revalidate("/links");
+  revalidate("/typen");
+  revalidate("/overview");
 }
 
 export type SaveEncounterInput = {
@@ -328,8 +341,8 @@ async function saveEncounterInRun(
   // stale and would otherwise linger as a ghost pick if the row is cleared
   // later.
 
-  revalidatePath("/tracker");
-  revalidatePath("/links");
+  revalidate("/tracker");
+  revalidate("/links");
   await markRunChanged(runId);
   return { success: true };
 }
@@ -513,8 +526,8 @@ export async function markDead(
     for (const id of linkedIds) await tx.soulLink.update({ where: { id }, data });
   });
 
-  revalidatePath("/tracker");
-  revalidatePath("/links");
+  revalidate("/tracker");
+  revalidate("/links");
   await markRunChanged(runId);
   return { success: true };
 }
@@ -549,8 +562,8 @@ export async function clearEncounter(
     }
   });
 
-  revalidatePath("/tracker");
-  revalidatePath("/links");
+  revalidate("/tracker");
+  revalidate("/links");
   await markRunChanged(runId);
   return { success: true };
 }
@@ -596,7 +609,7 @@ export async function setDeathPoint(
     }
   });
 
-  revalidatePath("/overview");
+  revalidate("/overview");
   await markRunChanged(runId);
   return { success: true };
 }
@@ -624,8 +637,8 @@ export async function markAlive(runKey: string, soulLinkId: number): Promise<Act
     for (const id of linkedIds) await tx.soulLink.update({ where: { id }, data });
   });
 
-  revalidatePath("/tracker");
-  revalidatePath("/links");
+  revalidate("/tracker");
+  revalidate("/links");
   await markRunChanged(runId);
   return { success: true };
 }
@@ -798,7 +811,7 @@ export async function fuseEncounters(
     await rebalanceTeamSlots(tx, runId);
   });
 
-  revalidatePath("/links");
+  revalidate("/links");
   await markRunChanged(runId);
   return { success: true };
 }
@@ -867,8 +880,8 @@ export async function setEncounterBody(
         await rebalanceTeamSlots(tx, runId);
       });
     }
-    revalidatePath("/tracker");
-    revalidatePath("/links");
+    revalidate("/tracker");
+    revalidate("/links");
     await markRunChanged(runId);
     return { success: true };
   }
@@ -924,8 +937,8 @@ export async function setEncounterBody(
     });
   }
 
-  revalidatePath("/tracker");
-  revalidatePath("/links");
+  revalidate("/tracker");
+  revalidate("/links");
   await markRunChanged(runId);
   return { success: true };
 }
@@ -1010,7 +1023,7 @@ export async function unfuseEncounter(runKey: string, hostId: number): Promise<A
     );
   });
 
-  revalidatePath("/links");
+  revalidate("/links");
   await markRunChanged(runId);
   return { success: true };
 }
@@ -1057,8 +1070,8 @@ export async function swapFusion(runKey: string, hostId: number): Promise<Action
       prisma.encounter.update({ where: { id: hostId }, data: species(donor) }),
       prisma.encounter.update({ where: { id: donor.id }, data: species(host) }),
     ]);
-    revalidatePath("/tracker");
-    revalidatePath("/links");
+    revalidate("/tracker");
+    revalidate("/links");
     await markRunChanged(runId);
     return { success: true };
   }
@@ -1073,7 +1086,7 @@ export async function swapFusion(runKey: string, hostId: number): Promise<Action
     await rebalanceTeamSlots(tx, runId);
   });
 
-  revalidatePath("/links");
+  revalidate("/links");
   await markRunChanged(runId);
   return { success: true };
 }
@@ -1090,6 +1103,11 @@ export async function evolveEncounter(
 ): Promise<ActionResult> {
   const run = await findRunByKey(runKey);
   if (!run) return RUN_NOT_FOUND;
+  return evolveEncounterInRun(run, encounterId, targetPokemonId);
+}
+
+// The auto-tracking (applySyncSteps) evolves through here with the run it holds.
+async function evolveEncounterInRun(run: Run, encounterId: number, targetPokemonId: number): Promise<ActionResult> {
   const runId = run.id;
   const encounter = await prisma.encounter.findUnique({
     where: { id: encounterId },
@@ -1118,7 +1136,7 @@ export async function evolveEncounter(
     data: { currentPokemonId: targetPokemonId },
   });
 
-  revalidatePath("/links");
+  revalidate("/links");
   await markRunChanged(runId);
   return { success: true };
 }
@@ -1164,7 +1182,7 @@ export async function setPokemonForm(
     data: { currentPokemonId: targetPokemonId },
   });
 
-  revalidatePath("/links");
+  revalidate("/links");
   await markRunChanged(runId);
   return { success: true };
 }
@@ -1196,7 +1214,7 @@ export async function revertEvolution(runKey: string, encounterId: number): Prom
     data: { currentPokemonId: evo.evolvesFrom },
   });
 
-  revalidatePath("/links");
+  revalidate("/links");
   await markRunChanged(runId);
   return { success: true };
 }
@@ -1227,6 +1245,10 @@ export async function toggleLevelCapDefeated(
 ): Promise<ToggleLevelCapResult> {
   const run = await findRunByKey(runKey);
   if (!run) return RUN_NOT_FOUND;
+  return toggleLevelCapDefeatedInRun(run, levelCapId);
+}
+
+async function toggleLevelCapDefeatedInRun(run: Run, levelCapId: number): Promise<ToggleLevelCapResult> {
   const runId = run.id;
   if (!getLevelCaps(run.gameId).some((cap) => cap.id === levelCapId)) {
     return { success: false, error: { key: "unknownLevelCap", id: levelCapId } };
@@ -1247,7 +1269,7 @@ export async function toggleLevelCapDefeated(
     update: { defeated: nextDefeated, ...record },
   });
 
-  revalidatePath("/levelcaps");
+  revalidate("/levelcaps");
   await markRunChanged(runId);
   return { success: true, defeated: nextDefeated };
 }
@@ -1277,7 +1299,7 @@ export async function setTrainerBeaten(
   } else {
     await prisma.trainerCheck.deleteMany({ where: { runId: run.id, routeId, trainerKey: key } });
   }
-  revalidatePath("/tracker");
+  revalidate("/tracker");
   await markRunChanged(run.id);
   return { success: true };
 }
@@ -1345,7 +1367,7 @@ async function setTeamSlotInRun(
     }
   });
 
-  revalidatePath("/links");
+  revalidate("/links");
   await markRunChanged(runId);
   return { success: true };
 }
@@ -1363,7 +1385,7 @@ export async function clearTeam(runKey: string): Promise<ActionResult> {
     data: { teamPosition: null },
   });
 
-  revalidatePath("/links");
+  revalidate("/links");
   await markRunChanged(runId);
   return { success: true };
 }
@@ -1432,7 +1454,7 @@ export async function createRun(
   });
   // Whoever makes a run owns it (accounts only).
   await joinRun(run.id, viewer, true);
-  revalidatePath("/", "layout");
+  revalidate("/", "layout");
   await markRunChanged(run.id);
   return { success: true, runKey: run.accessKey };
 }
@@ -1448,7 +1470,7 @@ export async function renameRun(runKey: string, name: string): Promise<ActionRes
   const runId = run.id;
 
   await prisma.run.update({ where: { id: runId }, data: { name: trimmed } });
-  revalidatePath("/", "layout");
+  revalidate("/", "layout");
   await markRunChanged(runId);
   return { success: true };
 }
@@ -1473,7 +1495,7 @@ export async function setRunOutcome(
       version: { increment: 1 },
     },
   });
-  revalidatePath("/", "layout");
+  revalidate("/", "layout");
   publishChange(run.id);
   return { success: true };
 }
@@ -1511,11 +1533,11 @@ export async function updateRunSettings(
 
   // Toggles affect rendering on several tabs (clause warnings, nicknames,
   // statics filter, evolution methods, player names) - refresh run-scoped.
-  revalidatePath("/rules");
-  revalidatePath("/tracker");
-  revalidatePath("/links");
-  revalidatePath("/typen");
-  revalidatePath("/overview");
+  revalidate("/rules");
+  revalidate("/tracker");
+  revalidate("/links");
+  revalidate("/typen");
+  revalidate("/overview");
   await markRunChanged(runId);
   return { success: true };
 }
@@ -1527,7 +1549,7 @@ export async function saveRules(runKey: string, markdown: string): Promise<Actio
   const runId = run.id;
 
   await prisma.run.update({ where: { id: runId }, data: { rulesMarkdown: markdown } });
-  revalidatePath("/rules");
+  revalidate("/rules");
   await markRunChanged(runId);
   return { success: true };
 }
@@ -1842,7 +1864,7 @@ export async function saveRulePreset(
     update: data,
   });
 
-  revalidatePath("/rules");
+  revalidate("/rules");
   return { success: true, id: preset.id };
 }
 
@@ -1881,11 +1903,11 @@ export async function applyRulePreset(
 
   // Same fan-out as updateRunSettings - the toggles drive rendering on several
   // tabs, not just this one.
-  revalidatePath("/rules");
-  revalidatePath("/tracker");
-  revalidatePath("/links");
-  revalidatePath("/typen");
-  revalidatePath("/overview");
+  revalidate("/rules");
+  revalidate("/tracker");
+  revalidate("/links");
+  revalidate("/typen");
+  revalidate("/overview");
   await markRunChanged(runId);
   return { success: true };
 }
@@ -1902,7 +1924,7 @@ export async function deleteRulePreset(presetId: number): Promise<ActionResult> 
   }
 
   await prisma.rulePreset.delete({ where: { id: presetId } });
-  revalidatePath("/rules");
+  revalidate("/rules");
   return { success: true };
 }
 
@@ -1919,7 +1941,7 @@ export async function deleteRun(runKey: string): Promise<ActionResult> {
   }
 
   await prisma.run.delete({ where: { id: run.id } });
-  revalidatePath("/", "layout");
+  revalidate("/", "layout");
   // Nothing left to bump a version on - only the live stream needs to know.
   publishChange(run.id);
   return { success: true };
@@ -1994,7 +2016,7 @@ export async function importBackup(json: string, names?: string[]): Promise<Impo
     console.error("importBackup failed:", error);
     return { success: false, error: { key: "unexpected" } };
   }
-  revalidatePath("/", "layout");
+  revalidate("/", "layout");
   // Imports add whole runs - no single runId; 0 = "anything changed".
   publishChange(0);
   return { success: true, runKeys };
@@ -2039,7 +2061,7 @@ export async function importGamePack(json: string): Promise<ImportGamePackResult
   }
   try {
     const gameId = writeCustomGame(bundle as GamePackBundle);
-    revalidatePath("/", "layout");
+    revalidate("/", "layout");
     const spriteSet = String((bundle as GamePackBundle).game.spriteSet);
     const spritesPending = !fs.existsSync(path.join(process.cwd(), "public", "pokemon-sprites", spriteSet));
     return { success: true, gameId, spritesPending };
@@ -2056,7 +2078,7 @@ export async function removeGamePack(gameId: string): Promise<ActionResult> {
   if (typeof gameId !== "string" || !isCustomPackId(gameId)) return { success: false, error: { key: "packNotFound" } };
   if ((await prisma.run.count({ where: { gameId } })) > 0) return { success: false, error: { key: "packInUse" } };
   if (!removeCustomGame(gameId)) return { success: false, error: { key: "packNotFound" } };
-  revalidatePath("/", "layout");
+  revalidate("/", "layout");
   return { success: true };
 }
 
@@ -2105,4 +2127,93 @@ export async function startDemo(): Promise<ActionResult> {
   }
   // Outside the try: redirect() works by throwing.
   redirect(`/overview?run=${key}`);
+}
+
+// ---------- Auto-tracking (src/lib/sync, docs/auto-tracking.md)
+// Called only by the poller in this server process: the token proves it (a
+// stranger cannot know it), and the poller has no request, so no login to check.
+// Every write goes through the same code as a click, then one live-sync bump.
+export async function applySyncSteps(
+  token: string,
+  runId: number,
+  player: Player,
+  steps: Step[],
+): Promise<{ applied: number; nicknames: Record<string, string> }> {
+  const nicknames: Record<string, string> = {};
+  if (!isSyncToken(token)) return { applied: 0, nicknames };
+  const run = await prisma.run.findUnique({ where: { id: runId } });
+  if (!run) return { applied: 0, nicknames };
+  let applied = 0;
+  for (const step of steps) {
+    try {
+      if (step.kind === "catch") {
+        const result = await saveEncounterInRun(run, {
+          routeId: step.routeId,
+          player,
+          pokemonId: step.pokemonId,
+          status: EncounterStatus.CAUGHT,
+          nickname: step.nickname,
+          shiny: step.shiny,
+        });
+        if (!result.success) continue;
+        await prisma.encounter.update({
+          where: { runId_routeId_player: { runId, routeId: step.routeId, player } },
+          data: { gameKey: step.gameKey },
+        });
+        if (step.nickname) nicknames[step.gameKey] = step.nickname;
+      } else if (step.kind === "linkKey") {
+        await prisma.encounter.updateMany({ where: { id: step.encounterId, runId, player }, data: { gameKey: step.gameKey } });
+      } else if (step.kind === "evolve") {
+        const result = await evolveEncounterInRun(run, step.encounterId, step.pokemonId);
+        if (!result.success) continue;
+      } else if (step.kind === "setNickname") {
+        await prisma.encounter.updateMany({
+          where: { id: step.encounterId, runId, player },
+          data: { nickname: step.nickname.slice(0, 10) },
+        });
+        nicknames[step.gameKey] = step.nickname;
+      } else if (step.kind === "capDefeated") {
+        const done = await prisma.levelCapProgress.findUnique({ where: { runId_levelCapId: { runId, levelCapId: step.levelCapId } } });
+        if (done?.defeated) continue;
+        const result = await toggleLevelCapDefeatedInRun(run, step.levelCapId);
+        if (!result.success) continue;
+      } else if (step.kind === "proposeCatch" || step.kind === "proposeDeath") {
+        const kind = step.kind === "proposeCatch" ? "CATCH" : "DEATH";
+        await prisma.syncProposal.upsert({
+          where: { runId_kind_gameKey: { runId, kind, gameKey: step.gameKey } },
+          create: { runId, player, kind, gameKey: step.gameKey, payloadJson: JSON.stringify(step) },
+          update: { payloadJson: JSON.stringify(step) },
+        });
+      } else if (step.kind === "withdraw") {
+        await prisma.syncProposal.deleteMany({ where: { runId, kind: step.proposal, gameKey: step.gameKey } });
+      }
+      applied++;
+    } catch (error) {
+      console.error("applySyncSteps:", step.kind, error);
+    }
+  }
+  if (applied > 0) await markRunChanged(runId);
+  return { applied, nicknames };
+}
+
+// The shared team follows the games once every connected player agrees
+// (teamTarget): links in the target fill free slots, links outside it leave.
+export async function applySyncTeam(token: string, runId: number, linkIds: number[]): Promise<boolean> {
+  if (!isSyncToken(token)) return false;
+  const links = await prisma.soulLink.findMany({ where: { runId }, select: { id: true, teamPosition: true, status: true } });
+  const want = new Set(linkIds);
+  const current = links.filter((l) => l.teamPosition !== null);
+  if (current.length === want.size && current.every((l) => want.has(l.id))) return false;
+  for (const link of current) if (!want.has(link.id)) await setTeamSlotInRun(runId, link.teamPosition!, null);
+  const taken = new Set(current.filter((l) => want.has(l.id)).map((l) => l.teamPosition!));
+  for (const id of linkIds) {
+    const link = links.find((l) => l.id === id);
+    if (!link || link.status === LinkStatus.DEAD || (link.teamPosition !== null && want.has(link.id))) continue;
+    const free = [0, 1, 2, 3, 4, 5].find((p) => !taken.has(p));
+    if (free === undefined) break;
+    taken.add(free);
+    await setTeamSlotInRun(runId, free, id);
+  }
+  await markRunChanged(runId);
+  return true;
 }

@@ -41,6 +41,8 @@ export type ReconcileContext = {
   // Of those, the static places (gifts, legendaries, roamers): a roamer carries
   // the route it was cornered on, but the run lists it under its own place
   staticRouteIds: ReadonlySet<number>;
+  // The pack's starter route: a player's very first Pokémon, when no place fits, is their starter
+  starterRouteId: number | null;
   // Which species a route's encounter table names (encounters.json), as family ids
   routeFamilies: (routeId: number) => ReadonlySet<number>;
   familyOf: (species: number) => number;
@@ -125,6 +127,13 @@ export function reconcile(input: ReconcileInput, ctx: ReconcileContext): Step[] 
       continue;
     }
 
+    // A player's very first Pokémon is their starter in every supported game
+    // (some packs list the starters as gifts of the hometown, not the starter route)
+    if (ctx.encounters.length === 0 && ctx.starterRouteId !== null && !usedRoutes.has(ctx.starterRouteId)) {
+      usedRoutes.add(ctx.starterRouteId);
+      steps.push({ kind: "catch", routeId: ctx.starterRouteId, gameKey: mon.gameKey, pokemonId: mon.species, nickname, shiny: mon.shiny });
+      continue;
+    }
     const free = candidates.filter((r) => !usedRoutes.has(r));
     const preferred = free.length > 1 ? bySpecies(free) : free;
     const pick = preferred.length === 1 ? preferred : free.length === 1 ? free : [];

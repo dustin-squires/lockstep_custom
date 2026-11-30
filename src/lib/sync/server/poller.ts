@@ -1,0 +1,352 @@
+// The auto-tracking's poller: one per server process (like liveBus), started
+// from src/instrumentation.ts. Every few seconds it reads each connected game
+// over RetroArch's network commands, turns what it sees into steps
+// (reconcile.ts) and writes them through the app's own code (applySyncSteps).
+// Server-only. See docs/auto-tracking.md.
+import { prisma } from "@/lib/prisma";
+import { Player, LinkStatus } from "@/generated/prisma/client";
+import { getGameOrDefault, getLevelCaps, getPackLocations, getPokemonById } from "@/lib/data";
+import { getEncountersForGame, isInDex } from "@/lib/gameData";
+import { getRoutesForRun } from "@/lib/runRoutes";
+import { applySyncSteps, applySyncTeam } from "@/lib/actions";
+import { RetroArchClient } from "@/lib/sync/server/retroarch";
+import { syncToken } from "@/lib/sync/server/token";
+import { GAME_CODE_ADDRESS, PACKS_BY_ENGINE, profileFor, type Profile } from "@/lib/sync/profiles";
+import { choosePlayerParty, findBoxMons, findPartyWindows, likelyPlayerId, trainerOf } from "@/lib/sync/scan";
+import { gen3Badges, gen4Badges } from "@/lib/sync/badges";
+import { decodeGen3Mon, decodeGen4Mon, GEN3_PARTY_SIZE, GEN4_PARTY_SIZE, type GameMon } from "@/lib/sync/gameMon";
+import { reconcile, teamTarget, type KnownEncounter, type Step } from "@/lib/sync/reconcile";
+import { isStarterRoute } from "@/lib/battleKnowledge";
+
+const TICK_MS = 3000;
+const BACKOFF_MAX_MS = 60_000;
+// The boxes are read a slice per tick, so a catch that went straight to the
+// PC shows up within about a minute without slowing the team's reads
+const BOX_SLICE = { 3: 0x10000, 4: 0x20000 } as const;
+
+type Live = {
+  client: RetroArchClient;
+  host: string;
+  port: number;
+  profile: (Profile & { language: string | null }) | null;
+  gameCode: string | null;
+  partyAddress: number | null;
+  // The player's trainer id: box Pokémon count as theirs only with it
+  playerId: string | null;
+  badgeRead: (() => Promise<boolean[] | null>) | null;
+  box: Map<string, GameMon>;
+  cursor: { region: number; offset: number };
+  lastHash: string | null;
+  failures: number;
+  nextTryAt: number;
+  busy: boolean;
+};
+
+type Stored = { lastTakenNicknames?: Record<string, string> };
+
+const holder = globalThis as typeof globalThis & { __lockstepSync?: { timer: NodeJS.Timeout; live: Map<string, Live> } };
+
+export function startSyncPoller(): void {
+  if (holder.__lockstepSync) return;
+  const live = new Map<string, Live>();
+  const timer = setInterval(() => void tick(live), TICK_MS);
+  timer.unref?.();
+  holder.__lockstepSync = { timer, live };
+}
+
+async function tick(live: Map<string, Live>): Promise<void> {
+  let sources;
+  try {
+    sources = await prisma.syncSource.findMany({ where: { enabled: true } });
+  } catch {
+    return; // the database is not ready yet (first start, a migration)
+  }
+  const wanted = new Set(sources.map((s) => `${s.runId}:${s.player}`));
+  for (const [key, l] of live) {
+    if (!wanted.has(key)) {
+      l.client.close();
+      live.delete(key);
+    }
+  }
+  const partiesByRun = new Map<number, Map<Player, GameMon[] | null>>();
+  await Promise.all(
+    sources.map(async (source) => {
+      const key = `${source.runId}:${source.player}`;
+      let l = live.get(key);
+      if (!l || l.host !== source.host || l.port !== source.port) {
+        l?.client.close();
+        l = fresh(source.host, source.port);
+        live.set(key, l);
+      }
+      if (!partiesByRun.has(source.runId)) partiesByRun.set(source.runId, new Map());
+      const parties = partiesByRun.get(source.runId)!;
+      // A game that cannot be read this round blocks the shared team rule for its run
+      parties.set(source.player, null);
+      if (l.busy || Date.now() < l.nextTryAt) return;
+      l.busy = true;
+      try {
+        parties.set(source.player, await poll(source, l));
+      } catch (error) {
+        console.error("auto-tracking:", error);
+      } finally {
+        l.busy = false;
+      }
+    }),
+  );
+  for (const [runId, parties] of partiesByRun) await followTeam(runId, parties);
+}
+
+function fresh(host: string, port: number): Live {
+  return {
+    client: new RetroArchClient(host, port),
+    host,
+    port,
+    profile: null,
+    gameCode: null,
+    partyAddress: null,
+    playerId: null,
+    badgeRead: null,
+    box: new Map(),
+    cursor: { region: 0, offset: 0 },
+    lastHash: null,
+    failures: 0,
+    nextTryAt: 0,
+    busy: false,
+  };
+}
+
+async function fail(source: { runId: number; player: Player }, l: Live, error: string): Promise<null> {
+  l.failures++;
+  l.nextTryAt = Date.now() + Math.min(BACKOFF_MAX_MS, 3000 * 2 ** Math.min(l.failures, 5));
+  l.profile = null;
+  l.partyAddress = null;
+  await prisma.syncSource
+    .update({ where: { runId_player: { runId: source.runId, player: source.player } }, data: { lastError: error } })
+    .catch(() => {});
+  return null;
+}
+
+async function readGameCode(l: Live): Promise<string | null> {
+  for (const generation of [3, 4] as const) {
+    const bytes = await l.client.read(GAME_CODE_ADDRESS[generation], 4);
+    if (!bytes) continue;
+    const code = String.fromCharCode(...bytes);
+    if (profileFor(code)) return code;
+  }
+  return null;
+}
+
+// One round for one player's game. Returns the team as read (for the shared
+// team rule), or null when nothing could be read.
+async function poll(source: { runId: number; player: Player; stateJson: string }, l: Live): Promise<GameMon[] | null> {
+  const run = await prisma.run.findUnique({ where: { id: source.runId } });
+  if (!run) return null;
+  if (!l.profile) {
+    const status = await l.client.status();
+    if (status === null) return fail(source, l, "unreachable");
+    if (!/PLAYING|PAUSED/i.test(status)) return fail(source, l, "noGame");
+    const code = await readGameCode(l);
+    const profile = code ? profileFor(code) : null;
+    if (!code || !profile) return fail(source, l, "unknownGame");
+    if (!PACKS_BY_ENGINE[profile.engine].includes(run.gameId)) return fail(source, l, `wrongGame:${code}`);
+    l.profile = profile;
+    l.gameCode = code;
+  }
+  const profile = l.profile;
+  const size = profile.generation === 3 ? GEN3_PARTY_SIZE : GEN4_PARTY_SIZE;
+
+  if (l.partyAddress === null && !(await locate(l))) return fail(source, l, "teamNotFound");
+
+  const raw = await l.client.read(l.partyAddress!, size * 6);
+  if (!raw) return fail(source, l, "unreachable");
+  const decode = profile.generation === 3 ? decodeGen3Mon : decodeGen4Mon;
+  const party: GameMon[] = [];
+  for (let s = 0; s < 6; s++) {
+    const mon = decode(raw.subarray(s * size, s * size + size));
+    if (mon) party.push(mon);
+    else break;
+  }
+  if (party.length === 0) {
+    l.partyAddress = null; // moved (Gen 4 heap) or a new game: search again next round
+    return null;
+  }
+  await readBoxSlice(l);
+  const badges = l.badgeRead ? await l.badgeRead() : null;
+
+  // Two equal reads in a row before anything is written: a read in the middle
+  // of the game writing would otherwise see half a Pokémon
+  const hash = JSON.stringify([party.map((m) => [m.gameKey, m.species, m.hp, m.nickname]), badges, [...l.box.keys()].sort()]);
+  const stable = hash === l.lastHash;
+  l.lastHash = hash;
+  l.failures = 0;
+  await prisma.syncSource.update({
+    where: { runId_player: { runId: source.runId, player: source.player } },
+    data: { lastSeenAt: new Date(), lastError: null, gameCode: l.gameCode },
+  });
+  if (!stable) return party;
+
+  const steps = await stepsFor(run, source.player, party, [...l.box.values()], badges, source.stateJson);
+  if (steps.length > 0) {
+    const { nicknames } = await applySyncSteps(syncToken(), run.id, source.player, steps);
+    if (Object.keys(nicknames).length > 0) {
+      const stored = parseStored(source.stateJson);
+      stored.lastTakenNicknames = { ...stored.lastTakenNicknames, ...nicknames };
+      await prisma.syncSource.update({
+        where: { runId_player: { runId: source.runId, player: source.player } },
+        data: { stateJson: JSON.stringify(stored) },
+      });
+    }
+  }
+  return party;
+}
+
+function parseStored(json: string): Stored {
+  try {
+    const value = JSON.parse(json) as Stored;
+    return value && typeof value === "object" ? value : {};
+  } catch {
+    return {};
+  }
+}
+
+// The whole of the game's memory once: where the team is, the badges, the boxes
+async function locate(l: Live): Promise<boolean> {
+  const profile = l.profile!;
+  const regions: { base: number; mem: Uint8Array }[] = [];
+  for (const [base, length] of profile.regions) {
+    const mem = await l.client.read(base, length);
+    if (mem) regions.push({ base, mem });
+  }
+  for (const { base, mem } of regions) {
+    const windows = findPartyWindows(mem, base, profile.generation);
+    const isTeamOrEmptyAt = (address: number) => {
+      const at = address - base;
+      if (at < 0 || at + (profile.generation === 3 ? 600 : 1416) > mem.length) return false;
+      return windows.some((w) => w.address === address) || mem.subarray(at, at + 100).every((b) => b === 0);
+    };
+    const isSaveCopy = (w: { address: number; mons: unknown[] }) => {
+      const at = w.address - base;
+      return profile.generation === 3 && at >= 4 && new DataView(mem.buffer, mem.byteOffset + at - 4, 4).getUint32(0, true) === w.mons.length;
+    };
+    const player = choosePlayerParty(windows, profile, isTeamOrEmptyAt, isSaveCopy);
+    if (!player) continue;
+    l.partyAddress = player.address;
+    l.playerId = likelyPlayerId(windows);
+    if (profile.generation === 3) {
+      const relative = windows.map((w) => ({ ...w }));
+      const flagsFromCopy = gen3Badges(mem, base, relative, player, profile);
+      // Remember where: the flags sit behind the save block's copy, which does not move while playing
+      const copy = windows.find(
+        (w) => w.address !== player.address && w.mons.some((m) => player.mons.some((p) => p.gameKey === m.gameKey)),
+      );
+      if (flagsFromCopy && copy && profile.badgeFlags) {
+        const flagsAt = copy.address + profile.badgeFlags.flagsFromParty;
+        const spec = profile.badgeFlags;
+        l.badgeRead = async () => {
+          const flags = await l.client.read(flagsAt, 0x200);
+          if (!flags) return null;
+          return Array.from({ length: spec.count }, (_, i) => ((flags[(spec.firstFlag + i) >> 3] >> ((spec.firstFlag + i) & 7)) & 1) === 1);
+        };
+      }
+    } else {
+      const id = likelyPlayerId(windows) ?? trainerOf(player.mons[0]);
+      if (gen4Badges(mem, id)) {
+        const view = new DataView(mem.buffer, mem.byteOffset, mem.byteLength);
+        const wantId = (parseInt(id.slice(4), 16) << 16) | parseInt(id.slice(0, 4), 16);
+        let recordAt = -1;
+        for (let at = 0x10; at + 0x1c <= mem.length; at += 4) {
+          if (view.getUint32(at, true) >>> 0 === wantId >>> 0) {
+            recordAt = at - 0x10;
+            break;
+          }
+        }
+        if (recordAt >= 0) {
+          const address = base + recordAt;
+          l.badgeRead = async () => {
+            const record = await l.client.read(address, 0x20);
+            return record ? gen4Badges(record, id) : null;
+          };
+        }
+      }
+    }
+    for (const mon of findBoxMons(mem, profile.generation)) if (trainerOf(mon) === l.playerId) l.box.set(mon.gameKey, mon);
+    return true;
+  }
+  return false;
+}
+
+async function readBoxSlice(l: Live): Promise<void> {
+  const profile = l.profile!;
+  const [base, length] = profile.regions[l.cursor.region % profile.regions.length];
+  const slice = Math.min(BOX_SLICE[profile.generation], length - l.cursor.offset);
+  const mem = await l.client.read(base + l.cursor.offset, slice);
+  if (mem) for (const mon of findBoxMons(mem, profile.generation)) if (trainerOf(mon) === l.playerId) l.box.set(mon.gameKey, mon);
+  l.cursor.offset += slice;
+  if (l.cursor.offset >= length) l.cursor = { region: l.cursor.region + 1, offset: 0 };
+}
+
+async function stepsFor(
+  run: { id: number; gameId: string },
+  player: Player,
+  party: GameMon[],
+  box: GameMon[],
+  badges: boolean[] | null,
+  stateJson: string,
+): Promise<Step[]> {
+  const game = getGameOrDefault(run.gameId);
+  const routes = (await getRoutesForRun(run.id, run.gameId)).filter((r) => !r.hidden);
+  const encounterTable = getEncountersForGame(game) ?? {};
+  const familyOf = (species: number) => getPokemonById(species)?.family_id ?? species;
+  const families = new Map<number, Set<number>>();
+  for (const [routeId, slots] of Object.entries(encounterTable)) {
+    families.set(Number(routeId), new Set(slots.map((slot) => familyOf(slot.pokemonId))));
+  }
+  const rows = await prisma.encounter.findMany({ where: { runId: run.id, player }, include: { soulLink: true } });
+  const encounters: KnownEncounter[] = rows.map((e) => ({
+    id: e.id,
+    routeId: e.routeId,
+    pokemonId: e.pokemonId,
+    currentPokemonId: e.currentPokemonId,
+    nickname: e.nickname,
+    gameKey: e.gameKey,
+    alive: e.soulLink !== null && e.soulLink.status !== LinkStatus.DEAD,
+  }));
+  const proposals = await prisma.syncProposal.findMany({ where: { runId: run.id, player } });
+  const caps = getLevelCaps(run.gameId);
+  const defeated = await prisma.levelCapProgress.findMany({ where: { runId: run.id, defeated: true }, select: { levelCapId: true } });
+  const names = (species: number) => Object.values(getPokemonById(species)?.names ?? {}).map((n) => String(n).toUpperCase());
+  return reconcile(
+    { party, box, badges },
+    {
+      encounters,
+      locations: getPackLocations(run.gameId) ?? {},
+      routeIds: routes.map((r) => r.id),
+      staticRouteIds: new Set(routes.filter((r) => r.type === "static").map((r) => r.id)),
+      starterRouteId: routes.find(isStarterRoute)?.id ?? null,
+      routeFamilies: (routeId) => families.get(routeId) ?? new Set(),
+      familyOf,
+      inDex: (species) => isInDex(game, species),
+      badgeCaps: caps.filter((c) => c.badge).slice(0, 8).map((c) => c.id),
+      defeatedCapIds: new Set(defeated.map((d) => d.levelCapId)),
+      isDefaultName: (species, name) => names(species).includes(name.toUpperCase()),
+      lastTakenNicknames: parseStored(stateJson).lastTakenNicknames ?? {},
+      openDeathKeys: new Set(proposals.filter((p) => p.kind === "DEATH").map((p) => p.gameKey)),
+      openCatchKeys: new Set(proposals.filter((p) => p.kind === "CATCH").map((p) => p.gameKey)),
+    },
+  );
+}
+
+// SoulLink: the shared team follows the games once every connected player agrees
+async function followTeam(runId: number, parties: Map<Player, GameMon[] | null>): Promise<void> {
+  // Every connected player's game must have been read this round
+  if ([...parties.values()].some((party) => party === null)) return;
+  const keys = [...parties.values()].flatMap((p) => p ?? []).map((m) => m.gameKey);
+  if (keys.length === 0) return;
+  const rows = await prisma.encounter.findMany({ where: { runId, gameKey: { in: keys } }, select: { gameKey: true, soulLinkId: true } });
+  const linkOf = new Map(rows.map((r) => [r.gameKey!, r.soulLinkId]));
+  const perPlayer = [...parties.values()].map((party) =>
+    party === null ? null : party.map((m) => linkOf.get(m.gameKey)).filter((id): id is number => typeof id === "number"),
+  );
+  const target = teamTarget(perPlayer);
+  if (target) await applySyncTeam(syncToken(), runId, target);
+}

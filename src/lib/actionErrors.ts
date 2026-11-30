@@ -49,6 +49,9 @@ export type ActionError =
   | { key: "accountNameInvalid" }
   | { key: "accountNameTaken" }
   | { key: "passwordTooShort" }
+  | { key: "syncHostNotAllowed" }
+  | { key: "syncOff" }
+  | { key: "proposalNotFound" }
   | { key: "unexpected" };
 
 export function formatActionError(error: ActionError, lang: Lang): string {
@@ -68,6 +71,12 @@ export function formatActionError(error: ActionError, lang: Lang): string {
       return t.runNotFound;
     case "notOnPublicInstance":
       return t.notOnPublicInstance;
+    case "syncHostNotAllowed":
+      return t.syncHostNotAllowed;
+    case "syncOff":
+      return t.syncOff;
+    case "proposalNotFound":
+      return t.proposalNotFound;
     case "tooManyNewRuns":
       return t.tooManyNewRuns;
     case "deadCannotEvolve":

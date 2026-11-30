@@ -38,6 +38,19 @@ describe("finding the team in memory", () => {
     expect(player?.mons.map((m) => m.species)).toEqual([4, 7]);
   });
 
+  it("never takes the save block's copy of the team for the live one", () => {
+    const mem = new Uint8Array(0x30000);
+    const team = [{ pid: 77, ...PLAYER, species: 4 }];
+    new DataView(mem.buffer).setUint32(0x1000 - 4, 1, true);
+    placeParty(mem, 0x1000, team, encodeGen3Mon, 100);
+    placeParty(mem, 0x24000, [{ pid: 901, ...RIVAL, species: 16 }], encodeGen3Mon, 100);
+    placeParty(mem, 0x24000 + 600, team, encodeGen3Mon, 100);
+    const windows = findPartyWindows(mem, 0, 3);
+    const empty = (address: number) => windows.some((w) => w.address === address) || mem.subarray(address, address + 100).every((x) => x === 0);
+    const isCopy = (w: { address: number; mons: unknown[] }) => w.address >= 4 && new DataView(mem.buffer).getUint32(w.address - 4, true) === w.mons.length;
+    expect(choosePlayerParty(windows, profileFor("BPRE")!, empty, isCopy)?.address).toBe(0x24000 + 600);
+  });
+
   it("finds a Diamond/Pearl team and ignores noise", () => {
     const mem = memory(0x10000, 7);
     placeParty(mem, 0x4000, [{ pid: 0x11112222, ...PLAYER, species: 390 }, { pid: 0x33334444, ...PLAYER, species: 396 }], encodeGen4Mon, 236);

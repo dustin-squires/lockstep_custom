@@ -1,0 +1,159 @@
+"use server";
+
+// The auto-tracking's actions for the interface (docs/auto-tracking.md): which
+// address each player's game runs at, a connection test, and the notes to
+// confirm. Every action finds its run by key like any other.
+import { lookup } from "node:dns/promises";
+import { revalidatePath } from "next/cache";
+import { prisma } from "@/lib/prisma";
+import { findRunByKey, markRunChanged } from "@/lib/runAccess";
+import { getViewer, mayDeleteRun } from "@/lib/auth";
+import { IS_PUBLIC_INSTANCE } from "@/lib/instance";
+import { runPlayers } from "@/lib/players";
+import { hostShaped, ipAllowed } from "@/lib/sync/hosts";
+import { RetroArchClient, DEFAULT_PORT } from "@/lib/sync/server/retroarch";
+import { GAME_CODE_ADDRESS, profileFor } from "@/lib/sync/profiles";
+import { saveEncounter, markDead } from "@/lib/actions";
+import { EncounterStatus, type Player } from "@/generated/prisma/client";
+import type { ActionError, ActionResult } from "@/lib/actionErrors";
+import type { Step } from "@/lib/sync/reconcile";
+
+const RUN_NOT_FOUND = { success: false, error: { key: "runNotFound" } } as const;
+
+function syncOff(): boolean {
+  return IS_PUBLIC_INSTANCE || (process.env.LOCKSTEP_SYNC ?? "").toLowerCase() === "off";
+}
+
+async function allowedAddress(host: string): Promise<boolean> {
+  if (!hostShaped(host)) return false;
+  if (host === "host.docker.internal" || host === "localhost") return true;
+  try {
+    const { address } = await lookup(host);
+    return ipAllowed(address);
+  } catch {
+    return false;
+  }
+}
+
+async function ownRun(runKey: string) {
+  const run = await findRunByKey(runKey);
+  if (!run) return null;
+  // With accounts on, only the run's owner (or the first account) sets addresses
+  return (await mayDeleteRun(run.id, await getViewer())) ? run : null;
+}
+
+export async function setSyncSource(
+  runKey: string,
+  player: Player,
+  host: string,
+  port: number,
+  enabled: boolean,
+): Promise<ActionResult> {
+  if (syncOff()) return { success: false, error: { key: "syncOff" } };
+  const run = await ownRun(runKey);
+  if (!run) return RUN_NOT_FOUND;
+  if (!runPlayers(run.mode, run.playerCount).includes(player)) return { success: false, error: { key: "playerNotInRun" } };
+  const cleanHost = host.trim();
+  const cleanPort = Number.isInteger(port) && port > 0 && port < 65536 ? port : DEFAULT_PORT;
+  if (!(await allowedAddress(cleanHost))) return { success: false, error: { key: "syncHostNotAllowed" } };
+  await prisma.syncSource.upsert({
+    where: { runId_player: { runId: run.id, player } },
+    create: { runId: run.id, player, host: cleanHost, port: cleanPort, enabled },
+    update: { host: cleanHost, port: cleanPort, enabled, lastError: null },
+  });
+  revalidatePath("/settings");
+  await markRunChanged(run.id);
+  return { success: true };
+}
+
+export async function removeSyncSource(runKey: string, player: Player): Promise<ActionResult> {
+  const run = await ownRun(runKey);
+  if (!run) return RUN_NOT_FOUND;
+  await prisma.syncSource.deleteMany({ where: { runId: run.id, player } });
+  await prisma.syncProposal.deleteMany({ where: { runId: run.id, player } });
+  await markRunChanged(run.id);
+  return { success: true };
+}
+
+export type SyncTestResult =
+  | { success: true; reachable: boolean; status: string | null; gameCode: string | null; known: boolean }
+  | { success: false; error: ActionError };
+
+// One look at the address: does RetroArch answer, and which game is loaded
+export async function testSyncSource(runKey: string, host: string, port: number): Promise<SyncTestResult> {
+  if (syncOff()) return { success: false, error: { key: "syncOff" } };
+  const run = await ownRun(runKey);
+  if (!run) return RUN_NOT_FOUND;
+  const cleanHost = host.trim();
+  if (!(await allowedAddress(cleanHost))) return { success: false, error: { key: "syncHostNotAllowed" } };
+  const client = new RetroArchClient(cleanHost, Number.isInteger(port) && port > 0 && port < 65536 ? port : DEFAULT_PORT);
+  try {
+    const status = await client.status();
+    if (status === null) return { success: true, reachable: false, status: null, gameCode: null, known: false };
+    let gameCode: string | null = null;
+    for (const generation of [3, 4] as const) {
+      const bytes = await client.read(GAME_CODE_ADDRESS[generation], 4);
+      if (!bytes) continue;
+      const code = String.fromCharCode(...bytes);
+      if (/^[A-Z0-9]{4}$/.test(code)) {
+        gameCode = code;
+        if (profileFor(code)) break;
+      }
+    }
+    return { success: true, reachable: true, status, gameCode, known: gameCode !== null && profileFor(gameCode) !== null };
+  } finally {
+    client.close();
+  }
+}
+
+// A catch the app could not place: entered on the route the player picked
+export async function acceptCatchProposal(runKey: string, proposalId: number, routeId: number): Promise<ActionResult> {
+  const run = await findRunByKey(runKey);
+  if (!run) return RUN_NOT_FOUND;
+  const proposal = await prisma.syncProposal.findUnique({ where: { id: proposalId } });
+  if (!proposal || proposal.runId !== run.id || proposal.kind !== "CATCH") return { success: false, error: { key: "proposalNotFound" } };
+  const step = JSON.parse(proposal.payloadJson) as Extract<Step, { kind: "proposeCatch" }>;
+  const result = await saveEncounter({
+    runKey,
+    routeId,
+    player: proposal.player,
+    pokemonId: step.pokemonId,
+    status: EncounterStatus.CAUGHT,
+    nickname: step.nickname,
+    shiny: step.shiny,
+  });
+  if (!result.success) return result;
+  await prisma.encounter.update({
+    where: { runId_routeId_player: { runId: run.id, routeId, player: proposal.player } },
+    data: { gameKey: proposal.gameKey },
+  });
+  await prisma.syncProposal.delete({ where: { id: proposal.id } });
+  await markRunChanged(run.id);
+  return { success: true };
+}
+
+// A Pokémon at 0 HP: marked dead, lost by the player whose game showed it
+export async function acceptDeathProposal(runKey: string, proposalId: number): Promise<ActionResult> {
+  const run = await findRunByKey(runKey);
+  if (!run) return RUN_NOT_FOUND;
+  const proposal = await prisma.syncProposal.findUnique({ where: { id: proposalId } });
+  if (!proposal || proposal.runId !== run.id || proposal.kind !== "DEATH") return { success: false, error: { key: "proposalNotFound" } };
+  const encounter = await prisma.encounter.findFirst({ where: { runId: run.id, gameKey: proposal.gameKey } });
+  if (!encounter?.soulLinkId) {
+    await prisma.syncProposal.delete({ where: { id: proposal.id } });
+    return { success: false, error: { key: "proposalNotFound" } };
+  }
+  const result = await markDead(runKey, encounter.soulLinkId, run.mode === "SOULLINK" ? proposal.player : null, null);
+  if (!result.success) return result;
+  await prisma.syncProposal.delete({ where: { id: proposal.id } });
+  await markRunChanged(run.id);
+  return { success: true };
+}
+
+export async function dismissProposal(runKey: string, proposalId: number): Promise<ActionResult> {
+  const run = await findRunByKey(runKey);
+  if (!run) return RUN_NOT_FOUND;
+  await prisma.syncProposal.deleteMany({ where: { id: proposalId, runId: run.id } });
+  await markRunChanged(run.id);
+  return { success: true };
+}

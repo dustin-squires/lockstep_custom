@@ -10,12 +10,13 @@ function mon(over: Partial<GameMon> & { gameKey: string; species: number }): Gam
 }
 
 function ctx(over: Partial<ReconcileContext> = {}): ReconcileContext {
-  const tables: Record<number, number[]> = { 10: [16, 19], 11: [16, 19, 25], 12: [16], 1: [1], 50: [243] };
+  const tables: Record<number, number[]> = { 10: [16, 19], 11: [16, 19, 25], 12: [16], 1: [1], 20: [19], 50: [243] };
   return {
     encounters: [],
     locations: { "100": [10], "101": [11, 12], "102": [20] },
     routeIds: [1, 10, 11, 12, 20, 50],
     staticRouteIds: new Set([1, 50]),
+    starterRouteId: null,
     routeFamilies: (r) => new Set((tables[r] ?? []).map((s) => FAMILY[s])),
     familyOf: (s) => FAMILY[s] ?? s,
     inDex: () => true,
@@ -40,7 +41,10 @@ const enc = (over: Partial<KnownEncounter> & { id: number; routeId: number }): K
 
 describe("reconcile: catches", () => {
   it("enters a catch when exactly one free route fits", () => {
-    const steps = reconcile({ party: [mon({ gameKey: "a", species: 16, metLocation: 100, nickname: "Federn", shiny: true })], box: [], badges: null }, ctx());
+    const steps = reconcile(
+      { party: [mon({ gameKey: "a", species: 16, metLocation: 100, nickname: "Federn", shiny: true })], box: [], badges: null },
+      ctx(),
+    );
     expect(steps).toEqual([{ kind: "catch", routeId: 10, gameKey: "a", pokemonId: 16, nickname: "Federn", shiny: true }]);
   });
 
@@ -62,7 +66,7 @@ describe("reconcile: catches", () => {
   it("places a starter or a roamer by species when the location names no route", () => {
     expect(reconcile({ party: [mon({ gameKey: "s", species: 1, metLocation: 999 })], box: [], badges: null }, ctx())).toMatchObject([
       { kind: "catch", routeId: 1 },
-    ]);
+    ]); // a gift on a static route, found by species
     expect(reconcile({ party: [], box: [mon({ gameKey: "r", species: 243, metLocation: 102 })], badges: null }, ctx())).toMatchObject([
       { kind: "catch", routeId: 50 },
     ]);
@@ -70,6 +74,16 @@ describe("reconcile: catches", () => {
     expect(reconcile({ party: [mon({ gameKey: "w", species: 19, metLocation: 102 })], box: [], badges: null }, ctx())).toMatchObject([
       { kind: "catch", routeId: 20 },
     ]);
+  });
+
+  it("takes a player's very first Pokémon as the starter, and only then", () => {
+    const none = (over: Partial<ReconcileContext>) => ctx({ starterRouteId: 1, ...over });
+    expect(reconcile({ party: [mon({ gameKey: "x", species: 4, metLocation: 88 })], box: [], badges: null }, none({}))).toMatchObject([
+      { kind: "catch", routeId: 1 },
+    ]);
+    expect(
+      reconcile({ party: [mon({ gameKey: "x", species: 4, metLocation: 88 })], box: [], badges: null }, none({ encounters: [enc({ id: 2, routeId: 10 })] })),
+    ).toMatchObject([{ kind: "proposeCatch" }]);
   });
 
   it("gives an entry made before switching on its game key instead of a twin", () => {
