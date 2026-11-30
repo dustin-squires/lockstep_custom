@@ -5,7 +5,7 @@
 // Server-only. See docs/auto-tracking.md.
 import { prisma } from "@/lib/prisma";
 import { Player, LinkStatus } from "@/generated/prisma/client";
-import { getGameOrDefault, getLevelCaps, getPackLocations, getPokemonById } from "@/lib/data";
+import { getFakemon, getGameOrDefault, getLevelCaps, getPackLocations, getPokemonList } from "@/lib/data";
 import { getEncountersForGame, isInDex } from "@/lib/gameData";
 import { getRoutesForRun } from "@/lib/runRoutes";
 import { applySyncSteps, applySyncTeam } from "@/lib/actions";
@@ -342,6 +342,44 @@ async function readBoxSlice(l: Live): Promise<void> {
   if (l.cursor.offset >= length) l.cursor = { region: l.cursor.region + 1, offset: 0 };
 }
 
+// The pack's data each round needs: data.ts caches its files per request
+// (React's cache), and the poller has no request, so every lookup would parse
+// pokemon.json again - thousands of times a round for HeartGold's encounter
+// table, which stalled the whole server for seconds. Built once per game and
+// kept a minute, so an edited /data still arrives.
+const PACK_DATA_TTL_MS = 60_000;
+type PackData = {
+  at: number;
+  familyOf: (species: number) => number;
+  names: (species: number) => string[];
+  families: Map<number, Set<number>>;
+  locations: Record<string, number[]>;
+  caps: ReturnType<typeof getLevelCaps>;
+};
+const packData = new Map<string, PackData>();
+
+function packDataFor(gameId: string): PackData {
+  const kept = packData.get(gameId);
+  if (kept && Date.now() - kept.at < PACK_DATA_TTL_MS) return kept;
+  const game = getGameOrDefault(gameId);
+  const byId = new Map([...getPokemonList(), ...getFakemon()].map((p) => [p.id, p]));
+  const familyOf = (species: number) => byId.get(species)?.family_id ?? species;
+  const families = new Map<number, Set<number>>();
+  for (const [routeId, slots] of Object.entries(getEncountersForGame(game) ?? {})) {
+    families.set(Number(routeId), new Set(slots.map((slot) => familyOf(slot.pokemonId))));
+  }
+  const data: PackData = {
+    at: Date.now(),
+    familyOf,
+    names: (species) => Object.values(byId.get(species)?.names ?? {}).map((n) => String(n).toUpperCase()),
+    families,
+    locations: getPackLocations(gameId) ?? {},
+    caps: getLevelCaps(gameId),
+  };
+  packData.set(gameId, data);
+  return data;
+}
+
 async function stepsFor(
   run: { id: number; gameId: string; syncPolicyJson: string },
   player: Player,
@@ -352,12 +390,7 @@ async function stepsFor(
 ): Promise<Step[]> {
   const game = getGameOrDefault(run.gameId);
   const routes = (await getRoutesForRun(run.id, run.gameId)).filter((r) => !r.hidden);
-  const encounterTable = getEncountersForGame(game) ?? {};
-  const familyOf = (species: number) => getPokemonById(species)?.family_id ?? species;
-  const families = new Map<number, Set<number>>();
-  for (const [routeId, slots] of Object.entries(encounterTable)) {
-    families.set(Number(routeId), new Set(slots.map((slot) => familyOf(slot.pokemonId))));
-  }
+  const { familyOf, families, names, locations, caps } = packDataFor(run.gameId);
   const rows = await prisma.encounter.findMany({ where: { runId: run.id, player }, include: { soulLink: true } });
   const encounters: KnownEncounter[] = rows.map((e) => ({
     id: e.id,
@@ -369,14 +402,12 @@ async function stepsFor(
     alive: e.soulLink !== null && e.soulLink.status !== LinkStatus.DEAD,
   }));
   const proposals = await prisma.syncProposal.findMany({ where: { runId: run.id, player } });
-  const caps = getLevelCaps(run.gameId);
   const defeated = await prisma.levelCapProgress.findMany({ where: { runId: run.id, defeated: true }, select: { levelCapId: true } });
-  const names = (species: number) => Object.values(getPokemonById(species)?.names ?? {}).map((n) => String(n).toUpperCase());
   return reconcile(
     { party, box, badges },
     {
       encounters,
-      locations: getPackLocations(run.gameId) ?? {},
+      locations,
       routeIds: routes.map((r) => r.id),
       staticRouteIds: new Set(routes.filter((r) => r.type === "static").map((r) => r.id)),
       starterRouteId: routes.find(isStarterRoute)?.id ?? null,
