@@ -34,6 +34,11 @@ type SubView = "wild" | "trainer";
 // and either the catch calculator (Wild) or the battle scout (Trainer) below.
 // Wild and Trainer keep their own level (a caught wild's vs a scouted trainer's
 // are different numbers), but share the Pokémon selection.
+// A fight's HP as the catch calculator's share (1-100)
+function hpShare(f: { hp: number; maxHp: number }): number {
+  return f.maxHp > 0 ? Math.min(100, Math.max(1, Math.round((f.hp / f.maxHp) * 100))) : 100;
+}
+
 // A fight read from a player's game (src/lib/sync/battle.ts), for the line above the cards
 export type Fight = {
   player: Player;
@@ -56,6 +61,10 @@ type AnalyzeCardState = {
   view: SubView;
   wild: CatchBodyState;
   battleLevel: number;
+  // Set by "Use" on a fight read from the game: while that player's fight
+  // with the same species lasts, HP, status and level come live from it.
+  // Changing any of them (or the species) by hand ends it.
+  follow?: Player | null;
 };
 
 function newAnalyzeCard(id: number): AnalyzeCardState {
@@ -342,7 +351,7 @@ export function AnalyzeView({
   function takeFight(f: Fight) {
     setCards((cs) => {
       const [first, ...rest] = cs.length > 0 ? cs : [newAnalyzeCard(0)];
-      const hpPercent = f.maxHp > 0 ? Math.max(1, Math.round((f.hp / f.maxHp) * 100)) : 100;
+      const hpPercent = hpShare(f);
       return [
         {
           ...first,
@@ -351,6 +360,7 @@ export function AnalyzeView({
           view: f.wild ? "wild" : "trainer",
           battleLevel: f.level,
           wild: { ...first.wild, level: f.level, hpPercent, status: f.status ?? "none" },
+          follow: f.player,
         },
         ...rest,
       ];
@@ -373,9 +383,13 @@ export function AnalyzeView({
                     {t.fightRow(f.label, name, f.level, f.wild)}{" "}
                     <span className="text-ink-muted">{t.fightHp(f.hp, f.maxHp)}</span>
                   </span>
-                  <Button size="sm" onClick={() => takeFight(f)}>
-                    {t.useFight}
-                  </Button>
+                  {cards[0]?.follow === f.player && cards[0]?.selectedId === f.species ? (
+                    <span className="text-xs font-semibold text-success">{t.followingFight}</span>
+                  ) : (
+                    <Button size="sm" onClick={() => takeFight(f)}>
+                      {t.useFight}
+                    </Button>
+                  )}
                 </li>
               );
             })}
@@ -383,15 +397,39 @@ export function AnalyzeView({
         </Card>
       )}
       <div className="flex flex-col gap-6">
-        {cards.map((card) => (
+        {cards.map((card) => {
+          // A card following a fight shows the fight's HP, status and level
+          // (derived here, never copied by an effect); a hand change ends it
+          const live = card.follow ? fights.find((f) => f.player === card.follow && f.species === card.selectedId) : undefined;
+          const shown: AnalyzeCardState = live
+            ? {
+                ...card,
+                battleLevel: live.level,
+                wild: { ...card.wild, level: live.level, hpPercent: hpShare(live), status: live.status ?? "none" },
+              }
+            : card;
+          return (
           <AnalyzeCard
             key={card.id}
             catchShared={catchShared}
             battleShared={battleShared}
             fusionEnabled={fusionEnabled}
-            state={card}
+            state={shown}
             onChange={(patch) =>
-              setCards((cs) => cs.map((c) => (c.id === card.id ? { ...c, ...patch } : c)))
+              setCards((cs) =>
+                cs.map((c) => {
+                  if (c.id !== card.id) return c;
+                  const next = { ...c, ...patch };
+                  const handChange =
+                    (patch.selectedId !== undefined && patch.selectedId !== shown.selectedId) ||
+                    (patch.battleLevel !== undefined && patch.battleLevel !== shown.battleLevel) ||
+                    (patch.wild !== undefined &&
+                      (patch.wild.hpPercent !== shown.wild.hpPercent ||
+                        patch.wild.status !== shown.wild.status ||
+                        patch.wild.level !== shown.wild.level));
+                  return handChange ? { ...next, follow: null } : next;
+                }),
+              )
             }
             onRemove={
               cards.length > 1
@@ -399,7 +437,8 @@ export function AnalyzeView({
                 : undefined
             }
           />
-        ))}
+          );
+        })}
       </div>
       <button
         type="button"

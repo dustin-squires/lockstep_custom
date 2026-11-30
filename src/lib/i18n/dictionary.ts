@@ -1163,6 +1163,7 @@ const de = {
     fightRow: (player: string, name: string, level: number, wild: boolean) => (wild ? `${player} trifft ein wildes ${name} (Lv. ${level})` : `${player} kämpft gegen ${name} (Lv. ${level})`),
     fightHp: (hp: number, max: number) => `KP ${hp}/${max}`,
     useFight: "Übernehmen",
+    followingFight: "Folgt live",
   },
   tms: {
     heading: "TM-Kompatibilität",
@@ -2492,6 +2493,7 @@ const en: Dictionary = {
     fightRow: (player: string, name: string, level: number, wild: boolean) => (wild ? `${player} meets a wild ${name} (Lv. ${level})` : `${player} is fighting ${name} (Lv. ${level})`),
     fightHp: (hp: number, max: number) => `HP ${hp}/${max}`,
     useFight: "Use",
+    followingFight: "Following live",
   },
   tms: {
     heading: "TM compatibility",
@@ -3823,6 +3825,7 @@ const fr: Dictionary = {
     fightRow: (player: string, name: string, level: number, wild: boolean) => (wild ? `${player} rencontre un ${name} sauvage (N. ${level})` : `${player} affronte ${name} (N. ${level})`),
     fightHp: (hp: number, max: number) => `PV ${hp}/${max}`,
     useFight: "Utiliser",
+    followingFight: "Suivi en direct",
   },
   tms: {
     heading: "Compatibilité CT",
@@ -5155,6 +5158,7 @@ const es: Dictionary = {
     fightRow: (player: string, name: string, level: number, wild: boolean) => (wild ? `${player} se encuentra un ${name} salvaje (Nv. ${level})` : `${player} lucha contra ${name} (Nv. ${level})`),
     fightHp: (hp: number, max: number) => `PS ${hp}/${max}`,
     useFight: "Usar",
+    followingFight: "Siguiendo en vivo",
   },
   tms: {
     heading: "Compatibilidad MT",
@@ -6487,6 +6491,7 @@ const it: Dictionary = {
     fightRow: (player: string, name: string, level: number, wild: boolean) => (wild ? `${player} incontra un ${name} selvatico (Lv. ${level})` : `${player} lotta contro ${name} (Lv. ${level})`),
     fightHp: (hp: number, max: number) => `PS ${hp}/${max}`,
     useFight: "Usa",
+    followingFight: "Segue dal vivo",
   },
   tms: {
     heading: "Compatibilità MT",

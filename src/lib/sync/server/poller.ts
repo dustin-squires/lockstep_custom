@@ -407,7 +407,9 @@ async function readFight(l: Live, source: { runId: number; player: Player }): Pr
   const playerId = l.playerId ? parseInt(l.playerId, 16) : NaN;
   if (span === null || l.partyAddress === null || Number.isNaN(playerId)) return;
   const enemyAt = profile.playerPartyFirst ? l.partyAddress + 600 : l.partyAddress - 600;
-  const [enemy, own] = await Promise.all([l.client.read(enemyAt, 600), l.client.read(l.partyAddress, 600)]);
+  // One after the other: a client waits for one answer at a time (RetroArch's UDP replies)
+  const enemy = await l.client.read(enemyAt, 600);
+  const own = enemy ? await l.client.read(l.partyAddress, 600) : null;
   if (!enemy || !own) return;
   const pids = (mem: Uint8Array) =>
     Array.from({ length: 6 }, (_, i) => mem.subarray(i * GEN3_PARTY_SIZE, (i + 1) * GEN3_PARTY_SIZE))
