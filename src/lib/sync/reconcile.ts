@@ -34,6 +34,9 @@ export type ReconcileInput = {
   box: GameMon[];
   // Badges 1-8 as the game has them, null when they could not be read
   badges: boolean[] | null;
+  // The game's numbers of the level-cap opponents it shows as defeated (their
+  // trainer flags), null when they could not be read (Gen 4 for now)
+  wonTrainers?: number[] | null;
 };
 
 export type ReconcileContext = {
@@ -54,6 +57,8 @@ export type ReconcileContext = {
   inDex: (species: number) => boolean;
   // Badge i (0-7) -> the level-cap fight it belongs to, if the pack has it
   badgeCaps: (number | null)[];
+  // A level-cap opponent's trainer number in the game -> its fight
+  trainerCaps?: ReadonlyMap<number, number>;
   defeatedCapIds: ReadonlySet<number>;
   // Gen 3 stores the species name as the name of a Pokémon never renamed
   isDefaultName: (species: number, name: string) => boolean;
@@ -185,13 +190,20 @@ export function reconcile(input: ReconcileInput, ctx: ReconcileContext): Step[] 
   for (const key of ctx.openCatchKeys) if (byKey.has(key)) steps.push({ kind: "withdraw", proposal: "CATCH", gameKey: key });
 
   const openBadges = ctx.openBadgeKeys ?? new Set<string>();
-  if (input.badges && policy.badges !== "off") {
-    input.badges.forEach((has, i) => {
-      const cap = ctx.badgeCaps[i];
-      if (!has || cap === null || cap === undefined || ctx.defeatedCapIds.has(cap)) return;
+  // A won fight: from its badge, or (rivals, the League, any boss) from its
+  // trainer's flag; one step per fight even when both say so
+  const won = new Set<number>();
+  if (input.badges) input.badges.forEach((has, i) => has && ctx.badgeCaps[i] != null && won.add(ctx.badgeCaps[i]!));
+  for (const trainer of input.wonTrainers ?? []) {
+    const cap = ctx.trainerCaps?.get(trainer);
+    if (cap !== undefined) won.add(cap);
+  }
+  if (policy.badges !== "off") {
+    for (const cap of won) {
+      if (ctx.defeatedCapIds.has(cap)) continue;
       if (policy.badges === "auto") steps.push({ kind: "capDefeated", levelCapId: cap });
       else if (!openBadges.has(badgeKey(cap))) steps.push({ kind: "proposeBadge", levelCapId: cap, gameKey: badgeKey(cap) });
-    });
+    }
   }
   // A badge note whose fight has meanwhile been ticked off goes away
   for (const key of openBadges) {

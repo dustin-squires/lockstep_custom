@@ -6,7 +6,7 @@
 import { prisma } from "@/lib/prisma";
 import { Player, LinkStatus } from "@/generated/prisma/client";
 import { getFakemon, getGameOrDefault, getLevelCaps, getPackLocations, getPokemonList } from "@/lib/data";
-import { getEncountersForGame, isInDex } from "@/lib/gameData";
+import { getEncountersForGame, getTrainersForGame, isInDex } from "@/lib/gameData";
 import { getRoutesForRun } from "@/lib/runRoutes";
 import { applySyncSteps, applySyncTeam } from "@/lib/actions";
 import { RetroArchClient } from "@/lib/sync/server/retroarch";
@@ -56,6 +56,8 @@ type Live = {
   // The player's trainer id: box Pokémon count as theirs only with it
   playerId: string | null;
   badgeRead: (() => Promise<boolean[] | null>) | null;
+  // Gen 3: the flag array the last badge read saw (trainer flags live there too)
+  flags: Uint8Array | null;
   // Gen 3: when to look for the save block's copy of the team again (the
   // badge flags' anchor), while none is known
   badgeRetryAt: number;
@@ -133,6 +135,7 @@ function fresh(target: string, client: MemoryClient): Live {
     partyAddress: null,
     playerId: null,
     badgeRead: null,
+    flags: null,
     badgeRetryAt: 0,
     box: new Map(),
     cursor: { region: 0, offset: 0 },
@@ -206,10 +209,15 @@ async function poll(source: { runId: number; player: Player; stateJson: string; 
     await anchorGen3BadgesFresh(l, party);
   }
   const badges = l.badgeRead ? await l.badgeRead() : null;
+  // Which level-cap opponents the game shows as defeated (Gen 3: their trainer flags)
+  const trainerStart = profile.badgeFlags?.trainerFlags;
+  const trainerCaps = packDataFor(run.gameId).trainerCaps;
+  const wonTrainers =
+    badges && l.flags && trainerStart !== undefined ? [...trainerCaps.keys()].filter((id) => flagSet(l.flags!, trainerStart + id)) : null;
 
   // Two equal reads in a row before anything is written: a read in the middle
   // of the game writing would otherwise see half a Pokémon
-  const hash = JSON.stringify([party.map((m) => [m.gameKey, m.species, m.hp, m.nickname]), badges, [...l.box.keys()].sort()]);
+  const hash = JSON.stringify([party.map((m) => [m.gameKey, m.species, m.hp, m.nickname]), badges, wonTrainers, [...l.box.keys()].sort()]);
   const stable = hash === l.lastHash;
   l.lastHash = hash;
   l.failures = 0;
@@ -219,7 +227,7 @@ async function poll(source: { runId: number; player: Player; stateJson: string; 
   });
   if (!stable) return party;
 
-  const steps = await stepsFor(run, source.player, party, [...l.box.values()], badges, source.stateJson);
+  const steps = await stepsFor(run, source.player, party, [...l.box.values()], badges, wonTrainers, source.stateJson);
   if (steps.length > 0) {
     const { nicknames } = await applySyncSteps(syncToken(), run.id, source.player, steps);
     if (Object.keys(nicknames).length > 0) {
@@ -359,6 +367,7 @@ function anchorGen3Badges(l: Live, mem: Uint8Array, base: number, windows: Party
       return null;
     }
     const flags = await l.client.read(flagsAt, 0x200);
+    l.flags = flags;
     if (!flags) return null;
     return Array.from({ length: spec.count }, (_, i) => flagSet(flags, spec.firstFlag + i));
   };
@@ -401,6 +410,8 @@ type PackData = {
   families: Map<number, Set<number>>;
   locations: Record<string, number[]>;
   caps: ReturnType<typeof getLevelCaps>;
+  // A level-cap opponent's trainer number in the game -> its fight (trainers.json gameTrainerId)
+  trainerCaps: Map<number, number>;
 };
 const packData = new Map<string, PackData>();
 
@@ -421,6 +432,12 @@ function packDataFor(gameId: string): PackData {
     families,
     locations: getPackLocations(gameId) ?? {},
     caps: getLevelCaps(gameId),
+    trainerCaps: new Map(
+      Object.values(getTrainersForGame(game) ?? {})
+        .flat()
+        .filter((t) => t.levelCapId !== undefined && t.gameTrainerId !== undefined)
+        .map((t) => [t.gameTrainerId!, t.levelCapId!]),
+    ),
   };
   packData.set(gameId, data);
   return data;
@@ -432,11 +449,12 @@ async function stepsFor(
   party: GameMon[],
   box: GameMon[],
   badges: boolean[] | null,
+  wonTrainers: number[] | null,
   stateJson: string,
 ): Promise<Step[]> {
   const game = getGameOrDefault(run.gameId);
   const routes = (await getRoutesForRun(run.id, run.gameId)).filter((r) => !r.hidden);
-  const { familyOf, families, names, locations, caps } = packDataFor(run.gameId);
+  const { familyOf, families, names, locations, caps, trainerCaps } = packDataFor(run.gameId);
   const rows = await prisma.encounter.findMany({ where: { runId: run.id, player }, include: { soulLink: true } });
   const encounters: KnownEncounter[] = rows.map((e) => ({
     id: e.id,
@@ -450,7 +468,7 @@ async function stepsFor(
   const proposals = await prisma.syncProposal.findMany({ where: { runId: run.id, player } });
   const defeated = await prisma.levelCapProgress.findMany({ where: { runId: run.id, defeated: true }, select: { levelCapId: true } });
   return reconcile(
-    { party, box, badges },
+    { party, box, badges, wonTrainers },
     {
       encounters,
       locations,
@@ -461,6 +479,7 @@ async function stepsFor(
       familyOf,
       inDex: (species) => isInDex(game, species),
       badgeCaps: caps.filter((c) => c.badge).slice(0, 8).map((c) => c.id),
+      trainerCaps,
       defeatedCapIds: new Set(defeated.map((d) => d.levelCapId)),
       isDefaultName: (species, name) => names(species).includes(name.toUpperCase()),
       lastTakenNicknames: parseStored(stateJson).lastTakenNicknames ?? {},

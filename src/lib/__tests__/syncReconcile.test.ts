@@ -215,3 +215,31 @@ describe("reconcile: what the run lets it do", () => {
     expect(reconcile(input, ctx({ encounters: [known], openDeathKeys: new Set(["k"]) }))).toEqual([]);
   });
 });
+
+describe("reconcile: fights without a badge, from their trainer's flag", () => {
+  // FireRed's numbers: the rival in Oak's lab (327) is fight 14, Brock (414) fight 101 with badge 1
+  const trainerCaps = new Map([
+    [327, 14],
+    [414, 101],
+  ]);
+  const noBadges = [false, false, false, false, false, false, false, false];
+
+  it("ticks a rival's fight off from the flag", () => {
+    expect(reconcile({ party: [], box: [], badges: noBadges, wonTrainers: [327] }, ctx({ trainerCaps }))).toEqual([{ kind: "capDefeated", levelCapId: 14 }]);
+  });
+
+  it("makes one step when the badge and the leader's flag both say so", () => {
+    const steps = reconcile({ party: [], box: [], badges: [true, ...noBadges.slice(1)], wonTrainers: [414] }, ctx({ trainerCaps }));
+    expect(steps).toEqual([{ kind: "capDefeated", levelCapId: 101 }]);
+  });
+
+  it("follows the badges setting, and never unticks", () => {
+    const input = { party: [], box: [], badges: noBadges, wonTrainers: [327] };
+    expect(reconcile(input, ctx({ trainerCaps, policy: { catches: "auto", badges: "propose", deaths: "propose" } }))).toEqual([
+      { kind: "proposeBadge", levelCapId: 14, gameKey: "cap-14" },
+    ]);
+    expect(reconcile(input, ctx({ trainerCaps, policy: { catches: "auto", badges: "off", deaths: "propose" } }))).toEqual([]);
+    expect(reconcile(input, ctx({ trainerCaps, defeatedCapIds: new Set([14]) }))).toEqual([]);
+    expect(reconcile({ party: [], box: [], badges: noBadges, wonTrainers: [] }, ctx({ trainerCaps, defeatedCapIds: new Set([14]) }))).toEqual([]);
+  });
+});

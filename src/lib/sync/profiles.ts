@@ -18,8 +18,10 @@ export type Profile = {
   // each); whether the player's comes first differs between engines.
   playerPartyFirst: boolean;
   // Gen 3: the save block's flag array, relative to the copy of the team the
-  // save block keeps (its party sits at SaveBlock1 + 0x238), and the badge flags
-  badgeFlags?: { flagsFromParty: number; firstFlag: number; count: number };
+  // save block keeps (SaveBlock1 + 0x38 in FireRed/LeafGreen, + 0x238 in
+  // Ruby/Sapphire/Emerald), the badge flags, and where the trainer flags start
+  // ("defeated trainer n" is flag trainerFlags + n; FireRed checked 2026-11-30)
+  badgeFlags?: { flagsFromParty: number; firstFlag: number; count: number; trainerFlags?: number };
 };
 
 const EWRAM: [number, number] = [0x02000000, 0x40000];
@@ -32,11 +34,11 @@ const SAVE_PARTY_RSE = 0x238;
 const SAVE_PARTY_FRLG = 0x38;
 
 const PROFILES: Record<string, Profile> = {
-  AXV: { engine: "rs", generation: 3, regions: [IWRAM, EWRAM], playerPartyFirst: true, badgeFlags: { flagsFromParty: 0x1220 - SAVE_PARTY_RSE, firstFlag: 0x807, count: 8 } },
-  AXP: { engine: "rs", generation: 3, regions: [IWRAM, EWRAM], playerPartyFirst: true, badgeFlags: { flagsFromParty: 0x1220 - SAVE_PARTY_RSE, firstFlag: 0x807, count: 8 } },
-  BPE: { engine: "e", generation: 3, regions: [EWRAM], playerPartyFirst: true, badgeFlags: { flagsFromParty: 0x1270 - SAVE_PARTY_RSE, firstFlag: 0x867, count: 8 } },
-  BPR: { engine: "frlg", generation: 3, regions: [EWRAM], playerPartyFirst: false, badgeFlags: { flagsFromParty: 0x0ee0 - SAVE_PARTY_FRLG, firstFlag: 0x820, count: 8 } },
-  BPG: { engine: "frlg", generation: 3, regions: [EWRAM], playerPartyFirst: false, badgeFlags: { flagsFromParty: 0x0ee0 - SAVE_PARTY_FRLG, firstFlag: 0x820, count: 8 } },
+  AXV: { engine: "rs", generation: 3, regions: [IWRAM, EWRAM], playerPartyFirst: true, badgeFlags: { flagsFromParty: 0x1220 - SAVE_PARTY_RSE, firstFlag: 0x807, count: 8, trainerFlags: 0x500 } },
+  AXP: { engine: "rs", generation: 3, regions: [IWRAM, EWRAM], playerPartyFirst: true, badgeFlags: { flagsFromParty: 0x1220 - SAVE_PARTY_RSE, firstFlag: 0x807, count: 8, trainerFlags: 0x500 } },
+  BPE: { engine: "e", generation: 3, regions: [EWRAM], playerPartyFirst: true, badgeFlags: { flagsFromParty: 0x1270 - SAVE_PARTY_RSE, firstFlag: 0x867, count: 8, trainerFlags: 0x500 } },
+  BPR: { engine: "frlg", generation: 3, regions: [EWRAM], playerPartyFirst: false, badgeFlags: { flagsFromParty: 0x0ee0 - SAVE_PARTY_FRLG, firstFlag: 0x820, count: 8, trainerFlags: 0x500 } },
+  BPG: { engine: "frlg", generation: 3, regions: [EWRAM], playerPartyFirst: false, badgeFlags: { flagsFromParty: 0x0ee0 - SAVE_PARTY_FRLG, firstFlag: 0x820, count: 8, trainerFlags: 0x500 } },
   ADA: { engine: "dp", generation: 4, regions: [DS_MAIN], playerPartyFirst: true },
   APA: { engine: "dp", generation: 4, regions: [DS_MAIN], playerPartyFirst: true },
   CPU: { engine: "pt", generation: 4, regions: [DS_MAIN], playerPartyFirst: true },
