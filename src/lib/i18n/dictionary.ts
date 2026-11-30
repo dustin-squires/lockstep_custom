@@ -246,7 +246,9 @@ const de = {
       levelcaps: "Arenaleiter und Liga mit ihrem Level-Cap. Hake ab, wen ihr besiegt habt, dann zeigt die App überall den nächsten Cap.",
       rules: "Die Regeln dieses Runs: Schalter für Clauses, Level-Caps und Blindflug, dazu eure Hausregeln als Text.",
       settingsTitle: "Einstellungen",
-      settings: "Sprache, Farben, Tabs und Backups stehen in den Einstellungen. Dort startest du diese Tour jederzeit noch einmal.",
+      settings: "Sprache, Farben, Tabs und Backups stehen in den Einstellungen, dazu „Aus dem Spiel übernehmen“ (dein Emulator trägt Fänge, Team und Orden selbst ein) und das Stream-Overlay für OBS. Dort startest du diese Tour jederzeit noch einmal.",
+      // The public instance has no auto-tracking
+      settingsPublic: "Sprache, Farben, Tabs und Backups stehen in den Einstellungen, dazu das Stream-Overlay für OBS. Dort startest du diese Tour jederzeit noch einmal.",
     },
     fusion: {
       title: "Infinite Fusion",
@@ -1581,7 +1583,9 @@ const en: Dictionary = {
       levelcaps: "Gym leaders and the League with their level cap. Tick off who you have beaten and the app shows the next cap everywhere.",
       rules: "The rules of this run: switches for clauses, level caps and Blindflug, plus your house rules as text.",
       settingsTitle: "Settings",
-      settings: "Language, colours, tabs and backups are in Settings. You can start this tour again from there at any time.",
+      settings: "Language, colours, tabs and backups are in Settings, along with “Auto-tracking from the game” (your emulator fills in catches, team and badges) and the stream overlay for OBS. You can start this tour again from there at any time.",
+      // The public instance has no auto-tracking
+      settingsPublic: "Language, colours, tabs and backups are in Settings, along with the stream overlay for OBS. You can start this tour again from there at any time.",
     },
     fusion: {
       title: "Infinite Fusion",
@@ -2902,7 +2906,9 @@ const fr: Dictionary = {
       levelcaps: "Les champions d’arène et la Ligue avec leur level cap. Coche ceux que vous avez battus et l’application affiche partout le prochain cap.",
       rules: "Les règles de cette run : des interrupteurs pour les clauses, les level caps et le Blindflug, plus vos règles maison en texte.",
       settingsTitle: "Paramètres",
-      settings: "Langue, couleurs, onglets et sauvegardes se trouvent dans les paramètres. Tu peux y relancer cette visite à tout moment.",
+      settings: "Langue, couleurs, onglets et sauvegardes se trouvent dans les paramètres, avec « Suivi automatique depuis le jeu » (ton émulateur inscrit captures, équipe et badges) et l’overlay de stream pour OBS. Tu peux y relancer cette visite à tout moment.",
+      // The public instance has no auto-tracking
+      settingsPublic: "Langue, couleurs, onglets et sauvegardes se trouvent dans les paramètres, avec l’overlay de stream pour OBS. Tu peux y relancer cette visite à tout moment.",
     },
     fusion: {
       title: "Infinite Fusion",
@@ -4228,7 +4234,9 @@ const es: Dictionary = {
       levelcaps: "Líderes de gimnasio y la Liga con su level cap. Marca a quién habéis vencido y la aplicación muestra el próximo cap en todas partes.",
       rules: "Las reglas de esta run: interruptores para cláusulas, level caps y Blindflug, y vuestras reglas de la casa como texto.",
       settingsTitle: "Ajustes",
-      settings: "Idioma, colores, pestañas y copias de seguridad están en Ajustes. Desde allí puedes repetir este recorrido cuando quieras.",
+      settings: "Idioma, colores, pestañas y copias de seguridad están en Ajustes, junto con «Seguimiento automático desde el juego» (tu emulador anota capturas, equipo y medallas) y el overlay para stream de OBS. Desde allí puedes repetir este recorrido cuando quieras.",
+      // The public instance has no auto-tracking
+      settingsPublic: "Idioma, colores, pestañas y copias de seguridad están en Ajustes, junto con el overlay para stream de OBS. Desde allí puedes repetir este recorrido cuando quieras.",
     },
     fusion: {
       title: "Infinite Fusion",
@@ -5554,7 +5562,9 @@ const it: Dictionary = {
       levelcaps: "Capipalestra e Lega con il loro level cap. Spunta chi avete battuto e l’app mostra ovunque il prossimo cap.",
       rules: "Le regole di questa run: interruttori per clausole, level cap e Blindflug, più le vostre regole della casa come testo.",
       settingsTitle: "Impostazioni",
-      settings: "Lingua, colori, schede e backup sono nelle impostazioni. Da lì puoi riavviare questo tour quando vuoi.",
+      settings: "Lingua, colori, schede e backup sono nelle impostazioni, insieme a «Tracciamento automatico dal gioco» (il tuo emulatore registra catture, squadra e medaglie) e all’overlay per lo stream in OBS. Da lì puoi riavviare questo tour quando vuoi.",
+      // The public instance has no auto-tracking
+      settingsPublic: "Lingua, colori, schede e backup sono nelle impostazioni, insieme all’overlay per lo stream in OBS. Da lì puoi riavviare questo tour quando vuoi.",
     },
     fusion: {
       title: "Infinite Fusion",

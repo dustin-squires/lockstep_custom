@@ -6,6 +6,7 @@ import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useLanguage } from "@/lib/i18n/LanguageProvider";
 import { translations } from "@/lib/i18n/dictionary";
 import { pickActiveRun } from "@/lib/runKey";
+import { IS_PUBLIC_INSTANCE } from "@/lib/instance";
 import { TOURS, TOUR_SEEN_KEY, endTour, getTourState, moveTour, startTour, subscribeTour, type TourKind } from "@/lib/tourStore";
 import { usePersistentState } from "@/lib/usePersistentState";
 import { Button } from "@/components/ui/Button";
@@ -198,7 +199,7 @@ export function Tour({ runs, fusionGameIds }: { runs: { id: number; accessKey: s
             {state.step + 1}/{steps.length}
           </span>
         </div>
-        <p className="mt-1.5 text-sm text-ink-muted">{texts[step.id]}</p>
+        <p className="mt-1.5 text-sm text-ink-muted">{texts[step.id === "settings" && IS_PUBLIC_INSTANCE ? "settingsPublic" : step.id]}</p>
         <div className="mt-4 flex flex-wrap items-center justify-between gap-2">
           <Button size="sm" variant="ghost" onClick={finish}>
             {t.skip}
