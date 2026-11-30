@@ -1,45 +1,34 @@
 ---
 title: mGBA
-description: Step by step, connect mGBA to Lockstep with the Lua script (Gen 3).
+description: Connecting mGBA to Lockstep with the Lua script, step by step (Gen 3).
 sidebar:
   order: 3
 ---
 
-mGBA (version 0.10 or newer) runs a small Lua script that connects to Lockstep and sends the game's memory when Lockstep asks for it. It works for Ruby, Sapphire, Emerald, FireRed and LeafGreen.
+mGBA (0.10 or newer) runs a small Lua script that connects to Lockstep and sends the game's memory when Lockstep asks for it. It works for Ruby, Sapphire, Emerald, FireRed and LeafGreen.
 
-## 1. Set up the connection in Lockstep
+## 1. Get the script from Lockstep
 
 1. Open the run, then **Settings → Auto-tracking from the game**.
-2. For your player choose **Lua script** and press **Set up a script connection**.
-3. The page shows a pairing code and three lines, for example:
+2. Choose **Lua script** for your player and press **Set up a script connection**.
+3. Check the **address of the computer running Lockstep**: `127.0.0.1` if mGBA runs on the same computer, otherwise its IP address in your home network or on Tailscale. A name (such as a Cloudflare address) does not work; the page points it out.
+4. Click **mGBA**. The script comes filled in, with the address, port and your pairing code, as `lockstep-mgba-<CODE>.lua`.
 
-   ```lua
-   local LOCKSTEP_HOST = "192.168.1.20"
-   local LOCKSTEP_PORT = 55356
-   local PAIR_CODE = "K7M2QX9A"
-   ```
-
-4. Click **mGBA** under "Download the script".
-
-## 2. Put the three lines into the script
-
-Open `lockstep-mgba.lua` in any text editor and replace the three lines near the top with the ones Lockstep showed. Save the file somewhere you will find it again.
-
-`LOCKSTEP_HOST` is the computer running Lockstep: `127.0.0.1` if mGBA runs on the same computer, otherwise its address on your home network.
-
-## 3. Load the script in mGBA
+## 2. Load the script in mGBA
 
 1. Start mGBA and load your game.
 2. **Tools → Scripting…** opens the scripting window.
-3. **File → Load script…** and pick `lockstep-mgba.lua`.
-4. The window's log says **[Lockstep] connected to Lockstep**.
+3. In the scripting window, **File → Load script…** and pick the downloaded file.
+4. The window's log says **[Lockstep] connected to Lockstep**. Nothing else is needed; the input line at the bottom is not.
 
-Back in Lockstep the settings page shows the recognised game. From now on catches, evolutions, nicknames, the team and badges are entered by themselves.
+The settings page in Lockstep then shows the game it found. From now on catches, evolutions, nicknames, the team and badges fill themselves in.
 
 :::tip
-mGBA remembers recent scripts under **File → Load recent script**, so after the first time it is two clicks.
+mGBA remembers recently loaded scripts in the scripting window, so next time it takes two clicks. After **Make a new code** in Lockstep, download the script again; the code in the file name tells you which file belongs to which run.
 :::
 
-:::note[Docker and firewalls]
-The script connects to Lockstep on TCP port **55356**. With Docker, publish it from the container (the included `docker-compose.yml` does). On Windows, allow it in the firewall of the computer running Lockstep when asked.
+:::note[Docker and firewall]
+The script connects to Lockstep over TCP port **55356**. With Docker the port must be published from the container (the bundled `docker-compose.yml` does that). On Windows, allow the port in the firewall of the computer running Lockstep when it asks.
 :::
+
+If the script cannot find Lockstep, it waits longer after each try (up to a minute) so the game does not stall. Menu names can differ slightly between mGBA versions and languages.

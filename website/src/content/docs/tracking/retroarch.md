@@ -1,11 +1,11 @@
 ---
 title: RetroArch
-description: Step by step, connect RetroArch to Lockstep (Gen 3 and Gen 4).
+description: Connecting RetroArch to Lockstep, step by step (Gen 3 and Gen 4).
 sidebar:
   order: 2
 ---
 
-RetroArch needs no script: Lockstep asks it for the game's memory over its **network commands**.
+RetroArch needs no script: Lockstep reads the game's memory through its **network commands**.
 
 ## 1. Install the core
 
@@ -14,26 +14,32 @@ In RetroArch: **Main Menu → Online Updater → Core Downloader**, then
 - **Nintendo - Game Boy Advance (mGBA)** for Ruby, Sapphire, Emerald, FireRed and LeafGreen,
 - **Nintendo - DS (melonDS DS)** for Diamond, Pearl, Platinum, HeartGold, SoulSilver and their hacks.
 
-## 2. Switch on network commands
+## 2. Turn on network commands
 
-1. **Settings → User Interface → Show Advanced Settings**: on.
-2. **Settings → Network → Network Commands**: on. Leave **Network Command Port** at `55355`.
+1. **Settings → User Interface → Show Advanced Settings**: on. Without it the network commands are not in the menu.
+2. **Settings → Network**: scroll far down; below the netplay settings are **Network Commands**: on, and the **Network Command Port**: `55355`.
 3. Restart RetroArch once so the setting takes effect.
 
-## 3. Load your game
+:::caution[Not the netplay port]
+Further up in the same menu is a **Netplay TCP/UDP Port** (`55435`). That one is for playing together over the network and not the one meant here.
+:::
 
-**Load Core** with the core from step 1, then **Load Content** with your game. Load a save that has at least one Pokémon in the team.
+## 3. Load the game
+
+**Load Core** with the core from step 1, then **Load Content** with your game.
 
 ## 4. Connect Lockstep
 
 1. In Lockstep open the run, then **Settings → Auto-tracking from the game**.
-2. For your player choose **RetroArch**.
-3. Enter the address of the device running RetroArch: `127.0.0.1` if it is the same computer as Lockstep, otherwise its address on your home network (for example `192.168.1.30`). Port `55355`.
-4. Press **Test connection**. It should name your game, for example "FireRed/LeafGreen (EN)".
-5. Press **Save**. The line below shows when the game was last read.
+2. Choose **RetroArch** for your player.
+3. Enter the address of the device running RetroArch: `127.0.0.1` if it is the same computer as Lockstep, otherwise its address in your home network (for example `192.168.1.30`) or on Tailscale. Port `55355`.
+4. Press **Test connection**. The answer names your game, for example "FireRed/LeafGreen (EN)". It already works on the title screen.
+5. **Save**. The line below shows when the game was last read.
 
-In a SoulLink every player does this for their own device.
+From now on it is enough to start RetroArch with the game; Lockstep asks every few seconds. In a SoulLink each player does this for their own device.
 
 :::note[Docker]
-Lockstep in Docker reaches RetroArch over UDP. A device on your home network works as it is; for RetroArch on the Docker host itself, use the host's network address.
+Lockstep in Docker reaches RetroArch over UDP. A device in your home network works that way; if RetroArch runs on the Docker host itself, enter that host's address in your home network.
 :::
+
+Menu names can differ slightly between RetroArch versions and languages.

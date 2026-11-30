@@ -5,31 +5,33 @@ sidebar:
   order: 4
 ---
 
-BizHawk (ab Version 2.9) führt ein Lua-Skript aus, das sich mit Lockstep verbindet. Es deckt GBA-Spiele (Rubin bis Blattgrün, mit BizHawks mGBA-Kern) und DS-Spiele (Diamant bis SoulSilver und ihre Hacks, mit dem melonDS-Kern) ab.
+BizHawk (ab Version 2.9) führt ein Lua-Skript aus, das sich mit Lockstep verbindet. Es deckt GBA-Spiele (Rubin bis Blattgrün) und DS-Spiele (Diamant bis SoulSilver und ihre Hacks) ab.
 
-## 1. Die Verbindung in Lockstep einrichten
+## 1. Skript und Starter in Lockstep holen
 
 1. Den Run öffnen, dann **Einstellungen → Aus dem Spiel übernehmen**.
 2. Für deinen Spieler **Lua-Skript** wählen und **Skript-Verbindung einrichten** drücken.
-3. Die drei angezeigten Zeilen notieren und unter „Skript herunterladen“ auf **BizHawk** klicken.
+3. Die **Adresse des Rechners mit Lockstep** prüfen. BizHawk braucht eine **IP-Adresse**: `127.0.0.1` auf demselben Rechner, sonst die Adresse im Heimnetz oder bei Tailscale.
+4. Auf **BizHawk** klicken: das Skript, fertig ausgefüllt, als `lockstep-bizhawk-<CODE>.lua`.
+5. Auf **BizHawk-Starter (.bat)** klicken und die Datei in den BizHawk-Ordner legen, neben `EmuHawk.exe`.
 
-## 2. Die drei Zeilen ins Skript eintragen
+## 2. BizHawk über den Starter öffnen
 
-`lockstep-bizhawk.lua` in einem Texteditor öffnen, die drei Zeilen oben durch die aus Lockstep ersetzen und speichern.
+BizHawk baut die Verbindung nur beim Start auf, mit Adresse und Port auf der Kommandozeile. Deshalb BizHawk **immer per Doppelklick auf `lockstep-bizhawk-start.bat`** starten. Unter Linux oder mit einer eigenen Verknüpfung: `EmuHawk.exe --socket_ip=<Adresse> --socket_port=55356`.
 
-`LOCKSTEP_HOST` muss eine **IP-Adresse** sein, kein Name: `127.0.0.1`, wenn BizHawk auf demselben Rechner wie Lockstep läuft, sonst die Adresse im Heimnetz, zum Beispiel `192.168.1.20`.
+## 3. Das Skript laden
 
-## 3. Das Skript in BizHawk laden
-
-1. BizHawk (EmuHawk) starten und dein Spiel laden.
+1. Dein Spiel laden (**File → Open ROM**).
 2. **Tools → Lua Console**.
-3. **Script → Open Script…** und `lockstep-bizhawk.lua` wählen.
+3. **Script → Open Script…** und die heruntergeladene Datei wählen.
 4. Die Konsole meldet **[Lockstep] connected to Lockstep**.
 
-Die Einstellungsseite in Lockstep zeigt dann das erkannte Spiel.
+**Die Lua Console offen lassen** (minimieren geht): Schließt du sie, hält BizHawk das Skript an.
+
+Steht dort „BizHawk was started without Lockstep's settings“, wurde BizHawk nicht über den Starter geöffnet: BizHawk schließen und über die `.bat` neu starten.
 
 :::tip
-Die Lua Console merkt sich zuletzt geöffnete Skripte, beim nächsten Mal geht der Start schnell.
+Die Lua Console merkt sich zuletzt geöffnete Skripte. Nach **Neuen Code erzeugen** das Skript neu herunterladen; am Code im Dateinamen erkennst du, welche Datei zu welchem Run gehört.
 :::
 
 :::note[Docker und Firewall]

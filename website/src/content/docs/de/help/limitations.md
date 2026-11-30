@@ -44,3 +44,11 @@ Diese Spiele führen Arenen, Rivalen, Schurken und die Liga, aber nicht die norm
 - **Wetter** in der Naturzone von Schwert/Schild.
 - **Chancen** in den Switch-Spielen sind die Seltenheitsangaben der Quelle; Karmesin/Purpur ordnet seine Pokémon nach Biom.
 - **Kopfnuss-Bäume** und Geschenke in Sacred Gold, Storm Silver und Renegade Platinum.
+
+## Aus dem Spiel übernehmen
+
+- **Im echten Spiel geprüft** sind Feuerrot, Smaragd, HeartGold und Platin über RetroArch, mGBA und BizHawk. Rubin, Saphir, Blattgrün, Diamant, Perl, SoulSilver und die Hacks nutzen dieselbe Technik, sind aber noch nicht durchgespielt; DeSmuME ist [experimentell](../../tracking/desmume/).
+- **Orden in Generation 3** kommen erst, nachdem du einmal gespeichert hast.
+- **Kanto-Orden in HeartGold/SoulSilver**, Rivalen und die Liga hakt die Übernahme nicht ab; das bleibt Handarbeit.
+- **Randomisierte Spiele** bringen mehr Meldungen zur Routenwahl, weil die Art nicht verrät, welcher Eintrag eines Ortes gemeint ist.
+- **Selbst gezüchtete Eier** tragen als Fundort den Ort, an dem sie geschlüpft sind; Lockstep kann sie dort vorschlagen.

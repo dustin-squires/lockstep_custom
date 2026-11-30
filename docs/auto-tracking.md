@@ -2,27 +2,31 @@
 
 # Auto-tracking from the game
 
-Lockstep can read the game you are playing in RetroArch, mGBA, BizHawk or DeSmuME and fill in the run itself: catches, evolutions, nicknames, the team and badges. Deaths it only proposes, for you to confirm.
+Lockstep can read the game you are playing in RetroArch, mGBA, BizHawk or DeSmuME and fill in the run itself: catches, evolutions, nicknames, the team, badges and, if you want, deaths. Per run you choose what it enters itself, what it only suggests and what it leaves alone.
 
-It works on a self-hosted Lockstep (Windows app, Docker, Pinokio, Node.js), never on a public instance, and only reads: nothing it sends changes anything in the game.
+It works on a self-hosted Lockstep (Windows app, Docker, Pinokio, Node.js), never on a public instance, and only reads: nothing it sends changes anything in the game. A step-by-step guide with every menu is on the [website](https://smiei.github.io/lockstep/tracking/overview/).
 
 ## Supported games and emulators
 
 | Generation | Games | RetroArch core | Or with a Lua script |
 |---|---|---|---|
 | 3 | Ruby, Sapphire, Emerald, FireRed, LeafGreen | mGBA | mGBA 0.10+, BizHawk 2.9+ |
-| 4 | Diamond, Pearl, Platinum, HeartGold, SoulSilver, and the hacks Renegade Platinum, Sacred Gold, Storm Silver | melonDS DS | BizHawk 2.9+, DeSmuME (Windows, with LuaSocket) |
+| 4 | Diamond, Pearl, Platinum, HeartGold, SoulSilver, and the hacks Renegade Platinum, Sacred Gold, Storm Silver | melonDS DS | BizHawk 2.9+, DeSmuME (Windows, with LuaSocket; experimental) |
 
-Every Western language version works (English, German, French, Italian, Spanish): Lockstep finds the team in the game's memory by structure, not by addresses that differ per language. Japanese versions work too, without nicknames.
+Every Western language version works (English, German, French, Italian, Spanish): Lockstep finds the team in the game's memory by structure, not by addresses that differ per language.
+
+**Checked with real games** (2026-11-30): FireRed (English), Emerald, HeartGold (also randomized, in a SoulLink) and Platinum (German), through RetroArch, mGBA and BizHawk. The other games share the code with these but have not been played through yet, notably the badges of Ruby/Sapphire/Emerald, Diamond/Pearl, the hacks and DeSmuME.
 
 ## Setting it up with RetroArch
 
-1. **RetroArch:** Settings → User Interface → Show Advanced Settings, then Settings → Network: turn on **Network Commands** (port 55355).
+1. **RetroArch:** Settings → User Interface → Show Advanced Settings, then Settings → Network, far down below the netplay settings: turn on **Network Commands** (port 55355). Not the netplay port (55435). Restart RetroArch.
 2. Load the game with the core from the table.
 3. **Lockstep:** open the run, **Settings → Auto-tracking from the game**. Enter the address of the device running RetroArch for each player (for example `192.168.1.30`, or `127.0.0.1` if it is the same computer) and press **Test connection**.
 4. Save. The status line shows which game was recognised and when it was last read.
 
 Allowed addresses are this computer, your home network (`10.x`, `172.16-31.x`, `192.168.x`) and Tailscale (`100.64.x` to `100.127.x`). A public address is refused, so the server can never be used to send packets to strangers. With [accounts](self-hosting.md#accounts-optional) on, only the run's owner (or the first account) can set addresses.
+
+The DS cores describe no memory map to RetroArch, so `READ_CORE_MEMORY` is refused there; Lockstep then reads through `READ_CORE_RAM` by itself. Nothing to set up.
 
 **Docker:** the container needs to reach the device by UDP. On a normal bridge network that works for addresses in the home network; for a game running on the Docker host itself use `host.docker.internal` (Docker Desktop) or the host's network address.
 
@@ -30,55 +34,72 @@ Allowed addresses are this computer, your home network (`10.x`, `172.16-31.x`, `
 
 With a script the emulator connects to Lockstep, not the other way round.
 
-1. **Lockstep:** open the run, **Settings → Auto-tracking from the game**, choose **Lua script** for your player and press **Set up a script connection**. The page shows a pairing code and three lines, and links to the scripts (they are also in [`public/emulators/`](../public/emulators/)).
-2. Download the script for your emulator and put the three lines at its top: Lockstep's address, the port (55356) and the pairing code.
-3. Load the script:
+1. **Lockstep:** open the run, **Settings → Auto-tracking from the game**, choose **Lua script** for your player and press **Set up a script connection**.
+2. Check the **address of the computer running Lockstep**. It must be an IP address in the home network or on Tailscale: the address you open Lockstep at in the browser may be a domain (Cloudflare and the like), which never reaches the script port. The page warns about that.
+3. Download the script for your emulator. It comes with the address, the port and the pairing code already filled in, named `lockstep-<emulator>-<CODE>.lua`. (The plain scripts are in [`public/emulators/`](../public/emulators/).)
+4. Load the script:
    - **mGBA:** Tools → Scripting…, then File → Load script.
-   - **BizHawk:** Tools → Lua Console, then Script → Open Script.
+   - **BizHawk:** start it with `lockstep-bizhawk-start.bat` from the same page (next to `EmuHawk.exe`) or with `EmuHawk.exe --socket_ip=<address> --socket_port=<port>`: BizHawk opens its socket only when started with them. Then Tools → Lua Console, Script → Open Script, and keep the Lua Console open; closing it stops the script.
    - **DeSmuME:** Tools → Lua Scripting → New Lua Script Window, Browse, Run.
-4. The emulator's script console says "connected to Lockstep"; the settings page shows the recognised game.
+5. The emulator's script console says "connected to Lockstep"; the settings page shows the recognised game.
 
-Each script asks Lockstep for work every two frames and answers with blocks of memory, so the emulator never waits on the network except right after it asked. **Make a new code** on the settings page cuts off a script that should no longer connect.
+Each script asks Lockstep for work every two frames and answers with blocks of memory, so the emulator never waits on the network except right after it asked. Connecting blocks the emulator until it fails, so a script that cannot reach Lockstep waits twice as long after each try, up to about a minute. **Make a new code** on the settings page cuts off a script that should no longer connect.
 
 **Docker and firewalls:** Lockstep listens on TCP port **55356** for the scripts (`LOCKSTEP_BRIDGE_PORT` changes it). Publish it from the container (`docker-compose.yml` does; on Unraid it is the "Emulator scripts" port), and allow it in the firewall of the computer running Lockstep. RetroArch does not need it.
 
 **DeSmuME needs LuaSocket.** DeSmuME's Lua 5.1 has no network support of its own: it needs a LuaSocket build for Lua 5.1 in the same architecture as DeSmuME (x86 or x64): `socket/core.dll` (and `socket.lua`) next to `DeSmuME.exe`. Lockstep does not ship these files.
 
-## What is entered and what is asked
+## Playing with friends over the internet
+
+The emulators and Lockstep must reach each other directly (UDP 55355 for RetroArch, TCP 55356 for scripts), and only home network and Tailscale addresses are allowed. Players in different homes join one Tailscale network; then each player's Tailscale address is entered for RetroArch, or each script gets the Tailscale address of the computer running Lockstep. A Cloudflare tunnel or another web proxy only carries the web page, not these ports.
+
+## What is entered, suggested or left alone
+
+On the settings page, **What is taken over** sets for the whole run, per kind of change, *automatically*, *only as a suggestion* or *not at all*:
+
+| Kind | Default | As a suggestion |
+|---|---|---|
+| Catches, evolutions and nicknames | automatically | every new catch becomes a note with its route preselected; evolutions and nicknames of entered Pokémon still follow the game |
+| Badges | automatically | a note per won fight, to tick off |
+| Deaths | only as a suggestion | a note with an optional cause of death; *automatically* marks the link dead at once (a revive or an older save no longer helps) |
+
+With the defaults:
 
 | In the game | In Lockstep |
 |---|---|
 | A new catch whose place fits exactly one free route | entered as caught, with nickname and shiny mark |
 | A new catch that could belong to several routes, or whose route is taken | a note above the run's pages: choose the route, or dismiss |
 | Your very first Pokémon | entered on the starter route |
-| A roaming legendary, a gift, a static | placed on its own static route by species |
+| A roaming legendary, a gift, a fossil, a gift egg, a static | placed on its own static route by species |
 | An evolution | follows the game |
 | A nickname | taken over, unless you typed one in Lockstep yourself |
 | A badge | ticks off its fight on the Journey, never back |
-| A Pokémon at 0 HP | a note: mark as dead, or dismiss; it goes away by itself if the HP come back |
+| A Pokémon at 0 HP | a note: mark as dead (with an optional cause), or dismiss; it goes away by itself if the HP come back |
+| A Pokémon put in the PC or taken out | leaves or joins the team |
 | The team (SoulLink) | follows the games once every connected player has the same links in their team |
 | A Pokémon that vanished (an older save loaded) | nothing is deleted |
 
-Catches that go straight to the PC (full team) show up within about a minute: the boxes are read a slice at a time. Fled or defeated encounters, fights without a badge (rivals, the League) and your own custom routes stay manual. Eggs are ignored until they hatch.
+A dismissed note stays dismissed until things change (a death returns only after the Pokémon had HP in between). Catches that go straight to the PC (full team) show up within about a minute: the boxes are read a slice at a time. Fled or defeated encounters, fights without a badge (rivals, the League), the Kanto gyms of HeartGold/SoulSilver and your own custom routes stay manual. Eggs are ignored until they hatch. In Generation 3 the badges are found through the save data in memory, so they arrive only after the game has been saved once. In a randomized game more catches come as notes, because the species no longer tells which of a place's entries is meant.
 
-Switching it on in the middle of a run is fine: an entry you made by hand on the right route, of the same evolution family, is taken as that Pokémon instead of creating a twin.
+Switching it on in the middle of a run is fine: an entry you made by hand on the right route, of the same evolution family, is taken as that Pokémon instead of creating a twin, and your own nicknames stay. If the same family sits by hand on a route the game does not name, a note comes instead of a second entry.
 
 ## Switching it off
 
-- Per player: untick **Track** on the settings page, or remove the address.
+- Per kind of change: **What is taken over** → *not at all*.
+- Per player: untick **Track** on the settings page, or remove the connection.
 - For the whole installation: the environment variable `LOCKSTEP_SYNC=off` stops the background reader entirely.
 
 ## Troubleshooting
 
 | Status | Meaning |
 |---|---|
-| No answer from RetroArch | network commands are off, the address or port is wrong, or a firewall blocks UDP 55355 |
-| The script in the emulator is not connected | the script is not loaded, its three lines are wrong, or TCP 55356 is blocked or not published from the container |
+| No answer from RetroArch | network commands are off, the netplay port was set instead, the address or port is wrong, or a firewall blocks UDP 55355 |
+| The script in the emulator is not connected | the script is not loaded, its address is a domain name or its code is from an older download, TCP 55356 is blocked or not published from the container, or BizHawk was not started with the socket arguments |
 | No game is running | RetroArch answers, but nothing is loaded |
 | Auto-tracking does not know this game | a game or core outside the table above |
 | A different game than this run | the cartridge does not match the run's game |
-| The team was not found | load a save that has at least one Pokémon in the team |
+| The team was not found | play until your first own Pokémon |
 
 ## How it works
 
-Lockstep asks RetroArch for blocks of memory over its network commands (`READ_CORE_MEMORY`), or the emulator script for the same over its own connection (`src/lib/sync/server/bridge.ts` describes the protocol), finds the team by the checksum every stored Pokémon carries, decrypts it with the games' own scheme, and maps the place each Pokémon was met (a number in its data) to the pack's routes through `data/games/<pack>/locations.json`. The rules that turn what it sees into entries are in `src/lib/sync/reconcile.ts`; they write through the same code as a click in the app, so the team slots, history and live sync behave exactly the same.
+Lockstep asks RetroArch for blocks of memory over its network commands (`READ_CORE_MEMORY`, or `READ_CORE_RAM` for cores without a memory map), or the emulator script for the same over its own connection (`src/lib/sync/server/bridge.ts` describes the protocol), finds the team by the checksum every stored Pokémon carries, decrypts it with the games' own scheme, and maps the place each Pokémon was met (a number in its data) to the pack's routes through `data/games/<pack>/locations.json`. Big searches run in pieces with pauses, so the web pages stay quick while a DS's 4 MB are searched; a stretch over 100 ms is logged. The rules that turn what it sees into entries are in `src/lib/sync/reconcile.ts`; they write through the same code as a click in the app, so the team slots, history and live sync behave exactly the same.

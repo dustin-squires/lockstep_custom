@@ -363,7 +363,7 @@ const de = {
     scriptHowTitle: "So richtest du das Lua-Skript ein",
     scriptHow1: "Oben die Skript-Verbindung einrichten und das Skript für deinen Emulator herunterladen.",
     scriptHow2: "Das heruntergeladene Skript enthält Adresse, Port und Code schon. Nach einem neuen Code das Skript neu herunterladen.",
-    scriptHow3: "Das Skript im Emulator laden: mGBA unter Werkzeuge → Skripte…, BizHawk unter Tools → Lua Console, DeSmuME unter Tools → Lua Scripting.",
+    scriptHow3: "Das Skript im Emulator laden: mGBA im Menü Werkzeuge (Scripting…), BizHawk unter Tools → Lua Console, DeSmuME unter Tools → Lua Scripting.",
     scriptHow4: "Läuft das Skript, zeigt die Karte oben „Verbunden“ mit deinem Spiel.",
     guideLink: "Ausführliche Anleitung auf der Website",
     noteCatch: (player: string, name: string) => `${player}: ${name} gefangen. Auf welcher Route?`,

@@ -1,9 +1,13 @@
 ---
 title: DeSmuME
-description: Schritt für Schritt DeSmuME mit dem Lua-Skript an Lockstep anbinden (Gen 4, Windows).
+description: DeSmuME mit dem Lua-Skript an Lockstep anbinden (Gen 4, Windows, experimentell).
 sidebar:
   order: 5
 ---
+
+:::caution[Experimentell]
+Der Weg über DeSmuME ist noch nicht mit einem echten Spiel geprüft. RetroArch mit melonDS DS und BizHawk sind für DS-Spiele erprobt und einfacher einzurichten.
+:::
 
 DeSmuME unter Windows kann Lua-Skripte ausführen, sein Lua hat aber keine eigene Netzwerk-Unterstützung. Mit **LuaSocket** verbindet sich das Lockstep-Skript wie bei den anderen Emulatoren. Es deckt Diamant, Perl, Platin, HeartGold, SoulSilver und ihre Hacks ab.
 
@@ -14,23 +18,20 @@ DeSmuME braucht zwei Dinge neben `DeSmuME.exe`, beide für **Lua 5.1** und in **
 1. `lua51.dll`, die DeSmuME für jedes Lua-Skript braucht.
 2. LuaSocket für Lua 5.1: den Ordner `socket` mit `core.dll` sowie `socket.lua`.
 
-Lockstep liefert diese Dateien nicht mit. Laufen in deinem DeSmuME schon andere Lua-Skripte, ist Schritt 1 erledigt.
+Lockstep liefert diese Dateien nicht mit. Laufen in deinem DeSmuME schon andere Lua-Skripte, ist der erste Punkt erledigt.
 
-## 2. Die Verbindung in Lockstep einrichten
+## 2. Das Skript in Lockstep holen
 
 1. Den Run öffnen, dann **Einstellungen → Aus dem Spiel übernehmen**.
 2. Für deinen Spieler **Lua-Skript** wählen und **Skript-Verbindung einrichten** drücken.
-3. Die drei Zeilen notieren und unter „Skript herunterladen“ auf **DeSmuME** klicken.
+3. Die **Adresse des Rechners mit Lockstep** prüfen (IP-Adresse im Heimnetz oder bei Tailscale, `127.0.0.1` auf demselben Rechner).
+4. Auf **DeSmuME** klicken: das Skript, fertig ausgefüllt, als `lockstep-desmume-<CODE>.lua`.
 
-## 3. Die drei Zeilen ins Skript eintragen
-
-`lockstep-desmume.lua` in einem Texteditor öffnen, die drei Zeilen oben durch die aus Lockstep ersetzen und speichern.
-
-## 4. Das Skript starten
+## 3. Das Skript starten
 
 1. DeSmuME starten und dein Spiel laden.
 2. **Tools → Lua Scripting → New Lua Script Window**.
-3. **Browse**, `lockstep-desmume.lua` wählen, dann **Run**.
+3. **Browse**, die heruntergeladene Datei wählen, dann **Run**.
 4. Das Fenster zeigt **[Lockstep] connected to Lockstep**.
 
 Steht dort `module 'socket' not found`, fehlt LuaSocket oder hat die falsche Architektur (Schritt 1).
