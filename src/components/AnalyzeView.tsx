@@ -24,6 +24,7 @@ import { BattleCardBody, type BattleSharedProps } from "@/components/BattleView"
 import { useBlindflug } from "@/components/BlindflugProvider";
 import { Card } from "@/components/ui/Card";
 import { Button } from "@/components/ui/Button";
+import { Select } from "@/components/ui/Input";
 import type { StatusId } from "@/lib/catchrate";
 import { PageHeader } from "@/components/ui/Page";
 import type { TeamMember } from "@/components/TeamWeaknessesView";
@@ -34,9 +35,22 @@ type SubView = "wild" | "trainer";
 // and either the catch calculator (Wild) or the battle scout (Trainer) below.
 // Wild and Trainer keep their own level (a caught wild's vs a scouted trainer's
 // are different numbers), but share the Pokémon selection.
-// Which player's fight a card follows (the opponent's team names the fight)
-function fightKey(f: { player: Player; battle: string }): string {
-  return `${f.player}:${f.battle}`;
+// How far "Use" reaches (a per-device choice in the "In the game" box):
+// that one Pokémon, the whole fight (every Pokémon the opponent sends out),
+// or every fight of that player from now on
+type FollowScope = "pokemon" | "fight" | "always";
+const FOLLOW_SCOPES: FollowScope[] = ["pokemon", "fight", "always"];
+
+// What a card follows, as stored on it: "<scope>|<player>|<id>"
+function followKeyFor(f: { player: Player; pid: number; battle: string }, scope: FollowScope): string {
+  return `${scope}|${f.player}|${scope === "pokemon" ? f.pid : scope === "fight" ? f.battle : ""}`;
+}
+
+// The fight a stored follow key matches right now, if any
+function followedFight<T extends { player: Player; pid: number; battle: string }>(key: string, fights: T[]): T | undefined {
+  const [scope, player] = key.split("|");
+  if (!FOLLOW_SCOPES.includes(scope as FollowScope)) return undefined; // an older key shape
+  return fights.find((f) => f.player === player && followKeyFor(f, scope as FollowScope) === key);
 }
 
 // A fight's HP as the catch calculator's share (1-100)
@@ -356,6 +370,9 @@ export function AnalyzeView({
 
   // A fight read from the game, into the first card: the species, wild
   // (catch calculator with level, HP share and status) or trainer (battle view)
+  const [followScope, setFollowScope] = usePersistentState<FollowScope>("nuzlocke:analyze:followScope", "fight");
+  const [handStops, setHandStops] = usePersistentState<boolean>("nuzlocke:analyze:followHandStops", true);
+
   function takeFight(f: Fight) {
     setCards((cs) => {
       const [first, ...rest] = cs.length > 0 ? cs : [newAnalyzeCard(0)];
@@ -368,7 +385,7 @@ export function AnalyzeView({
           view: f.wild ? "wild" : "trainer",
           battleLevel: f.level,
           wild: { ...first.wild, level: f.level, hpPercent, status: f.status ?? "none" },
-          followKey: fightKey(f),
+          followKey: followKeyFor(f, followScope),
         },
         ...rest,
       ];
@@ -380,7 +397,23 @@ export function AnalyzeView({
       <PageHeader title={t.analyzeHeading} />
       {fights.length > 0 && (
         <Card className="mb-6">
-          <h2 className="mb-2 text-sm font-semibold text-ink">{t.fightsTitle}</h2>
+          <div className="mb-2 flex flex-wrap items-center gap-x-3 gap-y-1">
+            <h2 className="flex-1 text-sm font-semibold text-ink">{t.fightsTitle}</h2>
+            <label htmlFor="follow-scope" className="text-xs text-ink-muted">
+              {t.followScopeLabel}
+            </label>
+            <Select
+              id="follow-scope"
+              size="sm"
+              className="w-auto"
+              value={followScope}
+              onChange={(e) => setFollowScope(e.target.value as FollowScope)}
+            >
+              <option value="pokemon">{t.scopePokemon}</option>
+              <option value="fight">{t.scopeFight}</option>
+              <option value="always">{t.scopeAlways}</option>
+            </Select>
+          </div>
           <ul className="space-y-2">
             {fights.map((f) => {
               const mon = pokemonList.find((p) => p.id === f.species);
@@ -391,8 +424,13 @@ export function AnalyzeView({
                     {t.fightRow(f.label, name, f.level, f.wild)}{" "}
                     <span className="text-ink-muted">{t.fightHp(f.hp, f.maxHp)}</span>
                   </span>
-                  {cards[0]?.followKey === fightKey(f) ? (
-                    <span className="text-xs font-semibold text-success">{t.followingFight}</span>
+                  {cards[0]?.followKey && followedFight(cards[0].followKey, [f]) ? (
+                    <span className="flex items-center gap-2">
+                      <span className="text-xs font-semibold text-success">{t.followingFight}</span>
+                      <Button size="sm" variant="ghost" onClick={() => setCards((cs) => cs.map((c, i) => (i === 0 ? { ...c, followKey: null } : c)))}>
+                        {t.stopFollow}
+                      </Button>
+                    </span>
                   ) : (
                     <Button size="sm" onClick={() => takeFight(f)}>
                       {t.useFight}
@@ -402,13 +440,17 @@ export function AnalyzeView({
               );
             })}
           </ul>
+          <label className="mt-3 flex items-center gap-2 text-xs text-ink-muted">
+            <input type="checkbox" checked={handStops} onChange={(e) => setHandStops(e.target.checked)} className="accent-success" />
+            {t.handStopsFollow}
+          </label>
         </Card>
       )}
       <div className="flex flex-col gap-6">
         {cards.map((card) => {
           // A card following a fight shows the fight's HP, status and level
           // (derived here, never copied by an effect); a hand change ends it
-          const live = card.followKey ? fights.find((f) => fightKey(f) === card.followKey) : undefined;
+          const live = card.followKey ? followedFight(card.followKey, fights) : undefined;
           const shown: AnalyzeCardState = live
             ? {
                 ...card,
@@ -438,7 +480,8 @@ export function AnalyzeView({
                       (patch.wild.hpPercent !== shown.wild.hpPercent ||
                         patch.wild.status !== shown.wild.status ||
                         patch.wild.level !== shown.wild.level));
-                  return handChange ? { ...next, followKey: null } : next;
+                  // With "my own changes end following" off, the game's values win again on the next read
+                  return handChange && handStops ? { ...next, followKey: null } : next;
                 }),
               )
             }
