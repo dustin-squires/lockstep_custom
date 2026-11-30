@@ -3,10 +3,14 @@ import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { parseBackup } from "@/lib/backupParse";
 
-// The public instance's demo copies this file (src/lib/demo.ts) for every visitor.
-describe("demo run", () => {
-  const raw = readFileSync(path.join(process.cwd(), "data", "demo", "demo-run.json"), "utf8");
+// The public instance's demo copies one of these files (src/lib/demo.ts) for every visitor.
+describe.each(["firered", "radical-red", "infinite-fusion-classic"])("demo run %s", (game) => {
+  const raw = readFileSync(path.join(process.cwd(), "data", "demo", `demo-${game}.json`), "utf8");
   const backup = parseBackup(raw);
+
+  it("plays its own game", () => {
+    expect(backup!.runs[0].gameId).toBe(game);
+  });
 
   it("is a backup holding exactly one run", () => {
     expect(backup).not.toBeNull();

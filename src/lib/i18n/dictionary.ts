@@ -321,11 +321,15 @@ const de = {
   // Encounter tables and opponent teams of the game data (RouteKnowledge, Journey).
   demo: {
     title: "Lockstep ausprobieren",
-    intro: "Du bekommst eine eigene Kopie eines Beispielruns: ein SoulLink durch Feuerrot mit zwei Spielern, ein paar Fängen, Toden und gewonnenen Orden. Klick dich durch alles und ändere, was du willst. Niemand sonst sieht deine Kopie.",
+    intro: "Wähle ein Spiel. Du bekommst eine eigene Kopie eines Beispielruns: ein SoulLink mit zwei Spielern, ein paar Fängen, einem Tod und gewonnenen Kämpfen. Klick dich durch alles und ändere, was du willst. Niemand sonst sieht deine Kopie.",
     lifetime: "Die Kopie wird nach etwa einem Tag gelöscht. Einen eigenen Run legst du jederzeit über „Neuer Run“ an.",
     start: "Demo starten",
     banner: "Das ist ein Demo-Run. Er wird nach etwa einem Tag gelöscht.",
     ownRun: "Eigenen Run anlegen",
+    kindOfficial: "Originalspiel",
+    kindHack: "ROM-Hack",
+    kindFan: "Fan-Spiel",
+    withFusions: "Mit Fusionen im Team",
   },
   sync: {
     title: "Aus dem Spiel übernehmen",
@@ -1613,11 +1617,15 @@ const en: Dictionary = {
   // Encounter tables and opponent teams of the game data (RouteKnowledge, Journey).
   demo: {
     title: "Try Lockstep",
-    intro: "You get a copy of an example run of your own: a two-player SoulLink through FireRed with some catches, deaths and badges won. Click through everything and change whatever you like. Nobody else sees your copy.",
+    intro: "Pick a game. You get a copy of an example run of your own: a two-player SoulLink with some catches, a death and fights won. Click through everything and change whatever you like. Nobody else sees your copy.",
     lifetime: "The copy is deleted after about a day. You can start a run of your own at any time with \"New run\".",
     start: "Start the demo",
     banner: "This is a demo run. It is deleted after about a day.",
     ownRun: "Start your own run",
+    kindOfficial: "Official game",
+    kindHack: "ROM hack",
+    kindFan: "Fan game",
+    withFusions: "With fusions on the team",
   },
   sync: {
     title: "Auto-tracking from the game",
@@ -2895,11 +2903,15 @@ const fr: Dictionary = {
   // Encounter tables and opponent teams of the game data (RouteKnowledge, Journey).
   demo: {
     title: "Essayer Lockstep",
-    intro: "Vous recevez votre propre copie d’un run d’exemple : un SoulLink à deux joueurs dans Rouge Feu, avec quelques captures, des morts et des badges gagnés. Explorez tout et modifiez ce que vous voulez. Personne d’autre ne voit votre copie.",
+    intro: "Choisissez un jeu. Vous recevez votre propre copie d’un run d’exemple : un SoulLink à deux joueurs avec quelques captures, une mort et des combats gagnés. Explorez tout et modifiez ce que vous voulez. Personne d’autre ne voit votre copie.",
     lifetime: "La copie est supprimée au bout d’un jour environ. Vous pouvez créer votre propre run à tout moment avec « Nouveau run ».",
     start: "Lancer la démo",
     banner: "Ceci est un run de démonstration. Il sera supprimé au bout d’un jour environ.",
     ownRun: "Créer mon propre run",
+    kindOfficial: "Jeu officiel",
+    kindHack: "ROM hack",
+    kindFan: "Jeu de fan",
+    withFusions: "Avec des fusions dans l’équipe",
   },
   sync: {
     title: "Suivi automatique depuis le jeu",
@@ -4182,11 +4194,15 @@ const es: Dictionary = {
   // Encounter tables and opponent teams of the game data (RouteKnowledge, Journey).
   demo: {
     title: "Prueba Lockstep",
-    intro: "Recibes tu propia copia de una partida de ejemplo: un SoulLink de dos jugadores en Rojo Fuego con algunas capturas, muertes y medallas ganadas. Explora todo y cambia lo que quieras. Nadie más ve tu copia.",
+    intro: "Elige un juego. Recibes tu propia copia de una partida de ejemplo: un SoulLink de dos jugadores con algunas capturas, una muerte y combates ganados. Explora todo y cambia lo que quieras. Nadie más ve tu copia.",
     lifetime: "La copia se borra después de un día aproximadamente. Puedes crear tu propia partida cuando quieras con «Nueva partida».",
     start: "Iniciar la demo",
     banner: "Esta es una partida de demostración. Se borra después de un día aproximadamente.",
     ownRun: "Crear mi propia partida",
+    kindOfficial: "Juego oficial",
+    kindHack: "ROM hack",
+    kindFan: "Juego fan",
+    withFusions: "Con fusiones en el equipo",
   },
   sync: {
     title: "Seguimiento automático desde el juego",
@@ -5469,11 +5485,15 @@ const it: Dictionary = {
   // Encounter tables and opponent teams of the game data (RouteKnowledge, Journey).
   demo: {
     title: "Prova Lockstep",
-    intro: "Ricevi una copia tutta tua di una run di esempio: un SoulLink a due giocatori in Rosso Fuoco con alcune catture, morti e medaglie vinte. Esplora tutto e cambia ciò che vuoi. Nessun altro vede la tua copia.",
+    intro: "Scegli un gioco. Ricevi una copia tutta tua di una run di esempio: un SoulLink a due giocatori con alcune catture, una morte e lotte vinte. Esplora tutto e cambia ciò che vuoi. Nessun altro vede la tua copia.",
     lifetime: "La copia viene eliminata dopo circa un giorno. Puoi creare una run tua in qualsiasi momento con «Nuova run».",
     start: "Avvia la demo",
     banner: "Questa è una run dimostrativa. Viene eliminata dopo circa un giorno.",
     ownRun: "Crea la tua run",
+    kindOfficial: "Gioco ufficiale",
+    kindHack: "ROM hack",
+    kindFan: "Gioco fan",
+    withFusions: "Con fusioni in squadra",
   },
   sync: {
     title: "Tracciamento automatico dal gioco",

@@ -11,7 +11,7 @@ import { parseOverlaySettings, serializeOverlaySettings } from "@/lib/overlay";
 import { IS_PUBLIC_INSTANCE } from "@/lib/instance";
 import { tooManyNewRuns } from "@/lib/runHousekeeping";
 import { redirect } from "next/navigation";
-import { createDemoRun } from "@/lib/demo";
+import { createDemoRun, isDemoGame } from "@/lib/demo";
 import { isSyncToken } from "@/lib/sync/server/token";
 import type { Step } from "@/lib/sync/reconcile";
 import {
@@ -2115,12 +2115,12 @@ export async function saveOverlayNumbers(
 // A public instance's demo (/demo): a copy of the example run of the
 // visitor's own, then straight to its Overview. Counts as a new run for the
 // site-wide throttle. Only a public instance has it (src/lib/demo.ts).
-export async function startDemo(): Promise<ActionResult> {
-  if (!IS_PUBLIC_INSTANCE) return { success: false, error: { key: "notAllowed" } };
+export async function startDemo(game: string): Promise<ActionResult> {
+  if (!IS_PUBLIC_INSTANCE || !isDemoGame(game)) return { success: false, error: { key: "notAllowed" } };
   if (await tooManyNewRuns()) return { success: false, error: { key: "tooManyNewRuns" } };
   let key: string;
   try {
-    key = await createDemoRun();
+    key = await createDemoRun(game);
   } catch (error) {
     console.error("startDemo failed:", error);
     return { success: false, error: { key: "backupInvalid" } };
