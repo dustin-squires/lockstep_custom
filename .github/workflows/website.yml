@@ -1,6 +1,7 @@
 # Builds the website (website/, Astro + Starlight) and publishes it on GitHub
 # Pages at https://smiei.github.io/lockstep/. Runs when something under
-# website/ changes on master, or by hand. Independent of the app's image and
+# website/ changes on master, after each Windows app build (the Windows
+# download button), or by hand. Independent of the app's image and
 # of the public instance: neither waits for the other.
 #
 # One-time setup in the repository: Settings -> Pages -> Source: GitHub Actions.
@@ -16,6 +17,11 @@ on:
   push:
     branches: [master]
     paths: ["website/**", ".github/workflows/website.yml"]
+  # After every Windows app build (each published release attaches a new setup),
+  # so the Windows download button links the new version once it exists
+  workflow_run:
+    workflows: ["Windows app"]
+    types: [completed]
   workflow_dispatch:
 
 permissions:
@@ -48,6 +54,8 @@ jobs:
           PUBLIC_YOUTUBE_ID: ${{ vars.YOUTUBE_ID }}
           PUBLIC_IMPRINT_URL: ${{ vars.IMPRINT_URL }}
           PUBLIC_PRIVACY_URL: ${{ vars.PRIVACY_URL }}
+          # Reads the newest release for the Windows download button (src/lib/release.ts)
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:
