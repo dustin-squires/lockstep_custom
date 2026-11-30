@@ -13,8 +13,8 @@ import { RetroArchClient } from "@/lib/sync/server/retroarch";
 import { BridgeClient, DEFAULT_BRIDGE_PORT, startBridge } from "@/lib/sync/server/bridge";
 import { syncToken } from "@/lib/sync/server/token";
 import { GAME_CODE_ADDRESS, PACKS_BY_ENGINE, profileFor, type Profile } from "@/lib/sync/profiles";
-import { choosePlayerParty, findBoxMons, findPartyWindows, isEmptySlot, likelyPlayerId, trainerOf } from "@/lib/sync/scan";
-import { gen3Badges, gen4Badges } from "@/lib/sync/badges";
+import { choosePlayerParty, findBoxMons, findPartyWindows, isEmptySlot, likelyPlayerId, trainerOf, type PartyWindow } from "@/lib/sync/scan";
+import { flagSet, gen3Badges, gen4Badges } from "@/lib/sync/badges";
 import { decodeGen3Mon, decodeGen4Mon, GEN3_BOX_SIZE, GEN3_PARTY_SIZE, GEN4_BOX_SIZE, GEN4_PARTY_SIZE, type GameMon } from "@/lib/sync/gameMon";
 import { reconcile, teamTarget, type KnownEncounter, type Step } from "@/lib/sync/reconcile";
 import { isStarterRoute } from "@/lib/battleKnowledge";
@@ -24,6 +24,8 @@ const BACKOFF_MAX_MS = 60_000;
 // The boxes are read a slice per tick, so a catch that went straight to the
 // PC shows up within about a minute without slowing the team's reads
 const BOX_SLICE = { 3: 0x10000, 4: 0x20000 } as const;
+// Gen 3 without a known save block copy: how often to search for one
+const BADGE_RETRY_MS = 30_000;
 
 // What the poller reads a game through: RetroArch's network commands, or a
 // Lua script connected to the bridge
@@ -43,6 +45,9 @@ type Live = {
   // The player's trainer id: box Pokémon count as theirs only with it
   playerId: string | null;
   badgeRead: (() => Promise<boolean[] | null>) | null;
+  // Gen 3: when to look for the save block's copy of the team again (the
+  // badge flags' anchor), while none is known
+  badgeRetryAt: number;
   box: Map<string, GameMon>;
   cursor: { region: number; offset: number };
   lastHash: string | null;
@@ -117,6 +122,7 @@ function fresh(target: string, client: MemoryClient): Live {
     partyAddress: null,
     playerId: null,
     badgeRead: null,
+    badgeRetryAt: 0,
     box: new Map(),
     cursor: { region: 0, offset: 0 },
     lastHash: null,
@@ -182,6 +188,12 @@ async function poll(source: { runId: number; player: Player; stateJson: string; 
     return null;
   }
   await readBoxSlice(l);
+  // Gen 3 finds its badge flags through the save block's copy of the team,
+  // which exists only after the first save: look again now and then
+  if (profile.generation === 3 && !l.badgeRead && Date.now() >= l.badgeRetryAt) {
+    l.badgeRetryAt = Date.now() + BADGE_RETRY_MS;
+    await anchorGen3BadgesFresh(l, party);
+  }
   const badges = l.badgeRead ? await l.badgeRead() : null;
 
   // Two equal reads in a row before anything is written: a read in the middle
@@ -244,21 +256,7 @@ async function locate(l: Live): Promise<boolean> {
     l.partyAddress = player.address;
     l.playerId = likelyPlayerId(windows);
     if (profile.generation === 3) {
-      const relative = windows.map((w) => ({ ...w }));
-      const flagsFromCopy = gen3Badges(mem, base, relative, player, profile);
-      // Remember where: the flags sit behind the save block's copy, which does not move while playing
-      const copy = windows.find(
-        (w) => w.address !== player.address && w.mons.some((m) => player.mons.some((p) => p.gameKey === m.gameKey)),
-      );
-      if (flagsFromCopy && copy && profile.badgeFlags) {
-        const flagsAt = copy.address + profile.badgeFlags.flagsFromParty;
-        const spec = profile.badgeFlags;
-        l.badgeRead = async () => {
-          const flags = await l.client.read(flagsAt, 0x200);
-          if (!flags) return null;
-          return Array.from({ length: spec.count }, (_, i) => ((flags[(spec.firstFlag + i) >> 3] >> ((spec.firstFlag + i) & 7)) & 1) === 1);
-        };
-      }
+      anchorGen3Badges(l, mem, base, windows, player);
     } else {
       const id = likelyPlayerId(windows) ?? trainerOf(player.mons[0]);
       if (gen4Badges(mem, id)) {
@@ -284,6 +282,51 @@ async function locate(l: Live): Promise<boolean> {
     return true;
   }
   return false;
+}
+
+// Gen 3's badge flags sit a fixed distance behind the save block's copy of
+// the team. FireRed/LeafGreen and Emerald move the save block now and then
+// (on warps), so every read first checks that the copy is still where it was;
+// if not, the anchor is dropped and looked for again.
+function anchorGen3Badges(l: Live, mem: Uint8Array, base: number, windows: PartyWindow[], player: PartyWindow): void {
+  const profile = l.profile!;
+  const spec = profile.badgeFlags;
+  if (!spec || !gen3Badges(mem, base, windows, player, profile)) return;
+  const copy = windows.find((w) => {
+    if (w.address === player.address || w.address - base < 4) return false;
+    const count = new DataView(mem.buffer, mem.byteOffset + w.address - base - 4, 4).getUint32(0, true);
+    return count === w.mons.length && w.mons.some((m) => player.mons.some((p) => p.gameKey === m.gameKey));
+  });
+  if (!copy) return;
+  const copyAt = copy.address;
+  const flagsAt = copyAt + spec.flagsFromParty;
+  l.badgeRead = async () => {
+    const head = await l.client.read(copyAt - 4, 4 + GEN3_PARTY_SIZE);
+    const first = head ? decodeGen3Mon(head.subarray(4)) : null;
+    const count = head ? new DataView(head.buffer, head.byteOffset, 4).getUint32(0, true) : 0;
+    if (!head || !first || count < 1 || count > 6 || trainerOf(first) !== l.playerId) {
+      if (head) {
+        l.badgeRead = null; // moved: look for the copy again on the next round
+        l.badgeRetryAt = 0;
+      }
+      return null;
+    }
+    const flags = await l.client.read(flagsAt, 0x200);
+    if (!flags) return null;
+    return Array.from({ length: spec.count }, (_, i) => flagSet(flags, spec.firstFlag + i));
+  };
+}
+
+async function anchorGen3BadgesFresh(l: Live, party: GameMon[]): Promise<void> {
+  const profile = l.profile!;
+  for (const [base, length] of profile.regions) {
+    const mem = await l.client.read(base, length);
+    if (!mem) continue;
+    const windows = findPartyWindows(mem, base, 3);
+    const player = windows.find((w) => w.address === l.partyAddress) ?? { address: l.partyAddress ?? -1, mons: party };
+    anchorGen3Badges(l, mem, base, windows, player);
+    if (l.badgeRead) return;
+  }
 }
 
 async function readBoxSlice(l: Live): Promise<void> {

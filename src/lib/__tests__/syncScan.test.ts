@@ -78,6 +78,14 @@ describe("finding the team in memory", () => {
     expect(choosePlayerParty(windows, profileFor("BPRE")!, empty, isCopy)?.address).toBe(0x24000 + 600);
   });
 
+  it("knows where each engine keeps its badge flags behind the save block's team copy", () => {
+    // FireRed: copy at 0x38, flags at 0xEE0 (read from the game's memory with badge 1 set)
+    expect(profileFor("BPRE")!.badgeFlags!.flagsFromParty).toBe(0xee0 - 0x38);
+    expect(profileFor("BPGD")!.badgeFlags!.flagsFromParty).toBe(0xee0 - 0x38);
+    expect(profileFor("BPEE")!.badgeFlags!.flagsFromParty).toBe(0x1270 - 0x238);
+    expect(profileFor("AXVE")!.badgeFlags!.flagsFromParty).toBe(0x1220 - 0x238);
+  });
+
   it("reads the PC boxes but not a team member, nor the wild opponent of the last fight", () => {
     const mem = memory(0x4000, 3);
     // A box: two Pokémon back to back, then empty slots
