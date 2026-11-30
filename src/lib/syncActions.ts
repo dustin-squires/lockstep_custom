@@ -16,6 +16,8 @@ import { RetroArchClient, DEFAULT_PORT } from "@/lib/sync/server/retroarch";
 import { GAME_CODE_ADDRESS, profileFor } from "@/lib/sync/profiles";
 import { saveEncounter, markDead, toggleLevelCapDefeated } from "@/lib/actions";
 import { cleanSyncPolicy, type SyncPolicy } from "@/lib/sync/policy";
+import { claimFight } from "@/lib/sync/server/opponents";
+import { publishChange } from "@/lib/liveBus";
 import { EncounterStatus, type Player } from "@/generated/prisma/client";
 import type { ActionError, ActionResult } from "@/lib/actionErrors";
 import type { Step } from "@/lib/sync/reconcile";
@@ -220,4 +222,16 @@ export async function setScriptSource(
   });
   await markRunChanged(run.id);
   return { success: true, pairCode };
+}
+
+// Kampf & Fang: this device follows (deviceId) or stops following (null) a
+// player's fight; other devices then hide or show that player's line
+export async function claimFightAction(runKey: string, player: Player, deviceId: string, follow: boolean): Promise<ActionResult> {
+  const run = await findRunByKey(runKey);
+  if (!run) return RUN_NOT_FOUND;
+  if (!runPlayers(run.mode, run.playerCount).includes(player)) return { success: false, error: { key: "playerNotInRun" } };
+  if (!/^[a-z0-9]{8,40}$/.test(deviceId)) return { success: false, error: { key: "playerNotInRun" } };
+  const changed = follow ? claimFight(run.id, player, deviceId) : claimFight(run.id, player, null, deviceId);
+  if (changed) publishChange(run.id);
+  return { success: true };
 }

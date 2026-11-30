@@ -35,7 +35,7 @@ import { RunProviders } from "@/components/RunProviders";
 import { RunLanding } from "@/components/RunLanding";
 import type { OpenSlot } from "@/components/CatchRateView";
 import { AnalyzeView, type Fight } from "@/components/AnalyzeView";
-import { currentOpponents } from "@/lib/sync/server/opponents";
+import { currentOpponents, fightClaims } from "@/lib/sync/server/opponents";
 import { IS_PUBLIC_INSTANCE } from "@/lib/instance";
 import { translations } from "@/lib/i18n/dictionary";
 
@@ -197,6 +197,7 @@ export default async function AnalyzePage({
         settings={settings}
         fusionEnabled={Boolean(game.fusion)}
         fights={fights}
+        fightClaims={IS_PUBLIC_INSTANCE ? {} : fightClaims(runId)}
       />
     </RunProviders>
   );

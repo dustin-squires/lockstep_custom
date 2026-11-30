@@ -26,3 +26,34 @@ export function setOpponent(runId: number, player: Player, opponent: Opponent | 
 export function currentOpponents(runId: number): { player: Player; opponent: Opponent }[] {
   return [...store().entries()].filter(([key]) => key.startsWith(`${runId}:`)).map(([, value]) => value);
 }
+
+// Which device follows which player's fight (Kampf & Fang's "Use"): other
+// devices hide that player's line, so in a SoulLink each device takes its own.
+// A device is a random id the browser keeps; in memory only, like the fights.
+const claimsHolder = globalThis as typeof globalThis & { __lockstepFightClaims?: Map<string, string> };
+
+function claims(): Map<string, string> {
+  claimsHolder.__lockstepFightClaims ??= new Map();
+  return claimsHolder.__lockstepFightClaims;
+}
+
+// Sets (deviceId) or releases (null; only the device's own claim) a claim; returns whether anything changed
+export function claimFight(runId: number, player: Player, deviceId: string | null, releasingDevice?: string): boolean {
+  const key = `${runId}:${player}`;
+  if (deviceId === null) {
+    if (releasingDevice !== undefined && claims().get(key) !== releasingDevice) return false;
+    return claims().delete(key);
+  }
+  if (claims().get(key) === deviceId) return false;
+  claims().set(key, deviceId);
+  return true;
+}
+
+export function fightClaims(runId: number): Partial<Record<Player, string>> {
+  const out: Partial<Record<Player, string>> = {};
+  for (const [key, device] of claims()) {
+    const [run, player] = key.split(":");
+    if (Number(run) === runId) out[player as Player] = device;
+  }
+  return out;
+}

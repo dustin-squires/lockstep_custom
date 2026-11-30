@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useMemo } from "react";
+import { useEffect, useMemo, useSyncExternalStore, useTransition } from "react";
+import { claimFightAction } from "@/lib/syncActions";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import type { Pokemon } from "@/lib/data";
 import type { EffectivenessTable } from "@/lib/effectiveness";
@@ -39,6 +40,22 @@ type SubView = "wild" | "trainer";
 // that one Pokémon, the whole fight (every Pokémon the opponent sends out),
 // or every fight of that player from now on
 type FollowScope = "pokemon" | "fight" | "always";
+
+const DEVICE_KEY = "nuzlocke:deviceId";
+const noSubscription = () => () => {};
+// A random id for this browser, made once and kept; "" where storage is unavailable
+function readDeviceId(): string {
+  try {
+    let id = localStorage.getItem(DEVICE_KEY);
+    if (!id) {
+      id = Array.from(crypto.getRandomValues(new Uint8Array(12)), (b) => (b % 36).toString(36)).join("");
+      localStorage.setItem(DEVICE_KEY, id);
+    }
+    return id;
+  } catch {
+    return "";
+  }
+}
 
 // What a card follows, as stored on it: "<player>|<pid>|<opponent's team>".
 // How far that reaches is the device's current choice, applied when matching,
@@ -273,6 +290,7 @@ export function AnalyzeView({
   settings,
   fusionEnabled = false,
   fights = [],
+  fightClaims = {},
 }: {
   runKey: string;
   mode: RunMode;
@@ -299,6 +317,8 @@ export function AnalyzeView({
   fusionEnabled?: boolean;
   // Who the connected players fight right now, read from their games
   fights?: Fight[];
+  // Which device follows which player's fight: other devices hide that line
+  fightClaims?: Partial<Record<Player, string>>;
 }) {
   const { lang } = useLanguage();
   const t = translations[lang].typen;
@@ -384,6 +404,23 @@ export function AnalyzeView({
 
   const playerName = (player: Player) => settings.playerNames[player]?.trim() || translations[lang].player[player];
 
+  // This browser's id for the fight claims (no state, read once; a stable random id per device)
+  const deviceId = useSyncExternalStore(noSubscription, readDeviceId, () => "");
+  const [claimPending, startClaim] = useTransition();
+  function claim(player: Player, follow: boolean) {
+    if (!deviceId) return;
+    startClaim(async () => {
+      await claimFightAction(runKey, player, deviceId, follow);
+    });
+  }
+  function stopFollowing() {
+    const player = cards[0]?.followKey ? followedPlayer(cards[0].followKey) : null;
+    setCards((cs) => cs.map((c, i) => (i === 0 ? { ...c, followKey: null } : c)));
+    if (player) claim(player, false);
+  }
+  // Lines another device has taken stay hidden here
+  const visibleFights = fights.filter((f) => !fightClaims[f.player] || fightClaims[f.player] === deviceId);
+
   function takeFight(f: Fight) {
     setCards((cs) => {
       const [first, ...rest] = cs.length > 0 ? cs : [newAnalyzeCard(0)];
@@ -401,12 +438,13 @@ export function AnalyzeView({
         ...rest,
       ];
     });
+    claim(f.player, true);
   }
 
   return (
     <div>
       <PageHeader title={t.analyzeHeading} />
-      {fights.length > 0 && (
+      {visibleFights.length > 0 && (
         <Card className="mb-6">
           <div className="mb-2 flex flex-wrap items-center gap-x-3 gap-y-1">
             <h2 className="flex-1 text-sm font-semibold text-ink">{t.fightsTitle}</h2>
@@ -426,7 +464,7 @@ export function AnalyzeView({
             </Select>
           </div>
           <ul className="space-y-2">
-            {fights.map((f) => {
+            {visibleFights.map((f) => {
               const mon = pokemonList.find((p) => p.id === f.species);
               const name = mon ? displayNameWithForm(mon, lang) : `#${f.species}`;
               return (
@@ -438,12 +476,12 @@ export function AnalyzeView({
                   {cards[0]?.followKey && followedFight(cards[0].followKey, [f], followScope) ? (
                     <span className="flex items-center gap-2">
                       <span className="text-xs font-semibold text-success">{t.followingFight}</span>
-                      <Button size="sm" variant="ghost" onClick={() => setCards((cs) => cs.map((c, i) => (i === 0 ? { ...c, followKey: null } : c)))}>
+                      <Button size="sm" variant="ghost" loading={claimPending} onClick={stopFollowing}>
                         {t.stopFollow}
                       </Button>
                     </span>
                   ) : (
-                    <Button size="sm" onClick={() => takeFight(f)}>
+                    <Button size="sm" loading={claimPending} onClick={() => takeFight(f)}>
                       {t.useFight}
                     </Button>
                   )}
@@ -464,7 +502,7 @@ export function AnalyzeView({
         !followedFight(cards[0].followKey, fights, followScope) && (
           <div className="mb-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-ink-muted">
             <span className="flex-1">{t.followIdle(playerName(followedPlayer(cards[0].followKey)!))}</span>
-            <Button size="sm" variant="ghost" onClick={() => setCards((cs) => cs.map((c, i) => (i === 0 ? { ...c, followKey: null } : c)))}>
+            <Button size="sm" variant="ghost" loading={claimPending} onClick={stopFollowing}>
               {t.stopFollow}
             </Button>
           </div>
@@ -479,7 +517,6 @@ export function AnalyzeView({
                 ...card,
                 selectedId: live.species,
                 bodyId: null,
-                view: live.wild ? "wild" : "trainer",
                 battleLevel: live.level,
                 wild: { ...card.wild, level: live.level, hpPercent: hpShare(live), status: live.status ?? "none" },
               }
@@ -504,7 +541,12 @@ export function AnalyzeView({
                         patch.wild.status !== shown.wild.status ||
                         patch.wild.level !== shown.wild.level));
                   // With "my own changes end following" off, the game's values win again on the next read
-                  return handChange && handStops ? { ...next, followKey: null } : next;
+                  if (handChange && handStops && c.followKey) {
+                    const player = followedPlayer(c.followKey);
+                    if (player) claim(player, false);
+                    return { ...next, followKey: null };
+                  }
+                  return next;
                 }),
               )
             }
