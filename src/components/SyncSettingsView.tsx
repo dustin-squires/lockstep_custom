@@ -3,7 +3,7 @@
 import { useId, useState, useSyncExternalStore, useTransition, type FormEvent } from "react";
 import { useRouter } from "next/navigation";
 import type { Player } from "@/generated/prisma/enums";
-import { removeSyncSource, setScriptSource, setSyncSource, testSyncSource } from "@/lib/syncActions";
+import { removeSyncSource, setScriptSource, setSyncPolicy, setSyncSource, testSyncSource } from "@/lib/syncActions";
 import { formatActionError } from "@/lib/actionErrors";
 import { translations, type Lang } from "@/lib/i18n/dictionary";
 import { useClampedIntInput } from "@/lib/useClampedIntInput";
@@ -11,7 +11,9 @@ import { gameLabel } from "@/lib/sync/profiles";
 import { useToast } from "@/components/ui/ToastProvider";
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
-import { FieldLabel, Input } from "@/components/ui/Input";
+import { FieldLabel, Input, Select } from "@/components/ui/Input";
+import { Spinner } from "@/components/ui/Spinner";
+import { SYNC_MODES, SYNC_POLICY_KEYS, type SyncMode, type SyncPolicy, type SyncPolicyKey } from "@/lib/sync/policy";
 import { PageHeader } from "@/components/ui/Page";
 
 type Source = {
@@ -35,12 +37,14 @@ export function SyncSettingsView({
   off,
   bridgePort,
   players,
+  policy,
 }: {
   lang: Lang;
   runKey: string;
   off: boolean;
   bridgePort: number;
   players: { player: Player; label: string; source: Source | null }[];
+  policy: SyncPolicy;
 }) {
   const t = translations[lang].sync;
   return (
@@ -56,6 +60,7 @@ export function SyncSettingsView({
           <PlayerSource key={p.player} lang={lang} runKey={runKey} bridgePort={bridgePort} {...p} showName={players.length > 1} />
         ))
       )}
+      {!off && <PolicyCard lang={lang} runKey={runKey} policy={policy} />}
       <Card>
         <h2 className="mb-2 text-sm font-semibold text-ink">{t.howTitle}</h2>
         <ol className="list-decimal space-y-1 pl-5 text-sm text-ink">
@@ -66,6 +71,73 @@ export function SyncSettingsView({
         <p className="mt-3 text-xs text-ink-muted">{t.howSafety}</p>
       </Card>
     </div>
+  );
+}
+
+// What the auto-tracking enters itself, only proposes, or leaves alone: one
+// choice per kind, for the whole run, saved as soon as it changes
+function PolicyCard({ lang, runKey, policy }: { lang: Lang; runKey: string; policy: SyncPolicy }) {
+  const t = translations[lang].sync;
+  const id = useId();
+  const router = useRouter();
+  const toast = useToast();
+  const [value, setValue] = useState<SyncPolicy>(policy);
+  const [saving, setSaving] = useState<SyncPolicyKey | null>(null);
+  const [pending, startTransition] = useTransition();
+  const labels: Record<SyncPolicyKey, string> = { catches: t.policyCatches, badges: t.policyBadges, deaths: t.policyDeaths };
+  const modeLabel: Record<SyncMode, string> = { auto: t.modeAuto, propose: t.modePropose, off: t.modeOff };
+
+  function change(key: SyncPolicyKey, mode: SyncMode) {
+    const before = value;
+    const next = { ...value, [key]: mode };
+    setValue(next);
+    setSaving(key);
+    startTransition(async () => {
+      const result = await setSyncPolicy(runKey, next);
+      setSaving(null);
+      if (result.success) router.refresh();
+      else {
+        setValue(before);
+        toast.error(formatActionError(result.error, lang));
+      }
+    });
+  }
+
+  return (
+    <Card>
+      <h2 className="text-sm font-semibold text-ink">{t.policyTitle}</h2>
+      <p className="mb-3 text-xs text-ink-muted">{t.policyHint}</p>
+      <div className="space-y-3">
+        {SYNC_POLICY_KEYS.map((key) => (
+          <div key={key}>
+            <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+              <label htmlFor={`${id}-${key}`} className="min-w-56 flex-1 text-sm text-ink">
+                {labels[key]}
+              </label>
+              <Select
+                id={`${id}-${key}`}
+                size="sm"
+                className="w-auto min-w-48"
+                value={value[key]}
+                disabled={pending}
+                onChange={(e) => change(key, e.target.value as SyncMode)}
+              >
+                {SYNC_MODES.map((mode) => (
+                  <option key={mode} value={mode}>
+                    {modeLabel[mode]}
+                  </option>
+                ))}
+              </Select>
+              <span className="inline-flex w-4" aria-hidden={saving !== key}>
+                {saving === key && <Spinner className="h-4 w-4 text-ink-muted" />}
+              </span>
+            </div>
+            {key === "catches" && value.catches === "propose" && <p className="mt-1 text-xs text-ink-muted">{t.catchesProposeHint}</p>}
+            {key === "deaths" && value.deaths === "auto" && <p className="mt-1 text-xs text-danger">{t.deathsAutoWarning}</p>}
+          </div>
+        ))}
+      </div>
+    </Card>
   );
 }
 

@@ -11,7 +11,12 @@
 // - a Pokémon at 0 HP is only ever proposed as dead, and the proposal goes away
 //   when its HP comes back;
 // - nothing is ever deleted (loading an older save shows fewer Pokémon).
+// The run's policy (policy.ts) turns each kind into an entry, a note or nothing:
+// catches "propose" makes every new catch a note (its route preselected),
+// badges "propose" a note per fight, deaths "auto" marks the link dead.
+// A note a player dismissed stays known (open*Keys) and is not made again.
 import type { GameMon } from "@/lib/sync/gameMon";
+import { DEFAULT_SYNC_POLICY, type SyncPolicy } from "@/lib/sync/policy";
 
 export type KnownEncounter = {
   id: number;
@@ -55,9 +60,16 @@ export type ReconcileContext = {
   // The nickname last taken over from the game, per game key (so a name typed
   // in the app is never overwritten)
   lastTakenNicknames: Readonly<Record<string, string>>;
+  // Notes already made, open or dismissed (a badge note's key is badgeKey(cap))
   openDeathKeys: ReadonlySet<string>;
   openCatchKeys: ReadonlySet<string>;
+  openBadgeKeys?: ReadonlySet<string>;
+  policy?: SyncPolicy;
 };
+
+export function badgeKey(levelCapId: number): string {
+  return `cap-${levelCapId}`;
+}
 
 export type Step =
   | { kind: "catch"; routeId: number; gameKey: string; pokemonId: number; nickname: string | null; shiny: boolean }
@@ -66,8 +78,10 @@ export type Step =
   | { kind: "evolve"; encounterId: number; pokemonId: number }
   | { kind: "setNickname"; encounterId: number; gameKey: string; nickname: string }
   | { kind: "capDefeated"; levelCapId: number }
+  | { kind: "proposeBadge"; levelCapId: number; gameKey: string }
   | { kind: "proposeDeath"; encounterId: number; gameKey: string; pokemonId: number }
-  | { kind: "withdraw"; proposal: "DEATH" | "CATCH"; gameKey: string };
+  | { kind: "death"; encounterId: number; gameKey: string }
+  | { kind: "withdraw"; proposal: "DEATH" | "CATCH" | "BADGE"; gameKey: string };
 
 function nicknameOf(mon: GameMon, ctx: ReconcileContext): string | null {
   if (!mon.nickname) return null;
@@ -75,14 +89,23 @@ function nicknameOf(mon: GameMon, ctx: ReconcileContext): string | null {
 }
 
 export function reconcile(input: ReconcileInput, ctx: ReconcileContext): Step[] {
+  const policy = ctx.policy ?? DEFAULT_SYNC_POLICY;
   const steps: Step[] = [];
+  // catches "propose": a catch that would be entered becomes a note instead
+  const enter = (routeId: number, mon: GameMon, nickname: string | null) => {
+    if (policy.catches === "auto") {
+      steps.push({ kind: "catch", routeId, gameKey: mon.gameKey, pokemonId: mon.species, nickname, shiny: mon.shiny });
+    } else if (!ctx.openCatchKeys.has(mon.gameKey)) {
+      steps.push({ kind: "proposeCatch", gameKey: mon.gameKey, pokemonId: mon.species, nickname, shiny: mon.shiny, routeIds: [routeId] });
+    }
+  };
   const byKey = new Map(ctx.encounters.filter((e) => e.gameKey).map((e) => [e.gameKey!, e]));
   const usedRoutes = new Set(ctx.encounters.map((e) => e.routeId));
   const runRoutes = new Set(ctx.routeIds);
   const linkedNow = new Set<number>(); // encounters given a key in this round
   const seen = new Set<string>();
 
-  for (const mon of [...input.party, ...input.box]) {
+  for (const mon of policy.catches === "off" ? [] : [...input.party, ...input.box]) {
     if (mon.isEgg || seen.has(mon.gameKey)) continue;
     seen.add(mon.gameKey);
     const known = byKey.get(mon.gameKey);
@@ -131,7 +154,7 @@ export function reconcile(input: ReconcileInput, ctx: ReconcileContext): Step[] 
     // (some packs list the starters as gifts of the hometown, not the starter route)
     if (ctx.encounters.length === 0 && ctx.starterRouteId !== null && !usedRoutes.has(ctx.starterRouteId)) {
       usedRoutes.add(ctx.starterRouteId);
-      steps.push({ kind: "catch", routeId: ctx.starterRouteId, gameKey: mon.gameKey, pokemonId: mon.species, nickname, shiny: mon.shiny });
+      enter(ctx.starterRouteId, mon, nickname);
       continue;
     }
     const free = candidates.filter((r) => !usedRoutes.has(r));
@@ -139,7 +162,7 @@ export function reconcile(input: ReconcileInput, ctx: ReconcileContext): Step[] 
     const pick = preferred.length === 1 ? preferred : free.length === 1 ? free : [];
     if (pick.length === 1 && unkeyed.length === 0) {
       usedRoutes.add(pick[0]);
-      steps.push({ kind: "catch", routeId: pick[0], gameKey: mon.gameKey, pokemonId: mon.species, nickname, shiny: mon.shiny });
+      enter(pick[0], mon, nickname);
     } else if (!ctx.openCatchKeys.has(mon.gameKey)) {
       steps.push({
         kind: "proposeCatch",
@@ -155,18 +178,27 @@ export function reconcile(input: ReconcileInput, ctx: ReconcileContext): Step[] 
   // A catch proposal whose Pokémon has meanwhile been entered (by hand, or accepted elsewhere) goes away
   for (const key of ctx.openCatchKeys) if (byKey.has(key)) steps.push({ kind: "withdraw", proposal: "CATCH", gameKey: key });
 
-  if (input.badges) {
+  const openBadges = ctx.openBadgeKeys ?? new Set<string>();
+  if (input.badges && policy.badges !== "off") {
     input.badges.forEach((has, i) => {
       const cap = ctx.badgeCaps[i];
-      if (has && cap !== null && cap !== undefined && !ctx.defeatedCapIds.has(cap)) steps.push({ kind: "capDefeated", levelCapId: cap });
+      if (!has || cap === null || cap === undefined || ctx.defeatedCapIds.has(cap)) return;
+      if (policy.badges === "auto") steps.push({ kind: "capDefeated", levelCapId: cap });
+      else if (!openBadges.has(badgeKey(cap))) steps.push({ kind: "proposeBadge", levelCapId: cap, gameKey: badgeKey(cap) });
     });
+  }
+  // A badge note whose fight has meanwhile been ticked off goes away
+  for (const key of openBadges) {
+    const cap = Number(key.replace(/^cap-/, ""));
+    if (ctx.defeatedCapIds.has(cap)) steps.push({ kind: "withdraw", proposal: "BADGE", gameKey: key });
   }
 
   const partyKeys = new Map(input.party.map((m) => [m.gameKey, m]));
   for (const mon of input.party) {
     const known = byKey.get(mon.gameKey);
-    if (!known || !known.alive || mon.hp !== 0 || ctx.openDeathKeys.has(mon.gameKey)) continue;
-    steps.push({ kind: "proposeDeath", encounterId: known.id, gameKey: mon.gameKey, pokemonId: known.currentPokemonId });
+    if (policy.deaths === "off" || !known || !known.alive || mon.hp !== 0 || ctx.openDeathKeys.has(mon.gameKey)) continue;
+    if (policy.deaths === "auto") steps.push({ kind: "death", encounterId: known.id, gameKey: mon.gameKey });
+    else steps.push({ kind: "proposeDeath", encounterId: known.id, gameKey: mon.gameKey, pokemonId: known.currentPokemonId });
   }
   for (const key of ctx.openDeathKeys) {
     const mon = partyKeys.get(key);

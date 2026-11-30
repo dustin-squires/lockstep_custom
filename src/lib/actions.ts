@@ -488,6 +488,17 @@ export async function markDead(
 ): Promise<ActionResult> {
   const run = await findRunByKey(runKey);
   if (!run) return RUN_NOT_FOUND;
+  return markDeadInRun(run, soulLinkId, deathPlayer, deathCause);
+}
+
+// The work of markDead for a run already found (also the auto-tracking's
+// "deaths: auto", which has no request to find the run by)
+async function markDeadInRun(
+  run: NonNullable<Awaited<ReturnType<typeof findRunByKey>>>,
+  soulLinkId: number,
+  deathPlayer?: Player | null,
+  deathCause?: string | null,
+): Promise<ActionResult> {
   const runId = run.id;
   const soulLink = await prisma.soulLink.findUnique({
     where: { id: soulLinkId },
@@ -2177,8 +2188,14 @@ export async function applySyncSteps(
         if (done?.defeated) continue;
         const result = await toggleLevelCapDefeatedInRun(run, step.levelCapId);
         if (!result.success) continue;
-      } else if (step.kind === "proposeCatch" || step.kind === "proposeDeath") {
-        const kind = step.kind === "proposeCatch" ? "CATCH" : "DEATH";
+      } else if (step.kind === "death") {
+        const encounter = await prisma.encounter.findFirst({ where: { id: step.encounterId, runId, player }, include: { soulLink: true } });
+        if (!encounter?.soulLink || encounter.soulLink.status === LinkStatus.DEAD) continue;
+        const result = await markDeadInRun(run, encounter.soulLink.id, run.mode === "SOULLINK" ? player : null, null);
+        if (!result.success) continue;
+        await prisma.syncProposal.deleteMany({ where: { runId, kind: "DEATH", gameKey: step.gameKey } });
+      } else if (step.kind === "proposeCatch" || step.kind === "proposeDeath" || step.kind === "proposeBadge") {
+        const kind = step.kind === "proposeCatch" ? "CATCH" : step.kind === "proposeDeath" ? "DEATH" : "BADGE";
         await prisma.syncProposal.upsert({
           where: { runId_kind_gameKey: { runId, kind, gameKey: step.gameKey } },
           create: { runId, player, kind, gameKey: step.gameKey, payloadJson: JSON.stringify(step) },

@@ -88,6 +88,10 @@ model Run {
   // Set on a public instance's demo copies (/demo): when the daily cleanup
   // deletes the run. Null for every real run. Not part of backups.
   demoExpiresAt    DateTime?
+  // What the auto-tracking may do on its own, per kind (catches, badges,
+  // deaths: auto / propose / off), as JSON; parsed and defaulted by
+  // src/lib/sync/policy.ts. Like the sync sources, not part of backups.
+  syncPolicyJson   String             @default("{}")
   soulLinks        SoulLink[]
   encounters       Encounter[]
   levelCapProgress LevelCapProgress[]
@@ -410,10 +414,13 @@ model SyncProposal {
   id          Int      @id @default(autoincrement())
   runId       Int
   player      Player
-  // "CATCH" or "DEATH"
+  // "CATCH", "DEATH" or "BADGE" (gameKey "cap-<levelCapId>")
   kind        String
   gameKey     String
   payloadJson String   @default("{}")
+  // Dismissed by a player: hidden, but kept so the same note is not made again
+  // (removed once it no longer applies, e.g. the Pokémon has HP again)
+  dismissed   Boolean  @default(false)
   createdAt   DateTime @default(now())
   run         Run      @relation(fields: [runId], references: [id], onDelete: Cascade)
 

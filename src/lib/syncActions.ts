@@ -14,7 +14,8 @@ import { runPlayers } from "@/lib/players";
 import { hostShaped, ipAllowed } from "@/lib/sync/hosts";
 import { RetroArchClient, DEFAULT_PORT } from "@/lib/sync/server/retroarch";
 import { GAME_CODE_ADDRESS, profileFor } from "@/lib/sync/profiles";
-import { saveEncounter, markDead } from "@/lib/actions";
+import { saveEncounter, markDead, toggleLevelCapDefeated } from "@/lib/actions";
+import { cleanSyncPolicy, type SyncPolicy } from "@/lib/sync/policy";
 import { EncounterStatus, type Player } from "@/generated/prisma/client";
 import type { ActionError, ActionResult } from "@/lib/actionErrors";
 import type { Step } from "@/lib/sync/reconcile";
@@ -134,7 +135,8 @@ export async function acceptCatchProposal(runKey: string, proposalId: number, ro
 }
 
 // A Pokémon at 0 HP: marked dead, lost by the player whose game showed it
-export async function acceptDeathProposal(runKey: string, proposalId: number): Promise<ActionResult> {
+// `cause` is the optional cause of death typed into the note, as on the Team tab
+export async function acceptDeathProposal(runKey: string, proposalId: number, cause?: string | null): Promise<ActionResult> {
   const run = await findRunByKey(runKey);
   if (!run) return RUN_NOT_FOUND;
   const proposal = await prisma.syncProposal.findUnique({ where: { id: proposalId } });
@@ -144,17 +146,47 @@ export async function acceptDeathProposal(runKey: string, proposalId: number): P
     await prisma.syncProposal.delete({ where: { id: proposal.id } });
     return { success: false, error: { key: "proposalNotFound" } };
   }
-  const result = await markDead(runKey, encounter.soulLinkId, run.mode === "SOULLINK" ? proposal.player : null, null);
+  const result = await markDead(runKey, encounter.soulLinkId, run.mode === "SOULLINK" ? proposal.player : null, cause?.trim() || null);
   if (!result.success) return result;
   await prisma.syncProposal.delete({ where: { id: proposal.id } });
   await markRunChanged(run.id);
   return { success: true };
 }
 
+// A badge the game shows as won, with badges set to "propose": ticks its fight
+export async function acceptBadgeProposal(runKey: string, proposalId: number): Promise<ActionResult> {
+  const run = await findRunByKey(runKey);
+  if (!run) return RUN_NOT_FOUND;
+  const proposal = await prisma.syncProposal.findUnique({ where: { id: proposalId } });
+  if (!proposal || proposal.runId !== run.id || proposal.kind !== "BADGE") return { success: false, error: { key: "proposalNotFound" } };
+  const { levelCapId } = JSON.parse(proposal.payloadJson) as { levelCapId?: number };
+  const done = typeof levelCapId === "number"
+    ? await prisma.levelCapProgress.findUnique({ where: { runId_levelCapId: { runId: run.id, levelCapId } } })
+    : null;
+  if (typeof levelCapId === "number" && !done?.defeated) {
+    const result = await toggleLevelCapDefeated(runKey, levelCapId);
+    if (!result.success) return { success: false, error: result.error };
+  }
+  await prisma.syncProposal.delete({ where: { id: proposal.id } });
+  await markRunChanged(run.id);
+  return { success: true };
+}
+
+// Dismissed notes are kept, hidden, so the game does not raise the same one
+// again; the poller removes them once they no longer apply
 export async function dismissProposal(runKey: string, proposalId: number): Promise<ActionResult> {
   const run = await findRunByKey(runKey);
   if (!run) return RUN_NOT_FOUND;
-  await prisma.syncProposal.deleteMany({ where: { id: proposalId, runId: run.id } });
+  await prisma.syncProposal.updateMany({ where: { id: proposalId, runId: run.id }, data: { dismissed: true } });
+  await markRunChanged(run.id);
+  return { success: true };
+}
+
+// What the auto-tracking may do on its own in this run (src/lib/sync/policy.ts)
+export async function setSyncPolicy(runKey: string, policy: SyncPolicy): Promise<ActionResult> {
+  const run = await ownRun(runKey);
+  if (!run) return RUN_NOT_FOUND;
+  await prisma.run.update({ where: { id: run.id }, data: { syncPolicyJson: JSON.stringify(cleanSyncPolicy(policy)) } });
   await markRunChanged(run.id);
   return { success: true };
 }

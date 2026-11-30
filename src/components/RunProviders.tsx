@@ -1,6 +1,6 @@
 import { translations } from "@/lib/i18n/dictionary";
 import Link from "next/link";
-import { getEvolutions, getMoveTypeHistory, type GameInfo, type Pokemon } from "@/lib/data";
+import { getEvolutions, getLevelCaps, getMoveTypeHistory, type GameInfo, type Pokemon } from "@/lib/data";
 import {
   getDataGenerationForGame,
   getEffectivenessForGame,
@@ -28,7 +28,7 @@ import { clauseLocks } from "@/lib/speciesClause";
 import { getBoundRoutes } from "@/lib/runPage";
 import { getRoutesForRun } from "@/lib/runRoutes";
 import { getPokemonByIdForGame } from "@/lib/gameData";
-import { pokemonName, routeName } from "@/lib/i18n/localize";
+import { levelCapName, pokemonName, routeName } from "@/lib/i18n/localize";
 import { IS_PUBLIC_INSTANCE } from "@/lib/instance";
 import { SyncNotes, type SyncNote } from "@/components/SyncNotes";
 
@@ -77,19 +77,21 @@ async function clauseLockInfo(run: ResolvedRun, game: GameInfo, lang: Lang): Pro
 // The auto-tracking's open notes (catches to place, deaths to confirm) for this run
 async function syncNotes(run: ResolvedRun, game: GameInfo, lang: Lang): Promise<SyncNote[]> {
   if (IS_PUBLIC_INSTANCE) return [];
-  const proposals = await prisma.syncProposal.findMany({ where: { runId: run.runId }, orderBy: { createdAt: "asc" } });
+  const proposals = await prisma.syncProposal.findMany({ where: { runId: run.runId, dismissed: false }, orderBy: { createdAt: "asc" } });
   if (proposals.length === 0) return [];
   const routes = (await getRoutesForRun(run.runId, run.gameId)).filter((r) => !r.hidden);
   const taken = await prisma.encounter.findMany({ where: { runId: run.runId }, select: { routeId: true, player: true } });
+  const caps = getLevelCaps(run.gameId);
   return proposals.map((p) => {
-    const payload = JSON.parse(p.payloadJson) as { pokemonId?: number; nickname?: string | null; routeIds?: number[] };
+    const payload = JSON.parse(p.payloadJson) as { pokemonId?: number; nickname?: string | null; routeIds?: number[]; levelCapId?: number };
     const species = payload.pokemonId ? getPokemonByIdForGame(game, payload.pokemonId) : undefined;
-    const name = payload.nickname || (species ? pokemonName(species, lang) : "?");
+    const cap = p.kind === "BADGE" ? caps.find((c) => c.id === payload.levelCapId) : undefined;
+    const name = cap ? levelCapName(cap, lang) : payload.nickname || (species ? pokemonName(species, lang) : "?");
     const free = routes.filter((r) => !taken.some((e) => e.routeId === r.id && e.player === p.player));
     const offered = payload.routeIds && payload.routeIds.length > 0 ? free.filter((r) => payload.routeIds!.includes(r.id)) : free;
     return {
       id: p.id,
-      kind: p.kind === "DEATH" ? "DEATH" : "CATCH",
+      kind: p.kind === "DEATH" ? "DEATH" : p.kind === "BADGE" ? "BADGE" : "CATCH",
       player: run.settings.playerNames[p.player]?.trim() || translations[lang].player[p.player],
       name,
       routes: (offered.length > 0 ? offered : free).map((r) => ({ id: r.id, name: routeName(r, lang) })),

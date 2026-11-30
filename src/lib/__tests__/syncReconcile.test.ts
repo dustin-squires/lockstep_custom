@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { reconcile, teamTarget, type KnownEncounter, type ReconcileContext } from "@/lib/sync/reconcile";
+import { DEFAULT_SYNC_POLICY, parseSyncPolicy, type SyncPolicy } from "@/lib/sync/policy";
 import type { GameMon } from "@/lib/sync/gameMon";
 
 // Families: 1-3 Bulbasaur line, 16-18 Pidgey line, 19-20 Rattata, 25 Pikachu alone
@@ -150,5 +151,58 @@ describe("reconcile: badges and the team", () => {
     expect(teamTarget([[1, 2], [1, 3]])).toBeNull();
     expect(teamTarget([[4], null])).toEqual([4]);
     expect(teamTarget([null, null])).toBeNull();
+  });
+});
+
+describe("reconcile: what the run lets it do", () => {
+  const policy = (over: Partial<SyncPolicy>): SyncPolicy => ({ ...DEFAULT_SYNC_POLICY, ...over });
+  const known = enc({ id: 7, routeId: 10, gameKey: "k", pokemonId: 16, currentPokemonId: 16 });
+
+  it("reads a stored policy, with every unknown or missing value at its default", () => {
+    expect(parseSyncPolicy("")).toEqual({ catches: "auto", badges: "auto", deaths: "propose" });
+    expect(parseSyncPolicy('{"catches":"off","deaths":"auto","badges":"sometimes"}')).toEqual({ catches: "off", badges: "auto", deaths: "auto" });
+    expect(parseSyncPolicy("not json")).toEqual(DEFAULT_SYNC_POLICY);
+  });
+
+  it("catches 'propose': every new catch becomes a note with its route, once; known ones still follow the game", () => {
+    const input = { party: [mon({ gameKey: "a", species: 16, metLocation: 100 }), mon({ gameKey: "k", species: 17, nickname: "Wind" })], box: [], badges: null };
+    // Route 10 is taken by the known Pokémon, so the Pidgey from place 100 is proposed either way;
+    // a catch that would be entered (Pikachu, place 101 -> route 11) is proposed too
+    const pikachu = mon({ gameKey: "p", species: 25, metLocation: 101 });
+    const steps = reconcile({ ...input, party: [...input.party, pikachu] }, ctx({ encounters: [known], policy: policy({ catches: "propose" }) }));
+    expect(steps.filter((s) => s.kind === "catch")).toEqual([]);
+    expect(steps).toContainEqual({ kind: "proposeCatch", gameKey: "p", pokemonId: 25, nickname: null, shiny: false, routeIds: [11] });
+    expect(steps).toContainEqual({ kind: "evolve", encounterId: 7, pokemonId: 17 });
+    expect(steps).toContainEqual({ kind: "setNickname", encounterId: 7, gameKey: "k", nickname: "Wind" });
+    // The note is there (open or dismissed): not made again
+    expect(reconcile(input, ctx({ encounters: [known], openCatchKeys: new Set(["a"]), policy: policy({ catches: "propose" }) })).filter((s) => s.kind === "proposeCatch")).toEqual([]);
+  });
+
+  it("the starter too is only proposed with catches 'propose'", () => {
+    const steps = reconcile({ party: [mon({ gameKey: "s", species: 25, metLocation: 999 })], box: [], badges: null }, ctx({ starterRouteId: 1, policy: policy({ catches: "propose" }) }));
+    expect(steps).toEqual([{ kind: "proposeCatch", gameKey: "s", pokemonId: 25, nickname: null, shiny: false, routeIds: [1] }]);
+  });
+
+  it("catches 'off': nothing about catches, evolutions or nicknames", () => {
+    const input = { party: [mon({ gameKey: "a", species: 16, metLocation: 100 }), mon({ gameKey: "k", species: 17, nickname: "Wind" })], box: [], badges: null };
+    expect(reconcile(input, ctx({ encounters: [known], policy: policy({ catches: "off" }) }))).toEqual([]);
+  });
+
+  it("badges 'propose' makes one note per fight, withdrawn once the fight is ticked; 'off' does nothing", () => {
+    const input = { party: [], box: [], badges: [true, false, false, false, false, false, false, false] };
+    expect(reconcile(input, ctx({ policy: policy({ badges: "propose" }) }))).toEqual([{ kind: "proposeBadge", levelCapId: 101, gameKey: "cap-101" }]);
+    expect(reconcile(input, ctx({ openBadgeKeys: new Set(["cap-101"]), policy: policy({ badges: "propose" }) }))).toEqual([]);
+    expect(reconcile(input, ctx({ openBadgeKeys: new Set(["cap-101"]), defeatedCapIds: new Set([101]), policy: policy({ badges: "propose" }) }))).toEqual([
+      { kind: "withdraw", proposal: "BADGE", gameKey: "cap-101" },
+    ]);
+    expect(reconcile(input, ctx({ policy: policy({ badges: "off" }) }))).toEqual([]);
+  });
+
+  it("deaths 'auto' marks the link dead; 'off' does nothing", () => {
+    const input = { party: [mon({ gameKey: "k", species: 16, hp: 0 })], box: [], badges: null };
+    expect(reconcile(input, ctx({ encounters: [known], policy: policy({ deaths: "auto" }) }))).toEqual([{ kind: "death", encounterId: 7, gameKey: "k" }]);
+    expect(reconcile(input, ctx({ encounters: [known], policy: policy({ deaths: "off" }) }))).toEqual([]);
+    // A dismissed death note (still known) is not raised again, and goes away with HP
+    expect(reconcile(input, ctx({ encounters: [known], openDeathKeys: new Set(["k"]) }))).toEqual([]);
   });
 });

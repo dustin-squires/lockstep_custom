@@ -9,6 +9,7 @@ import { prisma } from "@/lib/prisma";
 import { RunProviders } from "@/components/RunProviders";
 import { RunLanding } from "@/components/RunLanding";
 import { SyncSettingsView } from "@/components/SyncSettingsView";
+import { parseSyncPolicy } from "@/lib/sync/policy";
 
 export const dynamic = "force-dynamic";
 
@@ -36,6 +37,7 @@ export default async function SyncPage({ searchParams }: { searchParams: Promise
         runKey={runKey}
         off={off}
         bridgePort={Number(process.env.LOCKSTEP_BRIDGE_PORT) || 55356}
+        policy={parseSyncPolicy((await prisma.run.findUnique({ where: { id: runId }, select: { syncPolicyJson: true } }))?.syncPolicyJson)}
         players={players.map((player) => {
           const source = sources.find((s) => s.player === player);
           return {

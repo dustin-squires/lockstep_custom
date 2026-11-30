@@ -15,6 +15,7 @@ import { syncToken } from "@/lib/sync/server/token";
 import { GAME_CODE_ADDRESS, PACKS_BY_ENGINE, profileFor, type Profile } from "@/lib/sync/profiles";
 import { choosePlayerParty, findBoxMons, findPartyWindows, isEmptySlot, likelyPlayerId, trainerOf, type PartyWindow } from "@/lib/sync/scan";
 import { flagSet, gen3Badges, gen4Badges } from "@/lib/sync/badges";
+import { parseSyncPolicy } from "@/lib/sync/policy";
 import { decodeGen3Mon, decodeGen4Mon, GEN3_BOX_SIZE, GEN3_PARTY_SIZE, GEN4_BOX_SIZE, GEN4_PARTY_SIZE, type GameMon } from "@/lib/sync/gameMon";
 import { reconcile, teamTarget, type KnownEncounter, type Step } from "@/lib/sync/reconcile";
 import { isStarterRoute } from "@/lib/battleKnowledge";
@@ -342,7 +343,7 @@ async function readBoxSlice(l: Live): Promise<void> {
 }
 
 async function stepsFor(
-  run: { id: number; gameId: string },
+  run: { id: number; gameId: string; syncPolicyJson: string },
   player: Player,
   party: GameMon[],
   box: GameMon[],
@@ -388,6 +389,8 @@ async function stepsFor(
       lastTakenNicknames: parseStored(stateJson).lastTakenNicknames ?? {},
       openDeathKeys: new Set(proposals.filter((p) => p.kind === "DEATH").map((p) => p.gameKey)),
       openCatchKeys: new Set(proposals.filter((p) => p.kind === "CATCH").map((p) => p.gameKey)),
+      openBadgeKeys: new Set(proposals.filter((p) => p.kind === "BADGE").map((p) => p.gameKey)),
+      policy: parseSyncPolicy(run.syncPolicyJson),
     },
   );
 }
