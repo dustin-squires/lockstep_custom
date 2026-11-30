@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import fs from "node:fs";
 import path from "node:path";
-import { fillScript } from "@/lib/sync/scriptConfig";
+import { bizhawkStarter, fillScript } from "@/lib/sync/scriptConfig";
 
 const SCRIPTS = ["lockstep-mgba.lua", "lockstep-bizhawk.lua", "lockstep-desmume.lua"];
 
@@ -23,5 +23,13 @@ describe("emulator scripts with the player's values", () => {
     const script = fs.readFileSync(path.join(process.cwd(), "public", "emulators", file), "utf8");
     expect(script).toMatch(/^local RETRY_MAX_FRAMES = \d+/m);
     expect(script).toMatch(/retry_wait = math\.min\(retry_wait \* 2, RETRY_MAX_FRAMES\)/);
+  });
+});
+
+describe("BizHawk's starter", () => {
+  it("opens EmuHawk next to it with Lockstep's address and port", () => {
+    const text = bizhawkStarter("192.168.1.20", 55356);
+    expect(text).toContain('start "" "%~dp0EmuHawk.exe" --socket_ip=192.168.1.20 --socket_port=55356');
+    expect(text.split("\r\n")[0]).toBe("@echo off");
   });
 });

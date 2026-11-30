@@ -8,3 +8,10 @@ export function fillScript(script: string, host: string, port: number, pairCode:
     .replace(/^(local LOCKSTEP_PORT = )\d+/m, `$1${port}`)
     .replace(/^(local PAIR_CODE = )"[^"]*"/m, `$1"${pairCode}"`);
 }
+
+// BizHawk opens its connection only when started with it on the command line
+// (2.11, checked 2026-11-30: "Socket server was not initialized"), so the
+// sync page also hands out a Windows starter for the BizHawk folder.
+export function bizhawkStarter(host: string, port: number): string {
+  return ["@echo off", `start "" "%~dp0EmuHawk.exe" --socket_ip=${host} --socket_port=${port}`, ""].join("\r\n");
+}

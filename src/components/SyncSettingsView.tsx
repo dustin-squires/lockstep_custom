@@ -8,7 +8,7 @@ import { formatActionError } from "@/lib/actionErrors";
 import { translations, type Lang } from "@/lib/i18n/dictionary";
 import { useClampedIntInput } from "@/lib/useClampedIntInput";
 import { gameLabel } from "@/lib/sync/profiles";
-import { fillScript } from "@/lib/sync/scriptConfig";
+import { bizhawkStarter, fillScript } from "@/lib/sync/scriptConfig";
 import { useToast } from "@/components/ui/ToastProvider";
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
@@ -394,19 +394,21 @@ function ScriptSource({
   // The script with this player's three values already in it, so nothing has
   // to be copied by hand (a typo there kept a test run from connecting)
   const [downloading, setDownloading] = useState<string | null>(null);
+  function save(file: string, text: string) {
+    const url = URL.createObjectURL(new Blob([text], { type: "text/plain" }));
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = file;
+    link.click();
+    URL.revokeObjectURL(url);
+  }
   async function download(file: string) {
     if (!source?.pairCode) return;
     setDownloading(file);
     try {
       const response = await fetch(`/emulators/${file}`);
       if (!response.ok) throw new Error(String(response.status));
-      const filled = fillScript(await response.text(), scriptHost, bridgePort, source.pairCode);
-      const url = URL.createObjectURL(new Blob([filled], { type: "text/plain" }));
-      const link = document.createElement("a");
-      link.href = url;
-      link.download = file;
-      link.click();
-      URL.revokeObjectURL(url);
+      save(file, fillScript(await response.text(), scriptHost, bridgePort, source.pairCode));
     } catch {
       toast.error(t.downloadFailed);
     } finally {
@@ -428,7 +430,11 @@ function ScriptSource({
                 {name}
               </Button>
             ))}
+            <Button size="sm" variant="secondary" onClick={() => save("lockstep-bizhawk-start.bat", bizhawkStarter(scriptHost, bridgePort))}>
+              {t.bizhawkStarter}
+            </Button>
           </div>
+          <p className="text-xs text-ink-muted">{t.bizhawkStarterHint}</p>
           <p className="text-sm text-ink">{t.scriptConfig}</p>
           <pre className="overflow-x-auto rounded-md border border-line bg-sunken p-3 font-mono text-xs text-ink">{config}</pre>
           {(hostname === "localhost" || hostname === "127.0.0.1") && <p className="text-xs text-ink-muted">{t.scriptLocalhost}</p>}

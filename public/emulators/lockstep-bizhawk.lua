@@ -3,7 +3,9 @@
 --
 -- 1. In Lockstep: open the run, Settings > Auto-tracking from the game, choose
 --    "Lua script" for your player and copy the three values below.
--- 2. In BizHawk: Tools > Lua Console, then Script > Open Script, and pick this file.
+-- 2. Start BizHawk with lockstep-bizhawk-start.bat from the same page (put it next to
+--    EmuHawk.exe), or with: EmuHawk.exe --socket_ip=<address> --socket_port=<port>
+-- 3. In BizHawk: Tools > Lua Console, then Script > Open Script, and pick this file.
 --
 -- BizHawk connects to Lockstep itself. The script only reads the game's memory
 -- and sends it when Lockstep asks for it; it never changes anything in the game.
@@ -34,6 +36,14 @@ local function connect()
     comm.socketServerSetTimeout(ANSWER_TIMEOUT_MS)
   end)
   if not ok then
+    if tostring(err):find("not initialized", 1, true) or tostring(err):find("NLua", 1, true) then
+      -- BizHawk opens its connection only when started with it on the command line
+      log("BizHawk was started without Lockstep's settings. Close BizHawk and open it with")
+      log("lockstep-bizhawk-start.bat (Lockstep: Settings > Auto-tracking from the game), or start")
+      log("EmuHawk.exe --socket_ip=" .. LOCKSTEP_HOST .. " --socket_port=" .. LOCKSTEP_PORT)
+      retry_at = frame + RETRY_MAX_FRAMES
+      return false
+    end
     log("no connection to " .. LOCKSTEP_HOST .. ":" .. LOCKSTEP_PORT .. " (" .. tostring(err) .. "), next try in " .. math.floor(retry_wait / 60) .. " s")
     retry_at = frame + retry_wait
     retry_wait = math.min(retry_wait * 2, RETRY_MAX_FRAMES)
