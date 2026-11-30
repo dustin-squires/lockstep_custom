@@ -30,6 +30,9 @@ export function battleSpan(engine: Engine): number | null {
 }
 
 export type Opponent = {
+  // The Pokémon's personality value: tells two of the same species apart
+  // (a card follows exactly this one)
+  pid: number;
   species: number; // national dex number
   level: number;
   hp: number;
@@ -79,6 +82,7 @@ export function readOpponent(battle: Uint8Array, engine: Engine, enemyPids: numb
   const species = gen3National(view.getUint16(at + SPECIES, true));
   if (species === null) return null;
   return {
+    pid: view.getUint32(at + PERSONALITY, true) >>> 0,
     species,
     level: battle[at + LEVEL],
     hp: view.getUint16(at + HP, true),

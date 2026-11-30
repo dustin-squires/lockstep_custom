@@ -34,6 +34,11 @@ type SubView = "wild" | "trainer";
 // and either the catch calculator (Wild) or the battle scout (Trainer) below.
 // Wild and Trainer keep their own level (a caught wild's vs a scouted trainer's
 // are different numbers), but share the Pokémon selection.
+// Which Pokémon of which player's fight a card follows
+function fightKey(f: { player: Player; pid: number }): string {
+  return `${f.player}:${f.pid}`;
+}
+
 // A fight's HP as the catch calculator's share (1-100)
 function hpShare(f: { hp: number; maxHp: number }): number {
   return f.maxHp > 0 ? Math.min(100, Math.max(1, Math.round((f.hp / f.maxHp) * 100))) : 100;
@@ -42,6 +47,7 @@ function hpShare(f: { hp: number; maxHp: number }): number {
 // A fight read from a player's game (src/lib/sync/battle.ts), for the line above the cards
 export type Fight = {
   player: Player;
+  pid: number;
   label: string; // the player's name
   species: number;
   level: number;
@@ -61,10 +67,11 @@ type AnalyzeCardState = {
   view: SubView;
   wild: CatchBodyState;
   battleLevel: number;
-  // Set by "Use" on a fight read from the game: while that player's fight
-  // with the same species lasts, HP, status and level come live from it.
-  // Changing any of them (or the species) by hand ends it.
-  follow?: Player | null;
+  // Set by "Use" on a fight read from the game ("<player>:<pid>"): while
+  // exactly that Pokémon is in the fight, HP, status and level come live from
+  // it - another of the same species (a rival's Pidgey after a wild one) does
+  // not. Changing any of them (or the species) by hand ends it.
+  followKey?: string | null;
 };
 
 function newAnalyzeCard(id: number): AnalyzeCardState {
@@ -360,7 +367,7 @@ export function AnalyzeView({
           view: f.wild ? "wild" : "trainer",
           battleLevel: f.level,
           wild: { ...first.wild, level: f.level, hpPercent, status: f.status ?? "none" },
-          follow: f.player,
+          followKey: fightKey(f),
         },
         ...rest,
       ];
@@ -383,7 +390,7 @@ export function AnalyzeView({
                     {t.fightRow(f.label, name, f.level, f.wild)}{" "}
                     <span className="text-ink-muted">{t.fightHp(f.hp, f.maxHp)}</span>
                   </span>
-                  {cards[0]?.follow === f.player && cards[0]?.selectedId === f.species ? (
+                  {cards[0]?.followKey === fightKey(f) && cards[0]?.selectedId === f.species ? (
                     <span className="text-xs font-semibold text-success">{t.followingFight}</span>
                   ) : (
                     <Button size="sm" onClick={() => takeFight(f)}>
@@ -400,7 +407,7 @@ export function AnalyzeView({
         {cards.map((card) => {
           // A card following a fight shows the fight's HP, status and level
           // (derived here, never copied by an effect); a hand change ends it
-          const live = card.follow ? fights.find((f) => f.player === card.follow && f.species === card.selectedId) : undefined;
+          const live = card.followKey ? fights.find((f) => fightKey(f) === card.followKey && f.species === card.selectedId) : undefined;
           const shown: AnalyzeCardState = live
             ? {
                 ...card,
@@ -427,7 +434,7 @@ export function AnalyzeView({
                       (patch.wild.hpPercent !== shown.wild.hpPercent ||
                         patch.wild.status !== shown.wild.status ||
                         patch.wild.level !== shown.wild.level));
-                  return handChange ? { ...next, follow: null } : next;
+                  return handChange ? { ...next, followKey: null } : next;
                 }),
               )
             }

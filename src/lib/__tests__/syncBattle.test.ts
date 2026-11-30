@@ -32,6 +32,7 @@ describe("the fight going on (Gen 3)", () => {
 
   it("reads the opponent's active Pokémon while the fight lasts", () => {
     expect(readOpponent(battle(onix, 0), "frlg", [0x00092688, 0x00101f88], PLAYER_ID)).toEqual({
+      pid: 0x00101f88,
       species: 95,
       level: 14,
       hp: 33,
