@@ -8,7 +8,7 @@ import { formatActionError } from "@/lib/actionErrors";
 import { translations, type Lang } from "@/lib/i18n/dictionary";
 import { useClampedIntInput } from "@/lib/useClampedIntInput";
 import { gameLabel } from "@/lib/sync/profiles";
-import { bizhawkStarter, fillScript } from "@/lib/sync/scriptConfig";
+import { bizhawkStarter, fillScript, scriptHostAdvice } from "@/lib/sync/scriptConfig";
 import { useToast } from "@/components/ui/ToastProvider";
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
@@ -386,7 +386,10 @@ function ScriptSource({
     });
   }
 
-  const scriptHost = hostname || "192.168.1.20";
+  // The address the script connects to: the page's own until the player types another
+  const [hostEdit, setHostEdit] = useState<string | null>(null);
+  const scriptHost = (hostEdit ?? hostname) || "192.168.1.20";
+  const advice = scriptHostAdvice(scriptHost);
   const config = source?.pairCode
     ? [`local LOCKSTEP_HOST = "${scriptHost}"`, `local LOCKSTEP_PORT = ${bridgePort}`, `local PAIR_CODE = "${source.pairCode}"`].join("\n")
     : null;
@@ -420,6 +423,24 @@ function ScriptSource({
     <div className="space-y-3">
       {config ? (
         <>
+          <div>
+            <FieldLabel htmlFor={`${player}-script-host`}>{t.scriptHostLabel}</FieldLabel>
+            <Input
+              id={`${player}-script-host`}
+              size="sm"
+              type="text"
+              inputMode="decimal"
+              className="max-w-64"
+              value={hostEdit ?? scriptHost}
+              onChange={(e) => setHostEdit(e.target.value)}
+              aria-describedby={advice === "notReachable" ? `${player}-script-host-advice` : undefined}
+            />
+            {advice === "notReachable" && (
+              <p id={`${player}-script-host-advice`} className="mt-1 text-xs text-danger">
+                {t.scriptHostName(bridgePort)}
+              </p>
+            )}
+          </div>
           <div className="flex flex-wrap items-center gap-x-3 gap-y-2 text-sm">
             <span className="text-ink-muted">{t.scriptDownload}</span>
             {[
@@ -438,7 +459,7 @@ function ScriptSource({
           <p className="text-xs text-ink-muted">{t.bizhawkStarterHint}</p>
           <p className="text-sm text-ink">{t.scriptConfig}</p>
           <pre className="overflow-x-auto rounded-md border border-line bg-sunken p-3 font-mono text-xs text-ink">{config}</pre>
-          {(hostname === "localhost" || hostname === "127.0.0.1") && <p className="text-xs text-ink-muted">{t.scriptLocalhost}</p>}
+          {advice === "localhost" && <p className="text-xs text-ink-muted">{t.scriptLocalhost}</p>}
           <p className="text-xs text-ink-muted">
             {t.scriptHint(bridgePort)} {t.desmumeNote}
           </p>

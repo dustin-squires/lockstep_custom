@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import fs from "node:fs";
 import path from "node:path";
-import { bizhawkStarter, fillScript } from "@/lib/sync/scriptConfig";
+import { bizhawkStarter, fillScript, scriptHostAdvice } from "@/lib/sync/scriptConfig";
 
 const SCRIPTS = ["lockstep-mgba.lua", "lockstep-bizhawk.lua", "lockstep-desmume.lua"];
 
@@ -31,5 +31,20 @@ describe("BizHawk's starter", () => {
     const text = bizhawkStarter("192.168.1.20", 55356);
     expect(text).toContain('start "" "%~dp0EmuHawk.exe" --socket_ip=192.168.1.20 --socket_port=55356');
     expect(text.split("\r\n")[0]).toBe("@echo off");
+  });
+});
+
+describe("the address the script connects to", () => {
+  it("accepts a home network or Tailscale IPv4 address", () => {
+    expect(scriptHostAdvice("192.168.1.20")).toBe("ok");
+    expect(scriptHostAdvice("10.0.0.5")).toBe("ok");
+    expect(scriptHostAdvice("100.101.102.103")).toBe("ok");
+  });
+  it("tells this computer apart, and warns about names and public addresses", () => {
+    expect(scriptHostAdvice("127.0.0.1")).toBe("localhost");
+    expect(scriptHostAdvice("localhost")).toBe("localhost");
+    expect(scriptHostAdvice("lockstep.example.com")).toBe("notReachable"); // behind Cloudflare, say
+    expect(scriptHostAdvice("8.8.8.8")).toBe("notReachable");
+    expect(scriptHostAdvice("")).toBe("notReachable");
   });
 });

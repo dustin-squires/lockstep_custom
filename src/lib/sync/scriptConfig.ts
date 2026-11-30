@@ -1,3 +1,5 @@
+import { ipAllowed } from "@/lib/sync/hosts";
+
 // The emulator scripts (public/emulators/*.lua) start with three settings: the
 // address of the computer running Lockstep, the bridge's port and the
 // player's pairing code. The sync page hands each player a copy with theirs
@@ -14,4 +16,16 @@ export function fillScript(script: string, host: string, port: number, pairCode:
 // sync page also hands out a Windows starter for the BizHawk folder.
 export function bizhawkStarter(host: string, port: number): string {
   return ["@echo off", `start "" "%~dp0EmuHawk.exe" --socket_ip=${host} --socket_port=${port}`, ""].join("\r\n");
+}
+
+// What the address the script connects to says about it. The page offers the
+// address it was opened at, which behind a domain (Cloudflare and the like)
+// never reaches the bridge's TCP port; BizHawk takes an IPv4 address only.
+export type ScriptHostAdvice = "ok" | "localhost" | "notReachable";
+
+export function scriptHostAdvice(host: string): ScriptHostAdvice {
+  const value = host.trim();
+  if (value === "localhost" || /^127\./.test(value)) return "localhost";
+  if (/^\d{1,3}(\.\d{1,3}){3}$/.test(value) && ipAllowed(value)) return "ok";
+  return "notReachable";
 }
