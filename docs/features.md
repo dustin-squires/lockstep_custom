@@ -161,6 +161,11 @@ On top of the toggles:
 - **SoulLink:** a pairing stays tied to the route.
 - **Game data:** stats, types, catch rates, move lists, TM compatibility, level caps and the capture formula with the game's 40 balls all come from the game's own data files.
 
+## Auto-tracking from the game
+
+- **From RetroArch:** Generation 3 (mGBA core) and 4 (melonDS DS), every Western language version: catches, evolutions, nicknames, the team and badges are entered from the running game; deaths and catches it cannot place come as notes to confirm.
+- **Only reads**, on a self-hosted Lockstep only; addresses limited to this computer, the home network and Tailscale. Details: [auto-tracking](auto-tracking.md).
+
 ## Stream overlay
 
 - **For OBS:** team, graveyard with a death counter per player, badges with the next fight, counters and "Run / Best", live, on a see-through page. Made for one to three players.

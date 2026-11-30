@@ -63,3 +63,20 @@ export const PACKS_BY_ENGINE: Record<Engine, string[]> = {
   pt: ["platinum", "renegade-platinum"],
   hgss: ["heartgold", "soulsilver", "sacred-gold", "storm-silver"],
 };
+
+// "BPRD" -> "FireRed/LeafGreen (DE)", for the settings page's status line
+const ENGINE_NAMES: Record<Engine, { de: string; en: string }> = {
+  rs: { de: "Rubin/Saphir", en: "Ruby/Sapphire" },
+  e: { de: "Smaragd", en: "Emerald" },
+  frlg: { de: "Feuerrot/Blattgrün", en: "FireRed/LeafGreen" },
+  dp: { de: "Diamant/Perl", en: "Diamond/Pearl" },
+  pt: { de: "Platin", en: "Platinum" },
+  hgss: { de: "HeartGold/SoulSilver", en: "HeartGold/SoulSilver" },
+};
+
+export function gameLabel(gameCode: string, lang: string): string {
+  const profile = profileFor(gameCode);
+  if (!profile) return gameCode;
+  const names = ENGINE_NAMES[profile.engine];
+  return `${lang === "de" ? names.de : names.en} (${gameCode[3] === "D" ? "DE" : (profile.language ?? "?").toUpperCase()})`;
+}

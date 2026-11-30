@@ -29,6 +29,8 @@ import { getBoundRoutes } from "@/lib/runPage";
 import { getRoutesForRun } from "@/lib/runRoutes";
 import { getPokemonByIdForGame } from "@/lib/gameData";
 import { pokemonName, routeName } from "@/lib/i18n/localize";
+import { IS_PUBLIC_INSTANCE } from "@/lib/instance";
+import { SyncNotes, type SyncNote } from "@/components/SyncNotes";
 
 // What the Pokédex card says about the Species Clause: every encounter of the
 // run that uses up its family, for whom (src/lib/speciesClause.ts). Nothing
@@ -72,6 +74,29 @@ async function clauseLockInfo(run: ResolvedRun, game: GameInfo, lang: Lang): Pro
 //
 // The optional props are for a page that has already read that data for its
 // own view - passing it on saves building the same table twice.
+// The auto-tracking's open notes (catches to place, deaths to confirm) for this run
+async function syncNotes(run: ResolvedRun, game: GameInfo, lang: Lang): Promise<SyncNote[]> {
+  if (IS_PUBLIC_INSTANCE) return [];
+  const proposals = await prisma.syncProposal.findMany({ where: { runId: run.runId }, orderBy: { createdAt: "asc" } });
+  if (proposals.length === 0) return [];
+  const routes = (await getRoutesForRun(run.runId, run.gameId)).filter((r) => !r.hidden);
+  const taken = await prisma.encounter.findMany({ where: { runId: run.runId }, select: { routeId: true, player: true } });
+  return proposals.map((p) => {
+    const payload = JSON.parse(p.payloadJson) as { pokemonId?: number; nickname?: string | null; routeIds?: number[] };
+    const species = payload.pokemonId ? getPokemonByIdForGame(game, payload.pokemonId) : undefined;
+    const name = payload.nickname || (species ? pokemonName(species, lang) : "?");
+    const free = routes.filter((r) => !taken.some((e) => e.routeId === r.id && e.player === p.player));
+    const offered = payload.routeIds && payload.routeIds.length > 0 ? free.filter((r) => payload.routeIds!.includes(r.id)) : free;
+    return {
+      id: p.id,
+      kind: p.kind === "DEATH" ? "DEATH" : "CATCH",
+      player: run.settings.playerNames[p.player]?.trim() || translations[lang].player[p.player],
+      name,
+      routes: (offered.length > 0 ? offered : free).map((r) => ({ id: r.id, name: routeName(r, lang) })),
+    };
+  });
+}
+
 export async function RunProviders({
   run,
   game,
@@ -96,6 +121,7 @@ export async function RunProviders({
     <BlindflugProvider on={settings.blindflug} hideTypes={settings.blindflugTypes}>
       <SpriteSetProvider spriteSet={game.spriteSet} fusion={getFusionSpriteConfigForGame(game)}>
         <CanonicalRun runKey={run.runKey} version={run.version} solo={run.players.length < 2} />
+        <SyncNotes lang={lang} runKey={run.runKey} notes={await syncNotes(run, game, lang)} />
         {run.demo && (
           <p role="status" className="mb-4 flex flex-wrap items-center gap-x-3 gap-y-1 rounded-md border border-line bg-panel px-3 py-2 text-sm text-ink">
             {translations[lang].demo.banner}

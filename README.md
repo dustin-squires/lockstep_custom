@@ -228,6 +228,7 @@ Generations 1–5 and the ROM hacks are read from the games' own data. The 3DS g
 - [Features in detail](docs/features.md) — every tab and rule explained
 - [Self-hosting](docs/self-hosting.md) — Windows app, Docker, Pinokio, Node.js, updates, backups, HTTPS
 - [Development](docs/development.md) — local setup, scripts, data, migrations, releasing
+- [Auto-tracking](docs/auto-tracking.md) — fill in the run from the game running in RetroArch (Gen 3 and 4)
 - [Stream overlay](docs/overlay.md) — show the run live in OBS, for one to three players
 - [Known limitations](docs/known-limitations.md) — what the route lists and opponent teams do not cover, and where their data comes from
 - [Game packs](docs/game-packs.md) — add a game or ROM hack, in the app or as a contribution ([CONTRIBUTING](CONTRIBUTING.md))

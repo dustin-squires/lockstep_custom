@@ -31,6 +31,8 @@ services:
       # Optional accounts: off = never ask, on = require them. Unset, a fresh
       # installation asks once (docs/self-hosting.md#accounts-optional).
       # - LOCKSTEP_ACCOUNTS=off
+      # Auto-tracking from RetroArch (docs/auto-tracking.md): off = never read a game.
+      # - LOCKSTEP_SYNC=off
     restart: unless-stopped
 
 volumes:
