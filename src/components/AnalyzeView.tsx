@@ -23,6 +23,8 @@ import {
 import { BattleCardBody, type BattleSharedProps } from "@/components/BattleView";
 import { useBlindflug } from "@/components/BlindflugProvider";
 import { Card } from "@/components/ui/Card";
+import { Button } from "@/components/ui/Button";
+import type { StatusId } from "@/lib/catchrate";
 import { PageHeader } from "@/components/ui/Page";
 import type { TeamMember } from "@/components/TeamWeaknessesView";
 
@@ -32,6 +34,18 @@ type SubView = "wild" | "trainer";
 // and either the catch calculator (Wild) or the battle scout (Trainer) below.
 // Wild and Trainer keep their own level (a caught wild's vs a scouted trainer's
 // are different numbers), but share the Pokémon selection.
+// A fight read from a player's game (src/lib/sync/battle.ts), for the line above the cards
+export type Fight = {
+  player: Player;
+  label: string; // the player's name
+  species: number;
+  level: number;
+  hp: number;
+  maxHp: number;
+  status: Exclude<StatusId, "none"> | null;
+  wild: boolean;
+};
+
 type AnalyzeCardState = {
   id: number;
   selectedId: number | null;
@@ -218,6 +232,7 @@ export function AnalyzeView({
   explosiveMap,
   settings,
   fusionEnabled = false,
+  fights = [],
 }: {
   runKey: string;
   mode: RunMode;
@@ -242,6 +257,8 @@ export function AnalyzeView({
   settings: RunSettings;
   // The run's game pack has fusions (Infinite Fusion): offers a body picker.
   fusionEnabled?: boolean;
+  // Who the connected players fight right now, read from their games
+  fights?: Fight[];
 }) {
   const { lang } = useLanguage();
   const t = translations[lang].typen;
@@ -320,9 +337,51 @@ export function AnalyzeView({
     router.replace(run ? `${pathname}?run=${run}` : pathname, { scroll: false });
   }, [pokemonParam, bodyParam, pathname, router, searchParams, setCards]);
 
+  // A fight read from the game, into the first card: the species, wild
+  // (catch calculator with level, HP share and status) or trainer (battle view)
+  function takeFight(f: Fight) {
+    setCards((cs) => {
+      const [first, ...rest] = cs.length > 0 ? cs : [newAnalyzeCard(0)];
+      const hpPercent = f.maxHp > 0 ? Math.max(1, Math.round((f.hp / f.maxHp) * 100)) : 100;
+      return [
+        {
+          ...first,
+          selectedId: f.species,
+          bodyId: null,
+          view: f.wild ? "wild" : "trainer",
+          battleLevel: f.level,
+          wild: { ...first.wild, level: f.level, hpPercent, status: f.status ?? "none" },
+        },
+        ...rest,
+      ];
+    });
+  }
+
   return (
     <div>
       <PageHeader title={t.analyzeHeading} />
+      {fights.length > 0 && (
+        <Card className="mb-6">
+          <h2 className="mb-2 text-sm font-semibold text-ink">{t.fightsTitle}</h2>
+          <ul className="space-y-2">
+            {fights.map((f) => {
+              const mon = pokemonList.find((p) => p.id === f.species);
+              const name = mon ? displayNameWithForm(mon, lang) : `#${f.species}`;
+              return (
+                <li key={f.player} className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-ink">
+                  <span className="min-w-0 flex-1">
+                    {t.fightRow(f.label, name, f.level, f.wild)}{" "}
+                    <span className="text-ink-muted">{t.fightHp(f.hp, f.maxHp)}</span>
+                  </span>
+                  <Button size="sm" onClick={() => takeFight(f)}>
+                    {t.useFight}
+                  </Button>
+                </li>
+              );
+            })}
+          </ul>
+        </Card>
+      )}
       <div className="flex flex-col gap-6">
         {cards.map((card) => (
           <AnalyzeCard

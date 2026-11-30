@@ -34,7 +34,10 @@ import { LinkStatus } from "@/generated/prisma/client";
 import { RunProviders } from "@/components/RunProviders";
 import { RunLanding } from "@/components/RunLanding";
 import type { OpenSlot } from "@/components/CatchRateView";
-import { AnalyzeView } from "@/components/AnalyzeView";
+import { AnalyzeView, type Fight } from "@/components/AnalyzeView";
+import { currentOpponents } from "@/lib/sync/server/opponents";
+import { IS_PUBLIC_INSTANCE } from "@/lib/instance";
+import { translations } from "@/lib/i18n/dictionary";
 
 // Run-scoped: the combined Kampf & Fang tab uses the run's game (type chart,
 // dex, sprites, catch mechanics, level-up movesets) and its current team for
@@ -54,6 +57,16 @@ export default async function AnalyzePage({
   const { runId, runKey, mode, players, gameId, settings } = resolvedRun;
 
   const lang = await getLang();
+  // Who the connected players fight right now (auto-tracking, Gen 3; none on a public instance)
+  const fights: Fight[] = IS_PUBLIC_INSTANCE
+    ? []
+    : currentOpponents(runId)
+        .filter((f) => players.includes(f.player))
+        .map(({ player, opponent }) => ({
+          player,
+          label: settings.playerNames[player]?.trim() || translations[lang].player[player],
+          ...opponent,
+        }));
   const game = getGameOrDefault(gameId);
   const learnsetTable = getLearnsetForGame(game);
   const pokemonList = getPokemonListForGame(game);
@@ -183,6 +196,7 @@ export default async function AnalyzePage({
         explosiveMap={explosiveMap}
         settings={settings}
         fusionEnabled={Boolean(game.fusion)}
+        fights={fights}
       />
     </RunProviders>
   );

@@ -26,6 +26,9 @@ import {
 } from "@/lib/sync/scan";
 import { flagSet, gen3Badges, gen4Badges, gen4RecordBadges } from "@/lib/sync/badges";
 import { parseSyncPolicy } from "@/lib/sync/policy";
+import { battleSpan, findBattleMons, readOpponent, type Opponent } from "@/lib/sync/battle";
+import { setOpponent } from "@/lib/sync/server/opponents";
+import { publishChange } from "@/lib/liveBus";
 import { decodeGen3Mon, decodeGen4Mon, GEN3_BOX_SIZE, GEN3_PARTY_SIZE, GEN4_BOX_SIZE, GEN4_PARTY_SIZE, type GameMon } from "@/lib/sync/gameMon";
 import { reconcile, teamTarget, type KnownEncounter, type Step } from "@/lib/sync/reconcile";
 import { isStarterRoute } from "@/lib/battleKnowledge";
@@ -58,6 +61,11 @@ type Live = {
   badgeRead: (() => Promise<boolean[] | null>) | null;
   // Gen 3: the flag array the last badge read saw (trainer flags live there too)
   flags: Uint8Array | null;
+  // Gen 3: where the battle copies are (they do not move once found), and
+  // when to look again if a search came too early (the opponent's team is
+  // written a few frames before the battle copies)
+  battleAt: number | null;
+  battleRetryAt: number;
   // Gen 3: when to look for the save block's copy of the team again (the
   // badge flags' anchor), while none is known
   badgeRetryAt: number;
@@ -136,6 +144,8 @@ function fresh(target: string, client: MemoryClient): Live {
     playerId: null,
     badgeRead: null,
     flags: null,
+    battleAt: null,
+    battleRetryAt: 0,
     badgeRetryAt: 0,
     box: new Map(),
     cursor: { region: 0, offset: 0 },
@@ -202,6 +212,7 @@ async function poll(source: { runId: number; player: Player; stateJson: string; 
     return null;
   }
   await readBoxSlice(l);
+  if (profile.generation === 3) await readFight(l, source);
   // Gen 3 finds its badge flags through the save block's copy of the team,
   // which exists only after the first save: look again now and then
   if (profile.generation === 3 && !l.badgeRead && Date.now() >= l.badgeRetryAt) {
@@ -383,6 +394,45 @@ async function anchorGen3BadgesFresh(l: Live, party: GameMon[]): Promise<void> {
     anchorGen3Badges(l, mem, base, windows, player);
     if (l.badgeRead) return;
   }
+}
+
+// Gen 3: the opponent of a fight going on, for Kampf & Fang (battle.ts).
+// The opponent's team sits beside the player's; the battle copies are looked
+// for (a 256 KB search) until found, at most every BATTLE_RETRY_MS, then read
+// each round.
+const BATTLE_RETRY_MS = 10_000;
+async function readFight(l: Live, source: { runId: number; player: Player }): Promise<void> {
+  const profile = l.profile!;
+  const span = battleSpan(profile.engine);
+  const playerId = l.playerId ? parseInt(l.playerId, 16) : NaN;
+  if (span === null || l.partyAddress === null || Number.isNaN(playerId)) return;
+  const enemyAt = profile.playerPartyFirst ? l.partyAddress + 600 : l.partyAddress - 600;
+  const [enemy, own] = await Promise.all([l.client.read(enemyAt, 600), l.client.read(l.partyAddress, 600)]);
+  if (!enemy || !own) return;
+  const pids = (mem: Uint8Array) =>
+    Array.from({ length: 6 }, (_, i) => mem.subarray(i * GEN3_PARTY_SIZE, (i + 1) * GEN3_PARTY_SIZE))
+      .filter((slot) => decodeGen3Mon(slot) !== null)
+      .map((slot) => new DataView(slot.buffer, slot.byteOffset, 4).getUint32(0, true));
+  const enemyPids = pids(enemy);
+  let opponent: Opponent | null = null;
+  if (enemyPids.length > 0) {
+    if (l.battleAt === null && Date.now() >= l.battleRetryAt) {
+      l.battleRetryAt = Date.now() + BATTLE_RETRY_MS;
+      for (const [base, length] of profile.regions) {
+        const mem = await l.client.read(base, length);
+        const at = mem ? findBattleMons(mem, base, enemyPids, pids(own)) : null;
+        if (at !== null) {
+          l.battleAt = at;
+          break;
+        }
+      }
+    }
+    if (l.battleAt !== null) {
+      const battle = await l.client.read(l.battleAt, span);
+      opponent = battle ? readOpponent(battle, profile.engine, enemyPids, playerId) : null;
+    }
+  }
+  if (setOpponent(source.runId, source.player, opponent)) publishChange(source.runId);
 }
 
 async function readBoxSlice(l: Live): Promise<void> {
