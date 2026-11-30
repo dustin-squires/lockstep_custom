@@ -89,6 +89,10 @@ export type Trainer = {
   // A multi battle: who fights alongside this trainer (their team is a
   // trainer of its own on the same route).
   partner?: LooseNames;
+  // The game's own trainer number: "defeated" is the flag TRAINER_FLAGS_START
+  // + this, which the auto-tracking reads (src/lib/sync). Only in packs
+  // generated from the games' data.
+  gameTrainerId?: number;
   team: TrainerMon[];
 };
 

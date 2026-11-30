@@ -32,7 +32,8 @@
       "stun-spore"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 36
   },
   {
    "name": {
@@ -57,7 +58,8 @@
      ],
      "item": "oran-berry"
     }
-   ]
+   ],
+   "gameTrainerId": 293
   },
   {
    "name": {
@@ -94,7 +96,8 @@
       "tackle"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 336
   },
   {
    "name": {
@@ -129,7 +132,8 @@
       "helping-hand"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 481
   },
   {
    "name": {
@@ -153,7 +157,8 @@
       "pound"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 520
   },
   {
    "name": {
@@ -177,7 +182,8 @@
       "scratch"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 523
   },
   {
    "name": {
@@ -201,7 +207,8 @@
       "tackle"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 526
   },
   {
    "name": {
@@ -225,7 +232,8 @@
       "pound"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 529
   },
   {
    "name": {
@@ -249,7 +257,8 @@
       "scratch"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 532
   },
   {
    "name": {
@@ -273,7 +282,8 @@
       "tackle"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 535
   },
   {
    "name": {
@@ -297,7 +307,8 @@
       "sonic-boom"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 702
   },
   {
    "name": {
@@ -321,7 +332,8 @@
       "vital-throw"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 703
   },
   {
    "name": {
@@ -344,7 +356,8 @@
       "constrict"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 735
   },
   {
    "name": {
@@ -368,7 +381,8 @@
       "rollout"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 736
   }
  ],
  "4": [
@@ -392,7 +406,8 @@
       "howl"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 318
   },
   {
    "name": {
@@ -422,7 +437,8 @@
       "peck"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 333
   },
   {
    "name": {
@@ -452,7 +468,8 @@
       "tackle"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 603
   },
   {
    "name": {
@@ -482,7 +499,8 @@
       "tackle"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 615
   }
  ],
  "7": [
@@ -508,7 +526,8 @@
      ],
      "item": "nugget"
     }
-   ]
+   ],
+   "gameTrainerId": 114
   },
   {
    "name": {
@@ -532,7 +551,8 @@
      ],
      "item": "nugget"
     }
-   ]
+   ],
+   "gameTrainerId": 136
   },
   {
    "name": {
@@ -564,7 +584,8 @@
       "growth"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 319
   },
   {
    "name": {
@@ -599,7 +620,8 @@
       "splash"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 337
   },
   {
    "name": {
@@ -630,7 +652,8 @@
       "growl"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 483
   },
   {
    "name": {
@@ -666,7 +689,8 @@
       "ember"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 592
   },
   {
    "name": {
@@ -702,7 +726,8 @@
       "quick-attack"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 593
   },
   {
    "name": {
@@ -737,7 +762,8 @@
       "bide"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 599
   },
   {
    "name": {
@@ -773,7 +799,8 @@
       "quick-attack"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 600
   },
   {
    "name": {
@@ -803,7 +830,8 @@
       "tackle"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 604
   },
   {
    "name": {
@@ -824,7 +852,8 @@
       "splash"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 696
   },
   {
    "name": {
@@ -860,7 +889,8 @@
       "ember"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 768
   },
   {
    "name": {
@@ -895,7 +925,8 @@
       "bide"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 769
   }
  ],
  "8": [
@@ -920,7 +951,8 @@
       "sand-attack"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 10
   },
   {
    "name": {
@@ -966,7 +998,8 @@
       "tackle"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 616
   },
   {
    "name": {
@@ -998,7 +1031,8 @@
       "leech-life"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 621
   }
  ],
  "24": [
@@ -1022,7 +1056,8 @@
       "confusion"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 273
   },
   {
    "name": {
@@ -1045,7 +1080,8 @@
       "stun-spore"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 280
   },
   {
    "name": {
@@ -1068,7 +1104,8 @@
       "focus-energy"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 322
   },
   {
    "name": {
@@ -1091,7 +1128,8 @@
       "tail-whip"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 605
   },
   {
    "name": {
@@ -1123,7 +1161,8 @@
       "leech-life"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 617
   },
   {
    "name": {
@@ -1146,7 +1185,8 @@
       "mud-sport"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 631
   },
   {
    "name": {
@@ -1178,7 +1218,8 @@
       "howl"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 694
   },
   {
    "name": {
@@ -1211,7 +1252,8 @@
      ],
      "item": "nugget"
     }
-   ]
+   ],
+   "gameTrainerId": 695
   },
   {
    "name": {
@@ -1243,7 +1285,8 @@
       "mud-sport"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 753
   },
   {
    "name": {
@@ -1275,7 +1318,8 @@
       "absorb"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 754
   }
  ],
  "47": [
@@ -1300,7 +1344,8 @@
       "sand-attack"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 16
   },
   {
    "name": {
@@ -1344,7 +1389,8 @@
       "karate-chop"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 635
   }
  ],
  "48": [
@@ -1370,7 +1416,8 @@
       "karate-chop"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 179
   },
   {
    "name": {
@@ -1416,7 +1463,8 @@
      ],
      "item": "sitrus-berry"
     }
-   ]
+   ],
+   "gameTrainerId": 266
   },
   {
    "name": {
@@ -1440,7 +1488,8 @@
       "detect"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 425
   },
   {
    "name": {
@@ -1464,7 +1513,8 @@
       "detect"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 426
   },
   {
    "name": {
@@ -1488,7 +1538,8 @@
       "karate-chop"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 572
   },
   {
    "name": {
@@ -1512,7 +1563,8 @@
       "detect"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 573
   },
   {
    "name": {
@@ -1536,7 +1588,8 @@
       "vital-throw"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 574
   }
  ],
  "6": [
@@ -1561,7 +1614,8 @@
       "wing-attack"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 71
   },
   {
    "name": {
@@ -1584,7 +1638,8 @@
       "focus-punch"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 72
   },
   {
    "name": {
@@ -1608,7 +1663,8 @@
      ],
      "item": "sitrus-berry"
     }
-   ]
+   ],
+   "gameTrainerId": 73
   },
   {
    "name": {
@@ -1630,7 +1686,8 @@
       "slash"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 74
   },
   {
    "name": {
@@ -1652,7 +1709,8 @@
       "shock-wave"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 89
   },
   {
    "name": {
@@ -1675,7 +1733,8 @@
       "shadow-ball"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 90
   },
   {
    "name": {
@@ -1697,7 +1756,8 @@
       "slash"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 91
   },
   {
    "name": {
@@ -1753,7 +1813,8 @@
      ],
      "item": "sitrus-berry"
     }
-   ]
+   ],
+   "gameTrainerId": 269
   }
  ],
  "11": [
@@ -1789,7 +1850,8 @@
       "poison-sting"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 46
   },
   {
    "name": {
@@ -1813,7 +1875,8 @@
       "crunch"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 151
   },
   {
    "name": {
@@ -1837,7 +1900,8 @@
       "bubble-beam"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 152
   },
   {
    "name": {
@@ -1871,7 +1935,8 @@
       "astonish"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 441
   },
   {
    "name": {
@@ -1895,7 +1960,8 @@
       "bubble-beam"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 442
   },
   {
    "name": {
@@ -1929,7 +1995,8 @@
       "slash"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 737
   },
   {
    "name": {
@@ -1963,7 +2030,8 @@
       "mist"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 738
   }
  ],
  "13": [
@@ -1999,7 +2067,8 @@
       "acid"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 153
   },
   {
    "name": {
@@ -2035,7 +2104,8 @@
       "splash"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 339
   },
   {
    "name": {
@@ -2057,7 +2127,8 @@
       "supersonic"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 340
   },
   {
    "name": {
@@ -2081,7 +2152,8 @@
       "astonish"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 443
   }
  ],
  "14": [
@@ -2127,7 +2199,8 @@
       "acid"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 154
   },
   {
    "name": {
@@ -2151,7 +2224,8 @@
       "crunch"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 155
   },
   {
    "name": {
@@ -2185,7 +2259,8 @@
       "flail"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 444
   },
   {
    "name": {
@@ -2209,7 +2284,8 @@
       "flail"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 445
   },
   {
    "name": {
@@ -2244,7 +2320,8 @@
       "bubble-beam"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 692
   },
   {
    "name": {
@@ -2268,7 +2345,8 @@
       "swift"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 739
   }
  ],
  "16": [
@@ -2304,7 +2382,8 @@
       "bubble"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 57
   },
   {
    "name": {
@@ -2328,7 +2407,8 @@
       "bubble-beam"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 58
   },
   {
    "name": {
@@ -2352,7 +2432,8 @@
       "bubble-beam"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 59
   },
   {
    "name": {
@@ -2376,7 +2457,8 @@
       "surf"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 64
   },
   {
    "name": {
@@ -2410,7 +2492,8 @@
       "water-gun"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 65
   },
   {
    "name": {
@@ -2444,7 +2527,8 @@
       "crunch"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 158
   },
   {
    "name": {
@@ -2478,7 +2562,8 @@
       "bubble-beam"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 345
   },
   {
    "name": {
@@ -2522,7 +2607,8 @@
       "flail"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 448
   },
   {
    "name": {
@@ -2554,7 +2640,8 @@
       "focus-energy"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 490
   },
   {
    "name": {
@@ -2578,7 +2665,8 @@
       "wing-attack"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 491
   },
   {
    "name": {
@@ -2618,7 +2706,8 @@
       "supersonic"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 493
   },
   {
    "name": {
@@ -2642,7 +2731,8 @@
       "supersonic"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 647
   },
   {
    "name": {
@@ -2677,7 +2767,8 @@
       "stun-spore"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 680
   },
   {
    "name": {
@@ -2701,7 +2792,8 @@
       "water-gun"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 697
   },
   {
    "name": {
@@ -2733,7 +2825,8 @@
       "constrict"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 698
   },
   {
    "name": {
@@ -2767,7 +2860,8 @@
       "agility"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 742
   }
  ],
  "50": [
@@ -2793,7 +2887,8 @@
       "focus-energy"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 20
   },
   {
    "name": {
@@ -2826,7 +2921,8 @@
       "focus-energy"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 21
   },
   {
    "name": {
@@ -2851,7 +2947,8 @@
      ],
      "item": "nugget"
     }
-   ]
+   ],
+   "gameTrainerId": 119
   },
   {
    "name": {
@@ -2876,7 +2973,8 @@
      ],
      "item": "nugget"
     }
-   ]
+   ],
+   "gameTrainerId": 138
   },
   {
    "name": {
@@ -2910,7 +3008,8 @@
       "bite"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 255
   },
   {
    "name": {
@@ -2934,7 +3033,8 @@
       "taunt"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 256
   },
   {
    "name": {
@@ -3014,7 +3114,8 @@
      ],
      "item": "oran-berry"
     }
-   ]
+   ],
+   "gameTrainerId": 294
   },
   {
    "name": {
@@ -3048,7 +3149,8 @@
       "submission"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 494
   },
   {
    "name": {
@@ -3092,7 +3194,8 @@
       "submission"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 495
   },
   {
    "name": {
@@ -3127,7 +3230,8 @@
       "flail"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 641
   }
  ],
  "17": [
@@ -3173,7 +3277,8 @@
       "swagger"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 76
   },
   {
    "name": {
@@ -3207,7 +3312,8 @@
       "confuse-ray"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 77
   },
   {
    "name": {
@@ -3241,7 +3347,8 @@
       "thunder"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 93
   },
   {
    "name": {
@@ -3275,7 +3382,8 @@
       "psychic"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 105
   },
   {
    "name": {
@@ -3309,7 +3417,8 @@
       "revenge"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 188
   },
   {
    "name": {
@@ -3333,7 +3442,8 @@
       "screech"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 215
   },
   {
    "name": {
@@ -3354,7 +3464,8 @@
       "hidden-power"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 232
   },
   {
    "name": {
@@ -3388,7 +3499,8 @@
       "rock-slide"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 237
   },
   {
    "name": {
@@ -3409,7 +3521,8 @@
       "hidden-power"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 243
   },
   {
    "name": {
@@ -3443,7 +3556,8 @@
       "wish"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 248
   },
   {
    "name": {
@@ -3467,7 +3581,8 @@
       "teleport"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 274
   },
   {
    "name": {
@@ -3509,7 +3624,8 @@
       "wing-attack"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 275
   },
   {
    "name": {
@@ -3541,7 +3657,8 @@
       "gust"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 281
   },
   {
    "name": {
@@ -3577,7 +3694,8 @@
      ],
      "item": "oran-berry"
     }
-   ]
+   ],
+   "gameTrainerId": 302
   },
   {
    "name": {
@@ -3611,7 +3729,8 @@
       "sand-attack"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 332
   },
   {
    "name": {
@@ -3645,7 +3764,8 @@
       "howl"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 334
   },
   {
    "name": {
@@ -3695,7 +3815,8 @@
       "rollout"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 341
   },
   {
    "name": {
@@ -3735,7 +3856,8 @@
       "supersonic"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 351
   },
   {
    "name": {
@@ -3769,7 +3891,8 @@
       "supersonic"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 352
   },
   {
    "name": {
@@ -3793,7 +3916,8 @@
       "sonic-boom"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 353
   },
   {
    "name": {
@@ -3817,7 +3941,8 @@
       "sonic-boom"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 358
   },
   {
    "name": {
@@ -3859,7 +3984,8 @@
       "tackle"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 359
   },
   {
    "name": {
@@ -3903,7 +4029,8 @@
       "wish"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 407
   },
   {
    "name": {
@@ -3927,7 +4054,8 @@
       "mind-reader"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 428
   },
   {
    "name": {
@@ -3951,7 +4079,8 @@
       "mach-punch"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 429
   },
   {
    "name": {
@@ -3985,7 +4114,8 @@
       "safeguard"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 473
   },
   {
    "name": {
@@ -4019,7 +4149,8 @@
       "nature-power"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 512
   },
   {
    "name": {
@@ -4065,7 +4196,8 @@
       "pursuit"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 521
   },
   {
    "name": {
@@ -4111,7 +4243,8 @@
       "peck"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 524
   },
   {
    "name": {
@@ -4157,7 +4290,8 @@
       "foresight"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 527
   },
   {
    "name": {
@@ -4203,7 +4337,8 @@
       "pursuit"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 530
   },
   {
    "name": {
@@ -4249,7 +4384,8 @@
       "peck"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 533
   },
   {
    "name": {
@@ -4295,7 +4431,8 @@
       "foresight"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 536
   },
   {
    "name": {
@@ -4319,7 +4456,8 @@
       "spikes"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 554
   },
   {
    "name": {
@@ -4353,7 +4491,8 @@
       "sweet-scent"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 561
   },
   {
    "name": {
@@ -4377,7 +4516,8 @@
       "stun-spore"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 611
   },
   {
    "name": {
@@ -4421,7 +4561,8 @@
       "water-gun"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 612
   },
   {
    "name": {
@@ -4465,7 +4606,8 @@
       "self-destruct"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 630
   },
   {
    "name": {
@@ -4501,7 +4643,8 @@
      ],
      "item": "oran-berry"
     }
-   ]
+   ],
+   "gameTrainerId": 699
   },
   {
    "name": {
@@ -4534,7 +4677,8 @@
       "screech"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 700
   },
   {
    "name": {
@@ -4558,7 +4702,8 @@
       "supersonic"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 701
   },
   {
    "name": {
@@ -4582,7 +4727,8 @@
       "safeguard"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 848
   },
   {
    "name": {
@@ -4616,7 +4762,8 @@
       "psychic"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 849
   },
   {
    "name": {
@@ -4640,7 +4787,8 @@
       "safeguard"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 850
   }
  ],
  "59": [
@@ -4675,7 +4823,8 @@
       "screech"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 191
   },
   {
    "name": {
@@ -4709,7 +4858,8 @@
       "sonic-boom"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 194
   },
   {
    "name": {
@@ -4765,7 +4915,8 @@
      ],
      "item": "sitrus-berry"
     }
-   ]
+   ],
+   "gameTrainerId": 267
   },
   {
    "name": {
@@ -4799,7 +4950,8 @@
       "pound"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 323
   },
   {
    "name": {
@@ -4833,7 +4985,8 @@
       "meditate"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 649
   },
   {
    "name": {
@@ -4858,7 +5011,8 @@
       "teleport"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 656
   },
   {
    "name": {
@@ -4890,7 +5044,8 @@
       "confuse-ray"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 802
   }
  ],
  "25": [
@@ -4922,7 +5077,8 @@
       "gust"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 227
   },
   {
    "name": {
@@ -4956,7 +5112,8 @@
       "arm-thrust"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 287
   },
   {
    "name": {
@@ -4980,7 +5137,8 @@
       "fury-attack"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 364
   },
   {
    "name": {
@@ -5004,7 +5162,8 @@
       "fury-attack"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 369
   },
   {
    "name": {
@@ -5076,7 +5235,8 @@
       "arm-thrust"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 538
   },
   {
    "name": {
@@ -5148,7 +5308,8 @@
       "supersonic"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 545
   },
   {
    "name": {
@@ -5172,7 +5333,8 @@
       "fury-attack"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 755
   },
   {
    "name": {
@@ -5196,7 +5358,8 @@
       "teleport"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 756
   },
   {
    "name": {
@@ -5220,7 +5383,8 @@
       "detect"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 757
   }
  ],
  "20": [
@@ -5246,7 +5410,8 @@
       "nature-power"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 213
   },
   {
    "name": {
@@ -5280,7 +5445,8 @@
       "nature-power"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 471
   },
   {
    "name": {
@@ -5313,7 +5479,8 @@
       "karate-chop"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 626
   },
   {
    "name": {
@@ -5357,7 +5524,8 @@
       "magnitude"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 627
   },
   {
    "name": {
@@ -5390,7 +5558,8 @@
       "rock-throw"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 746
   },
   {
    "name": {
@@ -5424,7 +5593,8 @@
       "mega-drain"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 747
   }
  ],
  "21": [
@@ -5449,7 +5619,8 @@
       "feint-attack"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 326
   },
   {
    "name": {
@@ -5473,7 +5644,8 @@
       "iron-defense"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 327
   },
   {
    "name": {
@@ -5517,7 +5689,8 @@
       "self-destruct"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 419
   },
   {
    "name": {
@@ -5551,7 +5724,8 @@
       "fury-swipes"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 420
   },
   {
    "name": {
@@ -5575,7 +5749,8 @@
       "sunny-day"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 434
   },
   {
    "name": {
@@ -5610,7 +5785,8 @@
       "psybeam"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 677
   },
   {
    "name": {
@@ -5644,7 +5820,8 @@
       "fake-out"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 708
   },
   {
    "name": {
@@ -5678,7 +5855,8 @@
       "double-team"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 709
   },
   {
    "name": {
@@ -5712,7 +5890,8 @@
       "poison-sting"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 710
   },
   {
    "name": {
@@ -5746,7 +5925,8 @@
       "iron-defense"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 711
   }
  ],
  "22": [
@@ -5772,7 +5952,8 @@
       "iron-defense"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 143
   },
   {
    "name": {
@@ -5806,7 +5987,8 @@
       "wing-attack"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 206
   },
   {
    "name": {
@@ -5840,7 +6022,8 @@
       "nature-power"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 214
   },
   {
    "name": {
@@ -5882,7 +6065,8 @@
       "magnitude"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 338
   },
   {
    "name": {
@@ -5906,7 +6090,8 @@
       "magnitude"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 342
   },
   {
    "name": {
@@ -5940,7 +6125,8 @@
       "nature-power"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 472
   },
   {
    "name": {
@@ -5974,7 +6160,8 @@
       "karate-chop"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 628
   },
   {
    "name": {
@@ -6007,7 +6194,8 @@
       "ember"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 629
   },
   {
    "name": {
@@ -6042,7 +6230,8 @@
       "rock-throw"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 679
   },
   {
    "name": {
@@ -6076,7 +6265,8 @@
       "rollout"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 712
   },
   {
    "name": {
@@ -6100,7 +6290,8 @@
       "magnitude"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 713
   },
   {
    "name": {
@@ -6124,7 +6315,8 @@
       "fake-out"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 714
   }
  ],
  "52": [
@@ -6160,7 +6352,8 @@
       "dragon-breath"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 392
   },
   {
    "name": {
@@ -6195,7 +6388,8 @@
       "belly-drum"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 681
   },
   {
    "name": {
@@ -6271,7 +6465,8 @@
      ],
      "item": "sitrus-berry"
     }
-   ]
+   ],
+   "gameTrainerId": 804
   }
  ],
  "23": [
@@ -6307,7 +6502,8 @@
       "revenge"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 182
   },
   {
    "name": {
@@ -6331,7 +6527,8 @@
       "seismic-toss"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 183
   },
   {
    "name": {
@@ -6355,7 +6552,8 @@
       "whirlwind"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 307
   },
   {
    "name": {
@@ -6389,7 +6587,8 @@
       "vital-throw"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 427
   },
   {
    "name": {
@@ -6423,7 +6622,8 @@
       "poison-tail"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 513
   },
   {
    "name": {
@@ -6457,7 +6657,8 @@
       "rage"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 748
   },
   {
    "name": {
@@ -6491,7 +6692,8 @@
       "encore"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 749
   },
   {
    "name": {
@@ -6525,7 +6727,8 @@
       "psychic"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 750
   },
   {
    "name": {
@@ -6559,7 +6762,8 @@
       "whirlwind"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 751
   },
   {
    "name": {
@@ -6593,7 +6797,8 @@
       "psybeam"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 752
   }
  ],
  "53": [
@@ -6619,7 +6824,8 @@
       "self-destruct"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 1
   },
   {
    "name": {
@@ -6643,7 +6849,8 @@
       "bubble-beam"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 124
   },
   {
    "name": {
@@ -6667,7 +6874,8 @@
       "mega-drain"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 125
   },
   {
    "name": {
@@ -6691,7 +6899,8 @@
       "magnitude"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 126
   },
   {
    "name": {
@@ -6715,7 +6924,8 @@
       "magnitude"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 146
   },
   {
    "name": {
@@ -6749,7 +6959,8 @@
       "double-team"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 216
   },
   {
    "name": {
@@ -6773,7 +6984,8 @@
       "mega-drain"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 217
   },
   {
    "name": {
@@ -6807,7 +7019,8 @@
       "fake-out"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 313
   },
   {
    "name": {
@@ -6851,7 +7064,8 @@
       "fury-attack"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 474
   },
   {
    "name": {
@@ -6875,7 +7089,8 @@
       "thunder-wave"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 566
   },
   {
    "name": {
@@ -6909,7 +7124,8 @@
       "magnitude"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 570
   },
   {
    "name": {
@@ -6933,7 +7149,8 @@
       "bite"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 579
   },
   {
    "name": {
@@ -6987,7 +7204,8 @@
       "wing-attack"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 597
   },
   {
    "name": {
@@ -7032,7 +7250,8 @@
       "focus-energy"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 602
   },
   {
    "name": {
@@ -7066,7 +7285,8 @@
       "self-destruct"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 632
   }
  ],
  "55": [
@@ -7124,7 +7344,8 @@
      ],
      "item": "white-herb"
     }
-   ]
+   ],
+   "gameTrainerId": 268
   }
  ],
  "18": [
@@ -7150,7 +7371,8 @@
       "poison-sting"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 44
   },
   {
    "name": {
@@ -7194,7 +7416,8 @@
       "vital-throw"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 78
   },
   {
    "name": {
@@ -7237,7 +7460,8 @@
       "mega-drain"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 94
   },
   {
    "name": {
@@ -7261,7 +7485,8 @@
       "seismic-toss"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 189
   },
   {
    "name": {
@@ -7285,7 +7510,8 @@
       "slash"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 211
   },
   {
    "name": {
@@ -7329,7 +7555,8 @@
       "rock-tomb"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 212
   },
   {
    "name": {
@@ -7353,7 +7580,8 @@
       "poison-sting"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 218
   },
   {
    "name": {
@@ -7389,7 +7617,8 @@
      ],
      "item": "oran-berry"
     }
-   ]
+   ],
+   "gameTrainerId": 292
   },
   {
    "name": {
@@ -7414,7 +7643,8 @@
      ],
      "item": "oran-berry"
     }
-   ]
+   ],
+   "gameTrainerId": 299
   },
   {
    "name": {
@@ -7438,7 +7668,8 @@
       "detect"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 312
   },
   {
    "name": {
@@ -7472,7 +7703,8 @@
       "rock-tomb"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 469
   },
   {
    "name": {
@@ -7506,7 +7738,8 @@
       "defense-curl"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 470
   },
   {
    "name": {
@@ -7540,7 +7773,8 @@
       "rollout"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 476
   },
   {
    "name": {
@@ -7583,7 +7817,8 @@
       "ember"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 606
   },
   {
    "name": {
@@ -7607,7 +7842,8 @@
       "poison-sting"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 704
   },
   {
    "name": {
@@ -7631,7 +7867,8 @@
       "mega-drain"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 705
   },
   {
    "name": {
@@ -7655,7 +7892,8 @@
       "mega-drain"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 706
   },
   {
    "name": {
@@ -7678,7 +7916,8 @@
       "ember"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 707
   },
   {
    "name": {
@@ -7712,7 +7951,8 @@
       "fake-out"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 743
   },
   {
    "name": {
@@ -7746,7 +7986,8 @@
       "poison-sting"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 744
   },
   {
    "name": {
@@ -7780,7 +8021,8 @@
       "fake-out"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 745
   }
  ],
  "10": [
@@ -7828,7 +8070,8 @@
      ],
      "item": "oran-berry"
     }
-   ]
+   ],
+   "gameTrainerId": 265
   },
   {
    "name": {
@@ -7849,7 +8092,8 @@
       "tackle"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 320
   },
   {
    "name": {
@@ -7881,7 +8125,8 @@
       "mud-sport"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 321
   },
   {
    "name": {
@@ -7913,7 +8158,8 @@
       "mud-sport"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 571
   }
  ],
  "26": [
@@ -7959,7 +8205,8 @@
       "stun-spore"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 37
   },
   {
    "name": {
@@ -7993,7 +8240,8 @@
       "howl"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 196
   },
   {
    "name": {
@@ -8027,7 +8275,8 @@
       "crunch"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 343
   },
   {
    "name": {
@@ -8050,7 +8299,8 @@
       "constrict"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 344
   },
   {
    "name": {
@@ -8074,7 +8324,8 @@
       "mist"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 398
   },
   {
    "name": {
@@ -8108,7 +8359,8 @@
       "double-team"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 408
   },
   {
    "name": {
@@ -8152,7 +8404,8 @@
       "howl"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 715
   }
  ],
  "27": [
@@ -8222,7 +8475,8 @@
       "crunch"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 18
   },
   {
    "name": {
@@ -8266,7 +8520,8 @@
       "crunch"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 19
   },
   {
    "name": {
@@ -8290,7 +8545,8 @@
       "screech"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 26
   },
   {
    "name": {
@@ -8325,7 +8581,8 @@
       "swagger"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 32
   },
   {
    "name": {
@@ -8349,7 +8606,8 @@
       "bubble-beam"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 223
   },
   {
    "name": {
@@ -8389,7 +8647,8 @@
       "mega-drain"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 224
   },
   {
    "name": {
@@ -8429,7 +8688,8 @@
       "whirlwind"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 225
   },
   {
    "name": {
@@ -8495,7 +8755,8 @@
      ],
      "item": "oran-berry"
     }
-   ]
+   ],
+   "gameTrainerId": 270
   },
   {
    "name": {
@@ -8529,7 +8790,8 @@
       "sweet-scent"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 399
   },
   {
    "name": {
@@ -8553,7 +8815,8 @@
       "double-team"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 400
   },
   {
    "name": {
@@ -8597,7 +8860,8 @@
       "whirlwind"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 401
   },
   {
    "name": {
@@ -8621,7 +8885,8 @@
       "air-cutter"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 402
   },
   {
    "name": {
@@ -8655,7 +8920,8 @@
       "protect"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 404
   },
   {
    "name": {
@@ -8679,7 +8945,8 @@
       "swords-dance"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 415
   },
   {
    "name": {
@@ -8713,7 +8980,8 @@
       "smokescreen"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 416
   },
   {
    "name": {
@@ -8759,7 +9027,8 @@
       "leaf-blade"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 522
   },
   {
    "name": {
@@ -8805,7 +9074,8 @@
       "bulk-up"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 525
   },
   {
    "name": {
@@ -8851,7 +9121,8 @@
       "take-down"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 528
   },
   {
    "name": {
@@ -8897,7 +9168,8 @@
       "leaf-blade"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 531
   },
   {
    "name": {
@@ -8943,7 +9215,8 @@
       "bulk-up"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 534
   },
   {
    "name": {
@@ -8989,7 +9262,8 @@
       "take-down"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 537
   },
   {
    "name": {
@@ -9013,7 +9287,8 @@
       "mach-punch"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 552
   },
   {
    "name": {
@@ -9047,7 +9322,8 @@
       "magical-leaf"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 559
   },
   {
    "name": {
@@ -9115,7 +9391,8 @@
       "swords-dance"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 618
   },
   {
    "name": {
@@ -9149,7 +9426,8 @@
       "encore"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 619
   },
   {
    "name": {
@@ -9173,7 +9451,8 @@
       "swords-dance"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 620
   },
   {
    "name": {
@@ -9207,7 +9486,8 @@
       "smokescreen"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 651
   },
   {
    "name": {
@@ -9241,7 +9521,8 @@
       "teleport"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 654
   },
   {
    "name": {
@@ -9285,7 +9566,8 @@
       "safeguard"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 655
   },
   {
    "name": {
@@ -9335,7 +9617,8 @@
       "crunch"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 693
   },
   {
    "name": {
@@ -9359,7 +9642,8 @@
       "odor-sleuth"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 759
   },
   {
    "name": {
@@ -9393,7 +9677,8 @@
       "focus-energy"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 760
   },
   {
    "name": {
@@ -9417,7 +9702,8 @@
       "flail"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 761
   },
   {
    "name": {
@@ -9441,7 +9727,8 @@
       "whirlwind"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 803
   }
  ],
  "30": [
@@ -9487,7 +9774,8 @@
       "poison-sting"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 45
   },
   {
    "name": {
@@ -9511,7 +9799,8 @@
       "feint-attack"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 95
   },
   {
    "name": {
@@ -9555,7 +9844,8 @@
       "bubble-beam"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 226
   },
   {
    "name": {
@@ -9589,7 +9879,8 @@
       "teleport"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 405
   },
   {
    "name": {
@@ -9613,7 +9904,8 @@
       "mist"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 406
   },
   {
    "name": {
@@ -9647,7 +9939,8 @@
       "water-pulse"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 435
   },
   {
    "name": {
@@ -9671,7 +9964,8 @@
       "water-pulse"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 436
   },
   {
    "name": {
@@ -9715,7 +10009,8 @@
       "fury-swipes"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 553
   },
   {
    "name": {
@@ -9759,7 +10054,8 @@
       "torment"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 560
   },
   {
    "name": {
@@ -9793,7 +10089,8 @@
       "swords-dance"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 652
   },
   {
    "name": {
@@ -9827,7 +10124,8 @@
       "smokescreen"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 653
   },
   {
    "name": {
@@ -9850,7 +10148,8 @@
       "thunder-wave"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 762
   },
   {
    "name": {
@@ -9884,7 +10183,8 @@
       "knock-off"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 763
   }
  ],
  "33": [
@@ -9920,7 +10220,8 @@
       "pound"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 11
   },
   {
    "name": {
@@ -9954,7 +10255,8 @@
       "spite"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 107
   },
   {
    "name": {
@@ -9988,7 +10290,8 @@
       "crunch"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 127
   },
   {
    "name": {
@@ -10012,7 +10315,8 @@
       "odor-sleuth"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 254
   },
   {
    "name": {
@@ -10047,7 +10351,8 @@
       "feint-attack"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 286
   },
   {
    "name": {
@@ -10072,7 +10377,8 @@
      ],
      "item": "oran-berry"
     }
-   ]
+   ],
+   "gameTrainerId": 300
   },
   {
    "name": {
@@ -10106,7 +10412,8 @@
       "whirlwind"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 764
   },
   {
    "name": {
@@ -10180,7 +10487,8 @@
       "focus-energy"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 765
   },
   {
    "name": {
@@ -10254,7 +10562,8 @@
       "encore"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 766
   },
   {
    "name": {
@@ -10288,7 +10597,8 @@
       "endure"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 767
   }
  ],
  "63": [
@@ -10364,7 +10674,8 @@
       "endeavor"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 9
   },
   {
    "name": {
@@ -10388,7 +10699,8 @@
       "air-cutter"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 23
   },
   {
    "name": {
@@ -10412,7 +10724,8 @@
       "take-down"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 24
   },
   {
    "name": {
@@ -10446,7 +10759,8 @@
       "screech"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 25
   },
   {
    "name": {
@@ -10470,7 +10784,8 @@
       "knock-off"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 31
   },
   {
    "name": {
@@ -10494,7 +10809,8 @@
       "magic-coat"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 35
   },
   {
    "name": {
@@ -10518,7 +10834,8 @@
       "feint-attack"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 108
   },
   {
    "name": {
@@ -10542,7 +10859,8 @@
       "will-o-wisp"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 109
   },
   {
    "name": {
@@ -10566,7 +10884,8 @@
       "rock-blast"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 145
   },
   {
    "name": {
@@ -10590,7 +10909,8 @@
       "knock-off"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 190
   },
   {
    "name": {
@@ -10634,7 +10954,8 @@
       "psychic"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 236
   },
   {
    "name": {
@@ -10678,7 +10999,8 @@
       "recover"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 247
   },
   {
    "name": {
@@ -10702,7 +11024,8 @@
       "mirror-coat"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 475
   },
   {
    "name": {
@@ -10736,7 +11059,8 @@
       "confuse-ray"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 569
   },
   {
    "name": {
@@ -10771,7 +11095,8 @@
       "roar"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 640
   }
  ],
  "64": [
@@ -10818,7 +11143,8 @@
       "earthquake"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 601
   },
   {
    "name": {
@@ -10924,7 +11250,8 @@
       "confuse-ray"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 719
   },
   {
    "name": {
@@ -10958,7 +11285,8 @@
       "focus-energy"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 720
   },
   {
    "name": {
@@ -11277,7 +11605,8 @@
       "rock-slide"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 732
   }
  ],
  "35": [
@@ -11313,7 +11642,8 @@
       "teleport"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 12
   },
   {
    "name": {
@@ -11347,7 +11677,8 @@
       "crunch"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 13
   },
   {
    "name": {
@@ -11381,7 +11712,8 @@
       "revenge"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 29
   },
   {
    "name": {
@@ -11415,7 +11747,8 @@
       "acid"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 39
   },
   {
    "name": {
@@ -11479,7 +11812,8 @@
       "swagger"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 75
   },
   {
    "name": {
@@ -11523,7 +11857,8 @@
       "protect"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 92
   },
   {
    "name": {
@@ -11557,7 +11892,8 @@
       "spite"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 106
   },
   {
    "name": {
@@ -11591,7 +11927,8 @@
       "stomp"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 195
   },
   {
    "name": {
@@ -11615,7 +11952,8 @@
       "cosmic-power"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 238
   },
   {
    "name": {
@@ -11649,7 +11987,8 @@
       "psywave"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 249
   },
   {
    "name": {
@@ -11684,7 +12023,8 @@
       "psybeam"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 484
   },
   {
    "name": {
@@ -11708,7 +12048,8 @@
       "swords-dance"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 503
   },
   {
    "name": {
@@ -11732,7 +12073,8 @@
       "sludge-bomb"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 504
   },
   {
    "name": {
@@ -11756,7 +12098,8 @@
       "solar-beam"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 505
   },
   {
    "name": {
@@ -11780,7 +12123,8 @@
       "revenge"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 539
   }
  ],
  "67": [
@@ -11838,7 +12182,8 @@
       "leaf-blade"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 661
   },
   {
    "name": {
@@ -11894,7 +12239,8 @@
       "quick-attack"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 662
   },
   {
    "name": {
@@ -11950,7 +12296,8 @@
       "take-down"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 663
   },
   {
    "name": {
@@ -12006,7 +12353,8 @@
       "leaf-blade"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 664
   },
   {
    "name": {
@@ -12062,7 +12410,8 @@
       "quick-attack"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 665
   },
   {
    "name": {
@@ -12118,7 +12467,8 @@
       "take-down"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 666
   }
  ],
  "66": [
@@ -12144,7 +12494,8 @@
       "scary-face"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 2
   },
   {
    "name": {
@@ -12178,7 +12529,8 @@
       "take-down"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 3
   },
   {
    "name": {
@@ -12309,7 +12661,8 @@
       "confuse-ray"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 30
   },
   {
    "name": {
@@ -12343,7 +12696,8 @@
       "air-cutter"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 192
   },
   {
    "name": {
@@ -12393,7 +12747,8 @@
       "leer"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 15
   },
   {
    "name": {
@@ -12427,7 +12782,8 @@
       "quick-attack"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 159
   },
   {
    "name": {
@@ -12451,7 +12807,8 @@
       "take-down"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 160
   },
   {
    "name": {
@@ -12485,7 +12842,8 @@
       "mist"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 174
   },
   {
    "name": {
@@ -12509,7 +12867,8 @@
       "mist"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 449
   },
   {
    "name": {
@@ -12533,7 +12892,8 @@
       "double-edge"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 450
   },
   {
    "name": {
@@ -12557,7 +12917,8 @@
       "minimize"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 595
   },
   {
    "name": {
@@ -12592,7 +12953,8 @@
       "take-down"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 687
   }
  ],
  "68": [
@@ -12618,7 +12980,8 @@
       "amnesia"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 22
   },
   {
    "name": {
@@ -12662,7 +13025,8 @@
       "take-down"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 116
   },
   {
    "name": {
@@ -12686,7 +13050,8 @@
       "imprison"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 233
   },
   {
    "name": {
@@ -12710,7 +13075,8 @@
       "future-sight"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 234
   },
   {
    "name": {
@@ -12734,7 +13100,8 @@
       "agility"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 235
   },
   {
    "name": {
@@ -12758,7 +13125,8 @@
       "imprison"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 244
   },
   {
    "name": {
@@ -12782,7 +13150,8 @@
       "wish"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 245
   },
   {
    "name": {
@@ -12806,7 +13175,8 @@
       "psychic"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 246
   },
   {
    "name": {
@@ -12863,7 +13233,8 @@
      ],
      "item": "sitrus-berry"
     }
-   ]
+   ],
+   "gameTrainerId": 271
   },
   {
    "name": {
@@ -12907,7 +13278,8 @@
       "air-cutter"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 514
   },
   {
    "name": {
@@ -12931,7 +13303,8 @@
       "high-jump-kick"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 575
   },
   {
    "name": {
@@ -12955,7 +13328,8 @@
       "psychic"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 582
   },
   {
    "name": {
@@ -12979,7 +13353,8 @@
       "psychic"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 583
   },
   {
    "name": {
@@ -13003,7 +13378,8 @@
       "agility"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 584
   },
   {
    "name": {
@@ -13027,7 +13403,8 @@
       "safeguard"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 585
   },
   {
    "name": {
@@ -13061,7 +13438,8 @@
       "scary-face"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 586
   },
   {
    "name": {
@@ -13109,7 +13487,8 @@
       "air-cutter"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 588
   },
   {
    "name": {
@@ -13133,7 +13512,8 @@
       "scary-face"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 589
   },
   {
    "name": {
@@ -13181,7 +13561,8 @@
       "wish"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 591
   },
   {
    "name": {
@@ -13226,7 +13607,8 @@
       "earthquake"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 734
   }
  ],
  "37": [
@@ -13252,7 +13634,8 @@
       "wrap"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 161
   },
   {
    "name": {
@@ -13276,7 +13659,8 @@
       "twister"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 162
   },
   {
    "name": {
@@ -13310,7 +13694,8 @@
       "teleport"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 403
   },
   {
    "name": {
@@ -13334,7 +13719,8 @@
       "attract"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 451
   },
   {
    "name": {
@@ -13358,7 +13744,8 @@
       "fury-attack"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 452
   },
   {
    "name": {
@@ -13392,7 +13779,8 @@
       "vital-throw"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 492
   },
   {
    "name": {
@@ -13426,7 +13814,8 @@
       "vital-throw"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 506
   },
   {
    "name": {
@@ -13461,7 +13850,8 @@
       "earthquake"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 678
   }
  ],
  "39": [
@@ -13497,7 +13887,8 @@
       "minimize"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 374
   },
   {
    "name": {
@@ -13531,7 +13922,8 @@
       "minimize"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 384
   },
   {
    "name": {
@@ -13562,7 +13954,8 @@
       "thief"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 577
   },
   {
    "name": {
@@ -13606,7 +13999,8 @@
       "screech"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 667
   },
   {
    "name": {
@@ -13640,7 +14034,8 @@
       "wrap"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 668
   },
   {
    "name": {
@@ -13680,7 +14075,8 @@
       "twister"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 669
   },
   {
    "name": {
@@ -13704,7 +14100,8 @@
       "vital-throw"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 672
   },
   {
    "name": {
@@ -13738,7 +14135,8 @@
       "steel-wing"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 674
   }
  ],
  "40": [
@@ -13764,7 +14162,8 @@
       "minimize"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 376
   },
   {
    "name": {
@@ -13788,7 +14187,8 @@
       "minimize"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 386
   },
   {
    "name": {
@@ -13812,7 +14212,8 @@
       "fury-attack"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 464
   },
   {
    "name": {
@@ -13836,7 +14237,8 @@
       "wrap"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 578
   },
   {
    "name": {
@@ -13870,7 +14272,8 @@
       "double-edge"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 670
   },
   {
    "name": {
@@ -13904,7 +14307,8 @@
       "sandstorm"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 671
   },
   {
    "name": {
@@ -13948,7 +14352,8 @@
       "mist"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 673
   }
  ],
  "71": [
@@ -13974,7 +14379,8 @@
       "take-down"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 6
   },
   {
    "name": {
@@ -14022,7 +14428,8 @@
       "mean-look"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 8
   },
   {
    "name": {
@@ -14081,7 +14488,8 @@
       "take-down"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 33
   },
   {
    "name": {
@@ -14126,7 +14534,8 @@
       "swagger"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 34
   },
   {
    "name": {
@@ -14160,7 +14569,8 @@
       "air-cutter"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 567
   }
  ],
  "38": [
@@ -14186,7 +14596,8 @@
       "leer"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 163
   },
   {
    "name": {
@@ -14230,7 +14641,8 @@
       "take-down"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 164
   },
   {
    "name": {
@@ -14264,7 +14676,8 @@
       "minimize"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 377
   },
   {
    "name": {
@@ -14288,7 +14701,8 @@
       "minimize"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 383
   },
   {
    "name": {
@@ -14322,7 +14736,8 @@
       "hail"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 453
   },
   {
    "name": {
@@ -14346,7 +14761,8 @@
       "fury-attack"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 454
   },
   {
    "name": {
@@ -14380,7 +14796,8 @@
       "attract"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 459
   },
   {
    "name": {
@@ -14404,7 +14821,8 @@
       "take-down"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 576
   }
  ],
  "72": [
@@ -14442,7 +14860,8 @@
      ],
      "item": "nugget"
     }
-   ]
+   ],
+   "gameTrainerId": 115
   },
   {
    "name": {
@@ -14467,7 +14886,8 @@
      ],
      "item": "nugget"
     }
-   ]
+   ],
+   "gameTrainerId": 118
   },
   {
    "name": {
@@ -14491,7 +14911,8 @@
       "waterfall"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 128
   },
   {
    "name": {
@@ -14515,7 +14936,8 @@
       "double-edge"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 129
   },
   {
    "name": {
@@ -14558,7 +14980,8 @@
       "water-pulse"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 130
   },
   {
    "name": {
@@ -14592,7 +15015,8 @@
       "taunt"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 131
   },
   {
    "name": {
@@ -14658,7 +15082,8 @@
      ],
      "item": "chesto-berry"
     }
-   ]
+   ],
+   "gameTrainerId": 272
   },
   {
    "name": {
@@ -14705,7 +15130,8 @@
      ],
      "item": "oran-berry"
     }
-   ]
+   ],
+   "gameTrainerId": 301
   },
   {
    "name": {
@@ -14741,7 +15167,8 @@
      ],
      "item": "oran-berry"
     }
-   ]
+   ],
+   "gameTrainerId": 502
   },
   {
    "name": {
@@ -14765,7 +15192,8 @@
       "flail"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 613
   },
   {
    "name": {
@@ -14799,7 +15227,8 @@
       "rest"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 614
   }
  ],
  "15": [
@@ -14825,7 +15254,8 @@
       "bubble-beam"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 156
   },
   {
    "name": {
@@ -14849,7 +15279,8 @@
       "crunch"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 157
   },
   {
    "name": {
@@ -14883,7 +15314,8 @@
       "bubble-beam"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 446
   },
   {
    "name": {
@@ -14907,7 +15339,8 @@
       "flail"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 447
   },
   {
    "name": {
@@ -14951,7 +15384,8 @@
       "acid"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 740
   },
   {
    "name": {
@@ -14995,7 +15429,8 @@
       "spark"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 741
   }
  ],
  "78": [
@@ -15021,7 +15456,8 @@
       "bubble-beam"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 66
   },
   {
    "name": {
@@ -15055,7 +15491,8 @@
       "water-gun"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 144
   },
   {
    "name": {
@@ -15089,7 +15526,8 @@
       "odor-sleuth"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 375
   },
   {
    "name": {
@@ -15113,7 +15551,8 @@
       "bubble-beam"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 418
   },
   {
    "name": {
@@ -15147,7 +15586,8 @@
       "revenge"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 496
   },
   {
    "name": {
@@ -15171,7 +15611,8 @@
       "slash"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 547
   },
   {
    "name": {
@@ -15206,7 +15647,8 @@
       "encore"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 642
   }
  ],
  "41": [
@@ -15242,7 +15684,8 @@
       "minimize"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 378
   },
   {
    "name": {
@@ -15276,7 +15719,8 @@
       "minimize"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 387
   },
   {
    "name": {
@@ -15300,7 +15744,8 @@
       "slash"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 580
   },
   {
    "name": {
@@ -15334,7 +15779,8 @@
       "slash"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 675
   },
   {
    "name": {
@@ -15358,7 +15804,8 @@
       "confuse-ray"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 676
   }
  ],
  "42": [
@@ -15384,7 +15831,8 @@
       "leer"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 165
   },
   {
    "name": {
@@ -15418,7 +15866,8 @@
       "mist"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 168
   },
   {
    "name": {
@@ -15452,7 +15901,8 @@
       "hail"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 455
   }
  ],
  "43": [
@@ -15478,7 +15928,8 @@
       "swallow"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 166
   },
   {
    "name": {
@@ -15512,7 +15963,8 @@
       "wrap"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 167
   },
   {
    "name": {
@@ -15536,7 +15988,8 @@
       "hail"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 171
   },
   {
    "name": {
@@ -15560,7 +16013,8 @@
       "minimize"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 385
   },
   {
    "name": {
@@ -15584,7 +16038,8 @@
       "attract"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 456
   },
   {
    "name": {
@@ -15608,7 +16063,8 @@
       "fury-attack"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 457
   },
   {
    "name": {
@@ -15643,7 +16099,8 @@
       "quick-attack"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 686
   }
  ],
  "44": [
@@ -15669,7 +16126,8 @@
       "slash"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 169
   },
   {
    "name": {
@@ -15693,7 +16151,8 @@
       "smelling-salts"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 181
   },
   {
    "name": {
@@ -15760,7 +16219,8 @@
       "twister"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 350
   },
   {
    "name": {
@@ -15784,7 +16244,8 @@
       "double-edge"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 458
   },
   {
    "name": {
@@ -15818,7 +16279,8 @@
       "counter"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 594
   },
   {
    "name": {
@@ -15852,7 +16314,8 @@
       "stomp"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 598
   },
   {
    "name": {
@@ -15886,7 +16349,8 @@
       "rock-slide"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 733
   },
   {
    "name": {
@@ -15920,7 +16384,8 @@
       "high-jump-kick"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 758
   }
  ],
  "45": [
@@ -15956,7 +16421,8 @@
       "nature-power"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 88
   },
   {
    "name": {
@@ -15990,7 +16456,8 @@
       "high-jump-kick"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 137
   },
   {
    "name": {
@@ -16014,7 +16481,8 @@
       "hail"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 170
   },
   {
    "name": {
@@ -16038,7 +16506,8 @@
       "magical-leaf"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 414
   },
   {
    "name": {
@@ -16062,7 +16531,8 @@
       "fury-attack"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 460
   },
   {
    "name": {
@@ -16096,7 +16566,8 @@
       "twister"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 461
   },
   {
    "name": {
@@ -16130,7 +16601,8 @@
       "smelling-salts"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 511
   }
  ],
  "46": [
@@ -16156,7 +16628,8 @@
       "leer"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 172
   },
   {
    "name": {
@@ -16190,7 +16663,8 @@
       "revenge"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 180
   },
   {
    "name": {
@@ -16214,7 +16688,8 @@
       "ember"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 397
   },
   {
    "name": {
@@ -16248,7 +16723,8 @@
       "endeavor"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 413
   },
   {
    "name": {
@@ -16282,7 +16758,8 @@
       "attract"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 463
   },
   {
    "name": {
@@ -16316,7 +16793,8 @@
       "hail"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 507
   },
   {
    "name": {
@@ -16340,7 +16818,8 @@
       "thunderbolt"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 508
   },
   {
    "name": {
@@ -16374,7 +16853,8 @@
       "smelling-salts"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 509
   },
   {
    "name": {
@@ -16398,7 +16878,8 @@
       "mist"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 510
   }
  ],
  "79": [
@@ -16466,7 +16947,8 @@
      ],
      "item": "sitrus-berry"
     }
-   ]
+   ],
+   "gameTrainerId": 261
   },
   {
    "name": {
@@ -16532,7 +17014,8 @@
      ],
      "item": "sitrus-berry"
     }
-   ]
+   ],
+   "gameTrainerId": 262
   },
   {
    "name": {
@@ -16598,7 +17081,8 @@
      ],
      "item": "sitrus-berry"
     }
-   ]
+   ],
+   "gameTrainerId": 263
   },
   {
    "name": {
@@ -16664,7 +17148,8 @@
      ],
      "item": "sitrus-berry"
     }
-   ]
+   ],
+   "gameTrainerId": 264
   },
   {
    "name": {
@@ -16740,7 +17225,8 @@
      ],
      "item": "sitrus-berry"
     }
-   ]
+   ],
+   "gameTrainerId": 335
   }
  ],
  "80": [
@@ -16771,7 +17257,8 @@
       "earthquake"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 38
   },
   {
    "name": {
@@ -16805,7 +17292,8 @@
       "swallow"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 79
   },
   {
    "name": {
@@ -16839,7 +17327,8 @@
       "acid-armor"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 80
   },
   {
    "name": {
@@ -16883,7 +17372,8 @@
       "psychic"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 81
   },
   {
    "name": {
@@ -16938,7 +17428,8 @@
       "pound"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 82
   },
   {
    "name": {
@@ -16982,7 +17473,8 @@
       "rest"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 83
   },
   {
    "name": {
@@ -17006,7 +17498,8 @@
       "toxic"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 96
   },
   {
    "name": {
@@ -17030,7 +17523,8 @@
       "cosmic-power"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 97
   },
   {
    "name": {
@@ -17074,7 +17568,8 @@
       "nature-power"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 98
   },
   {
    "name": {
@@ -17108,7 +17603,8 @@
       "shadow-ball"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 99
   },
   {
    "name": {
@@ -17152,7 +17648,8 @@
       "solar-beam"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 100
   },
   {
    "name": {
@@ -17186,7 +17683,8 @@
       "toxic"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 324
   },
   {
    "name": {
@@ -17220,7 +17718,8 @@
       "brick-break"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 325
   },
   {
    "name": {
@@ -17250,7 +17749,8 @@
       "earthquake"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 417
   },
   {
    "name": {
@@ -17315,7 +17815,8 @@
       "future-sight"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 519
   },
   {
    "name": {
@@ -17349,7 +17850,8 @@
       "shadow-ball"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 540
   },
   {
    "name": {
@@ -17383,7 +17885,8 @@
       "future-sight"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 546
   },
   {
    "name": {
@@ -17447,7 +17950,8 @@
       "future-sight"
      ]
     }
-   ]
+   ],
+   "gameTrainerId": 657
   }
  ]
 }

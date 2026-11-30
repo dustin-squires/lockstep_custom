@@ -442,6 +442,10 @@ function checkTrainers(c: Collector, table: unknown, routeIds: Set<number>, capI
       if (trainer.levelCapId !== undefined && !(isInt(trainer.levelCapId) && capIds.has(trainer.levelCapId))) {
         c.error("trainers", `${at}.levelCapId`, "is not a fight id of levelcaps.json");
       }
+      // The game's own trainer number (its "defeated" flag): the auto-tracking ticks a fight off by it
+      if (trainer.gameTrainerId !== undefined && !(isInt(trainer.gameTrainerId) && trainer.gameTrainerId >= 0 && trainer.gameTrainerId < 2048)) {
+        c.error("trainers", `${at}.gameTrainerId`, "must be the game's trainer number (0-2047)");
+      }
       if (trainer.variant !== undefined && (typeof trainer.variant !== "string" || !SLUG.test(trainer.variant))) {
         c.error("trainers", `${at}.variant`, 'must be a slug such as "starter-grass"');
       }
