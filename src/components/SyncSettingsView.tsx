@@ -8,6 +8,7 @@ import { formatActionError } from "@/lib/actionErrors";
 import { translations, type Lang } from "@/lib/i18n/dictionary";
 import { useClampedIntInput } from "@/lib/useClampedIntInput";
 import { gameLabel } from "@/lib/sync/profiles";
+import { fillScript } from "@/lib/sync/scriptConfig";
 import { useToast } from "@/components/ui/ToastProvider";
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
@@ -385,28 +386,52 @@ function ScriptSource({
     });
   }
 
+  const scriptHost = hostname || "192.168.1.20";
   const config = source?.pairCode
-    ? [`local LOCKSTEP_HOST = "${hostname || "192.168.1.20"}"`, `local LOCKSTEP_PORT = ${bridgePort}`, `local PAIR_CODE = "${source.pairCode}"`].join("\n")
+    ? [`local LOCKSTEP_HOST = "${scriptHost}"`, `local LOCKSTEP_PORT = ${bridgePort}`, `local PAIR_CODE = "${source.pairCode}"`].join("\n")
     : null;
+
+  // The script with this player's three values already in it, so nothing has
+  // to be copied by hand (a typo there kept a test run from connecting)
+  const [downloading, setDownloading] = useState<string | null>(null);
+  async function download(file: string) {
+    if (!source?.pairCode) return;
+    setDownloading(file);
+    try {
+      const response = await fetch(`/emulators/${file}`);
+      if (!response.ok) throw new Error(String(response.status));
+      const filled = fillScript(await response.text(), scriptHost, bridgePort, source.pairCode);
+      const url = URL.createObjectURL(new Blob([filled], { type: "text/plain" }));
+      const link = document.createElement("a");
+      link.href = url;
+      link.download = file;
+      link.click();
+      URL.revokeObjectURL(url);
+    } catch {
+      toast.error(t.downloadFailed);
+    } finally {
+      setDownloading(null);
+    }
+  }
   return (
     <div className="space-y-3">
       {config ? (
         <>
-          <p className="text-sm text-ink">{t.scriptConfig}</p>
-          <pre className="overflow-x-auto rounded-md border border-line bg-sunken p-3 font-mono text-xs text-ink">{config}</pre>
-          {(hostname === "localhost" || hostname === "127.0.0.1") && <p className="text-xs text-ink-muted">{t.scriptLocalhost}</p>}
-          <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm">
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-2 text-sm">
             <span className="text-ink-muted">{t.scriptDownload}</span>
             {[
               ["mGBA", "lockstep-mgba.lua"],
               ["BizHawk", "lockstep-bizhawk.lua"],
               ["DeSmuME", "lockstep-desmume.lua"],
             ].map(([name, file]) => (
-              <a key={file} href={`/emulators/${file}`} download className="font-semibold text-ink underline underline-offset-2">
+              <Button key={file} size="sm" loading={downloading === file} disabled={downloading !== null} onClick={() => download(file)}>
                 {name}
-              </a>
+              </Button>
             ))}
           </div>
+          <p className="text-sm text-ink">{t.scriptConfig}</p>
+          <pre className="overflow-x-auto rounded-md border border-line bg-sunken p-3 font-mono text-xs text-ink">{config}</pre>
+          {(hostname === "localhost" || hostname === "127.0.0.1") && <p className="text-xs text-ink-muted">{t.scriptLocalhost}</p>}
           <p className="text-xs text-ink-muted">
             {t.scriptHint(bridgePort)} {t.desmumeNote}
           </p>

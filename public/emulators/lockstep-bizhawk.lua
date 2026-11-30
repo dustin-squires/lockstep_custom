@@ -13,12 +13,14 @@ local LOCKSTEP_PORT = 55356
 local PAIR_CODE = "PASTE-CODE"
 
 local EVERY_FRAMES = 2
-local RETRY_FRAMES = 300
+local RETRY_FRAMES = 300 -- after a failed connection, try again after ~5 seconds
+local RETRY_MAX_FRAMES = 3600 -- each further failure waits twice as long, up to ~1 minute
 local ANSWER_TIMEOUT_MS = 1000
 
 local paired = false
 local frame = 0
 local retry_at = 0
+local retry_wait = RETRY_FRAMES
 
 local function log(text)
   console.log("[Lockstep] " .. text)
@@ -32,19 +34,23 @@ local function connect()
     comm.socketServerSetTimeout(ANSWER_TIMEOUT_MS)
   end)
   if not ok then
-    log("no connection to " .. LOCKSTEP_HOST .. ":" .. LOCKSTEP_PORT .. " (" .. tostring(err) .. ")")
-    retry_at = frame + RETRY_FRAMES
+    log("no connection to " .. LOCKSTEP_HOST .. ":" .. LOCKSTEP_PORT .. " (" .. tostring(err) .. "), next try in " .. math.floor(retry_wait / 60) .. " s")
+    retry_at = frame + retry_wait
+    retry_wait = math.min(retry_wait * 2, RETRY_MAX_FRAMES)
     return false
   end
   comm.socketServerSend("HELLO " .. PAIR_CODE .. " bizhawk\n")
   local answer = comm.socketServerResponse()
   if answer == "OK" then
     paired = true
+    retry_wait = RETRY_FRAMES
     log("connected to Lockstep")
     return true
   end
-  log(answer == "NO" and "Lockstep refused the pairing code" or "no answer from Lockstep")
-  retry_at = frame + RETRY_FRAMES * (answer == "NO" and 6 or 1)
+  -- Waiting for the answer blocks the emulator too: wait longer after each failure
+  log((answer == "NO" and "Lockstep refused the pairing code" or "no answer from Lockstep") .. ", next try in " .. math.floor(retry_wait / 60) .. " s")
+  retry_at = frame + retry_wait
+  retry_wait = math.min(retry_wait * 2, RETRY_MAX_FRAMES)
   return false
 end
 

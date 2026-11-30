@@ -17,7 +17,8 @@ local LOCKSTEP_PORT = 55356
 local PAIR_CODE = "PASTE-CODE"
 
 local EVERY_FRAMES = 2
-local RETRY_FRAMES = 300
+local RETRY_FRAMES = 300 -- after a failed connection, try again after ~5 seconds
+local RETRY_MAX_FRAMES = 3600 -- each further failure waits twice as long, up to ~1 minute
 
 local socket = require("socket")
 local tcp = nil
@@ -26,6 +27,7 @@ local waiting = false
 local buffer = ""
 local frame = 0
 local retry_at = 0
+local retry_wait = RETRY_FRAMES
 
 local function log(text)
   print("[Lockstep] " .. text)
@@ -72,6 +74,7 @@ local function handle(message)
   if not paired then
     if message == "OK" then
       paired = true
+      retry_wait = RETRY_FRAMES
       log("connected to Lockstep")
     else
       log("Lockstep refused the pairing code")
@@ -108,9 +111,11 @@ local function connect()
   t:settimeout(2)
   local ok, err = t:connect(LOCKSTEP_HOST, LOCKSTEP_PORT)
   if not ok then
-    log("no connection to " .. LOCKSTEP_HOST .. ":" .. LOCKSTEP_PORT .. " (" .. tostring(err) .. ")")
+    -- Connecting blocks the emulator until it fails: wait longer after each failure
+    log("no connection to " .. LOCKSTEP_HOST .. ":" .. LOCKSTEP_PORT .. " (" .. tostring(err) .. "), next try in " .. math.floor(retry_wait / 60) .. " s")
     t:close()
-    retry_at = frame + RETRY_FRAMES
+    retry_at = frame + retry_wait
+    retry_wait = math.min(retry_wait * 2, RETRY_MAX_FRAMES)
     return
   end
   t:settimeout(0)

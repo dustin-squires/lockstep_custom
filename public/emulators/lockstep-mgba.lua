@@ -15,6 +15,7 @@ local PAIR_CODE = "PASTE-CODE"
 
 local EVERY_FRAMES = 2 -- ask for work every this many frames
 local RETRY_FRAMES = 300 -- after a failed connection, try again after ~5 seconds
+local RETRY_MAX_FRAMES = 3600 -- each further failure waits twice as long, up to ~1 minute
 
 local sock = nil
 local paired = false
@@ -22,6 +23,7 @@ local waiting = false
 local buffer = ""
 local frame = 0
 local retry_at = 0
+local retry_wait = RETRY_FRAMES
 
 local function log(text)
   console:log("[Lockstep] " .. text)
@@ -66,6 +68,7 @@ local function handle(message)
   if not paired then
     if message == "OK" then
       paired = true
+      retry_wait = RETRY_FRAMES
       log("connected to Lockstep")
     else
       log("Lockstep refused the pairing code")
@@ -108,8 +111,10 @@ end
 local function connect()
   local s, err = socket.connect(LOCKSTEP_HOST, LOCKSTEP_PORT)
   if not s then
-    log("no connection to " .. LOCKSTEP_HOST .. ":" .. LOCKSTEP_PORT .. " (" .. tostring(err) .. ")")
-    retry_at = frame + RETRY_FRAMES
+    -- Connecting blocks the emulator until it fails: wait longer after each failure
+    log("no connection to " .. LOCKSTEP_HOST .. ":" .. LOCKSTEP_PORT .. " (" .. tostring(err) .. "), next try in " .. math.floor(retry_wait / 60) .. " s")
+    retry_at = frame + retry_wait
+    retry_wait = math.min(retry_wait * 2, RETRY_MAX_FRAMES)
     return
   end
   sock = s
