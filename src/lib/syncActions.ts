@@ -4,6 +4,7 @@
 // address each player's game runs at, a connection test, and the notes to
 // confirm. Every action finds its run by key like any other.
 import { lookup } from "node:dns/promises";
+import { randomBytes } from "node:crypto";
 import { revalidatePath } from "next/cache";
 import { prisma } from "@/lib/prisma";
 import { findRunByKey, markRunChanged } from "@/lib/runAccess";
@@ -58,8 +59,8 @@ export async function setSyncSource(
   if (!(await allowedAddress(cleanHost))) return { success: false, error: { key: "syncHostNotAllowed" } };
   await prisma.syncSource.upsert({
     where: { runId_player: { runId: run.id, player } },
-    create: { runId: run.id, player, host: cleanHost, port: cleanPort, enabled },
-    update: { host: cleanHost, port: cleanPort, enabled, lastError: null },
+    create: { runId: run.id, player, kind: "retroarch", host: cleanHost, port: cleanPort, enabled },
+    update: { kind: "retroarch", pairCode: null, host: cleanHost, port: cleanPort, enabled, lastError: null },
   });
   revalidatePath("/settings");
   await markRunChanged(run.id);
@@ -156,4 +157,35 @@ export async function dismissProposal(runKey: string, proposalId: number): Promi
   await prisma.syncProposal.deleteMany({ where: { id: proposalId, runId: run.id } });
   await markRunChanged(run.id);
   return { success: true };
+}
+
+const CODE_ALPHABET = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+
+function newPairCode(): string {
+  const bytes = randomBytes(8);
+  return Array.from(bytes, (b) => CODE_ALPHABET[b % CODE_ALPHABET.length]).join("");
+}
+
+// A Lua script in mGBA, BizHawk or DeSmuME (scripts in public/emulators/):
+// the player's source becomes a script connection with a pairing code the
+// script names when it connects. Keeps an existing code unless renew is set.
+export async function setScriptSource(
+  runKey: string,
+  player: Player,
+  enabled: boolean,
+  renew = false,
+): Promise<{ success: true; pairCode: string } | { success: false; error: ActionError }> {
+  if (syncOff()) return { success: false, error: { key: "syncOff" } };
+  const run = await ownRun(runKey);
+  if (!run) return RUN_NOT_FOUND;
+  if (!runPlayers(run.mode, run.playerCount).includes(player)) return { success: false, error: { key: "playerNotInRun" } };
+  const existing = await prisma.syncSource.findUnique({ where: { runId_player: { runId: run.id, player } } });
+  const pairCode = !renew && existing?.kind === "script" && existing.pairCode ? existing.pairCode : newPairCode();
+  await prisma.syncSource.upsert({
+    where: { runId_player: { runId: run.id, player } },
+    create: { runId: run.id, player, kind: "script", pairCode, host: "", enabled },
+    update: { kind: "script", pairCode, enabled, lastError: null },
+  });
+  await markRunChanged(run.id);
+  return { success: true, pairCode };
 }

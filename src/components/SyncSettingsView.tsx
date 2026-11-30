@@ -1,9 +1,9 @@
 "use client";
 
-import { useId, useState, useTransition, type FormEvent } from "react";
+import { useId, useState, useSyncExternalStore, useTransition, type FormEvent } from "react";
 import { useRouter } from "next/navigation";
 import type { Player } from "@/generated/prisma/enums";
-import { removeSyncSource, setSyncSource, testSyncSource } from "@/lib/syncActions";
+import { removeSyncSource, setScriptSource, setSyncSource, testSyncSource } from "@/lib/syncActions";
 import { formatActionError } from "@/lib/actionErrors";
 import { translations, type Lang } from "@/lib/i18n/dictionary";
 import { useClampedIntInput } from "@/lib/useClampedIntInput";
@@ -15,6 +15,8 @@ import { FieldLabel, Input } from "@/components/ui/Input";
 import { PageHeader } from "@/components/ui/Page";
 
 type Source = {
+  kind: string;
+  pairCode: string | null;
   host: string;
   port: number;
   enabled: boolean;
@@ -31,11 +33,13 @@ export function SyncSettingsView({
   lang,
   runKey,
   off,
+  bridgePort,
   players,
 }: {
   lang: Lang;
   runKey: string;
   off: boolean;
+  bridgePort: number;
   players: { player: Player; label: string; source: Source | null }[];
 }) {
   const t = translations[lang].sync;
@@ -48,7 +52,9 @@ export function SyncSettingsView({
           <p className="text-sm text-ink">{translations[lang].actions.syncOff}</p>
         </Card>
       ) : (
-        players.map((p) => <PlayerSource key={p.player} lang={lang} runKey={runKey} {...p} showName={players.length > 1} />)
+        players.map((p) => (
+          <PlayerSource key={p.player} lang={lang} runKey={runKey} bridgePort={bridgePort} {...p} showName={players.length > 1} />
+        ))
       )}
       <Card>
         <h2 className="mb-2 text-sm font-semibold text-ink">{t.howTitle}</h2>
@@ -76,9 +82,12 @@ function errorText(t: (typeof translations)["de"]["sync"], error: string): strin
   return known[key] ?? error;
 }
 
+const noSubscription = () => () => {};
+
 function PlayerSource({
   lang,
   runKey,
+  bridgePort,
   player,
   label,
   source,
@@ -86,12 +95,15 @@ function PlayerSource({
 }: {
   lang: Lang;
   runKey: string;
+  bridgePort: number;
   player: Player;
   label: string;
   source: Source | null;
   showName: boolean;
 }) {
   const t = translations[lang].sync;
+  const [mode, setMode] = useState<"retroarch" | "script">(source?.kind === "script" ? "script" : "retroarch");
+  const hostname = useSyncExternalStore(noSubscription, () => window.location.hostname, () => "");
   const ids = useId();
   const router = useRouter();
   const toast = useToast();
@@ -155,8 +167,31 @@ function PlayerSource({
 
   return (
     <Card>
+      {showName && <h2 className="mb-3 text-sm font-semibold text-ink">{label}</h2>}
+      <div className="mb-3 flex flex-wrap gap-2" role="group" aria-label={t.connection}>
+        {(
+          [
+            ["retroarch", t.kindRetroarch],
+            ["script", t.kindScript],
+          ] as const
+        ).map(([value, text]) => (
+          <Button key={value} size="sm" variant={mode === value ? "primary" : "secondary"} aria-pressed={mode === value} onClick={() => setMode(value)}>
+            {text}
+          </Button>
+        ))}
+      </div>
+      {mode === "script" ? (
+        <ScriptSource
+          lang={lang}
+          runKey={runKey}
+          player={player}
+          bridgePort={bridgePort}
+          hostname={hostname}
+          source={source?.kind === "script" ? source : null}
+          status={source?.kind === "script" ? status : null}
+        />
+      ) : (
       <form onSubmit={handleSave} className="space-y-3">
-        {showName && <h2 className="text-sm font-semibold text-ink">{label}</h2>}
         <div className="flex flex-wrap items-end gap-3">
           <div className="min-w-0 flex-1 basis-56">
             <FieldLabel htmlFor={`${ids}-host`}>{t.host}</FieldLabel>
@@ -189,8 +224,89 @@ function PlayerSource({
             {testResult}
           </p>
         )}
-        <p className={`text-xs ${source?.lastError ? "text-danger" : "text-ink-muted"}`}>{status}</p>
+        {source?.kind !== "script" && <p className={`text-xs ${source?.lastError ? "text-danger" : "text-ink-muted"}`}>{status}</p>}
       </form>
+      )}
     </Card>
+  );
+}
+
+// A Lua script in mGBA, BizHawk or DeSmuME: the pairing code and the three
+// lines to put at the top of the downloaded script
+function ScriptSource({
+  lang,
+  runKey,
+  player,
+  bridgePort,
+  hostname,
+  source,
+  status,
+}: {
+  lang: Lang;
+  runKey: string;
+  player: Player;
+  bridgePort: number;
+  hostname: string;
+  source: Source | null;
+  status: string | null;
+}) {
+  const t = translations[lang].sync;
+  const router = useRouter();
+  const toast = useToast();
+  const [pending, startTransition] = useTransition();
+  const [busy, setBusy] = useState<"setup" | "renew" | "remove" | null>(null);
+
+  function act(kind: "setup" | "renew" | "remove") {
+    setBusy(kind);
+    startTransition(async () => {
+      const result =
+        kind === "remove" ? await removeSyncSource(runKey, player) : await setScriptSource(runKey, player, true, kind === "renew");
+      setBusy(null);
+      if (result.success) router.refresh();
+      else toast.error(formatActionError(result.error, lang));
+    });
+  }
+
+  const config = source?.pairCode
+    ? [`local LOCKSTEP_HOST = "${hostname || "192.168.1.20"}"`, `local LOCKSTEP_PORT = ${bridgePort}`, `local PAIR_CODE = "${source.pairCode}"`].join("\n")
+    : null;
+  return (
+    <div className="space-y-3">
+      {config ? (
+        <>
+          <p className="text-sm text-ink">{t.scriptConfig}</p>
+          <pre className="overflow-x-auto rounded-md border border-line bg-sunken p-3 font-mono text-xs text-ink">{config}</pre>
+          {(hostname === "localhost" || hostname === "127.0.0.1") && <p className="text-xs text-ink-muted">{t.scriptLocalhost}</p>}
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm">
+            <span className="text-ink-muted">{t.scriptDownload}</span>
+            {[
+              ["mGBA", "lockstep-mgba.lua"],
+              ["BizHawk", "lockstep-bizhawk.lua"],
+              ["DeSmuME", "lockstep-desmume.lua"],
+            ].map(([name, file]) => (
+              <a key={file} href={`/emulators/${file}`} download className="font-semibold text-ink underline underline-offset-2">
+                {name}
+              </a>
+            ))}
+          </div>
+          <p className="text-xs text-ink-muted">
+            {t.scriptHint(bridgePort)} {t.desmumeNote}
+          </p>
+          <div className="flex flex-wrap gap-2">
+            <Button size="sm" onClick={() => act("renew")} loading={busy === "renew"} disabled={pending}>
+              {t.scriptRenew}
+            </Button>
+            <Button size="sm" variant="ghost" onClick={() => act("remove")} loading={busy === "remove"} disabled={pending}>
+              {t.remove}
+            </Button>
+          </div>
+          {status && <p className={`text-xs ${source?.lastError ? "text-danger" : "text-ink-muted"}`}>{status}</p>}
+        </>
+      ) : (
+        <Button variant="primary" onClick={() => act("setup")} loading={busy === "setup"} disabled={pending}>
+          {t.scriptSetup}
+        </Button>
+      )}
+    </div>
   );
 }

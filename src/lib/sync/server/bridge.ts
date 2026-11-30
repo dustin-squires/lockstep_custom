@@ -128,7 +128,8 @@ export function startBridge(port: number, isKnownCode: (code: string) => Promise
       }
       let newline: number;
       while ((newline = buffer.indexOf("\n")) >= 0) {
-        const line = buffer.slice(0, newline);
+        // BizHawk's socketServerSend puts "<length> " in front of each message: drop it
+        const line = buffer.slice(0, newline).replace(/^\d+ (?=[A-Z])/, "");
         buffer = buffer.slice(newline + 1);
         if (code === null) {
           const [hello, given, emulator] = line.trim().split(/\s+/);

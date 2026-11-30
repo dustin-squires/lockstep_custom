@@ -35,6 +35,7 @@ export default async function SyncPage({ searchParams }: { searchParams: Promise
         lang={lang}
         runKey={runKey}
         off={off}
+        bridgePort={Number(process.env.LOCKSTEP_BRIDGE_PORT) || 55356}
         players={players.map((player) => {
           const source = sources.find((s) => s.player === player);
           return {
@@ -42,6 +43,8 @@ export default async function SyncPage({ searchParams }: { searchParams: Promise
             label: settings.playerNames[player]?.trim() || translations[lang].player[player],
             source: source
               ? {
+                  kind: source.kind,
+                  pairCode: source.pairCode,
                   host: source.host,
                   port: source.port,
                   enabled: source.enabled,
