@@ -54,8 +54,15 @@ export function gen4Badges(mem: Uint8Array, playerId: string | null): boolean[] 
     const words = Array.from({ length: 8 }, (_, i) => view.getUint16(at - 0x10 + i * 2, true));
     const name = decodeGen4(words);
     if (!name || name.length === 0) continue;
-    const badges = mem[at - 0x10 + 0x1a];
-    return Array.from({ length: 8 }, (_, i) => (badges & (1 << i)) !== 0);
+    return gen4RecordBadges(mem.subarray(at - 0x10));
   }
   return null;
+}
+
+// The badges of a trainer record already found (the poller rereads just the
+// record each round): the badge byte at +0x1A
+export function gen4RecordBadges(record: Uint8Array): boolean[] | null {
+  if (record.length <= 0x1a) return null;
+  const badges = record[0x1a];
+  return Array.from({ length: 8 }, (_, i) => (badges & (1 << i)) !== 0);
 }

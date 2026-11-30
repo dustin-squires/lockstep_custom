@@ -14,7 +14,7 @@ import { BridgeClient, DEFAULT_BRIDGE_PORT, startBridge } from "@/lib/sync/serve
 import { syncToken } from "@/lib/sync/server/token";
 import { GAME_CODE_ADDRESS, PACKS_BY_ENGINE, profileFor, type Profile } from "@/lib/sync/profiles";
 import { choosePlayerParty, findBoxMons, findPartyWindows, isEmptySlot, likelyPlayerId, trainerOf, type PartyWindow } from "@/lib/sync/scan";
-import { flagSet, gen3Badges, gen4Badges } from "@/lib/sync/badges";
+import { flagSet, gen3Badges, gen4Badges, gen4RecordBadges } from "@/lib/sync/badges";
 import { parseSyncPolicy } from "@/lib/sync/policy";
 import { decodeGen3Mon, decodeGen4Mon, GEN3_BOX_SIZE, GEN3_PARTY_SIZE, GEN4_BOX_SIZE, GEN4_PARTY_SIZE, type GameMon } from "@/lib/sync/gameMon";
 import { reconcile, teamTarget, type KnownEncounter, type Step } from "@/lib/sync/reconcile";
@@ -273,8 +273,15 @@ async function locate(l: Live): Promise<boolean> {
         if (recordAt >= 0) {
           const address = base + recordAt;
           l.badgeRead = async () => {
+            // Still the player's record (the id at +0x10)? Otherwise look for it again
             const record = await l.client.read(address, 0x20);
-            return record ? gen4Badges(record, id) : null;
+            if (!record) return null;
+            if (new DataView(record.buffer, record.byteOffset).getUint32(0x10, true) >>> 0 !== wantId >>> 0) {
+              l.badgeRead = null;
+              l.partyAddress = null;
+              return null;
+            }
+            return gen4RecordBadges(record);
           };
         }
       }

@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { choosePlayerParty, findBoxMons, findPartyWindows, isEmptySlot } from "@/lib/sync/scan";
 import { gen4Crypt } from "@/lib/sync/gameMon";
 import { profileFor } from "@/lib/sync/profiles";
-import { gen3Badges, gen4Badges } from "@/lib/sync/badges";
+import { gen3Badges, gen4Badges, gen4RecordBadges } from "@/lib/sync/badges";
 import { encodeGen4 } from "@/lib/sync/charmaps";
 import { encodeGen3Mon, encodeGen4Mon, type MonSpec } from "./syncFixtures";
 
@@ -84,6 +84,15 @@ describe("finding the team in memory", () => {
     expect(profileFor("BPGD")!.badgeFlags!.flagsFromParty).toBe(0xee0 - 0x38);
     expect(profileFor("BPEE")!.badgeFlags!.flagsFromParty).toBe(0x1270 - 0x238);
     expect(profileFor("AXVE")!.badgeFlags!.flagsFromParty).toBe(0x1220 - 0x238);
+  });
+
+  it("reads a Gen 4 trainer record's badges on its own, as the poller rereads it each round", () => {
+    // HeartGold (2026-11-30): id at +0x10, badge byte at +0x1A, Falkner's badge won
+    const record = new Uint8Array(0x20);
+    new DataView(record.buffer).setUint32(0x10, 0x862cf19e, true);
+    record[0x1a] = 0b0000_0001;
+    expect(gen4RecordBadges(record)).toEqual([true, false, false, false, false, false, false, false]);
+    expect(gen4RecordBadges(record.subarray(0, 0x10))).toBeNull();
   });
 
   it("reads the PC boxes but not a team member, nor the wild opponent of the last fight", () => {
