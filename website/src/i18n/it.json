@@ -41,9 +41,9 @@
       "Percorso 4",
       "Celestopoli"
     ],
-    "caption": "Green registra una cattura dal telefono: il portatile di Red la mostra subito. Una morte raggiunge entrambi.",
+    "caption": "Green registra una cattura dal telefono: il PC di Red la mostra subito. Una morte raggiunge entrambi.",
     "replay": "Riproduci di nuovo",
-    "sr": "Illustrazione: la stessa run aperta su un portatile e su un telefono. Una cattura inserita sul telefono compare sul portatile, il percorso è completo per entrambi i giocatori e una morte sul Monte Luna appare su entrambi i dispositivi."
+    "sr": "Illustrazione: la stessa run aperta su un PC e su un telefono. Una cattura inserita sul telefono compare sul PC, il percorso è completo per entrambi i giocatori e una morte sul Monte Luna appare su entrambi i dispositivi."
   },
   "landing": {
     "spreads": [
@@ -59,7 +59,7 @@
         "href": "app/encounter/",
         "more": "La scheda Incontri",
         "alt": {
-          "laptop": "La scheda Incontri su un portatile: percorsi con la cattura di ogni giocatore",
+          "desktop": "La scheda Incontri su un PC: percorsi con la cattura di ogni giocatore",
           "phone": "La scheda Squadra della stessa run su un telefono"
         },
         "kind": "routes",
@@ -103,7 +103,7 @@
         "href": "rules/soullink/",
         "more": "Come funziona il SoulLink qui",
         "alt": {
-          "laptop": "La scheda Squadra di un SoulLink con coppie collegate",
+          "desktop": "La scheda Squadra di un SoulLink con coppie collegate",
           "phone": "Il cimitero della stessa run su un telefono"
         },
         "kind": "pairs",
@@ -145,7 +145,7 @@
         "href": "tracking/overview/",
         "more": "Tracciamento automatico",
         "alt": {
-          "laptop": "Lotta e cattura che segue una lotta dall'emulatore",
+          "desktop": "Lotta e cattura che segue una lotta dall'emulatore",
           "phone": "L'overlay per lo stream con squadra, morti e medaglie"
         },
         "kind": "game",
@@ -175,10 +175,6 @@
     ],
     "alsoTitle": "Anche incluso",
     "also": [
-      [
-        "Lotta e cattura",
-        "Probabilità di cattura con la formula e le Ball della tua generazione, e analisi del prossimo avversario contro la tua squadra."
-      ],
       [
         "Il Viaggio",
         "Ogni level cap come tappa su una linea, con la squadra della prossima lotta e la data di ogni vittoria."

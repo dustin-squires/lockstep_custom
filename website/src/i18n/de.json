@@ -41,9 +41,9 @@
       "Route 4",
       "Azuria City"
     ],
-    "caption": "Green trägt am Handy einen Fang ein, Reds Laptop zeigt ihn sofort. Ein Tod trifft beide.",
+    "caption": "Green trägt am Handy einen Fang ein, Reds PC zeigt ihn sofort. Ein Tod trifft beide.",
     "replay": "Noch einmal abspielen",
-    "sr": "Illustration: derselbe Run auf einem Laptop und einem Handy. Ein am Handy eingetragener Fang erscheint am Laptop, die Route ist für beide Spieler fertig, und ein Tod am Mondberg erscheint auf beiden Geräten."
+    "sr": "Illustration: derselbe Run auf einem Desktop-PC und einem Handy. Ein am Handy eingetragener Fang erscheint am PC, die Route ist für beide Spieler fertig, und ein Tod am Mondberg erscheint auf beiden Geräten."
   },
   "landing": {
     "spreads": [
@@ -59,7 +59,7 @@
         "href": "app/encounter/",
         "more": "Der Encounter-Tab",
         "alt": {
-          "laptop": "Der Encounter-Tab auf einem Laptop: Routen mit dem Fang jedes Spielers",
+          "desktop": "Der Encounter-Tab auf einem PC: Routen mit dem Fang jedes Spielers",
           "phone": "Der Team-Tab desselben Runs auf einem Handy"
         },
         "kind": "routes",
@@ -103,7 +103,7 @@
         "href": "rules/soullink/",
         "more": "So funktioniert SoulLink hier",
         "alt": {
-          "laptop": "Der Team-Tab eines SoulLinks mit verbundenen Paaren",
+          "desktop": "Der Team-Tab eines SoulLinks mit verbundenen Paaren",
           "phone": "Die Gedenkstätte desselben Runs auf einem Handy"
         },
         "kind": "pairs",
@@ -134,6 +134,123 @@
         }
       },
       {
+        "key": "solo",
+        "title": "Allein genauso gut",
+        "text": "Ein klassischer Nuzlocke braucht keinen Partner. Wähle beim Anlegen Solo, und jede Ansicht ist für einen Spieler gemacht: Routen, Team, Box, Reise und Statistik.",
+        "checks": [
+          "Klassischer Nuzlocke für einen Spieler",
+          "Dieselben Clauses, Regelschalter und Level-Caps",
+          "Solo- und SoulLink-Runs nebeneinander in einer Liste"
+        ],
+        "href": "app/runs/",
+        "more": "Runs und Modi",
+        "alt": {
+          "desktop": "Der Team-Tab eines Solo-Runs",
+          "phone": "Der Encounter-Tab desselben Solo-Runs auf einem Handy"
+        },
+        "kind": "solo",
+        "words": {
+          "title": "Team",
+          "phoneTitle": "Encounter",
+          "rows": [
+            {
+              "label": "001 Starter",
+              "tone": "caught"
+            },
+            {
+              "label": "002 Route 1",
+              "tone": "caught"
+            },
+            {
+              "label": "003 Route 22"
+            },
+            {
+              "label": "004 Vertania-Wald",
+              "tone": "caught"
+            },
+            {
+              "label": "005 Mondberg",
+              "tone": "dead"
+            },
+            {
+              "label": "006 Route 3"
+            }
+          ]
+        }
+      },
+      {
+        "key": "battle",
+        "title": "Den Kampf kennen, bevor er beginnt",
+        "text": "Kampf & Fang rechnet die Chance jedes Wurfs mit der Formel und den Bällen deiner Generation aus und legt Typen und Attacken eines Gegners gegen das Team jedes Spielers.",
+        "checks": [
+          "Fangchance je Ball, Status und KP",
+          "Schwächen und das Matchup gegen jedes Team",
+          "Das Team des nächsten Kampfes, wenn ihr unrandomisiert spielt"
+        ],
+        "href": "app/battle/",
+        "more": "Kampf & Fang",
+        "alt": {
+          "desktop": "Kampf & Fang: die Attacken eines Gegners und das Matchup gegen beide Teams",
+          "phone": "Die Fangchance für ein wildes Pokémon auf einem Handy"
+        },
+        "kind": "battle",
+        "words": {
+          "title": "Kampf & Fang",
+          "phoneTitle": "Kampf & Fang",
+          "rows": [
+            {
+              "label": "Gegner"
+            },
+            {
+              "label": "Typen-Matchup"
+            },
+            {
+              "label": "Team"
+            }
+          ],
+          "extra": [
+            "Lv. 24",
+            "Voltobal · Lv. 24",
+            "19,61 % pro Wurf"
+          ]
+        }
+      },
+      {
+        "key": "games",
+        "title": "Auch ROM-Hacks und Fusionen",
+        "text": "Radical Red, Unbound, Run & Bun und viele weitere Hacks bringen ihre eigenen Routen, Level-Caps und Fangformeln mit. In Pokémon Infinite Fusion verschmelzen zwei Fänge zu einem Teammitglied, und der SoulLink folgt der Fusion.",
+        "checks": [
+          "ROM-Hacks mit eigenen Routen, Trainern und Entwicklungen",
+          "Infinite Fusion Classic und Remix, mit Fusionen",
+          "Jedes weitere Spiel als Paket aus einfachen Dateien"
+        ],
+        "href": "rules/fusion/",
+        "more": "Fusionen im SoulLink",
+        "alt": {
+          "desktop": "Der Team-Tab eines Infinite-Fusion-Runs mit fusionierten Paaren",
+          "phone": "Der Team-Tab eines Radical-Red-Runs auf einem Handy"
+        },
+        "kind": "games",
+        "words": {
+          "title": "Team",
+          "phoneTitle": "Team",
+          "rows": [
+            {
+              "label": "Route 1"
+            },
+            {
+              "label": "Route 22"
+            },
+            {
+              "label": "Route 2"
+            },
+            {
+              "label": "Vertania-Wald"
+            }
+          ]
+        }
+      },
+      {
         "key": "game",
         "title": "Direkt aus dem Spiel, direkt in den Stream",
         "text": "Verbinde RetroArch, mGBA, BizHawk oder DeSmuME, und Lockstep liest dein Spiel der Generation 3 oder 4: Fänge, Team, Orden und der laufende Kampf kommen von selbst. Ein OBS-Overlay zeigt den Run deinen Zuschauern.",
@@ -145,7 +262,7 @@
         "href": "tracking/overview/",
         "more": "Aus dem Spiel übernehmen",
         "alt": {
-          "laptop": "Kampf & Fang folgt einem Kampf aus dem Emulator",
+          "desktop": "Kampf & Fang folgt einem Kampf aus dem Emulator",
           "phone": "Das Stream-Overlay mit Team, Toden und Orden"
         },
         "kind": "game",
@@ -175,10 +292,6 @@
     ],
     "alsoTitle": "Außerdem dabei",
     "also": [
-      [
-        "Kampf & Fang",
-        "Fangchancen mit der Formel und den Bällen deiner Generation, und ein Späher für den nächsten Gegner gegen dein Team."
-      ],
       [
         "Die Reise",
         "Jeder Level-Cap als Station auf einer Linie, mit dem Team des nächsten Kampfes und dem Datum jedes Siegs."

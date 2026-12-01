@@ -2,16 +2,28 @@
 // Pokémon sprites, so they never live in this repository: they are files of
 // the "website-assets" pre-release (release attachments load without a GitHub
 // login; comment attachments do not). An empty URL, or one that fails to load,
-// draws the frame's built-in illustration instead.
-// Sources: the gitignored release-assets/website/ folder. The run shown names
-// its players Red and Green (never real names).
-export type Shot = { laptop: string; phone: string };
+// draws the frame's built-in illustration instead; a spread without a phone
+// shot shows the monitor alone.
+// Sources: the gitignored release-assets/website/ folder (desktop 1440x900,
+// phone 390x823 at 2x, English, light theme). The runs shown name their
+// players Red and Green, Kai and Mira, Juno and Rex (never real names).
+export type Shot = { desktop: string; phone: string };
+export type ShotKey = "track" | "together" | "solo" | "battle" | "games" | "game";
 
-export const SHOTS: Record<"track" | "together" | "game", Shot> = {
-  // Encounter tab (laptop) + the same run's Team tab (phone)
-  track: { laptop: "https://github.com/smiei/lockstep/releases/download/website-assets/track-laptop.png", phone: "https://github.com/smiei/lockstep/releases/download/website-assets/track-phone.png" },
-  // A SoulLink with two players: Team tab with linked pairs (laptop) + Memorial (phone)
-  together: { laptop: "https://github.com/smiei/lockstep/releases/download/website-assets/together-laptop.png", phone: "https://github.com/smiei/lockstep/releases/download/website-assets/together-phone.png" },
-  // Battle & Catch following a fight from the emulator (laptop) + the stream overlay (phone or second shot)
-  game: { laptop: "https://github.com/smiei/lockstep/releases/download/website-assets/game-laptop.png", phone: "https://github.com/smiei/lockstep/releases/download/website-assets/game-phone.png" },
+const FILES = "https://github.com/smiei/lockstep/releases/download/website-assets/";
+const both = (key: string): Shot => ({ desktop: `${FILES}${key}-desktop.png`, phone: `${FILES}${key}-phone.png` });
+
+export const SHOTS: Record<ShotKey, Shot> = {
+  // Encounter tab + the same run's Team tab
+  track: both("track"),
+  // A SoulLink with two players: Team tab with linked pairs + Memorial
+  together: both("together"),
+  // A Classic run: Team tab + Encounter tab
+  solo: both("solo"),
+  // Battle & Catch: an opponent against both teams + a wild catch chance
+  battle: both("battle"),
+  // Infinite Fusion's Team tab with fusions + a Radical Red run
+  games: both("games"),
+  // Battle & Catch following a fight from the emulator; on a PC only
+  game: { desktop: `${FILES}game-desktop.png`, phone: "" },
 };

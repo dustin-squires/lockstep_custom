@@ -41,9 +41,9 @@
       "Route 4",
       "Cerulean City"
     ],
-    "caption": "Green logs a catch on the phone: Red's laptop shows it at once. A death reaches both.",
+    "caption": "Green logs a catch on the phone: Red's PC shows it at once. A death reaches both.",
     "replay": "Play again",
-    "sr": "Illustration: the same run open on a laptop and a phone. A catch entered on the phone appears on the laptop, the route is complete for both players, and a death on Mt. Moon shows on both devices."
+    "sr": "Illustration: the same run open on a desktop PC and a phone. A catch entered on the phone appears on the PC, the route is complete for both players, and a death on Mt. Moon shows on both devices."
   },
   "landing": {
     "spreads": [
@@ -59,7 +59,7 @@
         "href": "app/encounter/",
         "more": "The Encounter tab",
         "alt": {
-          "laptop": "The Encounter tab on a laptop: routes with each player's catch",
+          "desktop": "The Encounter tab on a PC: routes with each player's catch",
           "phone": "The same run's Team tab on a phone"
         },
         "kind": "routes",
@@ -103,7 +103,7 @@
         "href": "rules/soullink/",
         "more": "How SoulLink works here",
         "alt": {
-          "laptop": "The Team tab of a SoulLink with linked pairs",
+          "desktop": "The Team tab of a SoulLink with linked pairs",
           "phone": "The memorial of the same run on a phone"
         },
         "kind": "pairs",
@@ -134,6 +134,123 @@
         }
       },
       {
+        "key": "solo",
+        "title": "Just as good on your own",
+        "text": "A Classic Nuzlocke needs no partner. Pick Solo when you start a run and every view is made for one player: the routes, the team, the box, the Journey and the statistics.",
+        "checks": [
+          "Classic Nuzlocke for a single player",
+          "The same clauses, rule switches and level caps",
+          "Solo and SoulLink runs side by side in one list"
+        ],
+        "href": "app/runs/",
+        "more": "Runs and modes",
+        "alt": {
+          "desktop": "The Team tab of a solo run",
+          "phone": "The Encounter tab of the same solo run on a phone"
+        },
+        "kind": "solo",
+        "words": {
+          "title": "Team",
+          "phoneTitle": "Encounter",
+          "rows": [
+            {
+              "label": "001 Starter",
+              "tone": "caught"
+            },
+            {
+              "label": "002 Route 1",
+              "tone": "caught"
+            },
+            {
+              "label": "003 Route 22"
+            },
+            {
+              "label": "004 Viridian Forest",
+              "tone": "caught"
+            },
+            {
+              "label": "005 Mt. Moon",
+              "tone": "dead"
+            },
+            {
+              "label": "006 Route 3"
+            }
+          ]
+        }
+      },
+      {
+        "key": "battle",
+        "title": "Know the fight before it starts",
+        "text": "Battle & Catch works out the chance for every throw with your generation's own formula and balls, and lays an opponent's types and moves against each player's team.",
+        "checks": [
+          "Catch chance per ball, status and HP",
+          "Weaknesses and the matchup against every team",
+          "The next fight's team, when you play unrandomized"
+        ],
+        "href": "app/battle/",
+        "more": "Battle & Catch",
+        "alt": {
+          "desktop": "Battle & Catch: an opponent's moves and the matchup against both teams",
+          "phone": "The catch chance for a wild Pokémon on a phone"
+        },
+        "kind": "battle",
+        "words": {
+          "title": "Battle & Catch",
+          "phoneTitle": "Battle & Catch",
+          "rows": [
+            {
+              "label": "Opponent"
+            },
+            {
+              "label": "Type matchup"
+            },
+            {
+              "label": "Team"
+            }
+          ],
+          "extra": [
+            "Lv. 24",
+            "Voltorb · Lv. 24",
+            "19.61% per throw"
+          ]
+        }
+      },
+      {
+        "key": "games",
+        "title": "ROM hacks and fusions, too",
+        "text": "Radical Red, Unbound, Run & Bun and many more hacks come with their own routes, level caps and catch code. In Pokémon Infinite Fusion two catches fuse into one team member, and the SoulLink follows the fusion.",
+        "checks": [
+          "ROM hacks with their own routes, trainers and evolutions",
+          "Infinite Fusion Classic and Remix, fusions included",
+          "Any other game as a pack of plain files"
+        ],
+        "href": "rules/fusion/",
+        "more": "Fusions in a SoulLink",
+        "alt": {
+          "desktop": "The Team tab of an Infinite Fusion run with fused pairs",
+          "phone": "The Team tab of a Radical Red run on a phone"
+        },
+        "kind": "games",
+        "words": {
+          "title": "Team",
+          "phoneTitle": "Team",
+          "rows": [
+            {
+              "label": "Route 1"
+            },
+            {
+              "label": "Route 22"
+            },
+            {
+              "label": "Route 2"
+            },
+            {
+              "label": "Viridian Forest"
+            }
+          ]
+        }
+      },
+      {
         "key": "game",
         "title": "Straight from the game, onto the stream",
         "text": "Connect RetroArch, mGBA, BizHawk or DeSmuME and Lockstep reads your Generation 3 or 4 game: catches, the team, badges and the fight going on arrive by themselves. An OBS overlay shows the run to your viewers.",
@@ -145,7 +262,7 @@
         "href": "tracking/overview/",
         "more": "Auto-tracking",
         "alt": {
-          "laptop": "Battle & Catch following a fight from the emulator",
+          "desktop": "Battle & Catch following a fight from the emulator",
           "phone": "The stream overlay with team, deaths and badges"
         },
         "kind": "game",
@@ -175,10 +292,6 @@
     ],
     "alsoTitle": "Also in the box",
     "also": [
-      [
-        "Battle & Catch",
-        "Catch chances with your generation's formula and balls, and a scout for the next opponent against your team."
-      ],
       [
         "The Journey",
         "Every level cap as a station on one line, with the next fight's team and the date you won each one."

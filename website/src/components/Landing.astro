@@ -1,10 +1,10 @@
 ---
-// Everything on the landing page below the hero: three device spreads, the
+// Everything on the landing page below the hero: the device spreads, the
 // rest of the app as a ruled list, the video, the games and a closing band
 // with the install buttons. Text per language lives here.
 import Devices from "./Devices.astro";
 import Video from "./Video.astro";
-import { SHOTS } from "../lib/shots";
+import { SHOTS, type ShotKey } from "../lib/shots";
 import { windowsDownload } from "../lib/release";
 import { strings, withVersion } from "../lib/i18n";
 
@@ -41,7 +41,13 @@ const windowsLabel = withVersion(t.windows, windows.version);
             </svg>
           </a>
         </div>
-        <Devices shot={SHOTS[spread.key]} alt={spread.alt} kind={spread.kind as "routes" | "pairs" | "game"} words={spread.words} flip={i % 2 === 1} />
+        <Devices
+          shot={SHOTS[spread.key as ShotKey]}
+          alt={spread.alt}
+          kind={spread.kind as "routes" | "pairs" | "game" | "solo" | "battle" | "games"}
+          words={spread.words}
+          flip={i % 2 === 1}
+        />
       </section>
     ))
   }
@@ -352,26 +358,26 @@ const windowsLabel = withVersion(t.windows, windows.version);
   }
 
   /* Devices settle into place once (class set by the inline script) */
-  /* The laptop slides in from the copy's side, the phone follows a beat
+  /* The monitor slides in from the copy's side, the phone follows a beat
      later and lands from below, as if set down beside it */
-  :global(.ls-motion) .ls-spread :global(.ls-reveal .ls-dlaptop),
+  :global(.ls-motion) .ls-spread :global(.ls-reveal .ls-dmonitor),
   :global(.ls-motion) .ls-spread :global(.ls-reveal .ls-dphone) {
     opacity: 0;
     transition:
       opacity 0.7s var(--ease),
       transform 1.2s var(--ease);
   }
-  :global(.ls-motion) .ls-spread :global(.ls-reveal .ls-dlaptop) {
+  :global(.ls-motion) .ls-spread :global(.ls-reveal .ls-dmonitor) {
     transform: translateX(-3rem);
   }
-  :global(.ls-motion) .ls-spread.flip :global(.ls-reveal .ls-dlaptop) {
+  :global(.ls-motion) .ls-spread.flip :global(.ls-reveal .ls-dmonitor) {
     transform: translateX(3rem);
   }
   :global(.ls-motion) .ls-spread :global(.ls-reveal .ls-dphone) {
     transform: translateY(4rem) rotate(4deg);
     transition-delay: 0.25s;
   }
-  :global(.ls-motion) .ls-spread :global(.ls-reveal.ls-in .ls-dlaptop),
+  :global(.ls-motion) .ls-spread :global(.ls-reveal.ls-in .ls-dmonitor),
   :global(.ls-motion) .ls-spread :global(.ls-reveal.ls-in .ls-dphone) {
     opacity: 1;
     transform: none;

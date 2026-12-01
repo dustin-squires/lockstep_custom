@@ -43,7 +43,7 @@
     ],
     "caption": "Green saisit une capture sur son téléphone : le PC de Red l’affiche aussitôt. Une mort atteint les deux.",
     "replay": "Rejouer",
-    "sr": "Illustration : le même run ouvert sur un ordinateur portable et un téléphone. Une capture saisie sur le téléphone apparaît sur l’ordinateur, la route est complète pour les deux joueurs, et une mort au Mont Sélénite s’affiche sur les deux appareils."
+    "sr": "Illustration : le même run ouvert sur un PC et un téléphone. Une capture saisie sur le téléphone apparaît sur l’ordinateur, la route est complète pour les deux joueurs, et une mort au Mont Sélénite s’affiche sur les deux appareils."
   },
   "landing": {
     "spreads": [
@@ -59,7 +59,7 @@
         "href": "app/encounter/",
         "more": "L’onglet Rencontres",
         "alt": {
-          "laptop": "L’onglet Rencontres sur ordinateur portable : des routes avec la capture de chaque joueur",
+          "desktop": "L’onglet Rencontres sur un PC : des routes avec la capture de chaque joueur",
           "phone": "L’onglet Équipe du même run sur téléphone"
         },
         "kind": "routes",
@@ -103,7 +103,7 @@
         "href": "rules/soullink/",
         "more": "Comment le SoulLink fonctionne ici",
         "alt": {
-          "laptop": "L’onglet Équipe d’un SoulLink avec des paires liées",
+          "desktop": "L’onglet Équipe d’un SoulLink avec des paires liées",
           "phone": "Le cimetière du même run sur téléphone"
         },
         "kind": "pairs",
@@ -145,7 +145,7 @@
         "href": "tracking/overview/",
         "more": "Suivi automatique",
         "alt": {
-          "laptop": "Combat & Capture suivant un combat depuis l’émulateur",
+          "desktop": "Combat & Capture suivant un combat depuis l’émulateur",
           "phone": "L’overlay de stream avec l’équipe, les morts et les badges"
         },
         "kind": "game",
@@ -175,10 +175,6 @@
     ],
     "alsoTitle": "Aussi inclus",
     "also": [
-      [
-        "Combat & Capture",
-        "Chances de capture avec la formule et les Balls de ta génération, et un éclaireur du prochain adversaire face à ton équipe."
-      ],
       [
         "L’Aventure",
         "Chaque level cap comme une étape sur une ligne, avec l’équipe du prochain combat et la date de chaque victoire."

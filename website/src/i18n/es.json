@@ -41,9 +41,9 @@
       "Ruta 4",
       "Ciudad Celeste"
     ],
-    "caption": "Green anota una captura en el móvil: el portátil de Red la muestra al instante. Una muerte alcanza a ambos.",
+    "caption": "Green anota una captura en el móvil: el PC de Red la muestra al instante. Una muerte alcanza a ambos.",
     "replay": "Ver otra vez",
-    "sr": "Ilustración: el mismo run abierto en un portátil y un móvil. Una captura anotada en el móvil aparece en el portátil, la ruta queda completa para ambos jugadores y una muerte en Mt. Moon se muestra en los dos dispositivos."
+    "sr": "Ilustración: el mismo run abierto en un PC y un móvil. Una captura anotada en el móvil aparece en el PC, la ruta queda completa para ambos jugadores y una muerte en Mt. Moon se muestra en los dos dispositivos."
   },
   "landing": {
     "spreads": [
@@ -59,7 +59,7 @@
         "href": "app/encounter/",
         "more": "La pestaña Encuentros",
         "alt": {
-          "laptop": "La pestaña Encuentros en un portátil: rutas con la captura de cada jugador",
+          "desktop": "La pestaña Encuentros en un PC: rutas con la captura de cada jugador",
           "phone": "La pestaña Equipo del mismo run en un móvil"
         },
         "kind": "routes",
@@ -103,7 +103,7 @@
         "href": "rules/soullink/",
         "more": "Cómo funciona SoulLink aquí",
         "alt": {
-          "laptop": "La pestaña Equipo de un SoulLink con parejas vinculadas",
+          "desktop": "La pestaña Equipo de un SoulLink con parejas vinculadas",
           "phone": "El cementerio del mismo run en un móvil"
         },
         "kind": "pairs",
@@ -145,7 +145,7 @@
         "href": "tracking/overview/",
         "more": "Seguimiento automático",
         "alt": {
-          "laptop": "Combate y captura siguiendo un combate desde el emulador",
+          "desktop": "Combate y captura siguiendo un combate desde el emulador",
           "phone": "El overlay para stream con equipo, muertes y medallas"
         },
         "kind": "game",
@@ -175,10 +175,6 @@
     ],
     "alsoTitle": "También incluido",
     "also": [
-      [
-        "Combate y captura",
-        "Probabilidades de captura con la fórmula y las Balls de tu generación, y un análisis del próximo rival frente a tu equipo."
-      ],
       [
         "La Aventura",
         "Cada límite de nivel como una estación en una línea, con el equipo del próximo combate y la fecha en que ganaste cada uno."
