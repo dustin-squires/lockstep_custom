@@ -12,6 +12,11 @@ import { strings } from "../lib/i18n";
 
 const { lang } = Astro.props;
 const t = strings(lang).stage;
+// Pokémon sprites, linked from PokeAPI's sprite repository on GitHub (never
+// files of this repository): a background on each dot, so a sprite that does
+// not load simply leaves the grey dot. FireRed/LeafGreen, like the run shown.
+const sprite = (id: number) =>
+  `--s: url(https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/${id}.png)`;
 ---
 
 <figure class="ls-stage" data-stage>
@@ -34,8 +39,8 @@ const t = strings(lang).stage;
             <div class="ls-route ls-r22">
               <div class="ls-head"><span class="m">022</span><b>{t.routes[0]}</b><em class="ls-badge">{t.link}</em></div>
               <div class="ls-cols">
-                <div><i></i>Federn · {t.caught}</div>
-                <div class="ls-fill"><i></i><span class="ls-swap" data-before="—" data-after={`Flinki · ${t.caught}`}></span></div>
+                <div><i style={sprite(21)}></i>Federn · {t.caught}</div>
+                <div class="ls-fill"><i class="ls-new" style={sprite(56)}></i><span class="ls-swap" data-before="—" data-after={`Flinki · ${t.caught}`}></span></div>
               </div>
             </div>
             <div class="ls-route">
@@ -44,15 +49,15 @@ const t = strings(lang).stage;
             </div>
             <div class="ls-route ls-r24">
               <div class="ls-head"><span class="m">024</span><b>{t.routes[2]}</b><em class="ls-badge">{t.lost}</em></div>
-              <div class="ls-cols"><div><i></i>Steini · <span class="ls-st">{t.dead}</span></div><div><i></i>Kiesel · <span class="ls-st">{t.dead}</span></div></div>
+              <div class="ls-cols"><div><i style={sprite(74)}></i>Steini · <span class="ls-st">{t.dead}</span></div><div><i style={sprite(35)}></i>Kiesel · <span class="ls-st">{t.dead}</span></div></div>
             </div>
             <div class="ls-route ls-done">
               <div class="ls-head"><span class="m">025</span><b>{t.routes[3]}</b><em class="ls-badge">{t.link}</em></div>
-              <div class="ls-cols"><div><i></i>Moosi · {t.caught}</div><div><i></i>Kiwi · {t.caught}</div></div>
+              <div class="ls-cols"><div><i style={sprite(39)}></i>Moosi · {t.caught}</div><div><i style={sprite(27)}></i>Kiwi · {t.caught}</div></div>
             </div>
             <div class="ls-route ls-done">
               <div class="ls-head"><span class="m">026</span><b>{t.routes[4]}</b><em class="ls-badge">{t.link}</em></div>
-              <div class="ls-cols"><div><i></i>Blubb · {t.caught}</div><div><i></i>Zappel · {t.caught}</div></div>
+              <div class="ls-cols"><div><i style={sprite(129)}></i>Blubb · {t.caught}</div><div><i style={sprite(23)}></i>Zappel · {t.caught}</div></div>
             </div>
             <div class="ls-route">
               <div class="ls-head"><span class="m">027</span><b>{t.routes[5]}</b></div>
@@ -70,7 +75,7 @@ const t = strings(lang).stage;
         <div class="ls-pbody">
           <div class="ls-route ls-r22 ls-early">
             <div class="ls-head"><span class="m">022</span><b>{t.routes[0]}</b></div>
-            <div class="ls-cols"><div><i></i>Red</div><div class="ls-fill ls-tap"><i></i><span class="ls-swap" data-before="Green" data-after="Flinki"></span></div></div>
+            <div class="ls-cols"><div><i style={sprite(21)}></i>Red</div><div class="ls-fill ls-tap"><i class="ls-new" style={sprite(56)}></i><span class="ls-swap" data-before="Green" data-after="Flinki"></span></div></div>
           </div>
           <div class="ls-route">
             <div class="ls-head"><span class="m">023</span><b>{t.routes[1]}</b></div>
@@ -78,15 +83,15 @@ const t = strings(lang).stage;
           </div>
           <div class="ls-route ls-r24 ls-early">
             <div class="ls-head"><span class="m">024</span><b>{t.routes[2]}</b></div>
-            <div class="ls-cols"><div><i></i>Red</div><div><i></i>Green</div></div>
+            <div class="ls-cols"><div><i style={sprite(74)}></i>Red</div><div><i style={sprite(35)}></i>Green</div></div>
           </div>
           <div class="ls-route ls-done">
             <div class="ls-head"><span class="m">025</span><b>{t.routes[3]}</b></div>
-            <div class="ls-cols"><div><i></i>Red</div><div><i></i>Green</div></div>
+            <div class="ls-cols"><div><i style={sprite(39)}></i>Red</div><div><i style={sprite(27)}></i>Green</div></div>
           </div>
           <div class="ls-route ls-done">
             <div class="ls-head"><span class="m">026</span><b>{t.routes[4]}</b></div>
-            <div class="ls-cols"><div><i></i>Red</div><div><i></i>Green</div></div>
+            <div class="ls-cols"><div><i style={sprite(129)}></i>Red</div><div><i style={sprite(23)}></i>Green</div></div>
           </div>
           <div class="ls-route">
             <div class="ls-head"><span class="m">027</span><b>{t.routes[5]}</b></div>
@@ -317,11 +322,29 @@ const t = strings(lang).stage;
     white-space: nowrap;
   }
   .ls-cols i {
+    position: relative;
     width: 1.5em;
     height: 1.5em;
     border-radius: 50%;
     background: radial-gradient(circle at 40% 35%, #d6ded8, #a9b6ad);
     flex: none;
+  }
+  /* The sprite sits on the dot, a little larger than it, as in the app */
+  /* A caught Pokémon shows its sprite instead of the dot (the dot stays only
+     under a catch that has yet to happen, and if a sprite fails to load) */
+  .ls-cols i[style]:not(.ls-new) {
+    background: none;
+  }
+  .ls-cols i[style]::after {
+    content: "";
+    position: absolute;
+    inset: -30%;
+    background: var(--s) center / contain no-repeat;
+    image-rendering: pixelated;
+  }
+  .ls-r24 .ls-cols i::after {
+    filter: grayscale(1);
+    opacity: 0.55;
   }
   /* End state (also what shows without JavaScript or motion) */
   .ls-r22 .ls-head,
@@ -482,6 +505,18 @@ const t = strings(lang).stage;
     .play .ls-laptop .ls-r24 .ls-head {
       animation: to-dead 0.6s var(--ease) 3.75s both;
     }
+    .play .ls-phone .ls-new::after {
+      animation: appear 0.4s var(--ease) 0.8s both;
+    }
+    .play .ls-laptop .ls-new::after {
+      animation: appear 0.5s var(--ease) 2.25s both;
+    }
+    .play .ls-phone .ls-r24 .ls-cols i::after {
+      animation: to-grey 0.6s var(--ease) 3.6s both;
+    }
+    .play .ls-laptop .ls-r24 .ls-cols i::after {
+      animation: to-grey 0.6s var(--ease) 3.75s both;
+    }
     .play .ls-laptop .ls-r24 .ls-st,
     .play .ls-laptop .ls-r24 .ls-badge {
       animation: appear 0.5s var(--ease) 3.85s both;
@@ -524,6 +559,12 @@ const t = strings(lang).stage;
     from {
       background: #e2e8e2;
       color: #1a1f1c;
+    }
+  }
+  @keyframes to-grey {
+    from {
+      filter: none;
+      opacity: 1;
     }
   }
   @keyframes appear {
