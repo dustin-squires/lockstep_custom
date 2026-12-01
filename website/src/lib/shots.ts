@@ -6,7 +6,8 @@
 // shot shows the monitor alone.
 // Sources: the gitignored release-assets/website/ folder (desktop 1440x900,
 // phone 390x823 at 2x, English, light theme). The runs shown name their
-// players Red and Green, Kai and Mira, Juno and Rex (never real names).
+// players Red and Leaf, Ethan and Lyra, Kai and Mira, Juno and Rex (never
+// real names).
 export type Shot = { desktop: string; phone: string };
 export type ShotKey = "track" | "together" | "solo" | "battle" | "games" | "game";
 
@@ -20,7 +21,7 @@ export const SHOTS: Record<ShotKey, Shot> = {
   together: both("together"),
   // A Classic run: Team tab + Encounter tab
   solo: both("solo"),
-  // Battle & Catch: an opponent against both teams + a wild catch chance
+  // Battle & Catch in HeartGold: Aggron against both teams + a wild catch chance
   battle: both("battle"),
   // Infinite Fusion's Team tab with fusions + a Radical Red run
   games: both("games"),
