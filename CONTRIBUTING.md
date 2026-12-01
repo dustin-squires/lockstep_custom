@@ -26,6 +26,6 @@ npm run build
 
 ## Licensing
 
-- **Code and data:** everything in this repository is MIT-licensed, and so are your contributions.
+- **Code and data:** everything in this repository is licensed under the GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later), and so are your contributions.
 - **Data from another project:** keep that project's license and name it in the pull request, so it can be credited in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 - **No Pokémon artwork:** never add sprites or other Pokémon artwork to the repository. The app downloads them when it is set up.

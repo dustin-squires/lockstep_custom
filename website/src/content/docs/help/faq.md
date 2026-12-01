@@ -7,7 +7,7 @@ sidebar:
 
 ## Does Lockstep cost anything?
 
-No. It is free, open source under the MIT license and a non-commercial fan project.
+No. It is free, open source under the GNU AGPL v3 and a non-commercial fan project.
 
 ## Where are my runs stored?
 

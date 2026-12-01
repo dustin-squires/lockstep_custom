@@ -18,7 +18,7 @@ It does the bookkeeping a Nuzlocke demands so the players can keep playing: who 
 
 ## Positioning
 
-Built around the SoulLink itself, not a solo tracker with a second column: linked catches, linked deaths and one shared team per player, for up to four players, live on every device at the table. It is generation-aware (type charts, catch formulas, base stats, move names and types as they were on each cartridge, Gen 1-5) and includes Infinite Fusion with fusion-aware SoulLink rules. Free, self-hosted, MIT-licensed, non-commercial.
+Built around the SoulLink itself, not a solo tracker with a second column: linked catches, linked deaths and one shared team per player, for up to four players, live on every device at the table. It is generation-aware (type charts, catch formulas, base stats, move names and types as they were on each cartridge, Gen 1-5) and includes Infinite Fusion with fusion-aware SoulLink rules. Free, self-hosted, AGPLv3-licensed (MIT up to 6.1), non-commercial.
 
 ## Operating Context
 

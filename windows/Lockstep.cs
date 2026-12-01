@@ -36,7 +36,7 @@ using Microsoft.Win32;
 [assembly: AssemblyTitle("Lockstep")]
 [assembly: AssemblyProduct("Lockstep")]
 [assembly: AssemblyDescription("Lockstep - SoulLink & Nuzlocke tracker")]
-[assembly: AssemblyCopyright("smiei, MIT License")]
+[assembly: AssemblyCopyright("smiei, GNU AGPL v3 or later")]
 [assembly: AssemblyVersion(LockstepTray.Build.Version)]
 [assembly: AssemblyFileVersion(LockstepTray.Build.Version)]
 

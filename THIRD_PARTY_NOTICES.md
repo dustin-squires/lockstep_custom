@@ -1,8 +1,8 @@
 # Third-party notices
 
-The source code of this project is released under the [MIT License](LICENSE). This file lists the third-party works it builds on, what each one contributes and under which terms. None of the third-party **artwork** below is part of this repository or of the published Docker image. A running instance downloads or links it at runtime, as described per entry.
+The source code of this project is released under the [GNU Affero General Public License v3.0 or later](LICENSE) (versions up to 6.1: MIT License). This file lists the third-party works it builds on, what each one contributes and under which terms. None of the third-party **artwork** below is part of this repository or of the published Docker image. A running instance downloads or links it at runtime, as described per entry.
 
-Pokémon and all related names, characters and artwork are trademarks and © of Nintendo, Creatures Inc., GAME FREAK inc. and The Pokémon Company. This is an unofficial, non-commercial fan project and is not affiliated with or endorsed by any of them. The MIT License of this project does not extend to any of that material.
+Pokémon and all related names, characters and artwork are trademarks and © of Nintendo, Creatures Inc., GAME FREAK inc. and The Pokémon Company. This is an unofficial, non-commercial fan project and is not affiliated with or endorsed by any of them. The license of this project does not extend to any of that material.
 
 ## Data
 

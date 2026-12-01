@@ -314,7 +314,7 @@ const de = {
     install: "Installieren",
     aboutSection: "Über Lockstep",
     source: "Quellcode",
-    sourceHint: "MIT-Lizenz. Ein nicht-kommerzielles Fanprojekt.",
+    sourceHint: "Lizenz: GNU AGPL v3. Ein nicht-kommerzielles Fanprojekt.",
     imagesLabel: "Bilder",
   },
   // The New Run page (src/components/NewRunView.tsx); the form labels it
@@ -1662,7 +1662,7 @@ const en: Dictionary = {
     install: "Install",
     aboutSection: "About Lockstep",
     source: "Source code",
-    sourceHint: "MIT licence. A non-commercial fan project.",
+    sourceHint: "Licence: GNU AGPL v3. A non-commercial fan project.",
     imagesLabel: "Images",
   },
   // Encounter tables and opponent teams of the game data (RouteKnowledge, Journey).
@@ -2997,7 +2997,7 @@ const fr: Dictionary = {
     install: "Installer",
     aboutSection: "À propos de Lockstep",
     source: "Code source",
-    sourceHint: "Licence MIT. Un projet de fans non commercial.",
+    sourceHint: "Licence GNU AGPL v3. Un projet de fans non commercial.",
     imagesLabel: "Images",
   },
   // Encounter tables and opponent teams of the game data (RouteKnowledge, Journey).
@@ -4337,7 +4337,7 @@ const es: Dictionary = {
     install: "Instalar",
     aboutSection: "Acerca de Lockstep",
     source: "Código fuente",
-    sourceHint: "Licencia MIT. Un proyecto de fans no comercial.",
+    sourceHint: "Licencia GNU AGPL v3. Un proyecto de fans no comercial.",
     imagesLabel: "Imágenes",
   },
   // Encounter tables and opponent teams of the game data (RouteKnowledge, Journey).
@@ -5677,7 +5677,7 @@ const it: Dictionary = {
     install: "Installa",
     aboutSection: "Informazioni su Lockstep",
     source: "Codice sorgente",
-    sourceHint: "Licenza MIT. Un progetto di fan non commerciale.",
+    sourceHint: "Licenza GNU AGPL v3. Un progetto di fan non commerciale.",
     imagesLabel: "Immagini",
   },
   // Encounter tables and opponent teams of the game data (RouteKnowledge, Journey).

@@ -125,7 +125,7 @@ jobs:
             org.opencontainers.image.title=Lockstep
             org.opencontainers.image.description=Self-hosted Pokémon Nuzlocke and SoulLink tracker for 1-4 players.
             org.opencontainers.image.source=https://github.com/${{ github.repository }}
-            org.opencontainers.image.licenses=MIT
+            org.opencontainers.image.licenses=AGPL-3.0-or-later
             org.opencontainers.image.version=${{ steps.meta.outputs.version }}
           cache-from: type=gha
           cache-to: type=gha,mode=max

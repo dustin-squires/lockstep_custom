@@ -7,7 +7,7 @@ sidebar:
 
 ## Kostet Lockstep etwas?
 
-Nein. Es ist kostenlos, Open Source unter der MIT-Lizenz und ein nicht kommerzielles Fanprojekt.
+Nein. Es ist kostenlos, Open Source unter der GNU AGPL v3 und ein nicht kommerzielles Fanprojekt.
 
 ## Wo liegen meine Runs?
 
