@@ -1,14 +1,17 @@
 ---
 // Starlight's footer plus the fan-project notice and, when configured, the
-// operator's imprint and privacy policy. Their text never lives in this
-// public repository: the links come from PUBLIC_IMPRINT_URL and
-// PUBLIC_PRIVACY_URL at build time.
+// operator's imprint and privacy policy. The operator's details never live in
+// this public repository (src/lib/legal.ts).
 import Default from "@astrojs/starlight/components/Footer.astro";
 import { langOf, strings } from "../lib/i18n";
+import { LEGAL } from "../lib/legal";
 
 const lang = langOf(Astro.locals.starlightRoute.locale);
-const imprint = import.meta.env.PUBLIC_IMPRINT_URL as string | undefined;
-const privacy = import.meta.env.PUBLIC_PRIVACY_URL as string | undefined;
+// The site's own legal pages (src/pages/[legal].astro) when the operator's
+// details are configured, else outside addresses if those are set
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const imprint = LEGAL ? `${base}/impressum/` : (import.meta.env.PUBLIC_IMPRINT_URL as string | undefined);
+const privacy = LEGAL ? `${base}/datenschutz/` : (import.meta.env.PUBLIC_PRIVACY_URL as string | undefined);
 const text = strings(lang).footer;
 ---
 

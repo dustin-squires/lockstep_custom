@@ -1,0 +1,15 @@
+// The operator's contact details for the imprint and the privacy policy.
+// They never live in this public repository: the website workflow passes the
+// repository variables IMPRINT_NAME, IMPRINT_ADDRESS (lines separated by "|")
+// and IMPRINT_EMAIL in at build time. Unset: no legal pages are built, and the
+// footer falls back to PUBLIC_IMPRINT_URL / PUBLIC_PRIVACY_URL if those are set.
+const env = import.meta.env;
+const name = (env.PUBLIC_IMPRINT_NAME as string | undefined)?.trim() ?? "";
+const address = ((env.PUBLIC_IMPRINT_ADDRESS as string | undefined) ?? "")
+  .split("|")
+  .map((line) => line.trim())
+  .filter(Boolean);
+const email = (env.PUBLIC_IMPRINT_EMAIL as string | undefined)?.trim() ?? "";
+
+export const LEGAL = name && address.length && email ? { name, address, email } : null;
+export const HAS_VIDEO = Boolean(env.PUBLIC_YOUTUBE_ID);

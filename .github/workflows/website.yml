@@ -9,8 +9,11 @@
 # Variables), each read at build time and simply left out while unset:
 #   DEMO_URL      the public instance's demo page, e.g. https://lockstep.vercel.app/demo
 #   YOUTUBE_ID    the demo video's YouTube id
-#   IMPRINT_URL   the operator's imprint page
-#   PRIVACY_URL   the operator's privacy policy
+#   IMPRINT_NAME     the operator's name      } all three set: the site builds
+#   IMPRINT_ADDRESS  street | postcode city   } its own /impressum/ and
+#   IMPRINT_EMAIL    a contact address        } /datenschutz/ pages
+#   IMPRINT_URL      else: an outside imprint page
+#   PRIVACY_URL      else: an outside privacy policy
 name: Website
 
 on:
@@ -58,6 +61,9 @@ jobs:
         env:
           PUBLIC_DEMO_URL: ${{ vars.DEMO_URL }}
           PUBLIC_YOUTUBE_ID: ${{ vars.YOUTUBE_ID }}
+          PUBLIC_IMPRINT_NAME: ${{ vars.IMPRINT_NAME }}
+          PUBLIC_IMPRINT_ADDRESS: ${{ vars.IMPRINT_ADDRESS }}
+          PUBLIC_IMPRINT_EMAIL: ${{ vars.IMPRINT_EMAIL }}
           PUBLIC_IMPRINT_URL: ${{ vars.IMPRINT_URL }}
           PUBLIC_PRIVACY_URL: ${{ vars.PRIVACY_URL }}
           # Reads the newest release for the Windows download button (src/lib/release.ts)
