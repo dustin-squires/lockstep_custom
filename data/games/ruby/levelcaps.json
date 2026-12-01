@@ -2,11 +2,11 @@
   {
     "id": 1,
     "names": {
-      "de": "Maike",
-      "en": "May",
-      "fr": "Flora",
-      "es": "Aura",
-      "it": "Vera"
+      "de": "Rivale",
+      "en": "Rival",
+      "fr": "Rival",
+      "es": "Rival",
+      "it": "Rivale"
     },
     "location": {
       "de": "Route 103",
@@ -16,7 +16,8 @@
       "it": "Percorso 103"
     },
     "badge": null,
-    "max_level": 5
+    "max_level": 5,
+    "sprite": "brix|maike"
   },
   {
     "id": 2,
@@ -71,11 +72,11 @@
   {
     "id": 4,
     "names": {
-      "de": "Maike",
-      "en": "May",
-      "fr": "Flora",
-      "es": "Aura",
-      "it": "Vera"
+      "de": "Rivale",
+      "en": "Rival",
+      "fr": "Rival",
+      "es": "Rival",
+      "it": "Rivale"
     },
     "location": {
       "de": "Route 110",
@@ -85,7 +86,8 @@
       "it": "Percorso 110"
     },
     "badge": null,
-    "max_level": 20
+    "max_level": 20,
+    "sprite": "brix|maike"
   },
   {
     "id": 5,
@@ -241,11 +243,11 @@
   {
     "id": 12,
     "names": {
-      "de": "Maike",
-      "en": "May",
-      "fr": "Flora",
-      "es": "Aura",
-      "it": "Vera"
+      "de": "Rivale",
+      "en": "Rival",
+      "fr": "Rival",
+      "es": "Rival",
+      "it": "Rivale"
     },
     "location": {
       "de": "Klima-Institut",
@@ -255,7 +257,8 @@
       "it": "Instituto Meteo"
     },
     "badge": null,
-    "max_level": 31
+    "max_level": 31,
+    "sprite": "brix|maike"
   },
   {
     "id": 13,
@@ -285,11 +288,11 @@
   {
     "id": 14,
     "names": {
-      "de": "Maike",
-      "en": "May",
-      "fr": "Flora",
-      "es": "Aura",
-      "it": "Vera"
+      "de": "Rivale",
+      "en": "Rival",
+      "fr": "Rival",
+      "es": "Rival",
+      "it": "Rivale"
     },
     "location": {
       "de": "Seegrasulb City",
@@ -299,7 +302,8 @@
       "it": "Porto Alghepoli"
     },
     "badge": null,
-    "max_level": 34
+    "max_level": 34,
+    "sprite": "brix|maike"
   },
   {
     "id": 15,

@@ -107,7 +107,8 @@ A name listed under several folders can live once in the root instead.
     rot.png                     Rot (Red)
 
   Ruby, Sapphire, Emerald, Emerald Kaizo, Inclement Emerald, Blazed Glazed, Glazed, Run & Bun, Blazing Emerald v1.5.1, Blazing Emerald v1.6  ->  emerald/   (93)
-    maike.png                   Maike (May)
+    brix.png                    Rivale (Rival)
+    maike.png                   Rivale (Rival)
     felizia.png                 Felizia (Roxanne)
     kamillo.png                 Kamillo (Brawly)
     heiko.png                   Heiko (Wally)
@@ -128,7 +129,6 @@ A name listed under several folders can live once in the root instead.
     wolfgang.png                Wolfgang (Matt)
     archie.png                  Archie
     kordula.png                 Kordula (Shelly)
-    brix.png                    Rivale (Rival)
     maxie-kalle.png             Maxie & Kalle (Maxie & Tabitha)
     juan.png                    Juan
     red.png                     Red
