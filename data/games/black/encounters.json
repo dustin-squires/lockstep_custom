@@ -260,42 +260,6 @@
    }
   },
   {
-   "method": "static",
-   "pokemonId": 518,
-   "minLevel": 50,
-   "maxLevel": 50,
-   "area": {
-    "en": "Area"
-   }
-  },
-  {
-   "method": "gift",
-   "pokemonId": 511,
-   "minLevel": 10,
-   "maxLevel": 10,
-   "area": {
-    "en": "Area"
-   }
-  },
-  {
-   "method": "gift",
-   "pokemonId": 513,
-   "minLevel": 10,
-   "maxLevel": 10,
-   "area": {
-    "en": "Area"
-   }
-  },
-  {
-   "method": "gift",
-   "pokemonId": 515,
-   "minLevel": 10,
-   "maxLevel": 10,
-   "area": {
-    "en": "Area"
-   }
-  },
-  {
    "method": "dark-grass",
    "pokemonId": 20,
    "minLevel": 47,
@@ -344,14 +308,34 @@
    "area": {
     "en": "B1F"
    }
+  }
+ ],
+ "6": [
+  {
+   "method": "gift",
+   "pokemonId": 511,
+   "minLevel": 10,
+   "maxLevel": 10,
+   "area": {
+    "en": "Area"
+   }
   },
   {
-   "method": "static",
-   "pokemonId": 518,
-   "minLevel": 50,
-   "maxLevel": 50,
+   "method": "gift",
+   "pokemonId": 513,
+   "minLevel": 10,
+   "maxLevel": 10,
    "area": {
-    "en": "B1F"
+    "en": "Area"
+   }
+  },
+  {
+   "method": "gift",
+   "pokemonId": 515,
+   "minLevel": 10,
+   "maxLevel": 10,
+   "area": {
+    "en": "Area"
    }
   }
  ],
@@ -573,6 +557,17 @@
  ],
  "10": [
   {
+   "method": "trade",
+   "pokemonId": 548,
+   "minLevel": 15,
+   "maxLevel": 15,
+   "area": {
+    "en": "Dyes House"
+   }
+  }
+ ],
+ "11": [
+  {
    "method": "gift",
    "pokemonId": 138,
    "minLevel": 25,
@@ -651,15 +646,6 @@
    "maxLevel": 25,
    "area": {
     "en": "Nacrene Museum"
-   }
-  },
-  {
-   "method": "trade",
-   "pokemonId": 548,
-   "minLevel": 15,
-   "maxLevel": 15,
-   "area": {
-    "en": "Dyes House"
    }
   }
  ],
@@ -943,7 +929,9 @@
    "area": {
     "en": "Inside"
    }
-  },
+  }
+ ],
+ "13": [
   {
    "method": "static",
    "pokemonId": 640,
@@ -1244,15 +1232,6 @@
    "minLevel": 47,
    "maxLevel": 50,
    "chance": 100,
-   "area": {
-    "en": "D"
-   }
-  },
-  {
-   "method": "static",
-   "pokemonId": 637,
-   "minLevel": 70,
-   "maxLevel": 70,
    "area": {
     "en": "D"
    }
@@ -2163,7 +2142,9 @@
    "minLevel": 28,
    "maxLevel": 31,
    "chance": 100
-  },
+  }
+ ],
+ "27": [
   {
    "method": "static",
    "pokemonId": 638,
@@ -4356,15 +4337,6 @@
    }
   },
   {
-   "method": "static",
-   "pokemonId": 639,
-   "minLevel": 42,
-   "maxLevel": 42,
-   "area": {
-    "en": "4F Middle Room"
-   }
-  },
-  {
    "method": "walk",
    "pokemonId": 632,
    "minLevel": 37,
@@ -4932,6 +4904,17 @@
    "chance": 100,
    "area": {
     "en": "Unknown Area 66"
+   }
+  }
+ ],
+ "38": [
+  {
+   "method": "static",
+   "pokemonId": 639,
+   "minLevel": 42,
+   "maxLevel": 42,
+   "area": {
+    "en": "4F Middle Room"
    }
   }
  ],
@@ -6643,7 +6626,9 @@
    "area": {
     "en": "Forest Cave"
    }
-  },
+  }
+ ],
+ "48": [
   {
    "method": "static",
    "pokemonId": 646,
@@ -7190,7 +7175,9 @@
    "minLevel": 35,
    "maxLevel": 70,
    "chance": 20
-  },
+  }
+ ],
+ "53": [
   {
    "method": "static",
    "pokemonId": 645,
@@ -7338,7 +7325,9 @@
    "minLevel": 45,
    "maxLevel": 70,
    "chance": 5
-  },
+  }
+ ],
+ "55": [
   {
    "method": "egg",
    "pokemonId": 636,
@@ -7877,12 +7866,43 @@
    "chance": 100
   }
  ],
+ "61": [
+  {
+   "method": "static",
+   "pokemonId": 637,
+   "minLevel": 70,
+   "maxLevel": 70,
+   "area": {
+    "en": "D"
+   }
+  }
+ ],
  "64": [
   {
    "method": "static",
    "pokemonId": 494,
    "minLevel": 15,
    "maxLevel": 15
+  }
+ ],
+ "66": [
+  {
+   "method": "static",
+   "pokemonId": 518,
+   "minLevel": 50,
+   "maxLevel": 50,
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "static",
+   "pokemonId": 518,
+   "minLevel": 50,
+   "maxLevel": 50,
+   "area": {
+    "en": "B1F"
+   }
   }
  ]
 }

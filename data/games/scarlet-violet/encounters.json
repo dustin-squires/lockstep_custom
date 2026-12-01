@@ -1,4 +1,24 @@
 {
+ "1": [
+  {
+   "method": "gift",
+   "pokemonId": 906,
+   "minLevel": 5,
+   "maxLevel": 5
+  },
+  {
+   "method": "gift",
+   "pokemonId": 909,
+   "minLevel": 5,
+   "maxLevel": 5
+  },
+  {
+   "method": "gift",
+   "pokemonId": 912,
+   "minLevel": 5,
+   "maxLevel": 5
+  }
+ ],
  "2": [
   {
    "method": "gift",

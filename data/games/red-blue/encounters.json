@@ -1,4 +1,24 @@
 {
+ "1": [
+  {
+   "method": "gift",
+   "pokemonId": 1,
+   "minLevel": 5,
+   "maxLevel": 5
+  },
+  {
+   "method": "gift",
+   "pokemonId": 4,
+   "minLevel": 5,
+   "maxLevel": 5
+  },
+  {
+   "method": "gift",
+   "pokemonId": 7,
+   "minLevel": 5,
+   "maxLevel": 5
+  }
+ ],
  "2": [
   {
    "method": "old-rod",
@@ -34,24 +54,6 @@
    "minLevel": 15,
    "maxLevel": 15,
    "chance": 50
-  },
-  {
-   "method": "gift",
-   "pokemonId": 1,
-   "minLevel": 5,
-   "maxLevel": 5
-  },
-  {
-   "method": "gift",
-   "pokemonId": 4,
-   "minLevel": 5,
-   "maxLevel": 5
-  },
-  {
-   "method": "gift",
-   "pokemonId": 7,
-   "minLevel": 5,
-   "maxLevel": 5
   }
  ],
  "3": [
@@ -399,7 +401,9 @@
    "area": {
     "en": "Area"
    }
-  },
+  }
+ ],
+ "10": [
   {
    "method": "gift",
    "pokemonId": 129,
@@ -529,6 +533,26 @@
    "chance": 6,
    "area": {
     "en": "B2F"
+   }
+  }
+ ],
+ "12": [
+  {
+   "method": "gift",
+   "pokemonId": 138,
+   "minLevel": 30,
+   "maxLevel": 30,
+   "area": {
+    "en": "Cinnabar Lab"
+   }
+  },
+  {
+   "method": "gift",
+   "pokemonId": 140,
+   "minLevel": 30,
+   "maxLevel": 30,
+   "area": {
+    "en": "Cinnabar Lab"
    }
   }
  ],
@@ -1571,7 +1595,9 @@
    "minLevel": 15,
    "maxLevel": 15,
    "chance": 25
-  },
+  }
+ ],
+ "26": [
   {
    "method": "static",
    "pokemonId": 143,
@@ -1746,15 +1772,6 @@
   },
   {
    "method": "gift",
-   "pokemonId": 133,
-   "minLevel": 25,
-   "maxLevel": 25,
-   "area": {
-    "en": "Celadon Mansion"
-   }
-  },
-  {
-   "method": "gift",
    "pokemonId": 30,
    "minLevel": 17,
    "maxLevel": 17,
@@ -1874,6 +1891,17 @@
    }
   }
  ],
+ "30": [
+  {
+   "method": "gift",
+   "pokemonId": 133,
+   "minLevel": 25,
+   "maxLevel": 25,
+   "area": {
+    "en": "Celadon Mansion"
+   }
+  }
+ ],
  "31": [
   {
    "method": "walk",
@@ -1902,7 +1930,9 @@
    "minLevel": 23,
    "maxLevel": 25,
    "chance": 5
-  },
+  }
+ ],
+ "32": [
   {
    "method": "static",
    "pokemonId": 143,
@@ -3235,13 +3265,9 @@
    "pokemonId": 100,
    "minLevel": 40,
    "maxLevel": 40
-  },
-  {
-   "method": "static",
-   "pokemonId": 101,
-   "minLevel": 43,
-   "maxLevel": 43
-  },
+  }
+ ],
+ "44": [
   {
    "method": "static",
    "pokemonId": 145,
@@ -4121,7 +4147,9 @@
    "area": {
     "en": "B4F"
    }
-  },
+  }
+ ],
+ "48": [
   {
    "method": "static",
    "pokemonId": 144,
@@ -4204,33 +4232,6 @@
    }
   },
   {
-   "method": "gift",
-   "pokemonId": 138,
-   "minLevel": 30,
-   "maxLevel": 30,
-   "area": {
-    "en": "Cinnabar Lab"
-   }
-  },
-  {
-   "method": "gift",
-   "pokemonId": 140,
-   "minLevel": 30,
-   "maxLevel": 30,
-   "area": {
-    "en": "Cinnabar Lab"
-   }
-  },
-  {
-   "method": "gift",
-   "pokemonId": 142,
-   "minLevel": 30,
-   "maxLevel": 30,
-   "area": {
-    "en": "Cinnabar Lab"
-   }
-  },
-  {
    "method": "trade",
    "pokemonId": 86,
    "minLevel": 28,
@@ -4253,6 +4254,17 @@
    "pokemonId": 114,
    "minLevel": 22,
    "maxLevel": 100,
+   "area": {
+    "en": "Cinnabar Lab"
+   }
+  }
+ ],
+ "50": [
+  {
+   "method": "gift",
+   "pokemonId": 142,
+   "minLevel": 30,
+   "maxLevel": 30,
    "area": {
     "en": "Cinnabar Lab"
    }
@@ -5133,15 +5145,6 @@
    }
   },
   {
-   "method": "static",
-   "pokemonId": 146,
-   "minLevel": 50,
-   "maxLevel": 50,
-   "area": {
-    "en": "2F"
-   }
-  },
-  {
    "method": "walk",
    "pokemonId": 66,
    "minLevel": 24,
@@ -5219,6 +5222,17 @@
    "chance": 5,
    "area": {
     "en": "3F"
+   }
+  }
+ ],
+ "55": [
+  {
+   "method": "static",
+   "pokemonId": 146,
+   "minLevel": 50,
+   "maxLevel": 50,
+   "area": {
+    "en": "2F"
    }
   }
  ],
@@ -5656,7 +5670,9 @@
    "area": {
     "en": "B1F"
    }
-  },
+  }
+ ],
+ "57": [
   {
    "method": "static",
    "pokemonId": 150,
@@ -5665,6 +5681,14 @@
    "area": {
     "en": "B1F"
    }
+  }
+ ],
+ "58": [
+  {
+   "method": "static",
+   "pokemonId": 101,
+   "minLevel": 43,
+   "maxLevel": 43
   }
  ]
 }

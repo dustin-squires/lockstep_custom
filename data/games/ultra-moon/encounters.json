@@ -1,4 +1,33 @@
 {
+ "1": [
+  {
+   "method": "gift",
+   "pokemonId": 722,
+   "minLevel": 5,
+   "maxLevel": 5,
+   "area": {
+    "en": "West"
+   }
+  },
+  {
+   "method": "gift",
+   "pokemonId": 725,
+   "minLevel": 5,
+   "maxLevel": 5,
+   "area": {
+    "en": "West"
+   }
+  },
+  {
+   "method": "gift",
+   "pokemonId": 728,
+   "minLevel": 5,
+   "maxLevel": 5,
+   "area": {
+    "en": "West"
+   }
+  }
+ ],
  "2": [
   {
    "method": "walk",
@@ -294,33 +323,6 @@
    "minLevel": 2,
    "maxLevel": 3,
    "chance": 30,
-   "area": {
-    "en": "West"
-   }
-  },
-  {
-   "method": "gift",
-   "pokemonId": 722,
-   "minLevel": 5,
-   "maxLevel": 5,
-   "area": {
-    "en": "West"
-   }
-  },
-  {
-   "method": "gift",
-   "pokemonId": 725,
-   "minLevel": 5,
-   "maxLevel": 5,
-   "area": {
-    "en": "West"
-   }
-  },
-  {
-   "method": "gift",
-   "pokemonId": 728,
-   "minLevel": 5,
-   "maxLevel": 5,
    "area": {
     "en": "West"
    }
@@ -1613,12 +1615,6 @@
    "minLevel": 12,
    "maxLevel": 15,
    "chance": 15
-  },
-  {
-   "method": "gift",
-   "pokemonId": 133,
-   "minLevel": 1,
-   "maxLevel": 1
   }
  ],
  "18": [
@@ -5388,15 +5384,6 @@
    "area": {
     "en": "Main"
    }
-  },
-  {
-   "method": "gift",
-   "pokemonId": 142,
-   "minLevel": 40,
-   "maxLevel": 40,
-   "area": {
-    "en": "Huntail Boat"
-   }
   }
  ],
  "55": [
@@ -5567,12 +5554,6 @@
    "pokemonId": 655,
    "minLevel": 44,
    "maxLevel": 44
-  },
-  {
-   "method": "gift",
-   "pokemonId": 772,
-   "minLevel": 60,
-   "maxLevel": 60
   }
  ],
  "57": [
@@ -6226,15 +6207,6 @@
    "chance": 1,
    "area": {
     "en": "Outside"
-   }
-  },
-  {
-   "method": "static",
-   "pokemonId": 800,
-   "minLevel": 65,
-   "maxLevel": 65,
-   "area": {
-    "en": "Crater"
    }
   }
  ],
@@ -6905,12 +6877,6 @@
    "minLevel": 56,
    "maxLevel": 59,
    "chance": 15
-  },
-  {
-   "method": "static",
-   "pokemonId": 718,
-   "minLevel": 60,
-   "maxLevel": 60
   }
  ],
  "68": [
@@ -7064,6 +7030,52 @@
    "minLevel": 6,
    "maxLevel": 9,
    "chance": 30
+  }
+ ],
+ "74": [
+  {
+   "method": "gift",
+   "pokemonId": 133,
+   "minLevel": 1,
+   "maxLevel": 1
+  }
+ ],
+ "75": [
+  {
+   "method": "gift",
+   "pokemonId": 142,
+   "minLevel": 40,
+   "maxLevel": 40,
+   "area": {
+    "en": "Huntail Boat"
+   }
+  }
+ ],
+ "76": [
+  {
+   "method": "static",
+   "pokemonId": 800,
+   "minLevel": 65,
+   "maxLevel": 65,
+   "area": {
+    "en": "Crater"
+   }
+  }
+ ],
+ "77": [
+  {
+   "method": "static",
+   "pokemonId": 718,
+   "minLevel": 60,
+   "maxLevel": 60
+  }
+ ],
+ "78": [
+  {
+   "method": "gift",
+   "pokemonId": 772,
+   "minLevel": 60,
+   "maxLevel": 60
   }
  ],
  "79": [

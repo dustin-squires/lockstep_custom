@@ -40,7 +40,7 @@ import {
 import { setOpponent } from "@/lib/sync/server/opponents";
 import { publishChange } from "@/lib/liveBus";
 import { decodeGen3Mon, decodeGen4Mon, GEN3_BOX_SIZE, GEN3_PARTY_SIZE, GEN4_BOX_SIZE, GEN4_PARTY_SIZE, type GameMon } from "@/lib/sync/gameMon";
-import { reconcile, teamTarget, type KnownEncounter, type Step } from "@/lib/sync/reconcile";
+import { reconcile, staticPlacesOf, teamTarget, type KnownEncounter, type Step } from "@/lib/sync/reconcile";
 import { isStarterRoute } from "@/lib/battleKnowledge";
 
 const TICK_MS = 3000;
@@ -656,6 +656,7 @@ async function stepsFor(
       locations,
       routeIds: routes.map((r) => r.id),
       staticRouteIds: new Set(routes.filter((r) => r.type === "static").map((r) => r.id)),
+      staticPlaces: staticPlacesOf(routes),
       starterRouteId: routes.find(isStarterRoute)?.id ?? null,
       routeFamilies: (routeId) => families.get(routeId) ?? new Set(),
       familyOf,

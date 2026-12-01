@@ -815,6 +815,18 @@
     "postgame": true
   },
   {
+    "id": 90,
+    "names": {
+      "de": "Wurzelheim (Johto-Starter)",
+      "en": "Littleroot Town (Johto Starter)",
+      "fr": "Bourg-en-Vol (Starter de Johto)",
+      "es": "Villa Raíz (Inicial de Johto)",
+      "it": "Albanova (Starter di Johto)"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
     "id": 51,
     "names": {
       "de": "Wandelhöhle",

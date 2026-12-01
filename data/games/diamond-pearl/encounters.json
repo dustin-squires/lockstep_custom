@@ -1,4 +1,33 @@
 {
+ "1": [
+  {
+   "method": "gift",
+   "pokemonId": 387,
+   "minLevel": 5,
+   "maxLevel": 5,
+   "area": {
+    "en": "Before Galactic Intervention"
+   }
+  },
+  {
+   "method": "gift",
+   "pokemonId": 390,
+   "minLevel": 5,
+   "maxLevel": 5,
+   "area": {
+    "en": "Before Galactic Intervention"
+   }
+  },
+  {
+   "method": "gift",
+   "pokemonId": 393,
+   "minLevel": 5,
+   "maxLevel": 5,
+   "area": {
+    "en": "Before Galactic Intervention"
+   }
+  }
+ ],
  "2": [
   {
    "method": "surf",
@@ -269,33 +298,6 @@
    "minLevel": 20,
    "maxLevel": 50,
    "chance": 45,
-   "area": {
-    "en": "Before Galactic Intervention"
-   }
-  },
-  {
-   "method": "gift",
-   "pokemonId": 387,
-   "minLevel": 5,
-   "maxLevel": 5,
-   "area": {
-    "en": "Before Galactic Intervention"
-   }
-  },
-  {
-   "method": "gift",
-   "pokemonId": 390,
-   "minLevel": 5,
-   "maxLevel": 5,
-   "area": {
-    "en": "Before Galactic Intervention"
-   }
-  },
-  {
-   "method": "gift",
-   "pokemonId": 393,
-   "minLevel": 5,
-   "maxLevel": 5,
    "area": {
     "en": "Before Galactic Intervention"
    }
@@ -2238,12 +2240,6 @@
    "minLevel": 20,
    "maxLevel": 40,
    "chance": 15
-  },
-  {
-   "method": "static",
-   "pokemonId": 425,
-   "minLevel": 22,
-   "maxLevel": 22
   }
  ],
  "16": [
@@ -2487,16 +2483,6 @@
    "minLevel": 12,
    "maxLevel": 16,
    "chance": 100,
-   "area": {
-    "en": "2F Left Room"
-   }
-  },
-  {
-   "method": "static",
-   "pokemonId": 479,
-   "minLevel": 15,
-   "maxLevel": 15,
-   "time": "night",
    "area": {
     "en": "2F Left Room"
    }
@@ -4705,12 +4691,6 @@
    "minLevel": 20,
    "maxLevel": 50,
    "chance": 45
-  },
-  {
-   "method": "static",
-   "pokemonId": 442,
-   "minLevel": 25,
-   "maxLevel": 25
   }
  ],
  "25": [
@@ -11037,15 +11017,6 @@
    }
   },
   {
-   "method": "egg",
-   "pokemonId": 447,
-   "minLevel": 1,
-   "maxLevel": 1,
-   "area": {
-    "en": "B2F Left"
-   }
-  },
-  {
    "method": "walk",
    "pokemonId": 75,
    "minLevel": 30,
@@ -12194,15 +12165,6 @@
    "area": {
     "en": "B5F"
    }
-  },
-  {
-   "method": "static",
-   "pokemonId": 486,
-   "minLevel": 70,
-   "maxLevel": 70,
-   "area": {
-    "en": "B5F"
-   }
   }
  ],
  "54": [
@@ -13069,6 +13031,45 @@
    "chance": 15
   }
  ],
+ "59": [
+  {
+   "method": "static",
+   "pokemonId": 425,
+   "minLevel": 22,
+   "maxLevel": 22
+  }
+ ],
+ "60": [
+  {
+   "method": "static",
+   "pokemonId": 479,
+   "minLevel": 15,
+   "maxLevel": 15,
+   "time": "night",
+   "area": {
+    "en": "2F Left Room"
+   }
+  }
+ ],
+ "62": [
+  {
+   "method": "static",
+   "pokemonId": 442,
+   "minLevel": 25,
+   "maxLevel": 25
+  }
+ ],
+ "63": [
+  {
+   "method": "egg",
+   "pokemonId": 447,
+   "minLevel": 1,
+   "maxLevel": 1,
+   "area": {
+    "en": "B2F Left"
+   }
+  }
+ ],
  "67": [
   {
    "method": "static",
@@ -13083,6 +13084,17 @@
    "minLevel": 47,
    "maxLevel": 47,
    "version": "pearl"
+  }
+ ],
+ "68": [
+  {
+   "method": "static",
+   "pokemonId": 486,
+   "minLevel": 70,
+   "maxLevel": 70,
+   "area": {
+    "en": "B5F"
+   }
   }
  ],
  "69": [
@@ -14822,7 +14834,9 @@
    "area": {
     "en": "Inside"
    }
-  },
+  }
+ ],
+ "79": [
   {
    "method": "static",
    "pokemonId": 485,

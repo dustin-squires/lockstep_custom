@@ -1,4 +1,24 @@
 {
+ "1": [
+  {
+   "method": "gift",
+   "pokemonId": 495,
+   "minLevel": 5,
+   "maxLevel": 5
+  },
+  {
+   "method": "gift",
+   "pokemonId": 498,
+   "minLevel": 5,
+   "maxLevel": 5
+  },
+  {
+   "method": "gift",
+   "pokemonId": 501,
+   "minLevel": 5,
+   "maxLevel": 5
+  }
+ ],
  "2": [
   {
    "method": "surf",
@@ -52,24 +72,6 @@
    "minLevel": 50,
    "maxLevel": 70,
    "chance": 20
-  },
-  {
-   "method": "gift",
-   "pokemonId": 495,
-   "minLevel": 5,
-   "maxLevel": 5
-  },
-  {
-   "method": "gift",
-   "pokemonId": 498,
-   "minLevel": 5,
-   "maxLevel": 5
-  },
-  {
-   "method": "gift",
-   "pokemonId": 501,
-   "minLevel": 5,
-   "maxLevel": 5
   }
  ],
  "3": [
@@ -1319,12 +1321,6 @@
    "maxLevel": 18,
    "chance": 5,
    "version": "white-2"
-  },
-  {
-   "method": "gift",
-   "pokemonId": 133,
-   "minLevel": 10,
-   "maxLevel": 10
   }
  ],
  "10": [
@@ -1933,20 +1929,6 @@
    "version": "white-2"
   },
   {
-   "method": "static",
-   "pokemonId": 628,
-   "minLevel": 25,
-   "maxLevel": 25,
-   "version": "white-2"
-  },
-  {
-   "method": "static",
-   "pokemonId": 630,
-   "minLevel": 25,
-   "maxLevel": 25,
-   "version": "black-2"
-  },
-  {
    "method": "trade",
    "pokemonId": 546,
    "minLevel": 20,
@@ -2170,15 +2152,6 @@
    "minLevel": 27,
    "maxLevel": 30,
    "chance": 100,
-   "area": {
-    "en": "D"
-   }
-  },
-  {
-   "method": "static",
-   "pokemonId": 637,
-   "minLevel": 35,
-   "maxLevel": 65,
    "area": {
     "en": "D"
    }
@@ -3394,15 +3367,6 @@
    "maxLevel": 29,
    "area": {
     "en": "Area"
-   }
-  },
-  {
-   "method": "gift",
-   "pokemonId": 585,
-   "minLevel": 30,
-   "maxLevel": 30,
-   "area": {
-    "en": "Weather Institute"
    }
   },
   {
@@ -5376,15 +5340,6 @@
    "area": {
     "en": "Unknown Area 60"
    }
-  },
-  {
-   "method": "static",
-   "pokemonId": 485,
-   "minLevel": 68,
-   "maxLevel": 68,
-   "area": {
-    "en": "B1F"
-   }
   }
  ],
  "26": [
@@ -5836,12 +5791,6 @@
    "minLevel": 50,
    "maxLevel": 70,
    "chance": 5
-  },
-  {
-   "method": "static",
-   "pokemonId": 593,
-   "minLevel": 40,
-   "maxLevel": 40
   }
  ],
  "29": [
@@ -6113,15 +6062,6 @@
    "minLevel": 50,
    "maxLevel": 70,
    "chance": 5,
-   "area": {
-    "en": "Area"
-   }
-  },
-  {
-   "method": "static",
-   "pokemonId": 638,
-   "minLevel": 45,
-   "maxLevel": 65,
    "area": {
     "en": "Area"
    }
@@ -6758,12 +6698,6 @@
    "pokemonId": 591,
    "minLevel": 47,
    "maxLevel": 47
-  },
-  {
-   "method": "static",
-   "pokemonId": 640,
-   "minLevel": 45,
-   "maxLevel": 65
   }
  ],
  "33": [
@@ -7161,15 +7095,6 @@
    "minLevel": 50,
    "maxLevel": 70,
    "chance": 5,
-   "area": {
-    "en": "1F"
-   }
-  },
-  {
-   "method": "static",
-   "pokemonId": 558,
-   "minLevel": 42,
-   "maxLevel": 42,
    "area": {
     "en": "1F"
    }
@@ -7708,15 +7633,6 @@
    "pokemonId": 591,
    "minLevel": 47,
    "maxLevel": 47,
-   "area": {
-    "en": "Area"
-   }
-  },
-  {
-   "method": "static",
-   "pokemonId": 639,
-   "minLevel": 45,
-   "maxLevel": 65,
    "area": {
     "en": "Area"
    }
@@ -8473,15 +8389,6 @@
    "minLevel": 47,
    "maxLevel": 47,
    "chance": 5,
-   "area": {
-    "en": "Forest Cave"
-   }
-  },
-  {
-   "method": "static",
-   "pokemonId": 646,
-   "minLevel": 70,
-   "maxLevel": 70,
    "area": {
     "en": "Forest Cave"
    }
@@ -10030,12 +9937,6 @@
    "minLevel": 54,
    "maxLevel": 57,
    "chance": 100
-  },
-  {
-   "method": "static",
-   "pokemonId": 488,
-   "minLevel": 68,
-   "maxLevel": 68
   },
   {
    "method": "gift",
@@ -12245,26 +12146,6 @@
    "area": {
     "en": "2F"
    }
-  },
-  {
-   "method": "static",
-   "pokemonId": 643,
-   "minLevel": 70,
-   "maxLevel": 70,
-   "version": "white-2",
-   "area": {
-    "en": "7F"
-   }
-  },
-  {
-   "method": "static",
-   "pokemonId": 644,
-   "minLevel": 70,
-   "maxLevel": 70,
-   "version": "black-2",
-   "area": {
-    "en": "7F"
-   }
   }
  ],
  "48": [
@@ -12523,15 +12404,6 @@
    "chance": 5,
    "area": {
     "en": "B1F 3F"
-   }
-  },
-  {
-   "method": "static",
-   "pokemonId": 486,
-   "minLevel": 68,
-   "maxLevel": 68,
-   "area": {
-    "en": "B4F"
    }
   }
  ],
@@ -14031,26 +13903,6 @@
    }
   },
   {
-   "method": "static",
-   "pokemonId": 380,
-   "minLevel": 68,
-   "maxLevel": 68,
-   "version": "white-2",
-   "area": {
-    "en": "Area"
-   }
-  },
-  {
-   "method": "static",
-   "pokemonId": 381,
-   "minLevel": 68,
-   "maxLevel": 68,
-   "version": "black-2",
-   "area": {
-    "en": "Area"
-   }
-  },
-  {
    "method": "dark-grass",
    "pokemonId": 20,
    "minLevel": 64,
@@ -15106,12 +14958,52 @@
    "minLevel": 1,
    "maxLevel": 100,
    "chance": 20
+  }
+ ],
+ "64": [
+  {
+   "method": "gift",
+   "pokemonId": 133,
+   "minLevel": 10,
+   "maxLevel": 10
+  }
+ ],
+ "65": [
+  {
+   "method": "static",
+   "pokemonId": 628,
+   "minLevel": 25,
+   "maxLevel": 25,
+   "version": "white-2"
   },
   {
    "method": "static",
-   "pokemonId": 612,
-   "minLevel": 60,
-   "maxLevel": 60
+   "pokemonId": 630,
+   "minLevel": 25,
+   "maxLevel": 25,
+   "version": "black-2"
+  }
+ ],
+ "66": [
+  {
+   "method": "static",
+   "pokemonId": 637,
+   "minLevel": 35,
+   "maxLevel": 65,
+   "area": {
+    "en": "D"
+   }
+  }
+ ],
+ "67": [
+  {
+   "method": "gift",
+   "pokemonId": 585,
+   "minLevel": 30,
+   "maxLevel": 30,
+   "area": {
+    "en": "Weather Institute"
+   }
   }
  ],
  "68": [
@@ -15149,6 +15041,85 @@
    "minLevel": 27,
    "maxLevel": 30,
    "chance": 100
+  }
+ ],
+ "69": [
+  {
+   "method": "static",
+   "pokemonId": 485,
+   "minLevel": 68,
+   "maxLevel": 68,
+   "area": {
+    "en": "B1F"
+   }
+  }
+ ],
+ "70": [
+  {
+   "method": "static",
+   "pokemonId": 593,
+   "minLevel": 40,
+   "maxLevel": 40
+  }
+ ],
+ "71": [
+  {
+   "method": "static",
+   "pokemonId": 638,
+   "minLevel": 45,
+   "maxLevel": 65,
+   "area": {
+    "en": "Area"
+   }
+  }
+ ],
+ "72": [
+  {
+   "method": "static",
+   "pokemonId": 640,
+   "minLevel": 45,
+   "maxLevel": 65
+  }
+ ],
+ "73": [
+  {
+   "method": "static",
+   "pokemonId": 558,
+   "minLevel": 42,
+   "maxLevel": 42,
+   "area": {
+    "en": "1F"
+   }
+  }
+ ],
+ "74": [
+  {
+   "method": "static",
+   "pokemonId": 639,
+   "minLevel": 45,
+   "maxLevel": 65,
+   "area": {
+    "en": "Area"
+   }
+  }
+ ],
+ "75": [
+  {
+   "method": "static",
+   "pokemonId": 646,
+   "minLevel": 70,
+   "maxLevel": 70,
+   "area": {
+    "en": "Forest Cave"
+   }
+  }
+ ],
+ "79": [
+  {
+   "method": "static",
+   "pokemonId": 488,
+   "minLevel": 68,
+   "maxLevel": 68
   }
  ],
  "80": [
@@ -15549,6 +15520,39 @@
    "season": "winter"
   }
  ],
+ "81": [
+  {
+   "method": "static",
+   "pokemonId": 643,
+   "minLevel": 70,
+   "maxLevel": 70,
+   "version": "white-2",
+   "area": {
+    "en": "7F"
+   }
+  },
+  {
+   "method": "static",
+   "pokemonId": 644,
+   "minLevel": 70,
+   "maxLevel": 70,
+   "version": "black-2",
+   "area": {
+    "en": "7F"
+   }
+  }
+ ],
+ "82": [
+  {
+   "method": "static",
+   "pokemonId": 486,
+   "minLevel": 68,
+   "maxLevel": 68,
+   "area": {
+    "en": "B4F"
+   }
+  }
+ ],
  "83": [
   {
    "method": "walk",
@@ -15742,6 +15746,36 @@
    "minLevel": 57,
    "maxLevel": 57,
    "chance": 5
+  }
+ ],
+ "87": [
+  {
+   "method": "static",
+   "pokemonId": 380,
+   "minLevel": 68,
+   "maxLevel": 68,
+   "version": "white-2",
+   "area": {
+    "en": "Area"
+   }
+  },
+  {
+   "method": "static",
+   "pokemonId": 381,
+   "minLevel": 68,
+   "maxLevel": 68,
+   "version": "black-2",
+   "area": {
+    "en": "Area"
+   }
+  }
+ ],
+ "88": [
+  {
+   "method": "static",
+   "pokemonId": 612,
+   "minLevel": 60,
+   "maxLevel": 60
   }
  ]
 }

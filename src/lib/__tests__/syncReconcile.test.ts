@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { reconcile, teamTarget, type KnownEncounter, type ReconcileContext } from "@/lib/sync/reconcile";
+import { reconcile, staticPlacesOf, teamTarget, type KnownEncounter, type ReconcileContext } from "@/lib/sync/reconcile";
 import { DEFAULT_SYNC_POLICY, parseSyncPolicy, type SyncPolicy } from "@/lib/sync/policy";
 import type { GameMon } from "@/lib/sync/gameMon";
 
@@ -241,5 +241,57 @@ describe("reconcile: fights without a badge, from their trainer's flag", () => {
     expect(reconcile(input, ctx({ trainerCaps, policy: { catches: "auto", badges: "off", deaths: "propose" } }))).toEqual([]);
     expect(reconcile(input, ctx({ trainerCaps, defeatedCapIds: new Set([14]) }))).toEqual([]);
     expect(reconcile({ party: [], box: [], badges: noBadges, wonTrainers: [] }, ctx({ trainerCaps, defeatedCapIds: new Set([14]) }))).toEqual([]);
+  });
+});
+
+describe("reconcile: one species on several static places", () => {
+  // Kecleon (352) stands on Route 119 and on Route 120; each has its own static place
+  const tables: Record<number, number[]> = { 30: [], 31: [], 60: [352], 61: [352] };
+  const kecleon = (metLocation: number) => ({ party: [mon({ gameKey: "k", species: 352, metLocation })], box: [], badges: null });
+  const context = (staticPlaces?: Map<number, number>) =>
+    ctx({
+      locations: { "119": [30], "120": [31] },
+      routeIds: [30, 31, 60, 61],
+      staticRouteIds: new Set([60, 61]),
+      routeFamilies: (r) => new Set(tables[r] ?? []),
+      staticPlaces,
+    });
+
+  it("takes the static place at the place the game names", () => {
+    const places = new Map([
+      [60, 30],
+      [61, 31],
+    ]);
+    expect(reconcile(kecleon(120), context(places))).toMatchObject([{ kind: "catch", routeId: 61 }]);
+    expect(reconcile(kecleon(119), context(places))).toMatchObject([{ kind: "catch", routeId: 60 }]);
+  });
+
+  it("asks when the places are not known", () => {
+    expect(reconcile(kecleon(120), context())).toMatchObject([{ kind: "proposeCatch", routeIds: [60, 61] }]);
+  });
+
+  it("reads each static place's route from the names", () => {
+    const places = staticPlacesOf([
+      { id: 30, type: "route", names: { en: "Route 119" } },
+      { id: 31, type: "route", names: { en: "Route 12" } },
+      { id: 60, type: "static", names: { en: "Kecleon Route 119" } },
+      { id: 61, type: "static", names: { en: "Route 12 (Snorlax)" } },
+      { id: 62, type: "static", names: { en: "Soaring Legendaries" } },
+    ]);
+    expect([...places]).toEqual([
+      [60, 30],
+      [61, 31],
+    ]);
+  });
+});
+
+describe("staticPlacesOf", () => {
+  it("never takes a route whose name is only the start of a longer one", () => {
+    const places = staticPlacesOf([
+      { id: 1, type: "route", names: { en: "Route 11" } },
+      { id: 2, type: "static", names: { en: "Kecleon Route 119" } },
+      { id: 3, type: "static", names: { en: "Snorlax Route 11" } },
+    ]);
+    expect([...places]).toEqual([[3, 1]]);
   });
 });

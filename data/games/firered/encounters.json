@@ -1,4 +1,24 @@
 {
+ "1": [
+  {
+   "method": "gift",
+   "pokemonId": 1,
+   "minLevel": 5,
+   "maxLevel": 5
+  },
+  {
+   "method": "gift",
+   "pokemonId": 4,
+   "minLevel": 5,
+   "maxLevel": 5
+  },
+  {
+   "method": "gift",
+   "pokemonId": 7,
+   "minLevel": 5,
+   "maxLevel": 5
+  }
+ ],
  "2": [
   {
    "method": "surf",
@@ -69,24 +89,6 @@
    "minLevel": 25,
    "maxLevel": 35,
    "chance": 1
-  },
-  {
-   "method": "gift",
-   "pokemonId": 1,
-   "minLevel": 5,
-   "maxLevel": 5
-  },
-  {
-   "method": "gift",
-   "pokemonId": 4,
-   "minLevel": 5,
-   "maxLevel": 5
-  },
-  {
-   "method": "gift",
-   "pokemonId": 7,
-   "minLevel": 5,
-   "maxLevel": 5
   }
  ],
  "3": [
@@ -534,15 +536,6 @@
    "chance": 1,
    "area": {
     "en": "Area"
-   }
-  },
-  {
-   "method": "gift",
-   "pokemonId": 129,
-   "minLevel": 5,
-   "maxLevel": 5,
-   "area": {
-    "en": "Pokemon Center"
    }
   }
  ],
@@ -1664,12 +1657,6 @@
    "minLevel": 25,
    "maxLevel": 35,
    "chance": 1
-  },
-  {
-   "method": "static",
-   "pokemonId": 143,
-   "minLevel": 30,
-   "maxLevel": 30
   }
  ],
  "24": [
@@ -1795,15 +1782,6 @@
   },
   {
    "method": "gift",
-   "pokemonId": 133,
-   "minLevel": 25,
-   "maxLevel": 25,
-   "area": {
-    "en": "Celadon Mansion"
-   }
-  },
-  {
-   "method": "gift",
    "pokemonId": 35,
    "minLevel": 8,
    "maxLevel": 8,
@@ -1876,12 +1854,6 @@
    "minLevel": 23,
    "maxLevel": 25,
    "chance": 5
-  },
-  {
-   "method": "static",
-   "pokemonId": 143,
-   "minLevel": 30,
-   "maxLevel": 30
   }
  ],
  "29": [
@@ -3014,18 +2986,6 @@
    "minLevel": 32,
    "maxLevel": 35,
    "chance": 5
-  },
-  {
-   "method": "static",
-   "pokemonId": 101,
-   "minLevel": 34,
-   "maxLevel": 34
-  },
-  {
-   "method": "static",
-   "pokemonId": 145,
-   "minLevel": 50,
-   "maxLevel": 50
   }
  ],
  "37": [
@@ -3638,15 +3598,6 @@
    "area": {
     "en": "B4F"
    }
-  },
-  {
-   "method": "static",
-   "pokemonId": 144,
-   "minLevel": 50,
-   "maxLevel": 50,
-   "area": {
-    "en": "B4F"
-   }
   }
  ],
  "40": [
@@ -3748,33 +3699,6 @@
    "chance": 1,
    "area": {
     "en": "Area"
-   }
-  },
-  {
-   "method": "gift",
-   "pokemonId": 138,
-   "minLevel": 5,
-   "maxLevel": 5,
-   "area": {
-    "en": "Cinnabar Lab"
-   }
-  },
-  {
-   "method": "gift",
-   "pokemonId": 140,
-   "minLevel": 5,
-   "maxLevel": 5,
-   "area": {
-    "en": "Cinnabar Lab"
-   }
-  },
-  {
-   "method": "gift",
-   "pokemonId": 142,
-   "minLevel": 5,
-   "maxLevel": 5,
-   "area": {
-    "en": "Cinnabar Lab"
    }
   },
   {
@@ -5318,15 +5242,64 @@
    "area": {
     "en": "B1F"
    }
+  }
+ ],
+ "53": [
+  {
+   "method": "gift",
+   "pokemonId": 129,
+   "minLevel": 5,
+   "maxLevel": 5,
+   "area": {
+    "en": "Pokemon Center"
+   }
+  }
+ ],
+ "54": [
+  {
+   "method": "gift",
+   "pokemonId": 138,
+   "minLevel": 5,
+   "maxLevel": 5,
+   "area": {
+    "en": "Cinnabar Lab"
+   }
   },
   {
-   "method": "static",
-   "pokemonId": 150,
-   "minLevel": 70,
-   "maxLevel": 70,
+   "method": "gift",
+   "pokemonId": 140,
+   "minLevel": 5,
+   "maxLevel": 5,
    "area": {
-    "en": "B1F"
+    "en": "Cinnabar Lab"
    }
+  }
+ ],
+ "55": [
+  {
+   "method": "static",
+   "pokemonId": 143,
+   "minLevel": 30,
+   "maxLevel": 30
+  }
+ ],
+ "56": [
+  {
+   "method": "gift",
+   "pokemonId": 133,
+   "minLevel": 25,
+   "maxLevel": 25,
+   "area": {
+    "en": "Celadon Mansion"
+   }
+  }
+ ],
+ "57": [
+  {
+   "method": "static",
+   "pokemonId": 143,
+   "minLevel": 30,
+   "maxLevel": 30
   }
  ],
  "58": [
@@ -5349,6 +5322,36 @@
    "pokemonId": 131,
    "minLevel": 25,
    "maxLevel": 25
+  }
+ ],
+ "60": [
+  {
+   "method": "static",
+   "pokemonId": 145,
+   "minLevel": 50,
+   "maxLevel": 50
+  }
+ ],
+ "61": [
+  {
+   "method": "static",
+   "pokemonId": 144,
+   "minLevel": 50,
+   "maxLevel": 50,
+   "area": {
+    "en": "B4F"
+   }
+  }
+ ],
+ "62": [
+  {
+   "method": "gift",
+   "pokemonId": 142,
+   "minLevel": 5,
+   "maxLevel": 5,
+   "area": {
+    "en": "Cinnabar Lab"
+   }
   }
  ],
  "63": [
@@ -5816,7 +5819,9 @@
    "area": {
     "en": "Summit"
    }
-  },
+  }
+ ],
+ "65": [
   {
    "method": "static",
    "pokemonId": 146,
@@ -6216,7 +6221,9 @@
    "minLevel": 15,
    "maxLevel": 35,
    "chance": 5
-  },
+  }
+ ],
+ "69": [
   {
    "method": "static",
    "pokemonId": 97,
@@ -6733,7 +6740,9 @@
    "minLevel": 25,
    "maxLevel": 35,
    "chance": 1
-  },
+  }
+ ],
+ "72": [
   {
    "method": "egg",
    "pokemonId": 175,
@@ -8138,6 +8147,17 @@
    "chance": 1
   }
  ],
+ "84": [
+  {
+   "method": "static",
+   "pokemonId": 150,
+   "minLevel": 70,
+   "maxLevel": 70,
+   "area": {
+    "en": "B1F"
+   }
+  }
+ ],
  "85": [
   {
    "method": "surf",
@@ -8201,6 +8221,14 @@
    "minLevel": 25,
    "maxLevel": 35,
    "chance": 1
+  }
+ ],
+ "86": [
+  {
+   "method": "static",
+   "pokemonId": 101,
+   "minLevel": 34,
+   "maxLevel": 34
   }
  ],
  "87": [

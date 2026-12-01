@@ -1,4 +1,24 @@
 {
+ "1": [
+  {
+   "method": "gift",
+   "pokemonId": 252,
+   "minLevel": 5,
+   "maxLevel": 5
+  },
+  {
+   "method": "gift",
+   "pokemonId": 255,
+   "minLevel": 5,
+   "maxLevel": 5
+  },
+  {
+   "method": "gift",
+   "pokemonId": 258,
+   "minLevel": 5,
+   "maxLevel": 5
+  }
+ ],
  "3": [
   {
    "method": "walk",
@@ -20,24 +40,6 @@
    "minLevel": 2,
    "maxLevel": 3,
    "chance": 10
-  },
-  {
-   "method": "gift",
-   "pokemonId": 252,
-   "minLevel": 5,
-   "maxLevel": 5
-  },
-  {
-   "method": "gift",
-   "pokemonId": 255,
-   "minLevel": 5,
-   "maxLevel": 5
-  },
-  {
-   "method": "gift",
-   "pokemonId": 258,
-   "minLevel": 5,
-   "maxLevel": 5
   }
  ],
  "4": [
@@ -1168,15 +1170,6 @@
    "minLevel": 26,
    "maxLevel": 26,
    "chance": 1,
-   "area": {
-    "en": "Area"
-   }
-  },
-  {
-   "method": "static",
-   "pokemonId": 100,
-   "minLevel": 25,
-   "maxLevel": 25,
    "area": {
     "en": "Area"
    }
@@ -2404,15 +2397,6 @@
    }
   },
   {
-   "method": "static",
-   "pokemonId": 352,
-   "minLevel": 30,
-   "maxLevel": 30,
-   "area": {
-    "en": "Area"
-   }
-  },
-  {
    "method": "gift",
    "pokemonId": 351,
    "minLevel": 25,
@@ -2527,12 +2511,6 @@
    "minLevel": 20,
    "maxLevel": 45,
    "chance": 100
-  },
-  {
-   "method": "static",
-   "pokemonId": 352,
-   "minLevel": 30,
-   "maxLevel": 30
   }
  ],
  "38": [
@@ -3723,15 +3701,6 @@
    "area": {
     "en": "Area"
    }
-  },
-  {
-   "method": "gift",
-   "pokemonId": 374,
-   "minLevel": 5,
-   "maxLevel": 5,
-   "area": {
-    "en": "Stevens House"
-   }
   }
  ],
  "46": [
@@ -4603,15 +4572,6 @@
    "chance": 10,
    "area": {
     "en": "B3F"
-   }
-  },
-  {
-   "method": "static",
-   "pokemonId": 382,
-   "minLevel": 45,
-   "maxLevel": 45,
-   "area": {
-    "en": "B4F"
    }
   }
  ],
@@ -5764,15 +5724,6 @@
    "area": {
     "en": "5F"
    }
-  },
-  {
-   "method": "static",
-   "pokemonId": 384,
-   "minLevel": 70,
-   "maxLevel": 70,
-   "area": {
-    "en": "Apex"
-   }
   }
  ],
  "68": [
@@ -5783,12 +5734,42 @@
    "maxLevel": 40
   }
  ],
+ "69": [
+  {
+   "method": "static",
+   "pokemonId": 100,
+   "minLevel": 25,
+   "maxLevel": 25,
+   "area": {
+    "en": "Area"
+   }
+  }
+ ],
  "70": [
   {
    "method": "static",
    "pokemonId": 377,
    "minLevel": 40,
    "maxLevel": 40
+  }
+ ],
+ "72": [
+  {
+   "method": "static",
+   "pokemonId": 352,
+   "minLevel": 30,
+   "maxLevel": 30,
+   "area": {
+    "en": "Area"
+   }
+  }
+ ],
+ "73": [
+  {
+   "method": "static",
+   "pokemonId": 352,
+   "minLevel": 30,
+   "maxLevel": 30
   }
  ],
  "74": [
@@ -5805,6 +5786,39 @@
    "pokemonId": 101,
    "minLevel": 30,
    "maxLevel": 30
+  }
+ ],
+ "77": [
+  {
+   "method": "static",
+   "pokemonId": 382,
+   "minLevel": 45,
+   "maxLevel": 45,
+   "area": {
+    "en": "B4F"
+   }
+  }
+ ],
+ "78": [
+  {
+   "method": "static",
+   "pokemonId": 384,
+   "minLevel": 70,
+   "maxLevel": 70,
+   "area": {
+    "en": "Apex"
+   }
+  }
+ ],
+ "79": [
+  {
+   "method": "gift",
+   "pokemonId": 374,
+   "minLevel": 5,
+   "maxLevel": 5,
+   "area": {
+    "en": "Stevens House"
+   }
   }
  ],
  "80": [

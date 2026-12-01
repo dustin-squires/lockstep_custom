@@ -49,6 +49,10 @@ export type ReconcileContext = {
   // Of those, the static places (gifts, legendaries, roamers): a roamer carries
   // the route it was cornered on, but the run lists it under its own place
   staticRouteIds: ReadonlySet<number>;
+  // A static place -> the ordinary route its name contains ("Kecleon Route
+  // 119" -> Route 119): of several static places for one species, the one at
+  // the place the game names wins
+  staticPlaces?: ReadonlyMap<number, number>;
   // The pack's starter route: a player's very first Pokémon, when no place fits, is their starter
   starterRouteId: number | null;
   // Which species a route's encounter table names (encounters.json), as family ids
@@ -132,7 +136,12 @@ export function reconcile(input: ReconcileInput, ctx: ReconcileContext): Step[] 
     // Where the species can be met: decides between several routes of one place,
     // and places the catches the location does not name (starters, roamers, gifts)
     const bySpecies = (routes: number[]) => routes.filter((r) => ctx.routeFamilies(r).has(family));
-    const staticHit = bySpecies(ctx.routeIds.filter((r) => ctx.staticRouteIds.has(r)));
+    const staticAll = bySpecies(ctx.routeIds.filter((r) => ctx.staticRouteIds.has(r)));
+    const staticHere = staticAll.filter((r) => {
+      const place = ctx.staticPlaces?.get(r);
+      return place !== undefined && fromLocation.includes(place);
+    });
+    const staticHit = staticAll.length > 1 && staticHere.length > 0 ? staticHere : staticAll;
     const candidates =
       fromLocation.length > 0 && (bySpecies(fromLocation).length > 0 || staticHit.length === 0)
         ? fromLocation
@@ -235,4 +244,28 @@ export function teamTarget(partyLinksByPlayer: (number[] | null)[]): number[] | 
   const sets = known.map((links) => [...new Set(links)].sort((a, b) => a - b));
   const first = JSON.stringify(sets[0]);
   return sets.every((s) => JSON.stringify(s) === first) ? sets[0] : null;
+}
+
+// Each static place's ordinary route, from the names: the longest route name
+// the static place's English name contains ("Lapras Union Cave" -> Union Cave,
+// "Route 36 (Sudowoodo)" -> Route 36). The same rule scripts/fix-static-routes.mjs
+// uses to fill those places.
+export function staticPlacesOf(routes: readonly { id: number; type?: string; names: { en?: string } }[]): Map<number, number> {
+  const ordinary = routes.filter((r) => r.type !== "static" && r.names.en).sort((a, b) => b.names.en!.length - a.names.en!.length);
+  const out = new Map<number, number>();
+  for (const r of routes) {
+    if (r.type !== "static" || !r.names.en) continue;
+    const place = ordinary.find((o) => namesPlace(r.names.en!, o.names.en!));
+    if (place) out.set(r.id, place.id);
+  }
+  return out;
+}
+
+// "Kecleon Route 119" names Route 119, not Route 11: the route's name must end at a word's end
+export function namesPlace(staticName: string, routeName: string): boolean {
+  for (let at = staticName.indexOf(routeName); at >= 0; at = staticName.indexOf(routeName, at + 1)) {
+    const after = staticName[at + routeName.length];
+    if (after === undefined || !/[\p{L}\p{N}]/u.test(after)) return true;
+  }
+  return false;
 }

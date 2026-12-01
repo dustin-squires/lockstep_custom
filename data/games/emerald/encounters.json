@@ -2,19 +2,19 @@
  "1": [
   {
    "method": "gift",
-   "pokemonId": 152,
+   "pokemonId": 252,
    "minLevel": 5,
    "maxLevel": 5
   },
   {
    "method": "gift",
-   "pokemonId": 155,
+   "pokemonId": 255,
    "minLevel": 5,
    "maxLevel": 5
   },
   {
    "method": "gift",
-   "pokemonId": 158,
+   "pokemonId": 258,
    "minLevel": 5,
    "maxLevel": 5
   }
@@ -40,24 +40,6 @@
    "minLevel": 2,
    "maxLevel": 3,
    "chance": 10
-  },
-  {
-   "method": "gift",
-   "pokemonId": 252,
-   "minLevel": 5,
-   "maxLevel": 5
-  },
-  {
-   "method": "gift",
-   "pokemonId": 255,
-   "minLevel": 5,
-   "maxLevel": 5
-  },
-  {
-   "method": "gift",
-   "pokemonId": 258,
-   "minLevel": 5,
-   "maxLevel": 5
   }
  ],
  "4": [
@@ -1644,21 +1626,23 @@
    }
   },
   {
-   "method": "static",
-   "pokemonId": 352,
-   "minLevel": 30,
-   "maxLevel": 30,
-   "area": {
-    "en": "Area"
-   }
-  },
-  {
    "method": "gift",
    "pokemonId": 351,
    "minLevel": 25,
    "maxLevel": 25,
    "area": {
     "en": "Weather Institute"
+   }
+  }
+ ],
+ "29": [
+  {
+   "method": "static",
+   "pokemonId": 352,
+   "minLevel": 30,
+   "maxLevel": 30,
+   "area": {
+    "en": "Area"
    }
   }
  ],
@@ -1767,7 +1751,9 @@
    "minLevel": 20,
    "maxLevel": 45,
    "chance": 100
-  },
+  }
+ ],
+ "31": [
   {
    "method": "static",
    "pokemonId": 352,
@@ -3970,7 +3956,9 @@
    "area": {
     "en": "Area"
    }
-  },
+  }
+ ],
+ "60": [
   {
    "method": "static",
    "pokemonId": 100,
@@ -5053,7 +5041,9 @@
    "area": {
     "en": "Area"
    }
-  },
+  }
+ ],
+ "69": [
   {
    "method": "gift",
    "pokemonId": 374,
@@ -5711,7 +5701,9 @@
    "area": {
     "en": "5F"
    }
-  },
+  }
+ ],
+ "75": [
   {
    "method": "static",
    "pokemonId": 384,
@@ -6275,6 +6267,26 @@
    "minLevel": 40,
    "maxLevel": 40,
    "chance": 50
+  }
+ ],
+ "90": [
+  {
+   "method": "gift",
+   "pokemonId": 152,
+   "minLevel": 5,
+   "maxLevel": 5
+  },
+  {
+   "method": "gift",
+   "pokemonId": 155,
+   "minLevel": 5,
+   "maxLevel": 5
+  },
+  {
+   "method": "gift",
+   "pokemonId": 158,
+   "minLevel": 5,
+   "maxLevel": 5
   }
  ]
 }

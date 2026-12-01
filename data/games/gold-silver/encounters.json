@@ -1,4 +1,24 @@
 {
+ "1": [
+  {
+   "method": "gift",
+   "pokemonId": 152,
+   "minLevel": 5,
+   "maxLevel": 5
+  },
+  {
+   "method": "gift",
+   "pokemonId": 155,
+   "minLevel": 5,
+   "maxLevel": 5
+  },
+  {
+   "method": "gift",
+   "pokemonId": 158,
+   "minLevel": 5,
+   "maxLevel": 5
+  }
+ ],
  "2": [
   {
    "method": "walk",
@@ -1071,21 +1091,23 @@
    }
   },
   {
-   "method": "egg",
-   "pokemonId": 175,
-   "minLevel": 5,
-   "maxLevel": 5,
-   "area": {
-    "en": "Area"
-   }
-  },
-  {
    "method": "trade",
    "pokemonId": 95,
    "minLevel": 3,
    "maxLevel": 100,
    "area": {
     "en": "Southwest House"
+   }
+  }
+ ],
+ "9": [
+  {
+   "method": "egg",
+   "pokemonId": 175,
+   "minLevel": 5,
+   "maxLevel": 5,
+   "area": {
+    "en": "Area"
    }
   }
  ],
@@ -2043,15 +2065,6 @@
    "maxLevel": 40,
    "chance": 10,
    "time": "night",
-   "area": {
-    "en": "B2F"
-   }
-  },
-  {
-   "method": "static",
-   "pokemonId": 131,
-   "minLevel": 20,
-   "maxLevel": 20,
    "area": {
     "en": "B2F"
    }
@@ -3317,7 +3330,9 @@
    "minLevel": 10,
    "maxLevel": 10,
    "chance": 15
-  },
+  }
+ ],
+ "21": [
   {
    "method": "static",
    "pokemonId": 185,
@@ -4907,15 +4922,6 @@
    }
   },
   {
-   "method": "static",
-   "pokemonId": 249,
-   "minLevel": 70,
-   "maxLevel": 70,
-   "area": {
-    "en": "B2F"
-   }
-  },
-  {
    "method": "walk",
    "pokemonId": 98,
    "minLevel": 24,
@@ -5324,7 +5330,9 @@
    "area": {
     "en": "Area"
    }
-  },
+  }
+ ],
+ "32": [
   {
    "method": "gift",
    "pokemonId": 213,
@@ -6057,7 +6065,9 @@
    "area": {
     "en": "B1F"
    }
-  },
+  }
+ ],
+ "35": [
   {
    "method": "gift",
    "pokemonId": 236,
@@ -6336,7 +6346,9 @@
    "minLevel": 40,
    "maxLevel": 40,
    "chance": 30
-  },
+  }
+ ],
+ "38": [
   {
    "method": "static",
    "pokemonId": 130,
@@ -7935,6 +7947,17 @@
    }
   }
  ],
+ "49": [
+  {
+   "method": "static",
+   "pokemonId": 249,
+   "minLevel": 70,
+   "maxLevel": 70,
+   "area": {
+    "en": "B2F"
+   }
+  }
+ ],
  "51": [
   {
    "method": "roaming",
@@ -9374,6 +9397,17 @@
    "minLevel": 16,
    "maxLevel": 16,
    "chance": 10
+  }
+ ],
+ "66": [
+  {
+   "method": "static",
+   "pokemonId": 143,
+   "minLevel": 50,
+   "maxLevel": 50,
+   "area": {
+    "en": "Area"
+   }
   }
  ],
  "67": [
@@ -11795,24 +11829,6 @@
    "minLevel": 40,
    "maxLevel": 40,
    "chance": 10
-  },
-  {
-   "method": "gift",
-   "pokemonId": 152,
-   "minLevel": 5,
-   "maxLevel": 5
-  },
-  {
-   "method": "gift",
-   "pokemonId": 155,
-   "minLevel": 5,
-   "maxLevel": 5
-  },
-  {
-   "method": "gift",
-   "pokemonId": 158,
-   "minLevel": 5,
-   "maxLevel": 5
   }
  ],
  "81": [
@@ -11902,6 +11918,17 @@
    "time": "night",
    "area": {
     "en": "3F"
+   }
+  }
+ ],
+ "82": [
+  {
+   "method": "static",
+   "pokemonId": 131,
+   "minLevel": 20,
+   "maxLevel": 20,
+   "area": {
+    "en": "B2F"
    }
   }
  ],
@@ -12411,15 +12438,6 @@
    "minLevel": 40,
    "maxLevel": 40,
    "chance": 10,
-   "area": {
-    "en": "Area"
-   }
-  },
-  {
-   "method": "static",
-   "pokemonId": 143,
-   "minLevel": 50,
-   "maxLevel": 50,
    "area": {
     "en": "Area"
    }

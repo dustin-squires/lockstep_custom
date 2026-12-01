@@ -1,4 +1,24 @@
 {
+ "1": [
+  {
+   "method": "gift",
+   "pokemonId": 387,
+   "minLevel": 5,
+   "maxLevel": 5
+  },
+  {
+   "method": "gift",
+   "pokemonId": 390,
+   "minLevel": 5,
+   "maxLevel": 5
+  },
+  {
+   "method": "gift",
+   "pokemonId": 393,
+   "minLevel": 5,
+   "maxLevel": 5
+  }
+ ],
  "2": [
   {
    "method": "surf",
@@ -133,24 +153,6 @@
    "minLevel": 2,
    "maxLevel": 3,
    "chance": 11
-  },
-  {
-   "method": "gift",
-   "pokemonId": 387,
-   "minLevel": 5,
-   "maxLevel": 5
-  },
-  {
-   "method": "gift",
-   "pokemonId": 390,
-   "minLevel": 5,
-   "maxLevel": 5
-  },
-  {
-   "method": "gift",
-   "pokemonId": 393,
-   "minLevel": 5,
-   "maxLevel": 5
   }
  ],
  "5": [
@@ -2202,7 +2204,9 @@
    "minLevel": 20,
    "maxLevel": 50,
    "chance": 15
-  },
+  }
+ ],
+ "18": [
   {
    "method": "static",
    "pokemonId": 425,
@@ -2441,16 +2445,6 @@
    }
   },
   {
-   "method": "static",
-   "pokemonId": 479,
-   "minLevel": 20,
-   "maxLevel": 20,
-   "time": "night",
-   "area": {
-    "en": "2F Left Room"
-   }
-  },
-  {
    "method": "walk",
    "pokemonId": 92,
    "minLevel": 14,
@@ -2478,6 +2472,18 @@
    "chance": 100,
    "area": {
     "en": "2F Rightmost Room"
+   }
+  }
+ ],
+ "21": [
+  {
+   "method": "static",
+   "pokemonId": 479,
+   "minLevel": 20,
+   "maxLevel": 20,
+   "time": "night",
+   "area": {
+    "en": "2F Left Room"
    }
   }
  ],
@@ -2553,21 +2559,23 @@
    }
   },
   {
-   "method": "egg",
-   "pokemonId": 175,
-   "minLevel": 1,
-   "maxLevel": 1,
-   "area": {
-    "en": "West Gate"
-   }
-  },
-  {
    "method": "trade",
    "pokemonId": 441,
    "minLevel": 1,
    "maxLevel": 100,
    "area": {
     "en": "Eterna Condominiums"
+   }
+  }
+ ],
+ "23": [
+  {
+   "method": "egg",
+   "pokemonId": 175,
+   "minLevel": 1,
+   "maxLevel": 1,
+   "area": {
+    "en": "West Gate"
    }
   }
  ],
@@ -5230,7 +5238,9 @@
    "minLevel": 30,
    "maxLevel": 55,
    "chance": 45
-  },
+  }
+ ],
+ "31": [
   {
    "method": "static",
    "pokemonId": 442,
@@ -10501,15 +10511,6 @@
    }
   },
   {
-   "method": "egg",
-   "pokemonId": 447,
-   "minLevel": 1,
-   "maxLevel": 1,
-   "area": {
-    "en": "B2F Left"
-   }
-  },
-  {
    "method": "walk",
    "pokemonId": 75,
    "minLevel": 31,
@@ -10547,6 +10548,17 @@
    "chance": 20,
    "area": {
     "en": "B3F"
+   }
+  }
+ ],
+ "55": [
+  {
+   "method": "egg",
+   "pokemonId": 447,
+   "minLevel": 1,
+   "maxLevel": 1,
+   "area": {
+    "en": "B2F Left"
    }
   }
  ],
@@ -13667,7 +13679,9 @@
    "area": {
     "en": "B5F"
    }
-  },
+  }
+ ],
+ "82": [
   {
    "method": "static",
    "pokemonId": 486,
@@ -13941,7 +13955,9 @@
    "area": {
     "en": "Inside"
    }
-  },
+  }
+ ],
+ "91": [
   {
    "method": "static",
    "pokemonId": 485,
@@ -14583,7 +14599,9 @@
    "area": {
     "en": "After Pillar 3"
    }
-  },
+  }
+ ],
+ "93": [
   {
    "method": "static",
    "pokemonId": 487,
