@@ -1,7 +1,7 @@
 ---
 // Impressum and Datenschutzerklärung, built only when the operator's details
 // are configured (src/lib/legal.ts). German is the binding text; an English
-// line introduces each page. Drafted for this static site: GitHub Pages
+// line introduces each page, and the privacy policy follows in English too. Drafted for this static site: GitHub Pages
 // hosting, no cookies, no tracking, YouTube only after a click.
 import StarlightPage from "@astrojs/starlight/components/StarlightPage.astro";
 import { LEGAL, HAS_VIDEO } from "../lib/legal";
@@ -42,7 +42,11 @@ const imprint = legal === "impressum";
       </>
     ) : (
       <>
-        <p><em>Privacy policy under the GDPR. This website sets no cookies and uses no tracking.</em></p>
+        <p>
+          <em>
+            Privacy policy under the GDPR. This website sets no cookies and uses no tracking. <a href="#english">English version below.</a>
+          </em>
+        </p>
         <h2>1. Verantwortlicher</h2>
         <p>
           {c.name}
@@ -95,6 +99,62 @@ const imprint = legal === "impressum";
           einer Datenschutz-Aufsichtsbehörde beschweren (Art. 77 DSGVO). Eine E-Mail an die oben genannte Adresse genügt.
         </p>
         <p><small>Stand: Dezember 2026</small></p>
+
+        <hr />
+        <h2 id="english">Privacy policy (English)</h2>
+        <p>
+          <em>A translation for convenience; the German text above is the binding version.</em>
+        </p>
+        <h3>1. Controller</h3>
+        <p>
+          {c.name}
+          {c.address.map((line) => (
+            <>
+              <br />
+              {line}
+            </>
+          ))}
+          <br />
+          Email: <a href={`mailto:${c.email}`}>{c.email}</a>
+        </p>
+        <h3>2. Hosting</h3>
+        <p>
+          This website is served by GitHub Pages (GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA). When you
+          open it, GitHub processes technically necessary data, in particular your IP address, the date and time, the page requested and
+          details of your browser, to deliver the site and keep it secure. The legal basis is Art. 6(1)(f) GDPR (legitimate interest in a
+          secure, working website). GitHub is certified under the EU-US Data Privacy Framework. The app's screenshots and the Pokémon
+          pictures on the start page are loaded from GitHub as well (github.com, raw.githubusercontent.com). Details:{" "}
+          <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>.
+        </p>
+        <h3>3. No cookies, no tracking</h3>
+        <p>
+          This website sets no cookies and uses no analytics or advertising services. Fonts and the search are served by this website
+          itself. Your browser's storage (localStorage) keeps only the language and colour scheme you chose, so the site remembers them on
+          your next visit. This never leaves your device (§ 25(2) no. 2 TDDDG).
+        </p>
+        {HAS_VIDEO && (
+          <>
+            <h3>4. YouTube video</h3>
+            <p>
+              The video on the start page loads only when you click it. Only then does your browser connect to YouTube (Google Ireland
+              Limited, Gordon House, Barrow Street, Dublin 4, Ireland) in its privacy-enhanced mode (youtube-nocookie.com), and Google
+              receives your IP address among other data. The legal basis is your consent given by the click (Art. 6(1)(a) GDPR).
+              Details: <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
+            </p>
+          </>
+        )}
+        <h3>{HAS_VIDEO ? "5" : "4"}. Links to other services</h3>
+        <p>
+          Links to GitHub and Buy Me a Coffee are ordinary links: data reaches the service only when you follow one, and its own privacy
+          policy applies.
+        </p>
+        <h3>{HAS_VIDEO ? "6" : "5"}. Your rights</h3>
+        <p>
+          You have the right of access (Art. 15 GDPR), rectification (Art. 16), erasure (Art. 17), restriction of processing (Art. 18) and
+          to object to processing based on legitimate interests (Art. 21). You may also lodge a complaint with a data protection
+          supervisory authority (Art. 77 GDPR). An email to the address above is enough.
+        </p>
+        <p><small>Last updated: December 2026</small></p>
       </>
     )
   }
