@@ -54,20 +54,31 @@ export default defineConfig({
       ],
       // A visitor arriving from outside on the English start page whose browser
       // prefers another of the site's languages goes to that language's start
-      // page. Only on arrival (no same-site referrer), so choosing English in
-      // the language menu is never undone.
+      // page. A language picked on the site (any page reached from another page
+      // of it) is remembered and wins over the browser's on later visits, so
+      // choosing English in the language menu is never undone.
       head: [
         {
           tag: "script",
           content: `(() => {
   const base = "/lockstep/";
-  if (location.pathname !== base && location.pathname !== "/lockstep") return;
-  try { if (document.referrer && new URL(document.referrer).origin === location.origin) return; } catch {}
   const locales = ${JSON.stringify(others)};
+  const first = location.pathname.slice(base.length).split("/")[0];
+  const here = locales.includes(first) ? first : "en";
+  let fromSite = false;
+  try { fromSite = Boolean(document.referrer) && new URL(document.referrer).origin === location.origin; } catch {}
+  let saved = null;
+  try {
+    if (fromSite) localStorage.setItem("lockstep:lang", here);
+    saved = localStorage.getItem("lockstep:lang");
+  } catch {}
+  if (fromSite || (location.pathname !== base && location.pathname !== "/lockstep")) return;
+  const go = (lang) => location.replace(base + lang + "/" + location.search + location.hash);
+  if (saved) { if (locales.includes(saved)) go(saved); return; }
   for (const tag of navigator.languages || [navigator.language]) {
     const lang = String(tag).slice(0, 2).toLowerCase();
     if (lang === "en") return;
-    if (locales.includes(lang)) { location.replace(base + lang + "/" + location.search + location.hash); return; }
+    if (locales.includes(lang)) { go(lang); return; }
   }
 })();`,
         },
