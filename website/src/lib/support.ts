@@ -2,4 +2,4 @@
 // into Lockstep, never a purchase (no perks, nothing unlocked). Empty: the
 // landing page shows nothing. The same address is in README.md and
 // .github/FUNDING.yml.
-export const SUPPORT_URL = "";
+export const SUPPORT_URL = "https://buymeacoffee.com/smiei";

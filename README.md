@@ -190,6 +190,8 @@ npm start
 
 **→ [Self-hosting guide](docs/self-hosting.md):** volumes, updating, backups, HTTPS for installing the app on a phone, trainer pictures, and a custom app icon.
 
+☕ Lockstep is free and stays free. If it makes your runs a little easier, you can [buy me a coffee](https://buymeacoffee.com/smiei).
+
 ## Supported games
 
 | Generation | Games |
@@ -227,7 +229,7 @@ Generations 1–5 and the ROM hacks are read from the games' own data. The 3DS g
 
 ## Documentation
 
-- [Guide on the website](https://smiei.github.io/lockstep/) — the rules and every feature explained, in English and German
+- [Guide on the website](https://smiei.github.io/lockstep/) — the rules and every feature explained, in English, German, French, Spanish and Italian
 - [Features in detail](docs/features.md) — every tab and rule explained
 - [Self-hosting](docs/self-hosting.md) — Windows app, Docker, Pinokio, Node.js, updates, backups, HTTPS
 - [Development](docs/development.md) — local setup, scripts, data, migrations, releasing
