@@ -335,8 +335,8 @@
     "windows": "Application Windows {version}",
     "guide": "Lire le guide",
     "support": {
-      "text": "Si Lockstep te simplifie un peu tes runs, tu peux {link}.",
-      "link": "m’offrir un café"
+      "text": "Si Lockstep te simplifie un peu tes runs :",
+      "button": "Offre-moi un café"
     }
   },
   "video": {

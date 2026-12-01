@@ -190,7 +190,9 @@ npm start
 
 **→ [Self-hosting guide](docs/self-hosting.md):** volumes, updating, backups, HTTPS for installing the app on a phone, trainer pictures, and a custom app icon.
 
-☕ Lockstep is free and stays free. If it makes your runs a little easier, you can [buy me a coffee](https://buymeacoffee.com/smiei).
+Lockstep is free and stays free. If it makes your runs a little easier:
+
+<a href="https://buymeacoffee.com/smiei"><img alt="Buy me a coffee" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="42"></a>
 
 ## Supported games
 

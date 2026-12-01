@@ -21,8 +21,6 @@ const video = Boolean(import.meta.env.PUBLIC_YOUTUBE_ID);
 
 const t = strings(lang).landing;
 const windowsLabel = withVersion(t.windows, windows.version);
-// The tip line: one quiet sentence under the install buttons, only with an address
-const [supportBefore, supportAfter] = t.support.text.split("{link}");
 ---
 
 <div class="ls-landing not-content">
@@ -104,21 +102,20 @@ const [supportBefore, supportAfter] = t.support.text.split("{link}");
       {
         SUPPORT_URL && (
           <p class="ls-support">
-            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
-              <path
-                d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9Zm12 1h1.5a2.5 2.5 0 0 1 0 5H16M8 3v2.5M12 3v2.5"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.6"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              />
-            </svg>
-            <span>
-              {supportBefore}
-              <a href={SUPPORT_URL} rel="noopener">{t.support.link}</a>
-              {supportAfter}
-            </span>
+            <span>{t.support.text}</span>
+            <a class="ls-coffee" href={SUPPORT_URL} rel="noopener">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+                <path d="M5 9h11v4.5A5.5 5.5 0 0 1 10.5 19h0A5.5 5.5 0 0 1 5 13.5V9Z" fill="currentColor" />
+                <path
+                  d="M16 10.5h1.25a2.25 2.25 0 0 1 0 4.5H15.6M8 3.5v2.5M11.5 3.5v2.5"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                />
+              </svg>
+              {t.support.button}
+            </a>
           </p>
         )
       }
@@ -329,27 +326,48 @@ const [supportBefore, supportAfter] = t.support.text.split("{link}");
     line-height: 1.6;
     color: #dcebe1;
   }
+  /* The tip: one sentence and a small button in Buy Me a Coffee's yellow,
+     set apart from the install buttons by a hairline */
   .ls-close p.ls-support {
     display: flex;
-    align-items: flex-start;
-    gap: 0.6rem;
-    margin-top: 2.25rem;
-    font-size: 0.95rem;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem 1rem;
+    margin-top: 2.5rem;
+    padding-top: 1.75rem;
+    border-top: 1px solid rgb(255 255 255 / 0.14);
+    max-width: none;
+    font-size: 0.975rem;
     color: #b9d3c4;
   }
-  .ls-support svg {
-    flex: none;
-    margin-top: 0.15rem;
+  .ls-coffee {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 44px;
+    padding: 0 1.1rem 0 0.9rem;
+    border-radius: 6px;
+    background: #ffdd00;
+    color: #1a1f1c;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 0.15s ease, transform 0.15s ease;
   }
-  .ls-support a {
-    color: #fff;
-    text-decoration: underline;
-    text-underline-offset: 0.2em;
+  .ls-coffee:hover {
+    background: #ffe94d;
+    color: #1a1f1c;
   }
-  .ls-support a:focus-visible {
+  .ls-coffee:active {
+    transform: translateY(1px);
+  }
+  .ls-coffee:focus-visible {
     outline: 2px solid #fff;
     outline-offset: 3px;
-    border-radius: 2px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .ls-coffee {
+      transition: none;
+    }
   }
   .ls-close-actions {
     display: flex;
