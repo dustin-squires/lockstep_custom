@@ -40,6 +40,7 @@ const DATA_DIR = path.join(process.cwd(), "data");
 const GAMES_DIR = path.join(DATA_DIR, "games");
 
 import { DEFAULT_GAME_ID } from "@/lib/types";
+import { isGameIdShaped } from "@/lib/textLimits";
 export { DEFAULT_GAME_ID };
 
 export type GameInfo = {
@@ -243,7 +244,10 @@ function readJson<T>(filename: string): T {
 // live-edited /data keeps working instead of crashing every page.
 // A pack's folder: data/games/<id>/ for a built-in pack, the custom-games
 // folder next to the database for one imported in the app (customGames.ts).
+// A game id that is not a folder name (an old or hand-edited backup could
+// carry a path) never reaches the file system: it reads as the default pack
 function gameDir(gameId: string): string {
+  if (!isGameIdShaped(gameId)) return path.join(GAMES_DIR, DEFAULT_GAME_ID);
   return (isCustomPackId(gameId) && customGameDir(gameId)) || path.join(GAMES_DIR, gameId);
 }
 
@@ -253,7 +257,7 @@ function readGameJson<T>(gameId: string, filename: string): T {
     return parseFileCached(primary) as T;
   }
   if (gameId !== DEFAULT_GAME_ID) {
-    console.warn(`[data] missing ${filename} for game "${gameId}" - falling back to ${DEFAULT_GAME_ID}`);
+    console.warn(`[data] missing ${filename} for game ${JSON.stringify(gameId)} - falling back to ${DEFAULT_GAME_ID}`);
     return readGameJson<T>(DEFAULT_GAME_ID, filename);
   }
   throw new Error(`Missing game data file: ${primary}`);

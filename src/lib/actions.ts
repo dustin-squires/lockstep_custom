@@ -9,7 +9,9 @@ import { findRunByKey, markRunChanged } from "@/lib/runAccess";
 import { randomBytes } from "node:crypto";
 import { parseOverlaySettings, serializeOverlaySettings } from "@/lib/overlay";
 import { IS_PUBLIC_INSTANCE } from "@/lib/instance";
-import { tooManyNewRuns } from "@/lib/runHousekeeping";
+import { reserveNewRuns } from "@/lib/runHousekeeping";
+import { runWeight } from "@/lib/runThrottle";
+import { clip, RULES_MAX, RUN_NAME_MAX } from "@/lib/textLimits";
 import { redirect } from "next/navigation";
 import { createDemoRun, isDemoGame } from "@/lib/demo";
 import { isSyncToken } from "@/lib/sync/server/token";
@@ -1418,13 +1420,13 @@ export async function createRun(
   // asked later. Never inherited from the source run.
   randomized?: boolean | null,
 ): Promise<CreateRunResult> {
-  const trimmed = name.trim();
+  const trimmed = clip(name.trim(), RUN_NAME_MAX);
   if (!trimmed) {
     return { success: false, error: { key: "nameRequired" } };
   }
   const viewer = await getViewer();
   if (isLockedOut(viewer)) return LOGIN_REQUIRED;
-  if (IS_PUBLIC_INSTANCE && (await tooManyNewRuns())) {
+  if (IS_PUBLIC_INSTANCE && !(await reserveNewRuns(runWeight(1)))) {
     return { success: false, error: { key: "tooManyNewRuns" } };
   }
   // Unknown/missing game -> default pack instead of a broken run.
@@ -1472,7 +1474,7 @@ export async function createRun(
 
 
 export async function renameRun(runKey: string, name: string): Promise<ActionResult> {
-  const trimmed = name.trim();
+  const trimmed = clip(name.trim(), RUN_NAME_MAX);
   if (!trimmed) {
     return { success: false, error: { key: "nameRequired" } };
   }
@@ -1559,7 +1561,8 @@ export async function saveRules(runKey: string, markdown: string): Promise<Actio
   if (!run) return RUN_NOT_FOUND;
   const runId = run.id;
 
-  await prisma.run.update({ where: { id: runId }, data: { rulesMarkdown: markdown } });
+  if (typeof markdown !== "string") return { success: false, error: { key: "unexpected" } };
+  await prisma.run.update({ where: { id: runId }, data: { rulesMarkdown: clip(markdown, RULES_MAX) } });
   revalidate("/rules");
   await markRunChanged(runId);
   return { success: true };
@@ -2007,11 +2010,18 @@ export async function importBackup(json: string, names?: string[]): Promise<Impo
   if (names) {
     parsed.runs = parsed.runs.map((run, i) => {
       const name = names[i]?.trim();
-      return name ? { ...run, name } : run;
+      return name ? { ...run, name: clip(name, RUN_NAME_MAX) } : run;
     });
   }
 
-  if (IS_PUBLIC_INSTANCE && (await tooManyNewRuns())) {
+  // On a public instance an import pays for every run and every few hundred
+  // rows it writes (src/lib/runThrottle.ts), not just once
+  const rows = parsed.runs.reduce(
+    (sum, run) =>
+      sum + run.soulLinks.length + run.encounters.length + run.levelCapProgress.length + run.customRoutes.length + run.routeEntries.length + run.trainerChecks.length,
+    0,
+  );
+  if (IS_PUBLIC_INSTANCE && !(await reserveNewRuns(runWeight(parsed.runs.length, rows)))) {
     return { success: false, error: { key: "tooManyNewRuns" } };
   }
 
@@ -2128,7 +2138,7 @@ export async function saveOverlayNumbers(
 // site-wide throttle. Only a public instance has it (src/lib/demo.ts).
 export async function startDemo(game: string): Promise<ActionResult> {
   if (!IS_PUBLIC_INSTANCE || !isDemoGame(game)) return { success: false, error: { key: "notAllowed" } };
-  if (await tooManyNewRuns()) return { success: false, error: { key: "tooManyNewRuns" } };
+  if (!(await reserveNewRuns(runWeight(1)))) return { success: false, error: { key: "tooManyNewRuns" } };
   let key: string;
   try {
     key = await createDemoRun(game);

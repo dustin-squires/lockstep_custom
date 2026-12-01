@@ -1,23 +1,31 @@
 import { prisma } from "@/lib/prisma";
-import { NEW_RUN_LIMIT, newRunsExceedLimit } from "@/lib/runThrottle";
+import { parseRunBudget, takeBudget } from "@/lib/runThrottle";
 
 // Keeping a public instance from filling up with runs nobody plays.
 
-// Whether creating another run right now would exceed src/lib/runThrottle.ts's
-// limit. Reads the newest NEW_RUN_LIMIT rows by id - a primary-key walk of
-// twenty rows however many runs exist, since this runs on every creation.
-// Ordered by id, not createdAt: the two agree because a public instance stamps
-// an imported run with the import time (see applyBackup), and id needs no index.
-export async function tooManyNewRuns(now: number = Date.now()): Promise<boolean> {
-  const newest = await prisma.run.findMany({
-    orderBy: { id: "desc" },
-    take: NEW_RUN_LIMIT,
-    select: { createdAt: true },
-  });
-  return newRunsExceedLimit(
-    newest.map((run) => run.createdAt),
-    now,
-  );
+// Takes `weight` units of src/lib/runThrottle.ts's budget, or answers false
+// when the site has used it up for this minute. The budget is one AppSetting
+// row, changed only by a compare-and-swap on its previous value, so two
+// requests that read the same budget cannot both take the last units.
+const BUDGET_KEY = "newRunBudget";
+export async function reserveNewRuns(weight: number, now: number = Date.now()): Promise<boolean> {
+  for (let attempt = 0; attempt < 8; attempt++) {
+    const row = await prisma.appSetting.findUnique({ where: { key: BUDGET_KEY } });
+    const next = takeBudget(parseRunBudget(row?.value), weight, now);
+    if (!next) return false;
+    const value = JSON.stringify(next);
+    if (!row) {
+      try {
+        await prisma.appSetting.create({ data: { key: BUDGET_KEY, value } });
+        return true;
+      } catch {
+        continue; // another request created it first: read again
+      }
+    }
+    const { count } = await prisma.appSetting.updateMany({ where: { key: BUDGET_KEY, value: row.value }, data: { value } });
+    if (count === 1) return true;
+  }
+  return false;
 }
 
 // A run that was created and then never used: never given a catch, a level-cap

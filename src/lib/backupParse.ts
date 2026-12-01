@@ -1,6 +1,7 @@
 import { EncounterStatus, LinkStatus, Player, RunMode } from "@/generated/prisma/enums";
 import { clampPlayerCount } from "@/lib/players";
 import { PRESET_NAME_MAX } from "@/lib/runSettings";
+import { BACKUP_LIMITS, clip, CUSTOM_ROUTE_NAME_MAX, DEATH_CAUSE_MAX, isGameIdShaped, NICKNAME_MAX, RULES_MAX, RUN_NAME_MAX, TEAM_JSON_MAX } from "@/lib/textLimits";
 
 // Client-safe half of the backup format: types + parsing only, no Prisma
 // client import (unlike backup.ts, which needs the DB for buildBackup/
@@ -189,7 +190,7 @@ export function parseRulePresets(value: unknown): BackupRulePreset[] {
     byName.set(name, {
       name,
       settingsJson: typeof raw.settingsJson === "string" ? raw.settingsJson : "{}",
-      rulesMarkdown: typeof raw.rulesMarkdown === "string" ? raw.rulesMarkdown : "",
+      rulesMarkdown: typeof raw.rulesMarkdown === "string" ? clip(raw.rulesMarkdown, RULES_MAX) : "",
     });
   }
   return [...byName.values()];
@@ -241,21 +242,24 @@ export function parseBackup(json: string): BackupFile | null {
   }
 
   const runs: BackupRun[] = [];
-  for (const rawRun of data.runs) {
+  // Every list is taken up to BACKUP_LIMITS and every text up to its limit:
+  // an import gets no more than the app's own actions would let in
+  const upTo = <T,>(value: unknown, max: number): T[] => (Array.isArray(value) ? (value.slice(0, max) as T[]) : []);
+  for (const rawRun of data.runs.slice(0, BACKUP_LIMITS.runs)) {
     if (!isRecord(rawRun)) continue;
     runs.push({
-      name: typeof rawRun.name === "string" ? rawRun.name : "Imported Run",
+      name: typeof rawRun.name === "string" ? clip(rawRun.name, RUN_NAME_MAX) : "Imported Run",
       mode: isEnumValue(RunMode, rawRun.mode) ? rawRun.mode : RunMode.SOULLINK,
       playerCount: clampPlayerCount(rawRun.playerCount),
-      gameId: typeof rawRun.gameId === "string" && rawRun.gameId ? rawRun.gameId : "firered",
-      rulesMarkdown: typeof rawRun.rulesMarkdown === "string" ? rawRun.rulesMarkdown : "",
+      gameId: typeof rawRun.gameId === "string" && isGameIdShaped(rawRun.gameId) ? rawRun.gameId : "firered",
+      rulesMarkdown: typeof rawRun.rulesMarkdown === "string" ? clip(rawRun.rulesMarkdown, RULES_MAX) : "",
       settingsJson: typeof rawRun.settingsJson === "string" ? rawRun.settingsJson : "{}",
       createdAt: isoString(rawRun.createdAt),
       lostAt: isoStringOrNull(rawRun.lostAt),
       wonAt: isoStringOrNull(rawRun.wonAt),
       overlayJson: typeof rawRun.overlayJson === "string" ? rawRun.overlayJson : "{}",
       soulLinks: Array.isArray(rawRun.soulLinks)
-        ? rawRun.soulLinks.filter(isRecord).map((sl) => ({
+        ? upTo<unknown>(rawRun.soulLinks, BACKUP_LIMITS.soulLinks).filter(isRecord).map((sl) => ({
             routeId: num(sl.routeId),
             status: isEnumValue(LinkStatus, sl.status) ? sl.status : LinkStatus.ALIVE,
             teamPosition:
@@ -263,7 +267,7 @@ export function parseBackup(json: string): BackupFile | null {
                 ? sl.teamPosition
                 : null,
             deathPlayer: isEnumValue(Player, sl.deathPlayer) ? sl.deathPlayer : null,
-            deathCause: typeof sl.deathCause === "string" ? sl.deathCause : null,
+            deathCause: typeof sl.deathCause === "string" ? clip(sl.deathCause, DEATH_CAUSE_MAX) : null,
             deathLevelCapId: typeof sl.deathLevelCapId === "number" ? sl.deathLevelCapId : null,
             deathCapIsNext: sl.deathCapIsNext === true,
             diedAt: isoStringOrNull(sl.diedAt),
@@ -273,13 +277,13 @@ export function parseBackup(json: string): BackupFile | null {
           }))
         : [],
       encounters: Array.isArray(rawRun.encounters)
-        ? rawRun.encounters.filter(isRecord).map((e) => ({
+        ? upTo<unknown>(rawRun.encounters, BACKUP_LIMITS.encounters).filter(isRecord).map((e) => ({
             routeId: num(e.routeId),
             player: isEnumValue(Player, e.player) ? e.player : Player.PLAYER1,
             pokemonId: num(e.pokemonId),
             currentPokemonId: num(e.currentPokemonId, num(e.pokemonId)),
             familyId: num(e.familyId),
-            nickname: typeof e.nickname === "string" && e.nickname.trim() ? e.nickname : null,
+            nickname: typeof e.nickname === "string" && e.nickname.trim() ? clip(e.nickname, NICKNAME_MAX) : null,
             status: isEnumValue(EncounterStatus, e.status) ? e.status : EncounterStatus.CAUGHT,
             isStatic: e.isStatic === true,
             shiny: e.shiny === true,
@@ -293,23 +297,23 @@ export function parseBackup(json: string): BackupFile | null {
           }))
         : [],
       levelCapProgress: Array.isArray(rawRun.levelCapProgress)
-        ? rawRun.levelCapProgress.filter(isRecord).map((lc) => ({
+        ? upTo<unknown>(rawRun.levelCapProgress, BACKUP_LIMITS.levelCapProgress).filter(isRecord).map((lc) => ({
             levelCapId: num(lc.levelCapId),
             defeated: lc.defeated === true,
             updatedAt: isoString(lc.updatedAt),
             defeatedAt: isoStringOrNull(lc.defeatedAt),
-            teamJson: typeof lc.teamJson === "string" ? lc.teamJson : null,
+            teamJson: typeof lc.teamJson === "string" && lc.teamJson.length <= TEAM_JSON_MAX ? lc.teamJson : null,
           }))
         : [],
       customRoutes: Array.isArray(rawRun.customRoutes)
-        ? rawRun.customRoutes
+        ? upTo<unknown>(rawRun.customRoutes, BACKUP_LIMITS.customRoutes)
             .filter(isRecord)
             // A custom route id is always negative; anything else in this
             // array would collide with the game pack's own ids.
             .filter((cr) => typeof cr.routeId === "number" && cr.routeId < 0)
             .map((cr) => ({
               routeId: num(cr.routeId),
-              name: typeof cr.name === "string" && cr.name.trim() ? cr.name : "Route",
+              name: typeof cr.name === "string" && cr.name.trim() ? clip(cr.name, CUSTOM_ROUTE_NAME_MAX) : "Route",
               type: cr.type === "static" ? "static" : "route",
               afterRouteId: typeof cr.afterRouteId === "number" ? cr.afterRouteId : null,
               hidden: cr.hidden === true,
@@ -317,13 +321,13 @@ export function parseBackup(json: string): BackupFile | null {
             }))
         : [],
       routeEntries: Array.isArray(rawRun.routeEntries)
-        ? rawRun.routeEntries.filter(isRecord).map((re) => ({
+        ? upTo<unknown>(rawRun.routeEntries, BACKUP_LIMITS.routeEntries).filter(isRecord).map((re) => ({
             routeId: num(re.routeId),
             seenAt: isoString(re.seenAt),
           }))
         : [],
       trainerChecks: Array.isArray(rawRun.trainerChecks)
-        ? rawRun.trainerChecks
+        ? upTo<unknown>(rawRun.trainerChecks, BACKUP_LIMITS.trainerChecks)
             .filter(isRecord)
             .filter((tc) => typeof tc.trainerKey === "string" && /^[0-9a-f]{8}$/.test(tc.trainerKey))
             .map((tc) => ({

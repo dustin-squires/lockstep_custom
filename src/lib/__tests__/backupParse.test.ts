@@ -1,5 +1,6 @@
 import { describe, it, expect } from "vitest";
 import { parseBackup, BACKUP_FORMAT, BACKUP_VERSION } from "@/lib/backupParse";
+import { BACKUP_LIMITS, RULES_MAX, RUN_NAME_MAX } from "@/lib/textLimits";
 
 const envelope = (runs: unknown[], version = BACKUP_VERSION) =>
   JSON.stringify({ format: BACKUP_FORMAT, version, exportedAt: "2026-01-01T00:00:00.000Z", runs });
@@ -250,5 +251,34 @@ describe("trainer checks (v8)", () => {
   it("defaults to none for older files and drops malformed keys", () => {
     expect(parseBackup(run({}))?.runs[0].trainerChecks).toEqual([]);
     expect(parseBackup(run({ trainerChecks: [{ routeId: 7, trainerKey: "not a key" }] }))?.runs[0].trainerChecks).toEqual([]);
+  });
+});
+
+describe("parseBackup limits", () => {
+  it("takes no game id that is not a pack folder name", () => {
+    expect(parseBackup(envelope([{ gameId: "../../etc" }]))?.runs[0].gameId).toBe("firered");
+    expect(parseBackup(envelope([{ gameId: "custom-my-hack" }]))?.runs[0].gameId).toBe("custom-my-hack");
+  });
+
+  it("caps texts and lists like the app's own actions", () => {
+    const parsed = parseBackup(
+      envelope([
+        {
+          name: "N".repeat(500),
+          rulesMarkdown: "R".repeat(RULES_MAX + 10),
+          encounters: [{ routeId: 1, player: "PLAYER1", pokemonId: 1, nickname: "VeryLongNickname" }],
+          routeEntries: Array.from({ length: BACKUP_LIMITS.routeEntries + 5 }, (_, i) => ({ routeId: i })),
+        },
+      ]),
+    );
+    const run = parsed!.runs[0];
+    expect(run.name).toHaveLength(RUN_NAME_MAX);
+    expect(run.rulesMarkdown).toHaveLength(RULES_MAX);
+    expect(run.encounters[0].nickname).toBe("VeryLongNi");
+    expect(run.routeEntries).toHaveLength(BACKUP_LIMITS.routeEntries);
+  });
+
+  it("imports at most BACKUP_LIMITS.runs runs from one file", () => {
+    expect(parseBackup(envelope(Array.from({ length: BACKUP_LIMITS.runs + 3 }, () => ({}))))?.runs).toHaveLength(BACKUP_LIMITS.runs);
   });
 });
