@@ -35,6 +35,9 @@ concurrency:
 
 jobs:
   windows:
+    # Only version releases (vMAJOR.MINOR): the "website-assets" pre-release
+    # only carries the website's screenshots
+    if: github.event_name != 'release' || startsWith(github.event.release.tag_name, 'v')
     runs-on: windows-latest
     timeout-minutes: 60
     outputs:

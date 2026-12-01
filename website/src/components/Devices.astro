@@ -1,7 +1,7 @@
 ---
 // A laptop and a phone showing one run: the screenshots from src/lib/shots.ts
-// (external GitHub attachments, never files in this repo), or until they exist
-// a drawn sketch of what that spread claims (no sprites). Slides into place
+// (release attachments, never files in this repo), or - while they are not set
+// or fail to load - a drawn sketch of what that spread claims (no sprites). Slides into place
 // once when it first scrolls into view (Landing.astro, .ls-reveal).
 import type { Shot } from "../lib/shots";
 
@@ -24,10 +24,11 @@ const dead = words.rows.filter((row) => row.tone === "dead");
   <div class="ls-dlaptop">
     <div class="ls-dlid">
       {
-        shot.laptop ? (
-          <img src={shot.laptop} alt={alt.laptop} loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-        ) : (
-          <div class="ls-sketch" role="img" aria-label={alt.laptop}>
+        [
+          shot.laptop && (
+            <img src={shot.laptop} alt={alt.laptop} loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.nextElementSibling.hidden=false;this.remove()" />
+          ),
+          <div class="ls-sketch" role="img" aria-label={alt.laptop} hidden={Boolean(shot.laptop)}>
             <div class="ls-srail" />
             <div class="ls-smain">
               <b>{words.title}</b>
@@ -97,18 +98,20 @@ const dead = words.rows.filter((row) => row.tone === "dead");
                 </>
               )}
             </div>
-          </div>
-        )
+          </div>,
+        ]
       }
     </div>
     <div class="ls-dbase"></div>
   </div>
   <div class="ls-dphone">
     {
-      shot.phone ? (
-        <img src={shot.phone} alt={alt.phone} loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-      ) : kind === "game" ? (
-        <div class="ls-sketch phone ls-overlay" role="img" aria-label={alt.phone}>
+      [
+        shot.phone && (
+          <img src={shot.phone} alt={alt.phone} loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.nextElementSibling.hidden=false;this.remove()" />
+        ),
+        kind === "game" ? (
+        <div class="ls-sketch phone ls-overlay" role="img" aria-label={alt.phone} hidden={Boolean(shot.phone)}>
           <div class="ls-otitle">{words.phoneTitle}</div>
           {players.map((p, i) => (
             <div class="ls-oplayer">
@@ -128,7 +131,7 @@ const dead = words.rows.filter((row) => row.tone === "dead");
           ))}
         </div>
       ) : (
-        <div class="ls-sketch phone" role="img" aria-label={alt.phone}>
+        <div class="ls-sketch phone" role="img" aria-label={alt.phone} hidden={Boolean(shot.phone)}>
           <div class="ls-sbar">{words.phoneTitle}</div>
           <div class="ls-smain">
             {kind === "pairs"
@@ -161,12 +164,17 @@ const dead = words.rows.filter((row) => row.tone === "dead");
                 ))}
           </div>
         </div>
-      )
+      ),
+      ]
     }
   </div>
 </div>
 
 <style>
+  /* A drawn sketch stands behind every screenshot: shown when the image fails to load */
+  .ls-sketch[hidden] {
+    display: none !important;
+  }
   .ls-devices {
     position: relative;
     container-type: inline-size;
