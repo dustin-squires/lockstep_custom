@@ -134,6 +134,123 @@
         }
       },
       {
+        "key": "solo",
+        "title": "Tout aussi bien en solo",
+        "text": "Un Nuzlocke classique n’a pas besoin de partenaire. Choisis Solo au début d’un run et chaque vue est pensée pour un seul joueur : les routes, l’équipe, la boîte, l’Aventure et les statistiques.",
+        "checks": [
+          "Nuzlocke classique pour un seul joueur",
+          "Les mêmes clauses, interrupteurs de règles et level caps",
+          "Runs Solo et SoulLink côte à côte dans une même liste"
+        ],
+        "href": "app/runs/",
+        "more": "Runs et modes",
+        "alt": {
+          "desktop": "L’onglet Équipe d’un run solo",
+          "phone": "L’onglet Rencontres du même run solo sur téléphone"
+        },
+        "kind": "solo",
+        "words": {
+          "title": "Équipe",
+          "phoneTitle": "Rencontres",
+          "rows": [
+            {
+              "label": "001 Starter",
+              "tone": "caught"
+            },
+            {
+              "label": "002 Route 1",
+              "tone": "caught"
+            },
+            {
+              "label": "003 Route 22"
+            },
+            {
+              "label": "004 Forêt de Jade",
+              "tone": "caught"
+            },
+            {
+              "label": "005 Mont Sélénite",
+              "tone": "dead"
+            },
+            {
+              "label": "006 Route 3"
+            }
+          ]
+        }
+      },
+      {
+        "key": "battle",
+        "title": "Connais le combat avant qu’il ne commence",
+        "text": "Combat & Capture calcule la chance de chaque lancer avec la formule et les Balls de ta génération, et compare les types et capacités d’un adversaire à l’équipe de chaque joueur.",
+        "checks": [
+          "Chance de capture selon la Ball, le statut et les PV",
+          "Faiblesses et bilan face à chaque équipe",
+          "L’équipe du prochain combat, quand tu joues sans randomizer"
+        ],
+        "href": "app/battle/",
+        "more": "Combat & Capture",
+        "alt": {
+          "desktop": "Combat & Capture : les capacités d’un adversaire et le bilan face aux deux équipes",
+          "phone": "La chance de capture d’un Pokémon sauvage sur téléphone"
+        },
+        "kind": "battle",
+        "words": {
+          "title": "Combat & Capture",
+          "phoneTitle": "Combat & Capture",
+          "rows": [
+            {
+              "label": "Adversaire"
+            },
+            {
+              "label": "Types"
+            },
+            {
+              "label": "Équipe"
+            }
+          ],
+          "extra": [
+            "N. 24",
+            "Galeking · N. 40",
+            "19,61 % par lancer"
+          ]
+        }
+      },
+      {
+        "key": "games",
+        "title": "Les ROM hacks et les fusions aussi",
+        "text": "Radical Red, Unbound, Run & Bun et bien d’autres hacks arrivent avec leurs propres routes, level caps et formules de capture. Dans Pokémon Infinite Fusion, deux captures fusionnent en un seul membre d’équipe, et le SoulLink suit la fusion.",
+        "checks": [
+          "Des ROM hacks avec leurs propres routes, Dresseurs et évolutions",
+          "Infinite Fusion Classic et Remix, fusions incluses",
+          "N’importe quel autre jeu sous forme d’un pack de fichiers simples"
+        ],
+        "href": "rules/fusion/",
+        "more": "Les fusions en SoulLink",
+        "alt": {
+          "desktop": "L’onglet Équipe d’un run Infinite Fusion avec des paires fusionnées",
+          "phone": "L’onglet Équipe d’un run Radical Red sur téléphone"
+        },
+        "kind": "games",
+        "words": {
+          "title": "Équipe",
+          "phoneTitle": "Équipe",
+          "rows": [
+            {
+              "label": "Route 1"
+            },
+            {
+              "label": "Route 22"
+            },
+            {
+              "label": "Route 2"
+            },
+            {
+              "label": "Forêt de Jade"
+            }
+          ]
+        }
+      },
+      {
         "key": "game",
         "title": "Directement du jeu vers le stream",
         "text": "Connecte RetroArch, mGBA, BizHawk ou DeSmuME et Lockstep lit ton jeu de 3e ou 4e génération : captures, équipe, badges et combat en cours arrivent tout seuls. Un overlay OBS affiche le run à tes spectateurs.",

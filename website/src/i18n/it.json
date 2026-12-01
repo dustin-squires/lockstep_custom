@@ -134,6 +134,123 @@
         }
       },
       {
+        "key": "solo",
+        "title": "Altrettanto valido da soli",
+        "text": "Un Nuzlocke classico non ha bisogno di un compagno. Scegli Solo quando avvii una run e ogni schermata è pensata per un solo giocatore: i percorsi, la squadra, il box, il Viaggio e le statistiche.",
+        "checks": [
+          "Nuzlocke classico per un solo giocatore",
+          "Le stesse clausole, gli interruttori delle regole e i level cap",
+          "Run Solo e SoulLink fianco a fianco in un'unica lista"
+        ],
+        "href": "app/runs/",
+        "more": "Run e modalità",
+        "alt": {
+          "desktop": "La scheda Squadra di una run in solitaria",
+          "phone": "La scheda Incontri della stessa run in solitaria su un telefono"
+        },
+        "kind": "solo",
+        "words": {
+          "title": "Squadra",
+          "phoneTitle": "Incontri",
+          "rows": [
+            {
+              "label": "001 Starter",
+              "tone": "caught"
+            },
+            {
+              "label": "002 Percorso 1",
+              "tone": "caught"
+            },
+            {
+              "label": "003 Percorso 22"
+            },
+            {
+              "label": "004 Bosco Smeraldo",
+              "tone": "caught"
+            },
+            {
+              "label": "005 Monte Luna",
+              "tone": "dead"
+            },
+            {
+              "label": "006 Percorso 3"
+            }
+          ]
+        }
+      },
+      {
+        "key": "battle",
+        "title": "Conosci la lotta prima che inizi",
+        "text": "Lotta e cattura calcola la probabilità di ogni lancio con la formula e le Ball della tua generazione, e confronta i tipi e le mosse di un avversario con la squadra di ogni giocatore.",
+        "checks": [
+          "Probabilità di cattura per Ball, stato e PS",
+          "Debolezze e confronto contro ogni squadra",
+          "La squadra della prossima lotta, quando giochi senza randomizer"
+        ],
+        "href": "app/battle/",
+        "more": "Lotta e cattura",
+        "alt": {
+          "desktop": "Lotta e cattura: le mosse di un avversario e il confronto contro entrambe le squadre",
+          "phone": "La probabilità di cattura per un Pokémon selvatico su un telefono"
+        },
+        "kind": "battle",
+        "words": {
+          "title": "Lotta e cattura",
+          "phoneTitle": "Lotta e cattura",
+          "rows": [
+            {
+              "label": "Avversario"
+            },
+            {
+              "label": "Confronto tipi"
+            },
+            {
+              "label": "Squadra"
+            }
+          ],
+          "extra": [
+            "Lv. 24",
+            "Aggron · Lv. 40",
+            "19,61% per lancio"
+          ]
+        }
+      },
+      {
+        "key": "games",
+        "title": "Anche ROM hack e fusioni",
+        "text": "Radical Red, Unbound, Run & Bun e molti altri hack arrivano con i propri percorsi, level cap e codice di cattura. In Pokémon Infinite Fusion due catture si fondono in un unico membro della squadra, e il SoulLink segue la fusione.",
+        "checks": [
+          "ROM hack con i propri percorsi, allenatori ed evoluzioni",
+          "Infinite Fusion Classic e Remix, fusioni incluse",
+          "Qualsiasi altro gioco come pacchetto di file semplici"
+        ],
+        "href": "rules/fusion/",
+        "more": "Fusioni in un SoulLink",
+        "alt": {
+          "desktop": "La scheda Squadra di una run di Infinite Fusion con coppie fuse",
+          "phone": "La scheda Squadra di una run di Radical Red su un telefono"
+        },
+        "kind": "games",
+        "words": {
+          "title": "Squadra",
+          "phoneTitle": "Squadra",
+          "rows": [
+            {
+              "label": "Percorso 1"
+            },
+            {
+              "label": "Percorso 22"
+            },
+            {
+              "label": "Percorso 2"
+            },
+            {
+              "label": "Bosco Smeraldo"
+            }
+          ]
+        }
+      },
+      {
         "key": "game",
         "title": "Direttamente dal gioco allo stream",
         "text": "Collega RetroArch, mGBA, BizHawk o DeSmuME e Lockstep legge il tuo gioco di generazione 3 o 4: catture, squadra, medaglie e la lotta in corso arrivano da soli. Un overlay per OBS mostra la run ai tuoi spettatori.",

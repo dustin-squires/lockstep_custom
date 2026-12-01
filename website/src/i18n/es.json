@@ -134,6 +134,123 @@
         }
       },
       {
+        "key": "solo",
+        "title": "Igual de bien en solitario",
+        "text": "Un Nuzlocke clásico no necesita pareja. Elige Solo al empezar un run y cada vista está hecha para un jugador: las rutas, el equipo, la caja, la Aventura y las estadísticas.",
+        "checks": [
+          "Nuzlocke clásico para un solo jugador",
+          "Las mismas cláusulas, interruptores de reglas y límites de nivel",
+          "Runs Solo y SoulLink juntos en una misma lista"
+        ],
+        "href": "app/runs/",
+        "more": "Runs y modos",
+        "alt": {
+          "desktop": "La pestaña Equipo de un run en solitario",
+          "phone": "La pestaña Encuentros del mismo run en solitario en un móvil"
+        },
+        "kind": "solo",
+        "words": {
+          "title": "Equipo",
+          "phoneTitle": "Encuentros",
+          "rows": [
+            {
+              "label": "001 Inicial",
+              "tone": "caught"
+            },
+            {
+              "label": "002 Ruta 1",
+              "tone": "caught"
+            },
+            {
+              "label": "003 Ruta 22"
+            },
+            {
+              "label": "004 Bosque Verde",
+              "tone": "caught"
+            },
+            {
+              "label": "005 Mt. Moon",
+              "tone": "dead"
+            },
+            {
+              "label": "006 Ruta 3"
+            }
+          ]
+        }
+      },
+      {
+        "key": "battle",
+        "title": "Conoce el combate antes de que empiece",
+        "text": "Combate y captura calcula la probabilidad de cada lanzamiento con la fórmula y las Balls de tu generación, y compara los tipos y movimientos de un rival con el equipo de cada jugador.",
+        "checks": [
+          "Probabilidad de captura por Ball, estado y PS",
+          "Debilidades y el emparejamiento contra cada equipo",
+          "El equipo del próximo combate, si juegas sin aleatorizador"
+        ],
+        "href": "app/battle/",
+        "more": "Combate y captura",
+        "alt": {
+          "desktop": "Combate y captura: los movimientos de un rival y el emparejamiento contra ambos equipos",
+          "phone": "La probabilidad de captura de un Pokémon salvaje en un móvil"
+        },
+        "kind": "battle",
+        "words": {
+          "title": "Combate y captura",
+          "phoneTitle": "Combate y captura",
+          "rows": [
+            {
+              "label": "Rival"
+            },
+            {
+              "label": "Emparejamiento de tipos"
+            },
+            {
+              "label": "Equipo"
+            }
+          ],
+          "extra": [
+            "Nv. 24",
+            "Aggron · Nv. 40",
+            "19,61 % por lanzamiento"
+          ]
+        }
+      },
+      {
+        "key": "games",
+        "title": "También ROM hacks y fusiones",
+        "text": "Radical Red, Unbound, Run & Bun y muchos más hacks traen sus propias rutas, límites de nivel y código de captura. En Pokémon Infinite Fusion dos capturas se fusionan en un solo miembro del equipo, y el SoulLink sigue a la fusión.",
+        "checks": [
+          "ROM hacks con sus propias rutas, entrenadores y evoluciones",
+          "Infinite Fusion Classic y Remix, fusiones incluidas",
+          "Cualquier otro juego como un paquete de archivos simples"
+        ],
+        "href": "rules/fusion/",
+        "more": "Fusiones en un SoulLink",
+        "alt": {
+          "desktop": "La pestaña Equipo de un run de Infinite Fusion con parejas fusionadas",
+          "phone": "La pestaña Equipo de un run de Radical Red en un móvil"
+        },
+        "kind": "games",
+        "words": {
+          "title": "Equipo",
+          "phoneTitle": "Equipo",
+          "rows": [
+            {
+              "label": "Ruta 1"
+            },
+            {
+              "label": "Ruta 22"
+            },
+            {
+              "label": "Ruta 2"
+            },
+            {
+              "label": "Bosque Verde"
+            }
+          ]
+        }
+      },
+      {
         "key": "game",
         "title": "Directo del juego al stream",
         "text": "Conecta RetroArch, mGBA, BizHawk o DeSmuME y Lockstep lee tu juego de 3.ª o 4.ª generación: las capturas, el equipo, las medallas y el combate en curso llegan solos. Un overlay de OBS muestra el run a tus espectadores.",
