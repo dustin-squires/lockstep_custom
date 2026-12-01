@@ -17,7 +17,7 @@
     },
     "badge": null,
     "max_level": 5,
-    "sprite": "rivale"
+    "sprite": "brix|maike"
   },
   {
     "id": 2,
@@ -87,7 +87,7 @@
     },
     "badge": null,
     "max_level": 20,
-    "sprite": "rivale"
+    "sprite": "brix|maike"
   },
   {
     "id": 5,
@@ -296,7 +296,7 @@
     },
     "badge": null,
     "max_level": 33,
-    "sprite": "rivale"
+    "sprite": "brix|maike"
   },
   {
     "id": 15,
@@ -379,7 +379,7 @@
     },
     "badge": null,
     "max_level": 39,
-    "sprite": "rivale"
+    "sprite": "brix|maike"
   },
   {
     "id": 19,

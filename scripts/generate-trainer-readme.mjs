@@ -51,8 +51,9 @@ for (const pack of packs) {
   const set = sets.get(pack.set);
   set.games.push(pack.name);
   for (const cap of pack.caps) {
-    const slug = slugify(cap.sprite ?? cap.names.de);
-    if (!set.trainers.has(slug)) set.trainers.set(slug, { de: cap.names.de, en: cap.names.en });
+    for (const slug of (cap.sprite ?? cap.names.de).split("|").map(slugify).filter(Boolean)) {
+      if (!set.trainers.has(slug)) set.trainers.set(slug, { de: cap.names.de, en: cap.names.en });
+    }
   }
 }
 

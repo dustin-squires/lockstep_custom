@@ -1,7 +1,7 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 import fs from "node:fs";
 import path from "node:path";
-import { slugify } from "@/lib/slug";
+import { slugify, spriteSlugs } from "@/lib/slug";
 
 const GAMES_DIR = path.join(process.cwd(), "data", "games");
 const sources = JSON.parse(fs.readFileSync(path.join(process.cwd(), "data", "trainer-sprite-sources.json"), "utf-8")) as {
@@ -19,7 +19,7 @@ function wantedKeys(): Set<string> {
     const game = JSON.parse(fs.readFileSync(path.join(GAMES_DIR, dir.name, "game.json"), "utf-8"));
     const caps = JSON.parse(fs.readFileSync(path.join(GAMES_DIR, dir.name, "levelcaps.json"), "utf-8"));
     const set = game.trainerSet ?? dir.name;
-    for (const cap of caps) keys.add(`${set}/${slugify(cap.sprite ?? cap.names.de)}`);
+    for (const cap of caps) for (const slug of spriteSlugs(cap.sprite ?? cap.names.de)) keys.add(`${set}/${slug}`);
   }
   return keys;
 }

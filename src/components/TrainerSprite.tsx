@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { whenBroken } from "@/lib/brokenImage";
-import { slugify } from "@/lib/slug";
+import { slugify, spriteSlugs } from "@/lib/slug";
 import { IS_PUBLIC_INSTANCE } from "@/lib/instance";
 import { getTrainerSpriteUrl } from "@/lib/sprites";
 import { useExternalImagesAllowed } from "@/components/SpriteConsentProvider";
@@ -28,6 +28,10 @@ import { useExternalImagesAllowed } from "@/components/SpriteConsentProvider";
 // override) drives the lookup - the user's files are named by German slugs
 // (rocko.png, not brock.png) - while displayName is whatever language the UI is
 // currently showing, used only for the alt text / fallback initial.
+//
+// A canonicalName naming two people ("brix|maike": Emerald's rival is Brendan
+// or May by the player's gender, which the app does not know) shows both,
+// overlapping inside the same square.
 export function TrainerSprite({
   canonicalName,
   displayName,
@@ -39,7 +43,22 @@ export function TrainerSprite({
   trainerSet?: string;
   size?: number;
 }) {
-  const slug = slugify(canonicalName);
+  const slugs = spriteSlugs(canonicalName);
+  if (slugs.length < 2) return <OneTrainerSprite slug={slugs[0] ?? slugify(canonicalName)} displayName={displayName} trainerSet={trainerSet} size={size} />;
+  const each = Math.round(size * 0.72);
+  return (
+    <div className="relative shrink-0" style={{ width: size, height: size }}>
+      <div className="absolute left-0 top-0">
+        <OneTrainerSprite slug={slugs[0]} displayName={displayName} trainerSet={trainerSet} size={each} />
+      </div>
+      <div className="absolute bottom-0 right-0">
+        <OneTrainerSprite slug={slugs[1]} displayName={displayName} trainerSet={trainerSet} size={each} />
+      </div>
+    </div>
+  );
+}
+
+function OneTrainerSprite({ slug, displayName, trainerSet, size }: { slug: string; displayName: string; trainerSet?: string; size: number }) {
   const externalImages = useExternalImagesAllowed();
   // Ordered candidate URLs.
   let sources: string[];

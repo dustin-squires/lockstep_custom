@@ -62,7 +62,7 @@ games: one file in the root is enough, unless you want generation-accurate art
 - then drop a per-game copy in that game folder.
 
 BY FOLDER - the games using it, then every trainer in journey order
-(405 distinct slugs, 119 entries marked * without an automatic picture).
+(406 distinct slugs, 117 entries marked * without an automatic picture).
 A name listed under several folders can live once in the root instead.
 
   Red / Blue, Yellow  ->  red-blue/   (14)
@@ -128,7 +128,7 @@ A name listed under several folders can live once in the root instead.
     wolfgang.png                Wolfgang (Matt)
     archie.png                  Archie
     kordula.png                 Kordula (Shelly)
-    rivale.png                  Rivale (Rival)   *
+    brix.png                    Rivale (Rival)
     maxie-kalle.png             Maxie & Kalle (Maxie & Tabitha)
     juan.png                    Juan
     red.png                     Red
@@ -446,8 +446,9 @@ A name listed under several folders can live once in the root instead.
     dracena.png                 Dracena (Drasna)
     diantha.png                 Diantha
 
-  Omega Ruby, Alpha Sapphire, Rising Ruby, Sinking Sapphire  ->  omega-ruby-alpha-sapphire/   (31)
-    rivale.png                  Rivale (Rival)   *
+  Omega Ruby, Alpha Sapphire, Rising Ruby, Sinking Sapphire  ->  omega-ruby-alpha-sapphire/   (32)
+    brix.png                    Rivale (Rival)
+    maike.png                   Rivale (Rival)
     felizia.png                 Felizia (Roxanne)
     kamillo.png                 Kamillo (Brawly)
     heiko.png                   Heiko (Wally)

@@ -70,10 +70,14 @@ const ALIAS_BY_ENGLISH_NAME = {
 // Per game set. FireRed/LeafGreen's and Red/Blue's rival is Blue whatever the
 // player calls him, and the level-cap data files him under `champ`; the Johto
 // games' is Silver, Platinum's is Barry.
-// Emerald's rival is Brendan or May depending on the PLAYER's gender, which the
-// app does not know - so it is left out on purpose (letter badge) rather than
-// shown as the wrong person.
+// Emerald's and Omega Ruby/Alpha Sapphire's rival is Brendan or May depending
+// on the PLAYER's gender, which the app does not know: their level caps name
+// both ("brix|maike") and the app shows both.
 const ALIAS_BY_SET_AND_SLUG = {
+  "emerald/brix": "brendan-gen3",
+  "emerald/maike": "may-gen3",
+  "omega-ruby-alpha-sapphire/brix": "brendan",
+  "omega-ruby-alpha-sapphire/maike": "may",
   "firered/champ": "blue-gen3",
   "infinite-fusion/champ": "blue-gen3",
   "gold-silver/rivale": "silver-gen2",
@@ -83,7 +87,6 @@ const ALIAS_BY_SET_AND_SLUG = {
   "red-blue/champ": "blue-gen1",
 };
 const SKIP_ON_PURPOSE = {
-  "emerald/rivale": "Brendan or May depending on the player's gender - unknown to the app",
   // Unbound's own villain; stripped of his titles he would match Showdown's
   // "marlon", the unrelated Black 2 / White 2 gym leader. Every new hit of the
   // title stripping below was checked by hand; these were the wrong ones.
@@ -143,9 +146,11 @@ async function main() {
     }
     const set = game.trainerSet ?? dir.name;
     for (const cap of caps) {
-      const slug = slugify(cap.sprite ?? cap.names.de);
-      const key = `${set}/${slug}`;
-      if (!wanted.has(key)) wanted.set(key, { set, slug, en: cap.names.en, generation: game.generation });
+      // A `sprite` may name several people, split by "|" (src/lib/slug.ts spriteSlugs)
+      for (const slug of (cap.sprite ?? cap.names.de).split("|").map(slugify).filter(Boolean)) {
+        const key = `${set}/${slug}`;
+        if (!wanted.has(key)) wanted.set(key, { set, slug, en: cap.names.en, generation: game.generation });
+      }
     }
   }
 
