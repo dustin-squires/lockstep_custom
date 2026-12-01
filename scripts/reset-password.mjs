@@ -9,7 +9,7 @@
 // other start-up scripts, because the generated client is TypeScript.
 import { randomBytes, scryptSync } from "node:crypto";
 import { spawnSync } from "node:child_process";
-import { unlinkSync, writeFileSync } from "node:fs";
+import { mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -37,8 +37,11 @@ const sql = [
   `DELETE FROM "Session" WHERE "userId" IN (SELECT "id" FROM "User" WHERE "nameKey" = ${quote(nameKey)});`,
 ].join("\n");
 
-const file = path.join(os.tmpdir(), `lockstep-password-${process.pid}.sql`);
-writeFileSync(file, sql, { encoding: "utf-8", mode: 0o600 });
+// A fresh private folder (mkdtemp, mode 0700), never a guessable name in the
+// shared temp dir: this usually runs as root through `docker exec`
+const dir = mkdtempSync(path.join(os.tmpdir(), "lockstep-password-"));
+const file = path.join(dir, "reset.sql");
+writeFileSync(file, sql, { encoding: "utf-8", mode: 0o600, flag: "wx" });
 let result;
 try {
   result = spawnSync(
@@ -48,11 +51,7 @@ try {
   );
 } finally {
   // It holds the password's hash: gone again either way.
-  try {
-    unlinkSync(file);
-  } catch {
-    // already gone
-  }
+  rmSync(dir, { recursive: true, force: true });
 }
 if (result.status !== 0) process.exit(result.status ?? 1);
 console.log(`If an account named "${name}" exists, its password is set and its devices are logged out.`);

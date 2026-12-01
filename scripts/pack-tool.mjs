@@ -106,6 +106,8 @@ async function unbundle(pack, to) {
   if (pack.format !== FORMAT) fail(`not a pack file (format must be "${FORMAT}")`);
   const id = pack.game?.id;
   if (!id) fail("the pack has no game.id");
+  // A folder name and nothing else: a pack from someone else must not write outside data/games
+  if (typeof id !== "string" || !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(id)) fail(`"${id}": game.id may only hold a-z, 0-9 and single hyphens`);
   if (id.startsWith("custom-")) fail(`"${id}": drop the "custom-" prefix for a repository pack (set game.id first)`);
   const dir = path.join(to, id);
   await mkdir(dir, { recursive: true });

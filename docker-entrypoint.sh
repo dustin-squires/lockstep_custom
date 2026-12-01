@@ -64,7 +64,7 @@ node scripts/backfill-encounter-families.mjs || echo "WARNING: familyId backfill
 # volume the migration creates nuzlocke.db as root, and chowning earlier
 # would leave the app with a file it can read but not write
 # ("attempt to write a readonly database").
-chown -R nextjs:nodejs /app/db
+chown -hR nextjs:nodejs /app/db  # -h: a link inside is chowned itself, never what it points to
 
 # Switch to nextjs user and start the app
 exec su -s /bin/sh nextjs -c "exec $*"

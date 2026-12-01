@@ -15,7 +15,7 @@
 // The generated Prisma client is TypeScript and can't be imported from a
 // plain .mjs script, so the update goes through `prisma db execute`.
 // Run manually: node scripts/backfill-encounter-families.mjs
-import { readFile, writeFile, unlink } from "node:fs/promises";
+import { readFile, writeFile, rm, mkdtemp } from "node:fs/promises";
 import { execFile } from "node:child_process";
 import { promisify } from "node:util";
 import path from "node:path";
@@ -55,8 +55,11 @@ async function main() {
     `WHERE "pokemonId" IN (${ids}) ` +
     `AND "familyId" <> CASE "pokemonId" ${cases} END;`;
 
-  const file = path.join(os.tmpdir(), `nuzlocke-familyid-${process.pid}.sql`);
-  await writeFile(file, sql, "utf-8");
+  // A fresh private folder (mkdtemp), never a guessable name in the shared
+  // temp dir: the container runs this as root
+  const dir = await mkdtemp(path.join(os.tmpdir(), "nuzlocke-familyid-"));
+  const file = path.join(dir, "backfill.sql");
+  await writeFile(file, sql, { encoding: "utf-8", flag: "wx" });
   try {
     // The CLI's own entry point with this very node, not `npx`: the Windows
     // app ships node.exe without npm.
@@ -66,7 +69,7 @@ async function main() {
     });
     console.log(`backfill: Encounter.familyId re-synced against ${pairs.length} species`);
   } finally {
-    await unlink(file).catch(() => {});
+    await rm(dir, { recursive: true, force: true }).catch(() => {});
   }
 }
 
