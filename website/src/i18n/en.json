@@ -1,0 +1,243 @@
+{
+  "hero": {
+    "lines": [
+      "Your SoulLink.",
+      "On every device.",
+      "In lockstep."
+    ],
+    "lead": "The Nuzlocke tracker for one to four players: catches, links, deaths and level caps, live on every phone and PC at the table. Free and self-hosted.",
+    "docker": "Install with Docker",
+    "windows": "Windows app {version}",
+    "demo": "Try the demo",
+    "facts": [
+      "Gen 1 to 9",
+      "ROM hacks",
+      "5 languages",
+      "open source"
+    ]
+  },
+  "stage": {
+    "tabs": [
+      "Overview",
+      "Encounter",
+      "Team",
+      "Battle & Catch",
+      "Journey",
+      "Pokédex"
+    ],
+    "title": "Encounter",
+    "run": "Kanto with Leaf",
+    "next": "Next fight",
+    "caught": "caught",
+    "open": "open",
+    "dead": "dead",
+    "link": "linked",
+    "lost": "lost",
+    "routes": [
+      "Route 22",
+      "Route 2",
+      "Mt. Moon",
+      "Route 3",
+      "Route 4",
+      "Cerulean City"
+    ],
+    "caption": "Green logs a catch on the phone: Red's laptop shows it at once. A death reaches both.",
+    "replay": "Play again",
+    "sr": "Illustration: the same run open on a laptop and a phone. A catch entered on the phone appears on the laptop, the route is complete for both players, and a death on Mt. Moon shows on both devices."
+  },
+  "landing": {
+    "spreads": [
+      {
+        "key": "track",
+        "title": "Every catch on its route",
+        "text": "Pick the place, the species and what happened. Lockstep knows which Pokémon live there in your game and which clause a catch would break, and keeps the team, the box and the next level cap in view.",
+        "checks": [
+          "Catches, nicknames, evolutions and the team",
+          "The wild Pokémon and trainers of every place, from the games",
+          "Species, Shiny and Dupes Clause that warn and never block"
+        ],
+        "href": "app/encounter/",
+        "more": "The Encounter tab",
+        "alt": {
+          "laptop": "The Encounter tab on a laptop: routes with each player's catch",
+          "phone": "The same run's Team tab on a phone"
+        },
+        "kind": "routes",
+        "words": {
+          "title": "Encounter",
+          "phoneTitle": "Encounter",
+          "rows": [
+            {
+              "label": "022 Route 22",
+              "tone": "caught"
+            },
+            {
+              "label": "023 Route 2"
+            },
+            {
+              "label": "024 Mt. Moon",
+              "tone": "dead"
+            },
+            {
+              "label": "025 Route 3",
+              "tone": "caught"
+            },
+            {
+              "label": "026 Route 4"
+            },
+            {
+              "label": "027 Cerulean City"
+            }
+          ]
+        }
+      },
+      {
+        "key": "together",
+        "title": "One story for up to four players",
+        "text": "A SoulLink is played together, so it is tracked together. Every player opens the same run on their own device; a link forms once everyone has caught on a route, and a death takes the whole link with it.",
+        "checks": [
+          "Two to four players, each with their own column",
+          "Linked deaths with who lost theirs and how",
+          "Live on every phone and PC, no refresh"
+        ],
+        "href": "rules/soullink/",
+        "more": "How SoulLink works here",
+        "alt": {
+          "laptop": "The Team tab of a SoulLink with linked pairs",
+          "phone": "The memorial of the same run on a phone"
+        },
+        "kind": "pairs",
+        "words": {
+          "title": "Team",
+          "phoneTitle": "Memorial",
+          "rows": [
+            {
+              "label": "Route 1"
+            },
+            {
+              "label": "Route 22"
+            },
+            {
+              "label": "Mt. Moon",
+              "tone": "dead"
+            },
+            {
+              "label": "Route 3"
+            },
+            {
+              "label": "Route 4"
+            },
+            {
+              "label": "Route 24"
+            }
+          ]
+        }
+      },
+      {
+        "key": "game",
+        "title": "Straight from the game, onto the stream",
+        "text": "Connect RetroArch, mGBA, BizHawk or DeSmuME and Lockstep reads your Generation 3 or 4 game: catches, the team, badges and the fight going on arrive by themselves. An OBS overlay shows the run to your viewers.",
+        "checks": [
+          "Catches, evolutions, team and badges from the emulator",
+          "The opponent in Battle & Catch, live during the fight",
+          "A stream overlay for one to three players"
+        ],
+        "href": "tracking/overview/",
+        "more": "Auto-tracking",
+        "alt": {
+          "laptop": "Battle & Catch following a fight from the emulator",
+          "phone": "The stream overlay with team, deaths and badges"
+        },
+        "kind": "game",
+        "words": {
+          "title": "Battle & Catch",
+          "phoneTitle": "Stream overlay",
+          "rows": [
+            {
+              "label": "Red is fighting"
+            },
+            {
+              "label": "Type matchup"
+            },
+            {
+              "label": "Team"
+            }
+          ],
+          "extra": [
+            "live",
+            "Wild · Lv. 14",
+            "HP 38% · paralysis",
+            "dead",
+            "badges"
+          ]
+        }
+      }
+    ],
+    "alsoTitle": "Also in the box",
+    "also": [
+      [
+        "Battle & Catch",
+        "Catch chances with your generation's formula and balls, and a scout for the next opponent against your team."
+      ],
+      [
+        "The Journey",
+        "Every level cap as a station on one line, with the next fight's team and the date you won each one."
+      ],
+      [
+        "Rules per run",
+        "Presets, house rules, blind flight and a level-cap rule, kept with the run they belong to."
+      ],
+      [
+        "The end of a run",
+        "A statistics page like a victory screen: scorecards, awards for SoulLink and the hall of fame."
+      ],
+      [
+        "Your own games",
+        "Add a ROM hack or a fan game as a pack of plain files, and back up every run in one file."
+      ],
+      [
+        "On every device",
+        "Install it as an app on Android, iOS or the desktop, in English, German, French, Spanish or Italian."
+      ]
+    ],
+    "videoTitle": "A run in two minutes",
+    "gamesTitle": "Your game is already here",
+    "games": [
+      [
+        "Main series",
+        "Red/Blue, Yellow, Gold/Silver, Crystal, Ruby, Sapphire, FireRed/LeafGreen, Emerald, Diamond/Pearl, Platinum, HeartGold, SoulSilver, Black, White, Black 2/White 2, X/Y, Omega Ruby, Alpha Sapphire, Sun, Moon, Ultra Sun, Ultra Moon, Sword, Shield, Brilliant Diamond/Shining Pearl, Scarlet/Violet"
+      ],
+      [
+        "ROM hacks",
+        "Radical Red, Unbound, Run & Bun, Emerald Kaizo, Inclement Emerald, Platinum Kaizo, Renegade Platinum, Sacred Gold, Storm Silver, Blaze Black, Volt White and more"
+      ],
+      [
+        "Fan games",
+        "Pokémon Infinite Fusion, Classic and Remix, with fusion-aware SoulLink rules"
+      ]
+    ],
+    "closeTitle": "Free, and yours",
+    "closeText": "Lockstep runs on your own machine: as a Windows app, a Docker container (Unraid included), with Pinokio or with Node.js. Your runs stay with you. Open source under the GNU AGPL v3, a non-commercial fan project.",
+    "docker": "Install with Docker",
+    "windows": "Windows app {version}",
+    "guide": "Read the guide"
+  },
+  "video": {
+    "play": "Play the video",
+    "note": "Playing loads the video from YouTube (Google), which then sees your IP address and may set cookies.",
+    "soon": "The video is coming soon."
+  },
+  "footer": {
+    "imprint": "Imprint",
+    "privacy": "Privacy",
+    "fan": "Lockstep is a free, non-commercial fan project, not affiliated with Nintendo, Game Freak or The Pokémon Company. Pokémon and all related names are trademarks of their owners."
+  },
+  "sidebar": {
+    "start": "Getting started",
+    "rules": "Rules",
+    "app": "The app",
+    "tracking": "Auto-tracking",
+    "help": "Help"
+  },
+  "language": "English"
+}

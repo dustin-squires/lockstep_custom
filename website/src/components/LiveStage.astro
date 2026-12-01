@@ -1,0 +1,527 @@
+---
+// The landing page's proof: one run open on a laptop and a phone. Green enters
+// a catch on the phone, its label travels to the laptop and the route turns
+// complete on both; then a death on Mt. Moon reaches both at once. A drawn
+// illustration (no screenshots, no sprites), played once on arrival and on
+// "Play again"; without JavaScript or with reduced motion it shows the end
+// state. Everything in it is decoration for the sentence in the caption.
+interface Props {
+  lang: string;
+}
+import { strings } from "../lib/i18n";
+
+const { lang } = Astro.props;
+const t = strings(lang).stage;
+---
+
+<figure class="ls-stage" data-stage>
+  <p class="ls-sr">{t.sr}</p>
+  <div class="ls-stage-devices" aria-hidden="true">
+    <div class="ls-laptop">
+      <div class="ls-lid">
+        <div class="ls-screen ls-app">
+          <div class="ls-rail">
+            <div class="ls-logo"><i></i>Lockstep</div>
+            {t.tabs.map((tab, i) => <div class:list={["ls-tab", { on: i === 1 }]}>{tab}</div>)}
+            <div class="ls-cap">
+              <span>{t.next}</span>
+              <b>Misty</b>
+              <strong>21</strong>
+            </div>
+          </div>
+          <div class="ls-main">
+            <div class="ls-h">{t.title}</div>
+            <div class="ls-route ls-r22">
+              <div class="ls-head"><span class="m">022</span><b>{t.routes[0]}</b><em class="ls-badge">{t.link}</em></div>
+              <div class="ls-cols">
+                <div><i></i>Federn · {t.caught}</div>
+                <div class="ls-fill"><i></i><span class="ls-swap" data-before="—" data-after={`Flinki · ${t.caught}`}></span></div>
+              </div>
+            </div>
+            <div class="ls-route">
+              <div class="ls-head"><span class="m">023</span><b>{t.routes[1]}</b></div>
+              <div class="ls-cols"><div><i></i>{t.open}</div><div><i></i>{t.open}</div></div>
+            </div>
+            <div class="ls-route ls-r24">
+              <div class="ls-head"><span class="m">024</span><b>{t.routes[2]}</b><em class="ls-badge">{t.lost}</em></div>
+              <div class="ls-cols"><div><i></i>Steini · <span class="ls-st">{t.dead}</span></div><div><i></i>Kiesel · <span class="ls-st">{t.dead}</span></div></div>
+            </div>
+            <div class="ls-route ls-done">
+              <div class="ls-head"><span class="m">025</span><b>{t.routes[3]}</b><em class="ls-badge">{t.link}</em></div>
+              <div class="ls-cols"><div><i></i>Moosi · {t.caught}</div><div><i></i>Kiwi · {t.caught}</div></div>
+            </div>
+            <div class="ls-route ls-done">
+              <div class="ls-head"><span class="m">026</span><b>{t.routes[4]}</b><em class="ls-badge">{t.link}</em></div>
+              <div class="ls-cols"><div><i></i>Blubb · {t.caught}</div><div><i></i>Zappel · {t.caught}</div></div>
+            </div>
+            <div class="ls-route">
+              <div class="ls-head"><span class="m">027</span><b>{t.routes[5]}</b></div>
+              <div class="ls-cols"><div><i></i>{t.open}</div><div><i></i>{t.open}</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="ls-base"></div>
+    </div>
+    <div class="ls-phone">
+      <div class="ls-screen ls-papp">
+        <div class="ls-pbar">Lockstep<span>{t.run}</span></div>
+        <div class="ls-ptabs"><span>{t.tabs[0]}</span><b>{t.tabs[1]}</b><span>{t.tabs[2]}</span></div>
+        <div class="ls-pbody">
+          <div class="ls-route ls-r22 ls-early">
+            <div class="ls-head"><span class="m">022</span><b>{t.routes[0]}</b></div>
+            <div class="ls-cols"><div><i></i>Red</div><div class="ls-fill ls-tap"><i></i><span class="ls-swap" data-before="Green" data-after="Flinki"></span></div></div>
+          </div>
+          <div class="ls-route">
+            <div class="ls-head"><span class="m">023</span><b>{t.routes[1]}</b></div>
+            <div class="ls-cols"><div><i></i>Red</div><div><i></i>Green</div></div>
+          </div>
+          <div class="ls-route ls-r24 ls-early">
+            <div class="ls-head"><span class="m">024</span><b>{t.routes[2]}</b></div>
+            <div class="ls-cols"><div><i></i>Red</div><div><i></i>Green</div></div>
+          </div>
+          <div class="ls-route ls-done">
+            <div class="ls-head"><span class="m">025</span><b>{t.routes[3]}</b></div>
+            <div class="ls-cols"><div><i></i>Red</div><div><i></i>Green</div></div>
+          </div>
+          <div class="ls-route ls-done">
+            <div class="ls-head"><span class="m">026</span><b>{t.routes[4]}</b></div>
+            <div class="ls-cols"><div><i></i>Red</div><div><i></i>Green</div></div>
+          </div>
+          <div class="ls-route">
+            <div class="ls-head"><span class="m">027</span><b>{t.routes[5]}</b></div>
+            <div class="ls-cols"><div><i></i>Red</div><div><i></i>Green</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="ls-flyer">
+      <div><span>Nr. 022</span><span>{t.routes[0]}</span></div>
+      <div><span>Flinki</span><span>Green</span></div>
+    </div>
+  </div>
+  <figcaption>
+    <span>{t.caption}</span>
+    <button type="button" class="ls-replay" data-replay hidden>
+      <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.6M4 4v4h4" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+      {t.replay}
+    </button>
+  </figcaption>
+</figure>
+
+<script>
+  // Plays the sequence once when the stage is first seen, and again on
+  // "Play again". Reduced motion keeps the end state and no button.
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
+  for (const stage of document.querySelectorAll<HTMLElement>("[data-stage]")) {
+    const button = stage.querySelector<HTMLButtonElement>("[data-replay]");
+    const play = () => {
+      if (reduce.matches) return;
+      stage.classList.remove("play");
+      void stage.offsetWidth; // restart the CSS animations
+      stage.classList.add("play");
+    };
+    if (!reduce.matches && button) {
+      button.hidden = false;
+      button.addEventListener("click", play);
+    }
+    const seen = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((e) => e.isIntersecting)) {
+          seen.disconnect();
+          play();
+        }
+      },
+      { threshold: 0.4 },
+    );
+    seen.observe(stage);
+  }
+</script>
+
+<style>
+  .ls-stage {
+    --ease: cubic-bezier(0.16, 1, 0.3, 1);
+    margin: 0;
+    position: relative;
+  }
+  .ls-sr {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .ls-stage-devices {
+    position: relative;
+    aspect-ratio: 100 / 66;
+  }
+  .ls-laptop {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 84%;
+  }
+  .ls-lid {
+    background: #17201c;
+    border-radius: 1.2cqw 1.2cqw 0.3cqw 0.3cqw;
+    padding: 1.1%;
+    box-shadow: 0 2.4cqw 5cqw -1.8cqw rgb(0 0 0 / 0.55);
+  }
+  .ls-base {
+    height: 1.4cqw;
+    margin: 0 -4%;
+    background: linear-gradient(#cdd5cf, #96a29a);
+    border-radius: 0 0 1.4cqw 1.4cqw;
+  }
+  .ls-stage-devices {
+    container-type: inline-size;
+  }
+  .ls-screen {
+    background: #ebefea;
+    color: #1a1f1c;
+    overflow: hidden;
+    font-family: var(--sl-font);
+  }
+  .ls-app {
+    aspect-ratio: 16 / 10;
+    display: flex;
+    font-size: 1.05cqw;
+  }
+  .ls-rail {
+    width: 17%;
+    background: #0f3d30;
+    color: #fff;
+    padding: 1.2cqw 0.9cqw;
+    display: flex;
+    flex-direction: column;
+    gap: 0.35cqw;
+  }
+  .ls-logo {
+    display: flex;
+    align-items: center;
+    gap: 0.6cqw;
+    font-weight: 700;
+    font-size: 1.35cqw;
+    margin-bottom: 0.9cqw;
+  }
+  .ls-logo i {
+    width: 1.6cqw;
+    height: 1.6cqw;
+    border: 1px solid #fff;
+    outline: 1px solid #fff;
+    outline-offset: 1px;
+  }
+  .ls-tab {
+    padding: 0.45cqw 0.7cqw;
+    border-radius: 0.4cqw;
+    color: #dcebe1;
+  }
+  .ls-tab.on {
+    background: #dcebe1;
+    color: #0f3d30;
+    font-weight: 600;
+  }
+  .ls-cap {
+    margin-top: auto;
+    background: #16493a;
+    border-radius: 0.4cqw;
+    padding: 0.7cqw;
+    display: flex;
+    flex-direction: column;
+  }
+  .ls-cap span {
+    color: #a9c7b6;
+    font-size: 0.85cqw;
+  }
+  .ls-cap strong,
+  .m,
+  .ls-flyer {
+    font-family: var(--sl-font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+  .ls-cap strong {
+    font-size: 2cqw;
+    line-height: 1;
+  }
+  .ls-main {
+    flex: 1;
+    padding: 1.4cqw 1.6cqw;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9cqw;
+  }
+  .ls-h {
+    font-weight: 700;
+    font-size: 2cqw;
+    letter-spacing: -0.02em;
+  }
+  .ls-route {
+    background: #fff;
+    border: 1px solid #c9d6cd;
+    border-radius: 0.3cqw;
+  }
+  .ls-head {
+    display: flex;
+    gap: 0.8cqw;
+    align-items: center;
+    padding: 0.5cqw 0.8cqw;
+    background: #e2e8e2;
+  }
+  .ls-head .m {
+    color: #5a665f;
+  }
+  .ls-badge {
+    margin-left: auto;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 0.85em;
+  }
+  .ls-cols {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1px;
+    background: #c9d6cd;
+  }
+  .ls-cols > div {
+    background: #fff;
+    padding: 0.55cqw 0.8cqw;
+    display: flex;
+    gap: 0.6cqw;
+    align-items: center;
+    white-space: nowrap;
+  }
+  .ls-cols i {
+    width: 1.5em;
+    height: 1.5em;
+    border-radius: 50%;
+    background: radial-gradient(circle at 40% 35%, #d6ded8, #a9b6ad);
+    flex: none;
+  }
+  /* End state (also what shows without JavaScript or motion) */
+  .ls-r22 .ls-head,
+  .ls-done .ls-head {
+    background: #e3f0e7;
+    color: #1e6b42;
+  }
+  .ls-r24 .ls-head {
+    background: #fbe9e7;
+    color: #b3261e;
+  }
+  .ls-r24 .ls-st {
+    color: #b3261e;
+    font-weight: 600;
+  }
+  .ls-swap::after {
+    content: attr(data-after);
+  }
+
+  /* Phone */
+  .ls-phone {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 24%;
+    background: #17201c;
+    border-radius: 3.2cqw;
+    padding: 0.9cqw;
+    box-shadow: 0 2.4cqw 5cqw -1.6cqw rgb(0 0 0 / 0.6);
+  }
+  .ls-papp {
+    aspect-ratio: 9 / 18;
+    border-radius: 2.4cqw;
+    font-size: 1.15cqw;
+  }
+  .ls-pbar {
+    background: #0f3d30;
+    color: #fff;
+    font-weight: 700;
+    padding: 2.6cqw 1.2cqw 0.9cqw;
+    display: flex;
+    flex-direction: column;
+    font-size: 1.35cqw;
+  }
+  .ls-pbar span {
+    font-weight: 400;
+    font-size: 0.95cqw;
+    color: #a9c7b6;
+  }
+  .ls-ptabs {
+    display: flex;
+    gap: 1.1cqw;
+    padding: 0.7cqw 1.2cqw;
+    font-size: 0.95cqw;
+    color: #46524b;
+    border-bottom: 1px solid #c9d6cd;
+  }
+  .ls-ptabs b {
+    color: #0f3d30;
+    box-shadow: inset 0 -2px 0 #0f3d30;
+  }
+  .ls-pbody {
+    padding: 0.9cqw;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8cqw;
+  }
+
+  /* The travelling label */
+  .ls-flyer {
+    position: absolute;
+    left: 49%;
+    top: 12.5%;
+    width: 15cqw;
+    font-size: 1.05cqw;
+    line-height: 1.55;
+    padding: 0.5cqw 0.7cqw;
+    background: #fff;
+    color: #1a1f1c;
+    border: 1px solid #1a1f1c;
+    outline: 1px solid #1a1f1c;
+    outline-offset: 2px;
+    pointer-events: none;
+    box-shadow: 0 0.4cqw 0.8cqw -0.4cqw rgb(0 0 0 / 0.3);
+  }
+  .ls-flyer div {
+    display: flex;
+    justify-content: space-between;
+  }
+  .ls-flyer div:first-child {
+    font-weight: 600;
+  }
+
+  figcaption {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem 1.25rem;
+    margin-top: 1.5rem;
+    font-size: 0.95rem;
+    color: #a9c7b6;
+  }
+  .ls-replay {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 40px;
+    padding: 0 0.875rem;
+    border-radius: 6px;
+    border: 1px solid #4a7a6b;
+    background: transparent;
+    color: #fff;
+    font: 600 0.875rem var(--sl-font);
+    cursor: pointer;
+  }
+  .ls-replay:hover {
+    background: #1b5443;
+  }
+  .ls-replay:focus-visible {
+    outline: 2px solid #9be3c0;
+    outline-offset: 2px;
+  }
+
+  /* The sequence: every step starts from the "before" look (fill both) and
+     settles into the end state above. */
+  @media (prefers-reduced-motion: no-preference) {
+    .play .ls-phone .ls-tap {
+      animation: tap 0.9s var(--ease) 0.5s both;
+    }
+    .play .ls-phone .ls-swap::after {
+      animation: swap-phone 0.01s linear 0.8s both;
+    }
+    .play .ls-phone .ls-r22 .ls-head {
+      animation: to-caught 0.7s var(--ease) 0.9s both;
+    }
+    .play .ls-flyer {
+      animation: fly 1.7s var(--ease) 1.1s both;
+    }
+    .play .ls-laptop .ls-swap::after {
+      animation: swap-laptop 0.01s linear 2.25s both;
+    }
+    .play .ls-laptop .ls-fill {
+      animation: land 1s var(--ease) 2.25s both;
+    }
+    .play .ls-laptop .ls-r22 .ls-head {
+      animation: to-caught 0.8s var(--ease) 2.35s both;
+    }
+    .play .ls-laptop .ls-r22 .ls-badge {
+      animation: appear 0.6s var(--ease) 2.5s both;
+    }
+    .play .ls-phone .ls-r24 .ls-head {
+      animation: to-dead 0.6s var(--ease) 3.6s both;
+    }
+    .play .ls-laptop .ls-r24 .ls-head {
+      animation: to-dead 0.6s var(--ease) 3.75s both;
+    }
+    .play .ls-laptop .ls-r24 .ls-st,
+    .play .ls-laptop .ls-r24 .ls-badge {
+      animation: appear 0.5s var(--ease) 3.85s both;
+    }
+  }
+  @keyframes tap {
+    from {
+      background: #fff;
+    }
+    30% {
+      background: #e3f0e7;
+    }
+    to {
+      background: #fff;
+    }
+  }
+  @keyframes swap-phone {
+    from {
+      content: attr(data-before);
+    }
+    to {
+      content: attr(data-after);
+    }
+  }
+  @keyframes swap-laptop {
+    from {
+      content: attr(data-before);
+    }
+    to {
+      content: attr(data-after);
+    }
+  }
+  @keyframes to-caught {
+    from {
+      background: #e2e8e2;
+      color: #1a1f1c;
+    }
+  }
+  @keyframes to-dead {
+    from {
+      background: #e2e8e2;
+      color: #1a1f1c;
+    }
+  }
+  @keyframes appear {
+    from {
+      opacity: 0;
+      filter: blur(2px);
+    }
+  }
+  @keyframes land {
+    from {
+      background: #e3f0e7;
+    }
+  }
+  /* From the phone's Route 22 row to its resting place on the laptop's */
+  @keyframes fly {
+    0% {
+      opacity: 0;
+      transform: translate(27cqw, 23cqw) scale(0.92);
+    }
+    18% {
+      opacity: 1;
+      transform: translate(22cqw, 18cqw) scale(1.06) rotate(-2deg);
+      box-shadow: 0 1.4cqw 2.4cqw -0.8cqw rgb(0 0 0 / 0.5);
+    }
+    100% {
+      opacity: 1;
+      transform: none;
+    }
+  }
+</style>

@@ -1,0 +1,172 @@
+---
+// Starlight's hero, replaced for the landing page: the full-width green field
+// with the claim, the install buttons and the live stage (a catch travelling
+// from a phone to a laptop). Only splash pages with a `hero` use it.
+import LiveStage from "./LiveStage.astro";
+import { windowsDownload } from "../lib/release";
+import { langOf, strings, withVersion } from "../lib/i18n";
+
+const route = Astro.locals.starlightRoute;
+const lang = langOf(route.locale);
+const demo = import.meta.env.PUBLIC_DEMO_URL as string | undefined;
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const prefix = lang === "en" ? base : `${base}/${lang}`;
+const windows = await windowsDownload();
+const t = strings(lang).hero;
+const windowsLabel = withVersion(t.windows, windows.version);
+---
+
+<section class="ls-hero not-content">
+  <div class="ls-hero-inner">
+    <div class="ls-hero-copy">
+      <h1 id="_top">
+        {t.lines.map((line, i) => <span class:list={["ls-line", { accent: i === 2 }]}>{line}</span>)}
+      </h1>
+      <p class="ls-lead">{t.lead}</p>
+      <div class="ls-hero-actions">
+        <a class="ls-btn primary" href={`${prefix}/start/install/`}>
+          {t.docker}
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+        </a>
+        <a class="ls-btn" href={windows.url}>
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+          {windowsLabel}
+        </a>
+        {demo && <a class="ls-btn" href={demo}>{t.demo}</a>}
+      </div>
+      <ul class="ls-facts">
+        {t.facts.map((fact) => <li>{fact}</li>)}
+      </ul>
+    </div>
+    <div class="ls-hero-stage">
+      <LiveStage lang={lang} />
+    </div>
+  </div>
+</section>
+
+<style>
+  .ls-hero {
+    /* Full width out of Starlight's content column */
+    margin-inline: calc(50% - 50vw);
+    margin-top: calc(-1 * 1.5rem);
+    background: #0f3d30;
+    color: #fff;
+    border-bottom: 1px solid #2f5e50;
+  }
+  .ls-hero-inner {
+    max-width: 88rem;
+    margin-inline: auto;
+    padding: clamp(2.5rem, 6vw, 5.5rem) clamp(1.25rem, 4vw, 3.5rem) clamp(2.5rem, 5vw, 4.5rem);
+    display: grid;
+    grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+    gap: clamp(2rem, 4vw, 4rem);
+    align-items: center;
+  }
+  h1 {
+    margin: 0;
+    font-size: clamp(2.6rem, 1.2rem + 3.6vw, 4.6rem);
+    line-height: 1.02;
+    letter-spacing: -0.035em;
+    font-weight: 700;
+    color: #fff;
+  }
+  .ls-line {
+    display: block;
+  }
+  .ls-line.accent {
+    color: #9be3c0;
+  }
+  .ls-lead {
+    margin: 1.5rem 0 0;
+    max-width: 34rem;
+    font-size: clamp(1.05rem, 0.95rem + 0.4vw, 1.25rem);
+    line-height: 1.55;
+    color: #dcebe1;
+  }
+  .ls-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 2rem;
+  }
+  .ls-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    min-height: 48px;
+    padding: 0 1.25rem;
+    border-radius: 6px;
+    border: 1px solid #4a7a6b;
+    color: #fff;
+    font-weight: 600;
+    font-size: 1rem;
+    text-decoration: none;
+    transition: background-color 0.2s ease, transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .ls-btn:hover {
+    background: #1b5443;
+  }
+  .ls-btn.primary {
+    background: #dcebe1;
+    border-color: #dcebe1;
+    color: #0f3d30;
+  }
+  .ls-btn.primary:hover {
+    background: #fff;
+  }
+  .ls-btn:active {
+    transform: translateY(1px);
+  }
+  .ls-btn:focus-visible {
+    outline: 2px solid #9be3c0;
+    outline-offset: 2px;
+  }
+  .ls-facts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem 0;
+    margin: 2.25rem 0 0;
+    padding: 0;
+    list-style: none;
+    font-family: var(--sl-font-mono);
+    font-size: 0.875rem;
+    color: #a9c7b6;
+  }
+  .ls-facts li {
+    margin: 0;
+  }
+  /* The separator follows its item, so a wrapped line never starts with one */
+  .ls-facts li:not(:last-child)::after {
+    content: "";
+    display: inline-block;
+    width: 4px;
+    height: 4px;
+    margin: 0 0.9rem 0.2em;
+    border-radius: 50%;
+    background: #4a7a6b;
+  }
+  @media (max-width: 60rem) {
+    .ls-hero-inner {
+      grid-template-columns: 1fr;
+    }
+  }
+  /* The claim arrives line by line, once */
+  @media (prefers-reduced-motion: no-preference) {
+    .ls-line {
+      animation: rise 0.9s cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+    .ls-line:nth-child(2) {
+      animation-delay: 0.08s;
+    }
+    .ls-line:nth-child(3) {
+      animation-delay: 0.16s;
+    }
+  }
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(0.35em);
+      filter: blur(3px);
+    }
+  }
+</style>

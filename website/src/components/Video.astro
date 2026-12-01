@@ -4,22 +4,13 @@
 // no consent banner. The id comes from PUBLIC_YOUTUBE_ID at build time; without
 // one the frame says the video is coming.
 interface Props {
-  lang: "en" | "de";
+  lang: string;
 }
+import { strings } from "../lib/i18n";
+
 const { lang } = Astro.props;
 const id = import.meta.env.PUBLIC_YOUTUBE_ID as string | undefined;
-const text = {
-  en: {
-    play: "Play the video",
-    note: "Playing loads the video from YouTube (Google), which then sees your IP address and may set cookies.",
-    soon: "The video is coming soon.",
-  },
-  de: {
-    play: "Video abspielen",
-    note: "Beim Abspielen lädt das Video von YouTube (Google); YouTube sieht dabei deine IP-Adresse und kann Cookies setzen.",
-    soon: "Das Video kommt bald.",
-  },
-}[lang];
+const text = strings(lang).video;
 ---
 
 <div class="ls-video not-content" data-video-id={id ?? ""}>

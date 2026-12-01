@@ -4,22 +4,12 @@
 // public repository: the links come from PUBLIC_IMPRINT_URL and
 // PUBLIC_PRIVACY_URL at build time.
 import Default from "@astrojs/starlight/components/Footer.astro";
+import { langOf, strings } from "../lib/i18n";
 
-const lang = Astro.locals.starlightRoute.lang === "de" ? "de" : "en";
+const lang = langOf(Astro.locals.starlightRoute.locale);
 const imprint = import.meta.env.PUBLIC_IMPRINT_URL as string | undefined;
 const privacy = import.meta.env.PUBLIC_PRIVACY_URL as string | undefined;
-const text = {
-  en: {
-    imprint: "Imprint",
-    privacy: "Privacy",
-    fan: "Lockstep is a free, non-commercial fan project, not affiliated with Nintendo, Game Freak or The Pokémon Company. Pokémon and all related names are trademarks of their owners.",
-  },
-  de: {
-    imprint: "Impressum",
-    privacy: "Datenschutz",
-    fan: "Lockstep ist ein kostenloses, nicht kommerzielles Fanprojekt ohne Verbindung zu Nintendo, Game Freak oder The Pokémon Company. Pokémon und alle zugehörigen Namen sind Marken ihrer Inhaber.",
-  },
-}[lang];
+const text = strings(lang).footer;
 ---
 
 <Default />

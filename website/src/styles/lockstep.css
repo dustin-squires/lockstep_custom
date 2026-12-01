@@ -19,6 +19,9 @@
   --sl-color-gray-5: #2f3d36;
   --sl-color-gray-6: #16211c;
   --sl-color-black: #0e1512;
+  /* The app's state and focus colours (dark theme steps) */
+  --ls-caught: #7fd1a0;
+  --ls-focus: #5fd3a5;
 }
 
 :root[data-theme="light"] {
@@ -34,15 +37,52 @@
   --sl-color-gray-6: #e2e8e2;
   --sl-color-gray-7: #ebefea;
   --sl-color-black: #ffffff;
+  --ls-caught: #1e6b42;
+  --ls-focus: #13795b;
 }
 
-/* The landing page's demo button and video frame */
-.ls-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem;
-  margin-block: 1rem;
+/* Browser surfaces in the collection's colours */
+::selection {
+  background: #0f3d30;
+  color: #fff;
 }
+html {
+  accent-color: #13795b;
+}
+
+/* The landing page: the hero and closing band run full width */
+main:has(.ls-hero) {
+  overflow-x: clip;
+}
+:root {
+  --ls-tray: #16201b;
+}
+:root[data-theme="light"] {
+  --ls-tray: #ffffff;
+}
+/* In daylight the landing page sits on the app's sage ground, its lists on white trays */
+:root[data-theme="light"]:has(.ls-hero) {
+  --sl-color-black: #ebefea;
+}
+/* and its header belongs to the green field below it */
+:root:has(.ls-hero) .header {
+  --sl-color-bg-nav: #0f3d30;
+  --sl-color-hairline-shade: #2f5e50;
+  --sl-color-white: #ffffff;
+  --sl-color-gray-1: #dcebe1;
+  --sl-color-gray-2: #c2d3c8;
+  --sl-color-gray-3: #a9c7b6;
+  --sl-color-gray-4: #6f9484;
+  --sl-color-gray-5: #2f5e50;
+  --sl-color-gray-6: #16493a;
+  --sl-color-black: #0c3328;
+  --sl-color-text-accent: #9be3c0;
+  --sl-color-accent-high: #ffffff;
+  color: #ffffff;
+  border-bottom-color: #2f5e50;
+}
+
+/* The landing page's video frame */
 
 .ls-video {
   position: relative;

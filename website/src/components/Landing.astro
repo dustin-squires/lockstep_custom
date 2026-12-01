@@ -1,0 +1,379 @@
+---
+// Everything on the landing page below the hero: three device spreads, the
+// rest of the app as a ruled list, the video, the games and a closing band
+// with the install buttons. Text per language lives here.
+import Devices from "./Devices.astro";
+import Video from "./Video.astro";
+import { SHOTS } from "../lib/shots";
+import { windowsDownload } from "../lib/release";
+import { strings, withVersion } from "../lib/i18n";
+
+interface Props {
+  lang: string;
+}
+const { lang } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const prefix = lang === "en" ? base : `${base}/${lang}`;
+const windows = await windowsDownload();
+// The video section waits for the video (PUBLIC_YOUTUBE_ID)
+const video = Boolean(import.meta.env.PUBLIC_YOUTUBE_ID);
+
+const t = strings(lang).landing;
+const windowsLabel = withVersion(t.windows, windows.version);
+---
+
+<div class="ls-landing not-content">
+  {
+    t.spreads.map((spread, i) => (
+      <section class:list={["ls-spread", { flip: i % 2 === 1 }]}>
+        <div class="ls-spread-copy">
+          <h2>{spread.title}</h2>
+          <p>{spread.text}</p>
+          <ul class="ls-checks">
+            {spread.checks.map((check) => (
+              <li>{check}</li>
+            ))}
+          </ul>
+          <a class="ls-more" href={`${prefix}/${spread.href}`}>
+            {spread.more}
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+        <Devices shot={SHOTS[spread.key]} alt={spread.alt} kind={spread.kind as "routes" | "pairs" | "game"} words={spread.words} flip={i % 2 === 1} />
+      </section>
+    ))
+  }
+
+  <section class="ls-also">
+    <h2>{t.alsoTitle}</h2>
+    <dl>
+      {
+        t.also.map(([term, text]) => (
+          <div>
+            <dt>{term}</dt>
+            <dd>{text}</dd>
+          </div>
+        ))
+      }
+    </dl>
+  </section>
+
+  {
+    video && (
+      <section class="ls-video-section">
+        <h2>{t.videoTitle}</h2>
+        <Video lang={lang} />
+      </section>
+    )
+  }
+
+  <section class="ls-games">
+    <h2>{t.gamesTitle}</h2>
+    <div class="ls-games-tray">
+      {
+        t.games.map(([group, list]) => (
+          <div class="ls-game-row">
+            <h3>{group}</h3>
+            <p>{list}</p>
+          </div>
+        ))
+      }
+    </div>
+  </section>
+
+  <section class="ls-close">
+    <div class="ls-close-inner">
+      <h2>{t.closeTitle}</h2>
+      <p>{t.closeText}</p>
+      <div class="ls-close-actions">
+        <a class="ls-cbtn primary" href={`${prefix}/start/install/`}>{t.docker}</a>
+        <a class="ls-cbtn" href={windows.url}>{windowsLabel}</a>
+        <a class="ls-cbtn quiet" href={`${prefix}/start/getting-started/`}>{t.guide}</a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<script is:inline>
+  // Spreads slide into place once as they scroll in; without JavaScript or
+  // with reduced motion they are simply there.
+  (() => {
+    if (!("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    document.documentElement.classList.add("ls-motion");
+    const io = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (!entry.isIntersecting) continue;
+          entry.target.classList.add("ls-in");
+          io.unobserve(entry.target);
+        }
+      },
+      { rootMargin: "0px 0px -12% 0px" },
+    );
+    for (const el of document.querySelectorAll(".ls-reveal")) io.observe(el);
+    // Printing (or saving as PDF) shows everything
+    addEventListener("beforeprint", () => {
+      for (const el of document.querySelectorAll(".ls-reveal")) el.classList.add("ls-in");
+    });
+  })();
+</script>
+
+<style>
+  .ls-landing {
+    --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .ls-landing h2 {
+    margin: 0;
+    font-size: clamp(1.75rem, 1.2rem + 1.6vw, 2.6rem);
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    font-weight: 700;
+    color: var(--sl-color-white);
+    text-wrap: balance;
+  }
+  .ls-spread {
+    display: grid;
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    gap: clamp(2rem, 5vw, 5rem);
+    align-items: center;
+    padding-block: clamp(3rem, 7vw, 6rem);
+    border-bottom: 1px solid var(--sl-color-gray-5);
+  }
+  .ls-spread.flip {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  }
+  .ls-spread.flip .ls-spread-copy {
+    order: 2;
+  }
+  .ls-spread-copy p {
+    margin: 1.1rem 0 0;
+    font-size: 1.075rem;
+    line-height: 1.6;
+    color: var(--sl-color-gray-2);
+    max-width: 36rem;
+  }
+  .ls-checks {
+    list-style: none;
+    padding: 0;
+    margin: 1.5rem 0 0;
+    display: grid;
+    gap: 0.65rem;
+  }
+  .ls-checks li {
+    display: flex;
+    gap: 0.75rem;
+    align-items: baseline;
+    margin: 0;
+    color: var(--sl-color-gray-1);
+  }
+  .ls-checks li::before {
+    content: "";
+    flex: none;
+    width: 0.8rem;
+    height: 0.45rem;
+    border-left: 2px solid var(--ls-caught);
+    border-bottom: 2px solid var(--ls-caught);
+    transform: rotate(-45deg) translateY(-0.15rem);
+  }
+  .ls-more {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    min-height: 40px;
+    margin-top: 1.25rem;
+    font-weight: 600;
+    color: var(--sl-color-white);
+    text-decoration: underline;
+    text-decoration-color: var(--sl-color-gray-4);
+    text-underline-offset: 0.3em;
+  }
+  .ls-more:hover {
+    text-decoration-color: currentColor;
+  }
+
+  .ls-also {
+    padding-block: clamp(3rem, 7vw, 5.5rem);
+    border-bottom: 1px solid var(--sl-color-gray-5);
+  }
+  .ls-also dl,
+  .ls-games-tray {
+    background: var(--ls-tray);
+    border: 1px solid var(--sl-color-gray-5);
+    border-radius: 4px;
+    padding: 0.25rem 1.5rem;
+  }
+  .ls-also dl {
+    margin: 2rem 0 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+    column-gap: 3rem;
+  }
+  .ls-also dl > div {
+    display: grid;
+    grid-template-columns: 11rem 1fr;
+    gap: 1.25rem;
+    padding-block: 1.1rem;
+    border-bottom: 1px solid var(--sl-color-gray-5);
+  }
+  .ls-also dl > div:nth-last-child(-n + 2) {
+    border-bottom: 0;
+  }
+  .ls-also dt {
+    font-weight: 700;
+    color: var(--sl-color-white);
+  }
+  .ls-also dd {
+    margin: 0;
+    color: var(--sl-color-gray-2);
+    line-height: 1.55;
+  }
+  @media (max-width: 40rem) {
+    .ls-also dl > div {
+      grid-template-columns: 1fr;
+      gap: 0.35rem;
+    }
+  }
+
+  .ls-video-section {
+    padding-block: clamp(3rem, 7vw, 5.5rem);
+    border-bottom: 1px solid var(--sl-color-gray-5);
+  }
+  .ls-video-section :global(.ls-video) {
+    margin-top: 2rem;
+  }
+
+  .ls-games {
+    padding-block: clamp(3rem, 7vw, 5.5rem);
+  }
+  .ls-games-tray {
+    margin-top: 2rem;
+  }
+  .ls-game-row {
+    display: grid;
+    grid-template-columns: 11rem 1fr;
+    gap: 1.25rem;
+    padding-block: 1.1rem;
+  }
+  .ls-game-row + .ls-game-row {
+    border-top: 1px solid var(--sl-color-gray-5);
+  }
+  .ls-game-row h3 {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--sl-color-white);
+  }
+  .ls-game-row p {
+    margin: 0;
+    color: var(--sl-color-gray-2);
+    line-height: 1.6;
+    max-width: 70ch;
+  }
+  @media (max-width: 40rem) {
+    .ls-game-row {
+      grid-template-columns: 1fr;
+      gap: 0.35rem;
+    }
+  }
+
+  .ls-close {
+    margin-inline: calc(50% - 50vw);
+    background: #0f3d30;
+    color: #fff;
+  }
+  .ls-close-inner {
+    /* the same left edge as the content column above */
+    max-width: calc(var(--sl-content-width) + 2 * var(--sl-content-pad-x));
+    margin-inline: auto;
+    padding: clamp(3.5rem, 8vw, 6rem) var(--sl-content-pad-x);
+  }
+  .ls-close h2 {
+    color: #fff;
+  }
+  .ls-close p {
+    margin: 1.1rem 0 0;
+    max-width: 44rem;
+    font-size: 1.075rem;
+    line-height: 1.6;
+    color: #dcebe1;
+  }
+  .ls-close-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 2rem;
+  }
+  .ls-cbtn {
+    display: inline-flex;
+    align-items: center;
+    min-height: 48px;
+    padding: 0 1.25rem;
+    border-radius: 6px;
+    border: 1px solid #4a7a6b;
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .ls-cbtn:hover {
+    background: #1b5443;
+  }
+  .ls-cbtn.primary {
+    background: #dcebe1;
+    border-color: #dcebe1;
+    color: #0f3d30;
+  }
+  .ls-cbtn.primary:hover {
+    background: #fff;
+  }
+  .ls-cbtn.quiet {
+    border-color: transparent;
+    text-decoration: underline;
+    text-underline-offset: 0.3em;
+  }
+  .ls-more:focus-visible {
+    outline: 2px solid var(--ls-focus);
+    outline-offset: 2px;
+  }
+  .ls-cbtn:focus-visible {
+    outline: 2px solid #9be3c0;
+    outline-offset: 2px;
+  }
+
+  @media (max-width: 56rem) {
+    .ls-spread,
+    .ls-spread.flip {
+      grid-template-columns: 1fr;
+    }
+    .ls-spread.flip .ls-spread-copy {
+      order: 0;
+    }
+  }
+
+  /* Devices settle into place once (class set by the inline script) */
+  /* The laptop slides in from the copy's side, the phone follows a beat
+     later and lands from below, as if set down beside it */
+  :global(.ls-motion) .ls-spread :global(.ls-reveal .ls-dlaptop),
+  :global(.ls-motion) .ls-spread :global(.ls-reveal .ls-dphone) {
+    opacity: 0;
+    transition:
+      opacity 0.7s var(--ease),
+      transform 1.2s var(--ease);
+  }
+  :global(.ls-motion) .ls-spread :global(.ls-reveal .ls-dlaptop) {
+    transform: translateX(-3rem);
+  }
+  :global(.ls-motion) .ls-spread.flip :global(.ls-reveal .ls-dlaptop) {
+    transform: translateX(3rem);
+  }
+  :global(.ls-motion) .ls-spread :global(.ls-reveal .ls-dphone) {
+    transform: translateY(4rem) rotate(4deg);
+    transition-delay: 0.25s;
+  }
+  :global(.ls-motion) .ls-spread :global(.ls-reveal.ls-in .ls-dlaptop),
+  :global(.ls-motion) .ls-spread :global(.ls-reveal.ls-in .ls-dphone) {
+    opacity: 1;
+    transform: none;
+  }
+</style>

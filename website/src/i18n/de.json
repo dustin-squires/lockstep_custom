@@ -1,0 +1,243 @@
+{
+  "hero": {
+    "lines": [
+      "Euer SoulLink.",
+      "Auf jedem Gerät.",
+      "Im Gleichschritt."
+    ],
+    "lead": "Der Nuzlocke-Tracker für einen bis vier Spieler: Fänge, Links, Tode und Level-Caps, live auf jedem Handy und PC am Tisch. Kostenlos und selbst gehostet.",
+    "docker": "Mit Docker installieren",
+    "windows": "Windows-App {version}",
+    "demo": "Demo ausprobieren",
+    "facts": [
+      "Gen 1 bis 9",
+      "ROM-Hacks",
+      "5 Sprachen",
+      "Open Source"
+    ]
+  },
+  "stage": {
+    "tabs": [
+      "Übersicht",
+      "Encounter",
+      "Team",
+      "Kampf & Fang",
+      "Reise",
+      "Pokédex"
+    ],
+    "title": "Encounter",
+    "run": "Kanto mit Leaf",
+    "next": "Nächster Kampf",
+    "caught": "gefangen",
+    "open": "offen",
+    "dead": "tot",
+    "link": "verbunden",
+    "lost": "verloren",
+    "routes": [
+      "Route 22",
+      "Route 2",
+      "Mondberg",
+      "Route 3",
+      "Route 4",
+      "Azuria City"
+    ],
+    "caption": "Green trägt am Handy einen Fang ein, Reds Laptop zeigt ihn sofort. Ein Tod trifft beide.",
+    "replay": "Noch einmal abspielen",
+    "sr": "Illustration: derselbe Run auf einem Laptop und einem Handy. Ein am Handy eingetragener Fang erscheint am Laptop, die Route ist für beide Spieler fertig, und ein Tod am Mondberg erscheint auf beiden Geräten."
+  },
+  "landing": {
+    "spreads": [
+      {
+        "key": "track",
+        "title": "Jeder Fang auf seiner Route",
+        "text": "Ort, Pokémon und Ausgang wählen, fertig. Lockstep weiß, welche Pokémon dort in deinem Spiel leben und welche Clause ein Fang brechen würde, und behält Team, Box und den nächsten Level-Cap im Blick.",
+        "checks": [
+          "Fänge, Spitznamen, Entwicklungen und das Team",
+          "Wilde Pokémon und Trainer jedes Orts, aus den Spielen",
+          "Species-, Shiny- und Dupes-Clause, die warnen und nie blockieren"
+        ],
+        "href": "app/encounter/",
+        "more": "Der Encounter-Tab",
+        "alt": {
+          "laptop": "Der Encounter-Tab auf einem Laptop: Routen mit dem Fang jedes Spielers",
+          "phone": "Der Team-Tab desselben Runs auf einem Handy"
+        },
+        "kind": "routes",
+        "words": {
+          "title": "Encounter",
+          "phoneTitle": "Encounter",
+          "rows": [
+            {
+              "label": "022 Route 22",
+              "tone": "caught"
+            },
+            {
+              "label": "023 Route 2"
+            },
+            {
+              "label": "024 Mondberg",
+              "tone": "dead"
+            },
+            {
+              "label": "025 Route 3",
+              "tone": "caught"
+            },
+            {
+              "label": "026 Route 4"
+            },
+            {
+              "label": "027 Azuria City"
+            }
+          ]
+        }
+      },
+      {
+        "key": "together",
+        "title": "Eine Geschichte für bis zu vier Spieler",
+        "text": "Ein SoulLink wird zusammen gespielt, also wird er auch zusammen geführt. Jeder öffnet denselben Run auf seinem eigenen Gerät; ein Link entsteht, sobald alle auf einer Route gefangen haben, und ein Tod nimmt den ganzen Link mit.",
+        "checks": [
+          "Zwei bis vier Spieler, jeder mit eigener Spalte",
+          "Verbundene Tode mit wer und wie",
+          "Live auf jedem Handy und PC, ohne Neuladen"
+        ],
+        "href": "rules/soullink/",
+        "more": "So funktioniert SoulLink hier",
+        "alt": {
+          "laptop": "Der Team-Tab eines SoulLinks mit verbundenen Paaren",
+          "phone": "Die Gedenkstätte desselben Runs auf einem Handy"
+        },
+        "kind": "pairs",
+        "words": {
+          "title": "Team",
+          "phoneTitle": "Gedenkstätte",
+          "rows": [
+            {
+              "label": "Route 1"
+            },
+            {
+              "label": "Route 22"
+            },
+            {
+              "label": "Mondberg",
+              "tone": "dead"
+            },
+            {
+              "label": "Route 3"
+            },
+            {
+              "label": "Route 4"
+            },
+            {
+              "label": "Route 24"
+            }
+          ]
+        }
+      },
+      {
+        "key": "game",
+        "title": "Direkt aus dem Spiel, direkt in den Stream",
+        "text": "Verbinde RetroArch, mGBA, BizHawk oder DeSmuME, und Lockstep liest dein Spiel der Generation 3 oder 4: Fänge, Team, Orden und der laufende Kampf kommen von selbst. Ein OBS-Overlay zeigt den Run deinen Zuschauern.",
+        "checks": [
+          "Fänge, Entwicklungen, Team und Orden aus dem Emulator",
+          "Der Gegner in Kampf & Fang, live während des Kampfes",
+          "Ein Stream-Overlay für einen bis drei Spieler"
+        ],
+        "href": "tracking/overview/",
+        "more": "Aus dem Spiel übernehmen",
+        "alt": {
+          "laptop": "Kampf & Fang folgt einem Kampf aus dem Emulator",
+          "phone": "Das Stream-Overlay mit Team, Toden und Orden"
+        },
+        "kind": "game",
+        "words": {
+          "title": "Kampf & Fang",
+          "phoneTitle": "Stream-Overlay",
+          "rows": [
+            {
+              "label": "Red kämpft gegen"
+            },
+            {
+              "label": "Typen-Matchup"
+            },
+            {
+              "label": "Team"
+            }
+          ],
+          "extra": [
+            "live",
+            "Wild · Lv. 14",
+            "KP 38 % · Paralyse",
+            "tot",
+            "Orden"
+          ]
+        }
+      }
+    ],
+    "alsoTitle": "Außerdem dabei",
+    "also": [
+      [
+        "Kampf & Fang",
+        "Fangchancen mit der Formel und den Bällen deiner Generation, und ein Späher für den nächsten Gegner gegen dein Team."
+      ],
+      [
+        "Die Reise",
+        "Jeder Level-Cap als Station auf einer Linie, mit dem Team des nächsten Kampfes und dem Datum jedes Siegs."
+      ],
+      [
+        "Regeln je Run",
+        "Vorlagen, Hausregeln, Blindflug und eine Level-Cap-Regel, gespeichert beim Run, zu dem sie gehören."
+      ],
+      [
+        "Das Ende eines Runs",
+        "Eine Statistikseite wie ein Siegerbildschirm: Ergebnisse, Auszeichnungen im SoulLink und die Ruhmeshalle."
+      ],
+      [
+        "Eigene Spiele",
+        "ROM-Hacks und Fangames als Paket aus einfachen Dateien, und jeder Run in einer Sicherungsdatei."
+      ],
+      [
+        "Auf jedem Gerät",
+        "Als App auf Android, iOS oder dem Desktop installierbar, auf Deutsch, Englisch, Französisch, Spanisch oder Italienisch."
+      ]
+    ],
+    "videoTitle": "Ein Run in zwei Minuten",
+    "gamesTitle": "Dein Spiel ist schon da",
+    "games": [
+      [
+        "Hauptreihe",
+        "Rot/Blau, Gelb, Gold/Silber, Kristall, Rubin, Saphir, Feuerrot/Blattgrün, Smaragd, Diamant/Perl, Platin, HeartGold, SoulSilver, Schwarz, Weiß, Schwarz 2/Weiß 2, X/Y, Omega Rubin, Alpha Saphir, Sonne, Mond, Ultrasonne, Ultramond, Schwert, Schild, Strahlender Diamant/Leuchtende Perle, Karmesin/Purpur"
+      ],
+      [
+        "ROM-Hacks",
+        "Radical Red, Unbound, Run & Bun, Emerald Kaizo, Inclement Emerald, Platinum Kaizo, Renegade Platinum, Sacred Gold, Storm Silver, Blaze Black, Volt White und mehr"
+      ],
+      [
+        "Fangames",
+        "Pokémon Infinite Fusion, Classic und Remix, mit SoulLink-Regeln für Fusionen"
+      ]
+    ],
+    "closeTitle": "Kostenlos, und deins",
+    "closeText": "Lockstep läuft auf deinem eigenen Rechner: als Windows-App, als Docker-Container (auch auf Unraid), mit Pinokio oder mit Node.js. Deine Runs bleiben bei dir. Open Source unter der GNU AGPL v3, ein nicht-kommerzielles Fanprojekt.",
+    "docker": "Mit Docker installieren",
+    "windows": "Windows-App {version}",
+    "guide": "Zum Guide"
+  },
+  "video": {
+    "play": "Video abspielen",
+    "note": "Beim Abspielen lädt das Video von YouTube (Google); YouTube sieht dabei deine IP-Adresse und kann Cookies setzen.",
+    "soon": "Das Video kommt bald."
+  },
+  "footer": {
+    "imprint": "Impressum",
+    "privacy": "Datenschutz",
+    "fan": "Lockstep ist ein kostenloses, nicht kommerzielles Fanprojekt ohne Verbindung zu Nintendo, Game Freak oder The Pokémon Company. Pokémon und alle zugehörigen Namen sind Marken ihrer Inhaber."
+  },
+  "sidebar": {
+    "start": "Erste Schritte",
+    "rules": "Regeln",
+    "app": "Die App",
+    "tracking": "Aus dem Spiel übernehmen",
+    "help": "Hilfe"
+  },
+  "language": "Deutsch"
+}

@@ -362,6 +362,9 @@ One Modal: tray white, 8px corners, dialog shadow, max 85vh, header and footer s
 - **Blindflug:** violet hazard tape at the viewport top, -45° hatched redaction blocks with real height, and a one-time 1600ms ease-in-out sweep down and back that unmounts on `animationend` (shortened to 1ms under reduced motion so the event still fires).
 - **Spinner:** the only infinite animation, shown only while an action is pending.
 
+### Website landing page (website/, 6.2)
+The site's start page carries the same world outward: a full-width bottle-green field (header included) with a three-line claim in Familjen Grotesk 700 at -0.035em (third line in shell-focus green), a pale primary button on the green, and a drawn laptop + phone showing one run (`LiveStage`): a double-ruled specimen label travels from the phone's Route 22 row to the laptop's and rests there, the route turns caught green on both, then Mt. Moon turns label red on both; played once on arrival and on "Play again", end state without motion. Below it, on the sage ground, three device spreads (copy + check list beside a laptop and phone that show real screenshots once uploaded, else drawn sketches of that spread's claim), lists on white trays with hairline rows, and a closing green band. Words per language in `website/src/i18n/<lang>.json`.
+
 ### Named Rules
 **The Finite Motion Rule.** Every decorative animation ends by itself and honours `prefers-reduced-motion` (WCAG 2.2.2). Only a pending spinner may loop.
 

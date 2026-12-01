@@ -1,10 +1,26 @@
 // The Lockstep website: landing page and guide, a static site on GitHub Pages
 // (smiei.github.io/lockstep). Separate from the app: its own package, its own
 // build (.github/workflows/website.yml), nothing shared at runtime.
+import fs from "node:fs";
 import { defineConfig } from "astro/config";
 import starlight from "@astrojs/starlight";
 
-const group = (label, de, directory) => ({ label, translations: { de }, items: [{ autogenerate: { directory } }] });
+// The site's languages: every src/i18n/<lang>.json (English is the root). A
+// language's pages live in src/content/docs/<lang>/; until one is translated,
+// Starlight shows the English page with a note.
+const words = Object.fromEntries(
+  fs
+    .readdirSync(new URL("./src/i18n/", import.meta.url))
+    .filter((file) => file.endsWith(".json"))
+    .map((file) => [file.slice(0, -5), JSON.parse(fs.readFileSync(new URL(`./src/i18n/${file}`, import.meta.url), "utf-8"))]),
+);
+const others = Object.keys(words).filter((lang) => lang !== "en");
+
+const group = (key) => ({
+  label: words.en.sidebar[key],
+  translations: Object.fromEntries(others.map((lang) => [lang, words[lang].sidebar[key]])),
+  items: [{ autogenerate: { directory: key } }],
+});
 
 export default defineConfig({
   site: "https://smiei.github.io",
@@ -17,8 +33,8 @@ export default defineConfig({
       favicon: "/favicon.svg",
       defaultLocale: "root",
       locales: {
-        root: { label: "English", lang: "en" },
-        de: { label: "Deutsch", lang: "de" },
+        root: { label: words.en.language, lang: "en" },
+        ...Object.fromEntries(others.map((lang) => [lang, { label: words[lang].language, lang }])),
       },
       social: [{ icon: "github", label: "GitHub", href: "https://github.com/smiei/lockstep" }],
       customCss: [
@@ -28,13 +44,33 @@ export default defineConfig({
         "@fontsource/red-hat-mono/400.css",
         "./src/styles/lockstep.css",
       ],
-      components: { Footer: "./src/components/Footer.astro" },
+      components: { Footer: "./src/components/Footer.astro", Hero: "./src/components/Hero.astro" },
       sidebar: [
-        group("Getting started", "Erste Schritte", "start"),
-        group("Rules", "Regeln", "rules"),
-        group("The app", "Die App", "app"),
-        group("Auto-tracking", "Aus dem Spiel übernehmen", "tracking"),
-        group("Help", "Hilfe", "help"),
+        group("start"),
+        group("rules"),
+        group("app"),
+        group("tracking"),
+        group("help"),
+      ],
+      // A visitor arriving from outside on the English start page whose browser
+      // prefers another of the site's languages goes to that language's start
+      // page. Only on arrival (no same-site referrer), so choosing English in
+      // the language menu is never undone.
+      head: [
+        {
+          tag: "script",
+          content: `(() => {
+  const base = "/lockstep/";
+  if (location.pathname !== base && location.pathname !== "/lockstep") return;
+  try { if (document.referrer && new URL(document.referrer).origin === location.origin) return; } catch {}
+  const locales = ${JSON.stringify(others)};
+  for (const tag of navigator.languages || [navigator.language]) {
+    const lang = String(tag).slice(0, 2).toLowerCase();
+    if (lang === "en") return;
+    if (locales.includes(lang)) { location.replace(base + lang + "/" + location.search + location.hash); return; }
+  }
+})();`,
+        },
       ],
       editLink: { baseUrl: "https://github.com/smiei/lockstep/edit/master/website/" },
       lastUpdated: false,
