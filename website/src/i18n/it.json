@@ -1,0 +1,243 @@
+{
+  "hero": {
+    "lines": [
+      "Il tuo SoulLink.",
+      "Su ogni dispositivo.",
+      "Al passo."
+    ],
+    "lead": "Il tracker Nuzlocke da uno a quattro giocatori: catture, link, morti e level cap, in diretta su ogni telefono e PC al tavolo. Gratuito e ospitato da te.",
+    "docker": "Installa con Docker",
+    "windows": "App Windows {version}",
+    "demo": "Prova la demo",
+    "facts": [
+      "Da Gen 1 a 9",
+      "ROM hack",
+      "5 lingue",
+      "open source"
+    ]
+  },
+  "stage": {
+    "tabs": [
+      "Panoramica",
+      "Incontri",
+      "Squadra",
+      "Lotta e cattura",
+      "Viaggio",
+      "Pokédex"
+    ],
+    "title": "Incontri",
+    "run": "Kanto con Leaf",
+    "next": "Prossima lotta",
+    "caught": "catturato",
+    "open": "aperto",
+    "dead": "morto",
+    "link": "collegato",
+    "lost": "perso",
+    "routes": [
+      "Percorso 22",
+      "Percorso 2",
+      "Monte Luna",
+      "Percorso 3",
+      "Percorso 4",
+      "Celestopoli"
+    ],
+    "caption": "Green registra una cattura dal telefono: il portatile di Red la mostra subito. Una morte raggiunge entrambi.",
+    "replay": "Riproduci di nuovo",
+    "sr": "Illustrazione: la stessa run aperta su un portatile e su un telefono. Una cattura inserita sul telefono compare sul portatile, il percorso è completo per entrambi i giocatori e una morte sul Monte Luna appare su entrambi i dispositivi."
+  },
+  "landing": {
+    "spreads": [
+      {
+        "key": "track",
+        "title": "Ogni cattura sul suo percorso",
+        "text": "Scegli il luogo, la specie e com'è andata. Lockstep sa quali Pokémon vivono lì nel tuo gioco e quale clausola violerebbe una cattura, e tiene d'occhio squadra, box e il prossimo level cap.",
+        "checks": [
+          "Catture, soprannomi, evoluzioni e squadra",
+          "I Pokémon selvatici e gli allenatori di ogni luogo, presi dai giochi",
+          "Species Clause, Clausola Shiny e Dupes Clause che avvisano senza mai bloccare"
+        ],
+        "href": "app/encounter/",
+        "more": "La scheda Incontri",
+        "alt": {
+          "laptop": "La scheda Incontri su un portatile: percorsi con la cattura di ogni giocatore",
+          "phone": "La scheda Squadra della stessa run su un telefono"
+        },
+        "kind": "routes",
+        "words": {
+          "title": "Incontri",
+          "phoneTitle": "Incontri",
+          "rows": [
+            {
+              "label": "022 Percorso 22",
+              "tone": "caught"
+            },
+            {
+              "label": "023 Percorso 2"
+            },
+            {
+              "label": "024 Monte Luna",
+              "tone": "dead"
+            },
+            {
+              "label": "025 Percorso 3",
+              "tone": "caught"
+            },
+            {
+              "label": "026 Percorso 4"
+            },
+            {
+              "label": "027 Celestopoli"
+            }
+          ]
+        }
+      },
+      {
+        "key": "together",
+        "title": "Una sola storia fino a quattro giocatori",
+        "text": "Un SoulLink si gioca insieme, quindi si tiene traccia insieme. Ogni giocatore apre la stessa run sul proprio dispositivo; un link si forma appena tutti hanno catturato su un percorso, e una morte porta via l'intero link.",
+        "checks": [
+          "Da due a quattro giocatori, ciascuno con la propria colonna",
+          "Morti collegate con chi ha perso il Pokémon e come",
+          "In diretta su ogni telefono e PC, senza ricaricare"
+        ],
+        "href": "rules/soullink/",
+        "more": "Come funziona il SoulLink qui",
+        "alt": {
+          "laptop": "La scheda Squadra di un SoulLink con coppie collegate",
+          "phone": "Il cimitero della stessa run su un telefono"
+        },
+        "kind": "pairs",
+        "words": {
+          "title": "Squadra",
+          "phoneTitle": "Cimitero",
+          "rows": [
+            {
+              "label": "Percorso 1"
+            },
+            {
+              "label": "Percorso 22"
+            },
+            {
+              "label": "Monte Luna",
+              "tone": "dead"
+            },
+            {
+              "label": "Percorso 3"
+            },
+            {
+              "label": "Percorso 4"
+            },
+            {
+              "label": "Percorso 24"
+            }
+          ]
+        }
+      },
+      {
+        "key": "game",
+        "title": "Direttamente dal gioco allo stream",
+        "text": "Collega RetroArch, mGBA, BizHawk o DeSmuME e Lockstep legge il tuo gioco di generazione 3 o 4: catture, squadra, medaglie e la lotta in corso arrivano da soli. Un overlay per OBS mostra la run ai tuoi spettatori.",
+        "checks": [
+          "Catture, evoluzioni, squadra e medaglie dall'emulatore",
+          "L'avversario in Lotta e cattura, in diretta durante lo scontro",
+          "Un overlay per lo stream da uno a tre giocatori"
+        ],
+        "href": "tracking/overview/",
+        "more": "Tracciamento automatico",
+        "alt": {
+          "laptop": "Lotta e cattura che segue una lotta dall'emulatore",
+          "phone": "L'overlay per lo stream con squadra, morti e medaglie"
+        },
+        "kind": "game",
+        "words": {
+          "title": "Lotta e cattura",
+          "phoneTitle": "Overlay per lo stream",
+          "rows": [
+            {
+              "label": "Red sta lottando"
+            },
+            {
+              "label": "Confronto tipi"
+            },
+            {
+              "label": "Squadra"
+            }
+          ],
+          "extra": [
+            "dal vivo",
+            "Selvatico · Lv. 14",
+            "PS 38% · paralisi",
+            "morto",
+            "medaglie"
+          ]
+        }
+      }
+    ],
+    "alsoTitle": "Anche incluso",
+    "also": [
+      [
+        "Lotta e cattura",
+        "Probabilità di cattura con la formula e le Ball della tua generazione, e analisi del prossimo avversario contro la tua squadra."
+      ],
+      [
+        "Il Viaggio",
+        "Ogni level cap come tappa su una linea, con la squadra della prossima lotta e la data di ogni vittoria."
+      ],
+      [
+        "Regole per ogni run",
+        "Regolamenti salvati, regole della casa, volo cieco e regole sui level cap, custoditi nella run a cui appartengono."
+      ],
+      [
+        "La fine di una run",
+        "Una pagina di statistiche come una schermata di vittoria: schede riepilogative, riconoscimenti per il SoulLink e l'albo d'oro."
+      ],
+      [
+        "I tuoi giochi",
+        "Aggiungi un ROM hack o un gioco amatoriale come pacchetto di file semplici e fai il backup di ogni run in un solo file."
+      ],
+      [
+        "Su ogni dispositivo",
+        "Installalo come app su Android, iOS o desktop, in inglese, tedesco, francese, spagnolo o italiano."
+      ]
+    ],
+    "videoTitle": "Una run in due minuti",
+    "gamesTitle": "Il tuo gioco è già qui",
+    "games": [
+      [
+        "Serie principale",
+        "Rosso/Blu, Giallo, Oro/Argento, Cristallo, Rubino, Zaffiro, Rosso Fuoco/Verde Foglia, Smeraldo, Diamante/Perla, Platino, Oro HeartGold, Argento SoulSilver, Nero, Bianco, Nero 2/Bianco 2, X/Y, Rubino Omega, Zaffiro Alpha, Sole, Luna, Ultrasole, Ultraluna, Spada, Scudo, Diamante Lucente/Perla Splendente, Scarlatto/Violetto"
+      ],
+      [
+        "ROM hack",
+        "Radical Red, Unbound, Run & Bun, Emerald Kaizo, Inclement Emerald, Platinum Kaizo, Renegade Platinum, Sacred Gold, Storm Silver, Blaze Black, Volt White e altri"
+      ],
+      [
+        "Giochi amatoriali",
+        "Pokémon Infinite Fusion, Classic e Remix, con regole SoulLink pensate per le fusioni"
+      ]
+    ],
+    "closeTitle": "Gratuito e tuo",
+    "closeText": "Lockstep gira sul tuo computer: come app Windows, container Docker (Unraid incluso), con Pinokio o con Node.js. Le tue run restano con te. Open source con licenza GNU AGPL v3, un progetto di fan non commerciale.",
+    "docker": "Installa con Docker",
+    "windows": "App Windows {version}",
+    "guide": "Leggi la guida"
+  },
+  "video": {
+    "play": "Riproduci il video",
+    "note": "La riproduzione carica il video da YouTube (Google), che vede il tuo indirizzo IP e può impostare cookie.",
+    "soon": "Il video arriverà presto."
+  },
+  "footer": {
+    "imprint": "Note legali",
+    "privacy": "Privacy",
+    "fan": "Lockstep è un progetto di fan gratuito e non commerciale, non affiliato a Nintendo, Game Freak o The Pokémon Company. Pokémon e tutti i nomi correlati sono marchi dei rispettivi proprietari."
+  },
+  "sidebar": {
+    "start": "Primi passi",
+    "rules": "Regole",
+    "app": "L'app",
+    "tracking": "Tracciamento automatico",
+    "help": "Aiuto"
+  },
+  "language": "Italiano"
+}
