@@ -87,6 +87,13 @@ export function visibleRunsWhere(viewer: Viewer): { members: { some: { userId: n
   return { members: { some: { userId: viewer.user.id } } };
 }
 
+// Who may change what every account shares - rule presets someone else
+// saved, installed game packs: without accounts everybody, with accounts the
+// first account (the one that manages the installation)
+export function managesInstance(viewer: Viewer): boolean {
+  return viewer.mode !== "on" || Boolean(viewer.user?.isAdmin);
+}
+
 // Opening a run's link while logged in is what puts it on the account's list.
 export async function joinRun(runId: number, viewer: Viewer, owner = false): Promise<void> {
   if (viewer.mode !== "on" || !viewer.user) return;

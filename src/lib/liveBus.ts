@@ -5,7 +5,9 @@
 // (which re-evaluates modules) doesn't split publishers and subscribers
 // into different Set instances.
 
-type Listener = (payload: string) => void;
+// The run that changed travels beside the payload, so a stream can pass on
+// only the runs its visitor may see (src/app/api/events/route.ts)
+type Listener = (payload: string, runId: number) => void;
 
 const globalBus = globalThis as unknown as { __nuzlockeLiveBus?: Set<Listener> };
 const listeners = (globalBus.__nuzlockeLiveBus ??= new Set<Listener>());
@@ -21,7 +23,7 @@ export function publishChange(runId: number): void {
   const payload = JSON.stringify({ runId, at: Date.now() });
   for (const listener of listeners) {
     try {
-      listener(payload);
+      listener(payload, runId);
     } catch {
       listeners.delete(listener);
     }

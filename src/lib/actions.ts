@@ -56,7 +56,7 @@ import { levelCapsInRun } from "@/lib/regions";
 import { nextOpenCapId } from "@/lib/deathPoint";
 import { snapshotMembers, type TeamSnapshotMember } from "@/lib/runStats";
 import type { Lang } from "@/lib/i18n/dictionary";
-import { getViewer, isLockedOut, joinRun, mayDeleteRun, visibleRunsWhere } from "@/lib/auth";
+import { getViewer, isLockedOut, joinRun, managesInstance, mayDeleteRun, visibleRunsWhere } from "@/lib/auth";
 
 // Every run-scoped action takes the run's access key, never its numeric id
 // (see src/lib/runKey.ts), and answers an unknown key with this.
@@ -1865,6 +1865,10 @@ export async function saveRulePreset(
 
   const run = await findRunByKey(runKey);
   if (!run) return RUN_NOT_FOUND;
+  // A new preset is anyone's to add; overwriting one is the installation's manager's
+  if (!managesInstance(await getViewer()) && (await prisma.rulePreset.findUnique({ where: { name: trimmed } }))) {
+    return { success: false, error: { key: "notAllowed" } };
+  }
 
   const data = {
     settingsJson: serializePresetSettings(parseRunSettings(run.settingsJson)),
@@ -1931,7 +1935,9 @@ export async function applyRulePreset(
 // keep their rules - a preset is a template, not a live link.
 export async function deleteRulePreset(presetId: number): Promise<ActionResult> {
   if (IS_PUBLIC_INSTANCE) return NOT_ON_PUBLIC_INSTANCE;
-  if (isLockedOut(await getViewer())) return LOGIN_REQUIRED;
+  const viewer = await getViewer();
+  if (isLockedOut(viewer)) return LOGIN_REQUIRED;
+  if (!managesInstance(viewer)) return { success: false, error: { key: "notAllowed" } };
   const preset = await prisma.rulePreset.findUnique({ where: { id: presetId } });
   if (!preset) {
     return { success: false, error: { key: "presetNotFound", id: presetId } };
@@ -2061,7 +2067,8 @@ const PACK_MAX_CHARS = 2_000_000;
 
 export async function importGamePack(json: string): Promise<ImportGamePackResult> {
   if (IS_PUBLIC_INSTANCE) return { success: false, error: { key: "notOnPublicInstance" } };
-  if (isLockedOut(await getViewer())) return LOGIN_REQUIRED;
+  const viewer = await getViewer();
+  if (isLockedOut(viewer)) return LOGIN_REQUIRED;
   if (!customGamesDir()) return { success: false, error: { key: "customPacksUnavailable" } };
   if (typeof json !== "string" || json.length > PACK_MAX_CHARS) {
     return { success: false, error: { key: "packInvalid" } };
@@ -2080,6 +2087,11 @@ export async function importGamePack(json: string): Promise<ImportGamePackResult
       issues: issues.filter((issue) => issue.level === "error").map(formatIssue),
     };
   }
+  // A new game is anyone's to add; replacing an installed one (other
+  // accounts' runs may play it) is the installation's manager's
+  if (!managesInstance(viewer) && getGameById(String((bundle as GamePackBundle).game.id))) {
+    return { success: false, error: { key: "notAllowed" } };
+  }
   try {
     const gameId = writeCustomGame(bundle as GamePackBundle);
     revalidate("/", "layout");
@@ -2095,7 +2107,9 @@ export async function importGamePack(json: string): Promise<ImportGamePackResult
 
 export async function removeGamePack(gameId: string): Promise<ActionResult> {
   if (IS_PUBLIC_INSTANCE) return { success: false, error: { key: "notOnPublicInstance" } };
-  if (isLockedOut(await getViewer())) return LOGIN_REQUIRED;
+  const viewer = await getViewer();
+  if (isLockedOut(viewer)) return LOGIN_REQUIRED;
+  if (!managesInstance(viewer)) return { success: false, error: { key: "notAllowed" } };
   if (typeof gameId !== "string" || !isCustomPackId(gameId)) return { success: false, error: { key: "packNotFound" } };
   if ((await prisma.run.count({ where: { gameId } })) > 0) return { success: false, error: { key: "packInUse" } };
   if (!removeCustomGame(gameId)) return { success: false, error: { key: "packNotFound" } };

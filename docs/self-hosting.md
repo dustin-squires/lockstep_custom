@@ -210,6 +210,7 @@ Without accounts, everybody who can open the address sees every run. That suits 
 - **The first account** manages the installation. It sees every run, and all runs that existed before belong to it.
 - **More people** register themselves with the **invite code**, which the first account finds in Settings and can replace at any time. Nobody without the code can create an account, so an installation reachable from the internet does not fill up with strangers.
 - **Playing together:** a run's link is still the invitation. A logged-in friend who opens it gets the run on their own list. Only the person who created a run (or the first account) can delete it.
+- **Shared things:** rule presets and imported games are shared by everybody. Anyone can add new ones; only the first account can overwrite or delete a preset, or replace or remove an imported game.
 - **Forgotten password:** the first account sets a new one for anybody in Settings. If the first account itself is locked out, set its password on the server:
 
   ```bash
