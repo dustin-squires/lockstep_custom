@@ -7,7 +7,11 @@
   Free, self-hosted, and live on every device at the table.
 </p>
 
-<p align="center"><a href="https://smiei.github.io/lockstep/"><strong>Website and guide</strong></a></p>
+<p align="center">
+  <a href="https://smiei.github.io/lockstep/"><img alt="Website and guide" src="https://img.shields.io/badge/Website_%26_guide-0f3d30?style=for-the-badge" height="34"></a>
+  &nbsp;
+  <a href="https://buymeacoffee.com/smiei"><img alt="Buy me a coffee" src="https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" height="34"></a>
+</p>
 
 <p align="center">
   <a href="https://github.com/smiei/lockstep/releases"><img alt="Release" src="https://img.shields.io/github/v/release/smiei/lockstep?label=release"></a>
@@ -189,10 +193,6 @@ npm start
 ```
 
 **→ [Self-hosting guide](docs/self-hosting.md):** volumes, updating, backups, HTTPS for installing the app on a phone, trainer pictures, and a custom app icon.
-
-Lockstep is free and stays free. If it makes your runs a little easier:
-
-<a href="https://buymeacoffee.com/smiei"><img alt="Buy me a coffee" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="42"></a>
 
 ## Supported games
 
