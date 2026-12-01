@@ -32,12 +32,15 @@ Then open [http://localhost:3000](http://localhost:3000). For checking a product
 | `npm run setup` | Everything a non-Docker install needs, in one go: `.env`, `prisma generate`, migrations, sprite and badge download, build. See [self-hosting](self-hosting.md#without-docker). |
 | `npm run download:sprites` | Downloads the battle sprites for every sprite set a game pack uses from PokéAPI into `public/pokemon-sprites/<set>/`, skipping files that already exist. The sprites are deliberately not part of this repository (copyrighted artwork). Re-run after adding a game pack with a new sprite set. |
 | `npm run download:badges` | Downloads the badge sheet and crops it into one icon per badge in `public/badges/`. Not part of the repository either. |
+| `npm run download:trainers` / `npm run download:covers` | Download the boss-trainer pictures into `public/trainers/` and the game covers into `public/covers/`, skipping files that already exist. Part of the first start; see [trainer pictures](self-hosting.md#trainer-pictures) and [game covers](self-hosting.md#game-covers). |
+| `npm run generate:icons` | Renders `branding/icon.svg` into the app icons. Runs by itself before `dev` and `build`. |
 | `node scripts/generate-randomizer-evolutions.mjs <gameId> [--write]` | Writes a Gen 1-7 pack's `evolution-overrides.json` by replaying the Universal Pokemon Randomizer ZX's three evolution options on `data/evolutions.json`; without `--write` it shows the difference to the existing file. |
 | `npm run generate:evolutions` | Regenerates `data/evolutions.json`, evolution lines with their methods, from PokéAPI. Only needed when `data/pokemon.json` changes. Randomizer changes live in `data/evolution-overrides.json` and survive regeneration. |
 | `npm run download:catchrates` | Regenerates `data/catchrates.json` from PokéAPI. |
 | `npm run generate:names` | Regenerates the localized names in `data/pokemon.json` and every pack's `routes.json` / `levelcaps.json` from PokéAPI plus curated tables. German and English values are never overwritten. |
 | `npm run generate:learnsets` | Regenerates the move data from PokéAPI: `data/learnsets/<versionGroup>.json`, `data/movesets/<versionGroup>.json`, `data/tm-compat/<versionGroup>.json` and `data/moves.json`. |
 | `npm run generate:if-species` / `npm run generate:if-moves` | Regenerate Infinite Fusion's species table and move data from the game's own data files. |
+| `npm run generate:battle-names` | Regenerates `data/items.json`, `data/abilities.json` and `data/natures.json`, the five-language names of the held items, abilities and natures in the trainers' teams, from PokéAPI's data tables. |
 | `npm run generate:trainer-readme` | Rewrites `public/trainers/README.txt`, the list of trainer pictures each game folder expects, marking those without an automatic picture. Run after level caps or the sprite map change. |
 | `npm run generate:trainer-sprites` | Regenerates `data/trainer-sprite-sources.json`, the map of boss trainers to Pokémon Showdown pictures that the trainer download (and the public deployment) use. Needs the network, about 2 minutes. |
 | `npm run lint` | ESLint. CI fails on any lint error. |
@@ -79,6 +82,21 @@ npx prisma migrate dev --name <description>
 
 This creates and applies a new migration locally. Docker, `npm run setup` and the Pinokio launcher apply pending migrations automatically (`prisma migrate deploy`).
 
+## Website
+
+The website at [smiei.github.io/lockstep](https://smiei.github.io/lockstep/) lives in `website/`, a package of its own (Astro with Starlight): English at the root, German, French, Spanish and Italian under `/de`, `/fr`, `/es` and `/it`. It is not part of the app's build, lint or Docker image.
+
+```bash
+npm install                 # in the repository root first: the website uses the root PostCSS config
+cd website && npm ci
+npm run dev                 # or: npm run build
+```
+
+- **Guide pages** are Markdown in `website/src/content/docs/` (English) and its language folders; the landing page's words are in `website/src/i18n/<lang>.json`.
+- **Translations:** `node scripts/translation-export.mjs` (in `website/`) writes every English text into one file for a translator, `translation-import.mjs` brings the translation back.
+- **Screenshots** on the landing page are files of the `website-assets` pre-release (`website/src/lib/shots.ts`), never part of the repository, because they show Pokémon sprites.
+- **Publishing:** [`.github/workflows/website.yml`](../.github/workflows/website.yml) builds and deploys to GitHub Pages when something under `website/` changes on `master`, after each Windows app build, or by hand. Optional repository variables add the demo button and video (`DEMO_URL`, `YOUTUBE_ID`) and the imprint and privacy pages (`IMPRINT_NAME`, `IMPRINT_ADDRESS`, `IMPRINT_EMAIL`).
+
 ## Releasing
 
 Each release:
@@ -92,7 +110,9 @@ From the Actions tab, **Run workflow** builds without publishing. With **push** 
 
 The workflow needs no secrets: it pushes with the workflow's own token. A newly created package starts private; set it to public once in its package settings.
 
-The same release also starts [`.github/workflows/windows.yml`](../.github/workflows/windows.yml), which builds the Windows app and attaches `Lockstep-Setup-<version>.exe` and `Lockstep-<version>-windows-x64.zip` to the release. **Run workflow** without **upload** keeps both as a workflow artifact for testing.
+The same release also starts [`.github/workflows/windows.yml`](../.github/workflows/windows.yml), which builds the Windows app and attaches `Lockstep-Setup-<version>.exe` and `Lockstep-<version>-windows-x64.zip` to the release. **Run workflow** without **upload** keeps both as a workflow artifact for testing. Once it is done, the website rebuilds so its Windows download links the new version.
+
+Both workflows only react to releases whose tag starts with `v`; other releases (like the `website-assets` pre-release holding the website's screenshots) build nothing.
 
 ### Dependency updates
 

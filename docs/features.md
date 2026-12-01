@@ -71,6 +71,8 @@ Enter a Pokémon once per card, then switch between **Wild** and **Trainer**. A 
 - a team-matchup table: how well each of your Pokémon takes that opponent's attacks (under blind flight it gives way to your team as a row of pictures, each opening that Pokémon's info card);
 - a ⚠ warning for Self-Destruct and Explosion learners.
 
+**The fight in your game** (with [auto-tracking](auto-tracking.md), Generation 3 and 4): while you fight, a line at the top shows the opponent's species, level, HP and status. **Use** puts it on a card (wild: the catch calculator, trainer: the scout), and the card follows the game for this Pokémon, this fight or always, until you change it yourself or press **Stop**. In a SoulLink each device takes one player's fight.
+
 ## TMs
 
 Pick a move **by name** and see which of your living Pokémon can learn it by TM, HM or move tutor.
