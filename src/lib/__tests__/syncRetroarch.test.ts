@@ -109,3 +109,29 @@ describe("allowed addresses", () => {
     expect(hostShaped("x;rm -rf")).toBe(false);
   });
 });
+
+describe("RetroArch client: where it talks to", () => {
+  it("never sends to an address outside the allowlist", async () => {
+    // TEST-NET-3: would be public; the client gives up without a packet
+    const client = new RetroArchClient("203.0.113.7", 55355);
+    expect(await client.status()).toBeNull();
+    client.close();
+  });
+
+  it("ignores a reply from anyone but the host it asked", async () => {
+    // A silent "RetroArch" on one port, a stranger answering from another
+    const silent = createSocket("udp4");
+    await new Promise<void>((resolve) => silent.bind(0, "127.0.0.1", resolve));
+    const silentPort = (silent.address() as AddressInfo).port;
+    const stranger = createSocket("udp4");
+    await new Promise<void>((resolve) => stranger.bind(0, "127.0.0.1", resolve));
+    silent.on("message", (_msg, from) => {
+      stranger.send("GET_STATUS PLAYING mgba,Forged,crc32=0\n", from.port, from.address);
+    });
+    const client = new RetroArchClient("127.0.0.1", silentPort);
+    expect(await client.status()).toBeNull();
+    client.close();
+    silent.close();
+    stranger.close();
+  });
+});

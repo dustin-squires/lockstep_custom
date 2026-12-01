@@ -21,6 +21,7 @@ import { RulePresetDialog, type RulePresetSummary } from "@/components/RulePrese
 import { PageHeader, Section } from "@/components/ui/Page";
 import { IS_PUBLIC_INSTANCE } from "@/lib/instance";
 import { startTour } from "@/lib/tourStore";
+import { useExternalImagesAllowed } from "@/components/SpriteConsentProvider";
 import type { EvolutionOverrideCategory } from "@/lib/data";
 
 // The boolean rule toggles (playerNames and capTeamOffset are handled separately).
@@ -34,6 +35,24 @@ type BooleanSettingKey = Exclude<keyof RunSettings, "playerNames" | "capTeamOffs
 // <h1> in the PageHeader, and a document embedded in a page must not open a
 // second one. And every size is one step below what it was: a `#` used to be
 // text-2xl, which made a heading inside the notes louder than the page title.
+// An image in the rules text comes from whatever host the author typed. On a
+// public instance that is a third-party request like any hotlinked sprite, so
+// it waits for the visitor's image consent (and never sends a referrer);
+// until then the image is a plain link to it.
+function RulesImage({ src, alt }: React.ComponentProps<"img">) {
+  const allowed = useExternalImagesAllowed();
+  if (typeof src !== "string" || !src) return null;
+  if (!allowed) {
+    return (
+      <a href={src} className="underline underline-offset-2" rel="noreferrer noopener" referrerPolicy="no-referrer">
+        {alt || src}
+      </a>
+    );
+  }
+  // eslint-disable-next-line @next/next/no-img-element
+  return <img src={src} alt={alt ?? ""} loading="lazy" referrerPolicy="no-referrer" className="max-w-full" />;
+}
+
 const markdownComponents = {
   h1: (props: React.ComponentProps<"h2">) => (
     <h2 className="mb-3 mt-6 text-xl font-bold first:mt-0" {...props} />
@@ -66,6 +85,7 @@ const markdownComponents = {
   ),
   a: (props: React.ComponentProps<"a">) => <a className="underline underline-offset-2" {...props} />,
   hr: () => <hr className="my-4 border-line" />,
+  img: RulesImage,
 };
 
 // The switches by theme, in display order. Some are children of another one

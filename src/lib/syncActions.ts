@@ -28,12 +28,14 @@ function syncOff(): boolean {
   return IS_PUBLIC_INSTANCE || (process.env.LOCKSTEP_SYNC ?? "").toLowerCase() === "off";
 }
 
+// A host counts when one of its addresses is on the allowlist; the client
+// later sends only to such an address (RetroArchClient.resolve), so a name
+// that answers differently later cannot steer packets elsewhere
 async function allowedAddress(host: string): Promise<boolean> {
   if (!hostShaped(host)) return false;
-  if (host === "host.docker.internal" || host === "localhost") return true;
   try {
-    const { address } = await lookup(host);
-    return ipAllowed(address);
+    const answers = await lookup(host, { all: true });
+    return answers.some((answer) => ipAllowed(answer.address));
   } catch {
     return false;
   }

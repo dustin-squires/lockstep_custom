@@ -54,6 +54,17 @@ const nextConfig: NextConfig = {
         source: "/ball-sprites/:path*",
         headers: [{ key: "Cache-Control", value: "public, max-age=604800" }],
       },
+      {
+        // No other site may frame the app: an invisible frame over the start
+        // page could otherwise turn two clicks into a deleted run on an
+        // instance without accounts. The stream overlay (/overlay/...) stays
+        // framable - streaming tools and the settings preview embed it.
+        source: "/((?!overlay/).*)",
+        headers: [
+          { key: "Content-Security-Policy", value: "frame-ancestors 'self'" },
+          { key: "X-Frame-Options", value: "SAMEORIGIN" },
+        ],
+      },
     ];
   },
 };

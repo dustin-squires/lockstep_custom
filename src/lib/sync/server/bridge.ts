@@ -19,6 +19,21 @@ export const BRIDGE_CHUNK = 0x10000;
 const READ_TIMEOUT_MS = 5000;
 // A script that has not asked for work for this long counts as gone
 const SILENT_MS = 15000;
+// Limits for whoever reaches the port: the bridge shares the web server's
+// process, so a peer that never says HELLO, or many of them, must not hold
+// sockets and memory. A HELLO line is short; a script talks at least every
+// few seconds while the game runs (an emulator left paused reconnects).
+export const BRIDGE_LIMITS = {
+  helloLineMax: 256,
+  helloDeadlineMs: 10_000,
+  idleMs: 10 * 60_000,
+  maxConnections: 32,
+  // Failed HELLOs per address before it is refused outright for a while
+  failuresMax: 10,
+  failureWindowMs: 10 * 60_000,
+  // A script that stops reading its answers
+  writeBufferMax: 1 << 20,
+};
 
 type Pending = { address: number; length: number; resolve: (bytes: Uint8Array | null) => void; timer: NodeJS.Timeout };
 
@@ -35,7 +50,9 @@ export class BridgeConnection {
   }
 
   send(message: string): void {
-    if (!this.socket.destroyed) this.socket.write(`${Buffer.byteLength(message)} ${message}`);
+    if (this.socket.destroyed) return;
+    this.socket.write(`${Buffer.byteLength(message)} ${message}`);
+    if (this.socket.writableLength > BRIDGE_LIMITS.writeBufferMax) this.socket.destroy();
   }
 
   // The same shape as RetroArchClient.read: any length, in chunks
@@ -114,16 +131,44 @@ export function bridgeConnection(code: string | null): BridgeConnection | null {
 export function startBridge(port: number, isKnownCode: (code: string) => Promise<boolean>): Server {
   if (holder.__lockstepBridge) return holder.__lockstepBridge.server;
   const byCode = new Map<string, BridgeConnection>();
+  const failures = new Map<string, { count: number; since: number }>();
+  const refused = (address: string) => {
+    const entry = failures.get(address);
+    if (!entry) return false;
+    if (Date.now() - entry.since > BRIDGE_LIMITS.failureWindowMs) {
+      failures.delete(address);
+      return false;
+    }
+    return entry.count >= BRIDGE_LIMITS.failuresMax;
+  };
+  const noteFailure = (address: string) => {
+    const entry = failures.get(address);
+    if (!entry || Date.now() - entry.since > BRIDGE_LIMITS.failureWindowMs) failures.set(address, { count: 1, since: Date.now() });
+    else entry.count++;
+  };
   const server = createServer((socket) => {
+    const address = socket.remoteAddress ?? "";
+    if (refused(address)) {
+      socket.destroy();
+      return;
+    }
     socket.setNoDelay(true);
+    socket.setTimeout(BRIDGE_LIMITS.idleMs, () => socket.destroy());
     const connection = new BridgeConnection(socket);
     let code: string | null = null;
     let buffer = "";
+    const helloDeadline = setTimeout(() => {
+      if (code === null) socket.destroy();
+    }, BRIDGE_LIMITS.helloDeadlineMs);
     socket.setEncoding("utf8");
-    socket.on("data", async (chunk: string) => {
+    // Lines are handled one after the other, even while a HELLO's code is
+    // being looked up, so a second line never races the first
+    let chain = Promise.resolve();
+    const take = async (chunk: string) => {
+      if (socket.destroyed) return;
       buffer += chunk;
-      if (buffer.length > 4 * BRIDGE_CHUNK) {
-        socket.destroy(); // a line longer than any answer: not one of our scripts
+      if (buffer.length > (code === null ? BRIDGE_LIMITS.helloLineMax : 4 * BRIDGE_CHUNK)) {
+        socket.destroy(); // a line longer than any HELLO or answer: not one of our scripts
         return;
       }
       let newline: number;
@@ -134,11 +179,14 @@ export function startBridge(port: number, isKnownCode: (code: string) => Promise
         if (code === null) {
           const [hello, given, emulator] = line.trim().split(/\s+/);
           if (hello !== "HELLO" || !given || !(await isKnownCode(given))) {
+            noteFailure(address);
             connection.send("NO");
             socket.end();
+            buffer = "";
             return;
           }
           code = given;
+          clearTimeout(helloDeadline);
           connection.emulator = emulator ?? "";
           byCode.get(code)?.close();
           byCode.set(code, connection);
@@ -147,13 +195,18 @@ export function startBridge(port: number, isKnownCode: (code: string) => Promise
         }
         connection.handle(line);
       }
+    };
+    socket.on("data", (chunk: string) => {
+      chain = chain.then(() => take(chunk));
     });
     socket.on("close", () => {
+      clearTimeout(helloDeadline);
       if (code && byCode.get(code) === connection) byCode.delete(code);
       connection.close();
     });
     socket.on("error", () => socket.destroy());
   });
+  server.maxConnections = BRIDGE_LIMITS.maxConnections;
   server.on("error", (error) => console.error("auto-tracking bridge:", error.message));
   server.listen(port);
   holder.__lockstepBridge = { server, byCode };

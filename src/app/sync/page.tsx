@@ -10,6 +10,7 @@ import { RunProviders } from "@/components/RunProviders";
 import { RunLanding } from "@/components/RunLanding";
 import { SyncSettingsView } from "@/components/SyncSettingsView";
 import { parseSyncPolicy } from "@/lib/sync/policy";
+import { getViewer, mayDeleteRun } from "@/lib/auth";
 
 export const dynamic = "force-dynamic";
 
@@ -30,6 +31,9 @@ export default async function SyncPage({ searchParams }: { searchParams: Promise
   const lang = await getLang();
   const sources = await prisma.syncSource.findMany({ where: { runId } });
   const off = (process.env.LOCKSTEP_SYNC ?? "").toLowerCase() === "off";
+  // A pairing code lets its holder feed this player's game into the run, and
+  // only the run's owner may set it up: other members do not see it
+  const owner = await mayDeleteRun(runId, await getViewer());
   return (
     <RunProviders run={resolvedRun} game={game} lang={lang}>
       <SyncSettingsView
@@ -46,7 +50,7 @@ export default async function SyncPage({ searchParams }: { searchParams: Promise
             source: source
               ? {
                   kind: source.kind,
-                  pairCode: source.pairCode,
+                  pairCode: owner ? source.pairCode : null,
                   host: source.host,
                   port: source.port,
                   enabled: source.enabled,

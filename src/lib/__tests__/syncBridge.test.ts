@@ -2,7 +2,7 @@ import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { connect, type Socket } from "node:net";
 import type { AddressInfo } from "node:net";
 import type { Server } from "node:net";
-import { BridgeClient, startBridge } from "@/lib/sync/server/bridge";
+import { BRIDGE_LIMITS, BridgeClient, startBridge } from "@/lib/sync/server/bridge";
 
 // A stand-in for an emulator's Lua script: connects, says hello, asks for work
 // every few milliseconds (as the script does every few frames) and answers
@@ -78,5 +78,18 @@ describe("emulator script bridge", () => {
     } finally {
       socket.destroy();
     }
+  });
+
+  it("drops a peer whose first line is longer than any HELLO", async () => {
+    const socket = connect(port, "127.0.0.1");
+    const closed = new Promise<void>((resolve) => socket.on("close", () => resolve()));
+    socket.on("error", () => {});
+    socket.write("A".repeat(BRIDGE_LIMITS.helloLineMax + 10));
+    await closed;
+    expect(socket.destroyed).toBe(true);
+  });
+
+  it("caps the connections it accepts", () => {
+    expect(server.maxConnections).toBe(BRIDGE_LIMITS.maxConnections);
   });
 });

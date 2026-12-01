@@ -9,6 +9,9 @@
 // achievement layer: the DS main RAM counted from 0, so 0x02xxxxxx (and its
 // mirrors up to 0x02FFFFFF) becomes the offset within the 4 MB.
 import { createSocket, type Socket } from "node:dgram";
+import { lookup } from "node:dns/promises";
+import { isIP } from "node:net";
+import { ipAllowed } from "@/lib/sync/hosts";
 
 export const DEFAULT_PORT = 55355;
 const TIMEOUT_MS = 800;
@@ -23,16 +26,39 @@ export class RetroArchClient {
   // Set once the core answers that it has no memory map
   private ramMode = false;
   private content: string | null = null;
+  // The address the host resolved to, checked against the allowlist once per
+  // socket: datagrams go to this address only and replies count only from it
+  // (a name that later resolves elsewhere, or a stranger answering, changes nothing)
+  private target: { address: string; family: 4 | 6 } | null = null;
 
   constructor(
     private readonly host: string,
     private readonly port: number = DEFAULT_PORT,
   ) {}
 
-  private open(): Socket {
+  // The host's address on the allowlist (private networks, loopback,
+  // Tailscale), IPv4 preferred; null when it has none
+  private async resolve(): Promise<{ address: string; family: 4 | 6 } | null> {
+    if (this.target) return this.target;
+    let answers: { address: string; family: number }[];
+    if (isIP(this.host)) answers = [{ address: this.host, family: isIP(this.host) }];
+    else {
+      try {
+        answers = await lookup(this.host, { all: true });
+      } catch {
+        return null;
+      }
+    }
+    const allowed = answers.filter((a) => ipAllowed(a.address)).sort((a, b) => a.family - b.family);
+    this.target = allowed[0] ? { address: allowed[0].address, family: allowed[0].family === 6 ? 6 : 4 } : null;
+    return this.target;
+  }
+
+  private open(target: { address: string; family: 4 | 6 }): Socket {
     if (this.socket) return this.socket;
-    const socket = createSocket(this.host.includes(":") ? "udp6" : "udp4");
-    socket.on("message", (msg) => {
+    const socket = createSocket(target.family === 6 ? "udp6" : "udp4");
+    socket.on("message", (msg, rinfo) => {
+      if (rinfo.address !== target.address || rinfo.port !== this.port) return;
       const line = msg.toString("utf8").trim();
       if (this.waiting && line.startsWith(this.waiting.prefix)) {
         const { resolve } = this.waiting;
@@ -48,6 +74,7 @@ export class RetroArchClient {
   close(): void {
     this.socket?.close();
     this.socket = null;
+    this.target = null;
     if (this.waiting) {
       this.waiting.resolve(null);
       this.waiting = null;
@@ -57,9 +84,11 @@ export class RetroArchClient {
   // One command, one reply line starting with `prefix`; null on timeout. A
   // second try covers a single lost datagram.
   async command(text: string, prefix: string): Promise<string | null> {
+    const target = await this.resolve();
+    if (!target) return null;
     for (let attempt = 0; attempt < 2; attempt++) {
       const reply = await new Promise<string | null>((resolve) => {
-        const socket = this.open();
+        const socket = this.open(target);
         const timer = setTimeout(() => {
           if (this.waiting?.resolve === done) this.waiting = null;
           resolve(null);
@@ -69,7 +98,7 @@ export class RetroArchClient {
           resolve(line);
         };
         this.waiting = { prefix, resolve: done };
-        socket.send(text + "\n", this.port, this.host, (error) => {
+        socket.send(text + "\n", this.port, target.address, (error) => {
           if (error) done(null);
         });
       });
