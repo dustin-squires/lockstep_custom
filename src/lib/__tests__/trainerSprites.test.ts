@@ -1,7 +1,7 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 import fs from "node:fs";
 import path from "node:path";
-import { slugify, spriteSlugs } from "@/lib/slug";
+import { spriteSlugs } from "@/lib/slug";
 
 const GAMES_DIR = path.join(process.cwd(), "data", "games");
 const sources = JSON.parse(fs.readFileSync(path.join(process.cwd(), "data", "trainer-sprite-sources.json"), "utf-8")) as {
