@@ -14,7 +14,7 @@ sidebar:
 
 ## Condividere una run
 
-Ogni run ha un proprio indirizzo. **Impostazioni → Copia il link del run** lo copia; chiunque lo apra può vedere e modificare la run. Ogni dispositivo con la run aperta vede le modifiche in diretta.
+Ogni run ha un proprio indirizzo. **Impostazioni → Copia il link della run** lo copia; chiunque lo apra può vedere e modificare la run. Ogni dispositivo con la run aperta vede le modifiche in diretta.
 
 ## Backup
 

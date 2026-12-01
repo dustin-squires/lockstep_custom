@@ -19,7 +19,7 @@ Apri Lockstep e scegli **Nuovo run**:
 
 ## 2. Condividila
 
-Ogni run ha un proprio indirizzo. Copialo da **Impostazioni → Copia il link del run** e invialo agli altri giocatori. Chiunque lo apra può giocare insieme a te; non serve alcun account, a meno che chi ospita Lockstep non abbia attivato gli account.
+Ogni run ha un proprio indirizzo. Copialo da **Impostazioni → Copia il link della run** e invialo agli altri giocatori. Chiunque lo apra può giocare insieme a te; non serve alcun account, a meno che chi ospita Lockstep non abbia attivato gli account.
 
 ## 3. Registra le catture
 
