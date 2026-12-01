@@ -7,6 +7,7 @@ import Video from "./Video.astro";
 import { SHOTS, type ShotKey } from "../lib/shots";
 import { windowsDownload } from "../lib/release";
 import { strings, withVersion } from "../lib/i18n";
+import { SUPPORT_URL } from "../lib/support";
 
 interface Props {
   lang: string;
@@ -20,6 +21,8 @@ const video = Boolean(import.meta.env.PUBLIC_YOUTUBE_ID);
 
 const t = strings(lang).landing;
 const windowsLabel = withVersion(t.windows, windows.version);
+// The tip line: one quiet sentence under the install buttons, only with an address
+const [supportBefore, supportAfter] = t.support.text.split("{link}");
 ---
 
 <div class="ls-landing not-content">
@@ -98,6 +101,27 @@ const windowsLabel = withVersion(t.windows, windows.version);
         <a class="ls-cbtn" href={windows.url}>{windowsLabel}</a>
         <a class="ls-cbtn quiet" href={`${prefix}/start/getting-started/`}>{t.guide}</a>
       </div>
+      {
+        SUPPORT_URL && (
+          <p class="ls-support">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+              <path
+                d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9Zm12 1h1.5a2.5 2.5 0 0 1 0 5H16M8 3v2.5M12 3v2.5"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <span>
+              {supportBefore}
+              <a href={SUPPORT_URL} rel="noopener">{t.support.link}</a>
+              {supportAfter}
+            </span>
+          </p>
+        )
+      }
     </div>
   </section>
 </div>
@@ -304,6 +328,28 @@ const windowsLabel = withVersion(t.windows, windows.version);
     font-size: 1.075rem;
     line-height: 1.6;
     color: #dcebe1;
+  }
+  .ls-close p.ls-support {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.6rem;
+    margin-top: 2.25rem;
+    font-size: 0.95rem;
+    color: #b9d3c4;
+  }
+  .ls-support svg {
+    flex: none;
+    margin-top: 0.15rem;
+  }
+  .ls-support a {
+    color: #fff;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+  .ls-support a:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 3px;
+    border-radius: 2px;
   }
   .ls-close-actions {
     display: flex;

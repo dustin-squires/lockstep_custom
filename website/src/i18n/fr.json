@@ -333,7 +333,11 @@
     "closeText": "Lockstep tourne sur ta propre machine : en application Windows, en conteneur Docker (Unraid inclus), avec Pinokio ou avec Node.js. Tes runs restent chez toi. Open source sous licence GNU AGPL v3, un projet de fans non commercial.",
     "docker": "Installer avec Docker",
     "windows": "Application Windows {version}",
-    "guide": "Lire le guide"
+    "guide": "Lire le guide",
+    "support": {
+      "text": "Si Lockstep te simplifie un peu tes runs, tu peux {link}.",
+      "link": "m’offrir un café"
+    }
   },
   "video": {
     "play": "Lire la vidéo",
