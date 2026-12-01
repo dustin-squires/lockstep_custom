@@ -680,8 +680,14 @@ async function followTeam(runId: number, parties: Map<Player, GameMon[] | null>)
   if ([...parties.values()].some((party) => party === null)) return;
   const keys = [...parties.values()].flatMap((p) => p ?? []).map((m) => m.gameKey);
   if (keys.length === 0) return;
+  // Catches "off": the auto-tracking leaves the run alone, the team included
+  const run = await prisma.run.findUnique({ where: { id: runId }, select: { syncPolicyJson: true } });
+  if (!run || parseSyncPolicy(run.syncPolicyJson).catches === "off") return;
   const rows = await prisma.encounter.findMany({ where: { runId, gameKey: { in: keys } }, select: { gameKey: true, soulLinkId: true } });
   const linkOf = new Map(rows.map((r) => [r.gameKey!, r.soulLinkId]));
+  // A game whose team holds none of this run's Pokémon (another save loaded,
+  // a new game) says nothing about the run's team: never empty it from that
+  if ([...parties.values()].some((party) => party !== null && party.length > 0 && !party.some((m) => linkOf.has(m.gameKey)))) return;
   const perPlayer = [...parties.values()].map((party) =>
     party === null ? null : party.map((m) => linkOf.get(m.gameKey)).filter((id): id is number => typeof id === "number"),
   );
