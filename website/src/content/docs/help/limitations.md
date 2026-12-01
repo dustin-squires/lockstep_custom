@@ -48,7 +48,6 @@ These games list the gyms, rivals, villains and the League, but not the ordinary
 ## Auto-tracking from the game
 
 - **Checked with real games:** FireRed, Emerald, HeartGold and Platinum through RetroArch, mGBA and BizHawk. Ruby, Sapphire, LeafGreen, Diamond, Pearl, SoulSilver and the hacks use the same technique but have not been played through yet; DeSmuME is [experimental](../../tracking/desmume/).
-- **Badges in Generation 3** arrive only after you have saved once.
-- **Kanto badges in HeartGold/SoulSilver**, rivals and the League are not ticked off by auto-tracking; they stay manual.
+- **Kanto badges in HeartGold/SoulSilver**, and in Generation 4 rivals, villains and the League, are not ticked off by auto-tracking; they stay manual.
 - **Randomized games** bring more notes asking for the route, because the species no longer tells which of a place's entries is meant.
 - **Bred eggs** carry the place they hatched as their met location; Lockstep may suggest them there.

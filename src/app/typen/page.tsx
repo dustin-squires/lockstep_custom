@@ -57,7 +57,7 @@ export default async function AnalyzePage({
   const { runId, runKey, mode, players, gameId, settings } = resolvedRun;
 
   const lang = await getLang();
-  // Who the connected players fight right now (auto-tracking, Gen 3; none on a public instance)
+  // Who the connected players fight right now (auto-tracking, Gen 3 and 4; none on a public instance)
   const fights: Fight[] = IS_PUBLIC_INSTANCE
     ? []
     : currentOpponents(runId)

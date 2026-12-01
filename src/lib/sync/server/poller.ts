@@ -26,7 +26,17 @@ import {
 } from "@/lib/sync/scan";
 import { findSaveBlocks, flagSet, gen3Badges, gen4Badges, gen4RecordBadges } from "@/lib/sync/badges";
 import { parseSyncPolicy } from "@/lib/sync/policy";
-import { battleSpan, findBattleMons, readOpponent, type Opponent } from "@/lib/sync/battle";
+import {
+  battleSpan,
+  findBattleMons,
+  findGen4BattleMons,
+  gen4OtId,
+  GEN4_BATTLE_MON_SIZE,
+  GEN4_BATTLE_SPAN,
+  readGen4Opponent,
+  readOpponent,
+  type Opponent,
+} from "@/lib/sync/battle";
 import { setOpponent } from "@/lib/sync/server/opponents";
 import { publishChange } from "@/lib/liveBus";
 import { decodeGen3Mon, decodeGen4Mon, GEN3_BOX_SIZE, GEN3_PARTY_SIZE, GEN4_BOX_SIZE, GEN4_PARTY_SIZE, type GameMon } from "@/lib/sync/gameMon";
@@ -66,6 +76,12 @@ type Live = {
   // written a few frames before the battle copies)
   battleAt: number | null;
   battleRetryAt: number;
+  // Gen 4: the opponent's team in the fight going on (its personalities are
+  // the fight's id), the opponent it was looked for last, and which piece of
+  // memory the search for the battle copies reads next
+  enemyPartyAt: number | null;
+  enemySearchedFor: number | null;
+  battleScan: number;
   // Gen 3: when to look for the save block's copy of the team again (the
   // badge flags' anchor), while none is known
   badgeRetryAt: number;
@@ -146,6 +162,9 @@ function fresh(target: string, client: MemoryClient): Live {
     flags: null,
     battleAt: null,
     battleRetryAt: 0,
+    enemyPartyAt: null,
+    enemySearchedFor: null,
+    battleScan: 0,
     badgeRetryAt: 0,
     box: new Map(),
     cursor: { region: 0, offset: 0 },
@@ -161,6 +180,8 @@ async function fail(source: { runId: number; player: Player }, l: Live, error: s
   l.nextTryAt = Date.now() + Math.min(BACKOFF_MAX_MS, 3000 * 2 ** Math.min(l.failures, 5));
   l.profile = null;
   l.partyAddress = null;
+  l.battleAt = null;
+  l.enemyPartyAt = null;
   await prisma.syncSource
     .update({ where: { runId_player: { runId: source.runId, player: source.player } }, data: { lastError: error } })
     .catch(() => {});
@@ -213,6 +234,7 @@ async function poll(source: { runId: number; player: Player; stateJson: string; 
   }
   await readBoxSlice(l);
   if (profile.generation === 3) await readFight(l, source);
+  else await readFight4(l, source, party);
   // Gen 3 finds its badge flags through the save block's copy of the team,
   // which exists only after the first save: look again now and then
   if (profile.generation === 3 && !l.badgeRead && Date.now() >= l.badgeRetryAt) {
@@ -276,6 +298,10 @@ function pacer() {
       await new Promise<void>((resolve) => setImmediate(resolve));
       since = performance.now();
     },
+    // After waiting for the emulator: that time the server was free
+    restart: () => {
+      since = performance.now();
+    },
     report: (what: string) => {
       worst = Math.max(worst, performance.now() - since);
       if (worst > SLOW_PIECE_MS) console.warn(`auto-tracking: ${what} kept the server busy for ${Math.round(worst)} ms at a stretch`);
@@ -286,19 +312,20 @@ function pacer() {
 async function locate(l: Live): Promise<boolean> {
   const pace = pacer();
   try {
-    return await locateIn(l, pace.pause);
+    return await locateIn(l, pace.pause, pace.restart);
   } finally {
     pace.report(`searching ${l.gameCode ?? "the game"}`);
   }
 }
 
-async function locateIn(l: Live, pause: () => Promise<void>): Promise<boolean> {
+async function locateIn(l: Live, pause: () => Promise<void>, restart: () => void): Promise<boolean> {
   const profile = l.profile!;
   const regions: { base: number; mem: Uint8Array }[] = [];
   for (const [base, length] of profile.regions) {
     const mem = await l.client.read(base, length);
     if (mem) regions.push({ base, mem });
   }
+  restart();
   for (const { base, mem } of regions) {
     const windows = await findPartyWindowsPaced(mem, base, profile.generation, pause);
     const isTeamOrEmptyAt = (address: number) => {
@@ -465,6 +492,79 @@ async function readFight(l: Live, source: { runId: number; player: Player }): Pr
     }
   }
   if (setOpponent(source.runId, source.player, opponent)) publishChange(source.runId);
+}
+
+// Gen 4: the battle copies sit on the heap and exist only while a fight
+// lasts. Once found, their place is read each round (HeartGold and Platinum
+// used the same place for every fight); with no fight there, one piece of
+// memory is searched every GEN4_BATTLE_RETRY_MS, every other time the piece
+// where both games had them, so a first fight shows within about ten seconds
+// and an array somewhere else is still found.
+const GEN4_BATTLE_RETRY_MS = 5_000;
+const GEN4_BATTLE_PIECE = 0x40000;
+const GEN4_BATTLE_HINT = 0x022c0000;
+// How far behind the battle copies the opponent's team is looked for
+// (HeartGold 0x5254, Platinum 0x48a4)
+const GEN4_ENEMY_PARTY_REACH = 0x8000;
+async function readFight4(l: Live, source: { runId: number; player: Player }, party: GameMon[]): Promise<void> {
+  if (!l.playerId || !/^[0-9a-f]{8}$/.test(l.playerId)) return;
+  const otId = gen4OtId(l.playerId);
+  const pids = party.map((m) => parseInt(m.gameKey.slice(0, 8), 16) >>> 0);
+  let opponent: Opponent | null = null;
+  if (l.battleAt !== null) {
+    const battle = await l.client.read(l.battleAt, GEN4_BATTLE_SPAN);
+    if (battle) {
+      const enemy = l.enemyPartyAt !== null ? await partyPids(l, l.enemyPartyAt) : null;
+      opponent = readGen4Opponent(battle, pids, otId, enemy);
+      // A new opponent outside the known team: find its team once (a new fight)
+      if (opponent && !enemy?.includes(opponent.pid) && l.enemySearchedFor !== opponent.pid) {
+        l.enemySearchedFor = opponent.pid;
+        l.enemyPartyAt = null;
+        const near = await l.client.read(l.battleAt, GEN4_ENEMY_PARTY_REACH);
+        const found = near ? findPartyWindows(near, l.battleAt, 4).find((w) => w.mons.some((m) => pidOf(m) === opponent!.pid)) : undefined;
+        if (found) {
+          l.enemyPartyAt = found.address;
+          opponent = readGen4Opponent(battle, pids, otId, found.mons.map(pidOf));
+        }
+      }
+    }
+  }
+  if (!opponent && Date.now() >= l.battleRetryAt) {
+    l.battleRetryAt = Date.now() + GEN4_BATTLE_RETRY_MS;
+    const [base, length] = l.profile!.regions[0];
+    const pieces = Math.ceil(length / GEN4_BATTLE_PIECE);
+    const hint = Math.min(pieces - 1, Math.max(0, Math.floor((GEN4_BATTLE_HINT - base) / GEN4_BATTLE_PIECE)));
+    // Every other search reads the piece where the games keep them, the
+    // others walk through the rest of memory
+    const step = l.battleScan++;
+    const from = (step % 2 === 0 ? hint : (hint + 1 + (step >> 1)) % pieces) * GEN4_BATTLE_PIECE;
+    // A little more than the piece, so an array at its end is seen whole
+    const mem = await l.client.read(base + from, Math.min(GEN4_BATTLE_PIECE + 2 * GEN4_BATTLE_MON_SIZE, length - from));
+    const at = mem ? findGen4BattleMons(mem, base + from, pids, otId) : null;
+    if (at !== null && at !== l.battleAt) {
+      l.battleAt = at;
+      l.enemyPartyAt = null;
+      l.enemySearchedFor = null;
+      l.battleRetryAt = 0; // read it right away next round
+    }
+  }
+  if (setOpponent(source.runId, source.player, opponent)) publishChange(source.runId);
+}
+
+function pidOf(mon: GameMon): number {
+  return parseInt(mon.gameKey.slice(0, 8), 16) >>> 0;
+}
+
+async function partyPids(l: Live, address: number): Promise<number[] | null> {
+  const raw = await l.client.read(address, GEN4_PARTY_SIZE * 6);
+  if (!raw) return null;
+  const out: number[] = [];
+  for (let s = 0; s < 6; s++) {
+    const mon = decodeGen4Mon(raw.subarray(s * GEN4_PARTY_SIZE, (s + 1) * GEN4_PARTY_SIZE));
+    if (!mon) break;
+    out.push(pidOf(mon));
+  }
+  return out;
 }
 
 async function readBoxSlice(l: Live): Promise<void> {

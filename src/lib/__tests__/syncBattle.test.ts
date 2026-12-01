@@ -1,5 +1,15 @@
 import { describe, expect, it } from "vitest";
-import { BATTLE_MON_SIZE, battleSpan, findBattleMons, readOpponent } from "@/lib/sync/battle";
+import {
+  BATTLE_MON_SIZE,
+  battleSpan,
+  findBattleMons,
+  findGen4BattleMons,
+  gen4OtId,
+  GEN4_BATTLE_MON_SIZE,
+  GEN4_BATTLE_SPAN,
+  readGen4Opponent,
+  readOpponent,
+} from "@/lib/sync/battle";
 
 // A battle copy (struct BattlePokemon) laid out as in FireRed's memory on 2026-11-30
 function battleMon(o: { species: number; hp: number; maxHp: number; level: number; pid: number; otId: number; status?: number }): Uint8Array {
@@ -61,5 +71,73 @@ describe("the fight going on (Gen 3)", () => {
     mem.set(battle(onix, 0), 0x1000);
     expect(findBattleMons(mem, 0x02000000, [0x00101f88], [0xaaaa0001])).toBe(0x02000000 + 0x1000);
     expect(findBattleMons(mem, 0x02000000, [0x00101f88], [0x0badbeef])).toBeNull();
+  });
+});
+
+// Gen 4 battle copies as HeartGold and Platinum keep them (read from their
+// memory on 2026-12-01): 0xC0 bytes per battler, national dex number at 0,
+// level 0x34, HP 0x4C (s32), max HP 0x50, personality 0x68, status 0x6C,
+// trainer id 0x74 (secret id in the upper half)
+function gen4BattleMon(mem: Uint8Array, at: number, mon: { species: number; level: number; hp: number; maxHp: number; pid: number; status?: number; ot: number }) {
+  const view = new DataView(mem.buffer);
+  view.setUint16(at, mon.species, true);
+  mem[at + 0x34] = mon.level;
+  view.setInt32(at + 0x4c, mon.hp, true);
+  view.setUint32(at + 0x50, mon.maxHp, true);
+  view.setUint32(at + 0x68, mon.pid, true);
+  view.setUint32(at + 0x6c, mon.status ?? 0, true);
+  view.setUint32(at + 0x74, mon.ot, true);
+}
+
+describe("the fight going on (Gen 4)", () => {
+  const me = gen4OtId("cbba570a");
+  const roserade = { species: 407, level: 19, hp: 57, maxHp: 57, pid: 0x09e438bb, ot: me };
+  const sunkern = { species: 207, level: 2, hp: 14, maxHp: 14, pid: 0x00fcfe88, ot: 0x2b546e58 };
+
+  it("stores the trainer id with the secret id in the upper half", () => {
+    expect(gen4OtId("cbba570a")).toBe(0x570acbba);
+  });
+
+  it("finds the battle copies by the player's Pokémon in front of a plausible opponent", () => {
+    const mem = new Uint8Array(0x2000);
+    gen4BattleMon(mem, 0x100, roserade); // a lone copy, no opponent behind it
+    gen4BattleMon(mem, 0x1000, roserade);
+    gen4BattleMon(mem, 0x10c0, sunkern);
+    expect(findGen4BattleMons(mem, 0x022c5000, [roserade.pid], me)).toBe(0x022c6000);
+    expect(findGen4BattleMons(mem, 0x022c5000, [0x1234], me)).toBeNull();
+  });
+
+  it("reads the opponent, its fight being its whole team when known", () => {
+    const mem = new Uint8Array(GEN4_BATTLE_SPAN);
+    gen4BattleMon(mem, 0, roserade);
+    gen4BattleMon(mem, GEN4_BATTLE_MON_SIZE, { ...sunkern, hp: 9, status: 0x10 });
+    expect(readGen4Opponent(mem, [roserade.pid], me, [0x0043a388, sunkern.pid])).toEqual({
+      pid: sunkern.pid,
+      battle: "43a388.fcfe88",
+      species: 207,
+      level: 2,
+      hp: 9,
+      maxHp: 14,
+      status: "burn",
+      wild: false,
+    });
+    // Team unknown (or not the opponent's): the fight is the Pokémon alone
+    expect(readGen4Opponent(mem, [roserade.pid], me, null)?.battle).toBe("fcfe88");
+    expect(readGen4Opponent(mem, [roserade.pid], me, [0x1])?.battle).toBe("fcfe88");
+  });
+
+  it("marks a wild Pokémon by the player's own trainer id", () => {
+    const mem = new Uint8Array(GEN4_BATTLE_SPAN);
+    gen4BattleMon(mem, 0, roserade);
+    gen4BattleMon(mem, GEN4_BATTLE_MON_SIZE, { species: 72, level: 6, hp: 22, maxHp: 22, pid: 0x6f80ea62, ot: me });
+    expect(readGen4Opponent(mem, [roserade.pid], me, null)?.wild).toBe(true);
+  });
+
+  it("sees no fight once the copies are gone or belong to someone else", () => {
+    expect(readGen4Opponent(new Uint8Array(GEN4_BATTLE_SPAN), [roserade.pid], me, null)).toBeNull();
+    const mem = new Uint8Array(GEN4_BATTLE_SPAN);
+    gen4BattleMon(mem, 0, { ...roserade, ot: 0x1 });
+    gen4BattleMon(mem, GEN4_BATTLE_MON_SIZE, sunkern);
+    expect(readGen4Opponent(mem, [roserade.pid], me, null)).toBeNull();
   });
 });

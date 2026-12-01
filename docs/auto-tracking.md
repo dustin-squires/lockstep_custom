@@ -74,14 +74,28 @@ With the defaults:
 | An evolution | follows the game |
 | A nickname | taken over, unless you typed one in Lockstep yourself |
 | A badge | ticks off its fight on the Journey, never back |
+| A won rival, villain or League fight (Generation 3) | ticked off on the Journey like a badge, from the game's own trainer flags |
+| A fight going on | shown in Battle & Catch with the opponent's species, level, HP and status (see below) |
 | A Pokémon at 0 HP | a note: mark as dead (with an optional cause), or dismiss; it goes away by itself if the HP come back |
 | A Pokémon put in the PC or taken out | leaves or joins the team |
 | The team (SoulLink) | follows the games once every connected player has the same links in their team |
 | A Pokémon that vanished (an older save loaded) | nothing is deleted |
 
-A dismissed note stays dismissed until things change (a death returns only after the Pokémon had HP in between). Catches that go straight to the PC (full team) show up within about a minute: the boxes are read a slice at a time. Fled or defeated encounters, fights without a badge (rivals, the League), the Kanto gyms of HeartGold/SoulSilver and your own custom routes stay manual. Eggs are ignored until they hatch. In Generation 3 the badges are found through the save data in memory, so they arrive only after the game has been saved once. In a randomized game more catches come as notes, because the species no longer tells which of a place's entries is meant.
+A dismissed note stays dismissed until things change (a death returns only after the Pokémon had HP in between). Catches that go straight to the PC (full team) show up within about a minute: the boxes are read a slice at a time. Fled or defeated encounters, fights without a badge in Generation 4 (rivals, villains, the League: those games keep no trainer flag for scripted fights), the Kanto gyms of HeartGold/SoulSilver and your own custom routes stay manual. Eggs are ignored until they hatch. Badges and won fights count from the moment they happen, no save needed. In a randomized game more catches come as notes, because the species no longer tells which of a place's entries is meant.
 
 Switching it on in the middle of a run is fine: an entry you made by hand on the right route, of the same evolution family, is taken as that Pokémon instead of creating a twin, and your own nicknames stay. If the same family sits by hand on a route the game does not name, a note comes instead of a second entry.
+
+### The fight going on (Battle & Catch)
+
+While a player is in a fight, Battle & Catch shows a line above the cards: "<player> is fighting <species> Lv. <level>", with HP and status. **Use** fills one card on this device with it: a wild Pokémon goes into the catch calculator (species, level, HP share, status), a trainer's into the type analysis.
+
+- The card then **follows** the game. How far is chosen in the fight box: *this Pokémon*, *this fight* (default: every Pokémon the opponent sends out in it) or *always* (every later fight too). *Stop* ends following at any time.
+- *My own changes stop following* (on by default): typing on the card yourself stops it, so the game never overwrites your input.
+- In a **SoulLink**, once a device follows a player's fight, that fight's line disappears on the other devices: each device takes its own player's fight.
+- Wild and Trainer tabs stay free to switch while following.
+- Both choices are kept per device. The stream overlay never shows the opponent.
+
+Generation 3 and 4 (HeartGold/SoulSilver and Platinum checked in their real memory; Diamond/Pearl share the engine). In Generation 4 the line shows within about ten seconds of the first fight of a session, then within a few seconds.
 
 ## Switching it off
 

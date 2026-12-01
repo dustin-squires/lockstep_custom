@@ -26,3 +26,13 @@ Gib **Ball**, **KP**, **Level** und **Statusproblem** des wilden Pokémon ein, u
 - Eine Warnung vor Pokémon mit Finale oder Explosion.
 
 Im [Blindflug](../../rules/blindflug/) sind die Matchups ausgeblendet.
+
+## Der Kampf in deinem Spiel
+
+Mit eingeschalteter [Übernahme aus dem Spiel](../../tracking/overview/) zeigt eine Zeile über den Karten, wer gerade gegen wen kämpft: Art, Level, KP und Status des Gegners. **Übernehmen** setzt ihn auf eine Karte: ein wildes Pokémon in den Fangrechner, das eines Trainers in den Späher.
+
+- Die Karte **folgt dann dem Spiel**. Im Kampf-Kasten wählst du, wie weit: **Dieses Pokémon**, **Diesen Kampf** (jedes Pokémon, das der Gegner schickt, Standard) oder **Immer**. **Beenden** hört jederzeit auf.
+- **Eigene Änderungen beenden das Folgen** (standardmäßig an): sobald du selbst auf der Karte tippst, überschreibt das Spiel sie nicht mehr.
+- Im **SoulLink** übernimmt jedes Gerät den Kampf eines Spielers: folgt ein Gerät ihm, verschwindet die Zeile auf den anderen.
+
+Generation 3 und 4. Das Stream-Overlay zeigt den Gegner nie.

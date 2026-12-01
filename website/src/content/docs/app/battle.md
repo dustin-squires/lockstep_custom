@@ -26,3 +26,13 @@ Enter the **ball**, the wild Pokémon's **HP**, **level** and **status**, and th
 - A warning for Self-Destruct and Explosion learners.
 
 Under [blind flight](../../rules/blindflug/) the matchups are hidden.
+
+## The fight in your game
+
+With [auto-tracking](../../tracking/overview/) on, a line above the cards shows who is fighting what right now: species, level, HP and status of the opponent. **Use** puts it on a card: a wild Pokémon into the catch calculator, a trainer's Pokémon into the scout.
+
+- The card then **follows the game**. In the fight box choose how far: **This Pokémon**, **This fight** (every Pokémon the opponent sends out, the default) or **Always**. **Stop** ends it at any time.
+- **My own changes stop following** (on by default): as soon as you type on the card yourself, the game no longer overwrites it.
+- In a **SoulLink** each device takes one player's fight: once a device follows it, the line disappears on the others.
+
+Generation 3 and 4. The stream overlay never shows the opponent.

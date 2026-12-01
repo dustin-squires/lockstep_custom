@@ -52,7 +52,8 @@ Entering deaths automatically is possible, but a Pokémon at 0 HP then counts as
 - A **catch** whose place fits exactly one free route is entered. If a place has several routes or the route is taken, a note above the run's pages asks which route it was. In a randomized game that happens more often, because the species no longer tells which of a place's entries is meant.
 - Your **first Pokémon** goes on the starter route; roaming legendaries, gifts, fossils and gift eggs on their own static place.
 - **Evolutions** follow the game, and so do **nicknames**, unless you typed one in Lockstep yourself.
-- A **badge** ticks its fight off on the Journey. In Generation 3 only after you have **saved once** in the game: Lockstep finds the badges through the save data in memory.
+- A **badge** ticks its fight off on the Journey, without saving first. In Generation 3, won **rivals, villains and League fights** are ticked off too (they follow the *Badges* setting).
+- A **fight going on** shows in [Battle & Catch](../../app/battle/): the opponent's species, level, HP and status, ready to use with one click.
 - A Pokémon at **0 HP** brings a note: *Mark as dead* (with an optional cause) or *Dismiss*.
 - What you **deposit in the PC** leaves the team in Lockstep; what you withdraw joins it. In a **SoulLink** the shared team follows the games once every connected player has the same links in their team.
 - A **dismissed note** stays dismissed. A death is reported again only after the Pokémon has had HP in between.
@@ -60,6 +61,6 @@ Entering deaths automatically is possible, but a Pokémon at 0 HP then counts as
 
 **Switching on mid-run:** what you entered by hand before is matched to the Pokémon in the game instead of being added twice, and your own nicknames stay. If you have a Pokémon on another route than the game says, a note comes instead of a second entry.
 
-Still done by hand: fled and defeated encounters, rivals, the League and, in HeartGold/SoulSilver, the eight Kanto gyms.
+Still done by hand: fled and defeated encounters, in Generation 4 rivals, villains and the League, and in HeartGold/SoulSilver the eight Kanto gyms.
 
 More details and the environment variable to switch it off are in the [auto-tracking documentation](https://github.com/smiei/lockstep/blob/master/docs/auto-tracking.md).

@@ -18,7 +18,7 @@ The settings page (**Settings → Auto-tracking from the game**) shows a status 
 
 ## The badge is not ticked off
 
-In Generation 3, Lockstep finds the badges through the save data in memory, which exists only after you have **saved once**. After that they arrive within a minute. In HeartGold and SoulSilver only the eight Johto badges are recognised; the Kanto gyms stay manual. With **Badges: only as a suggestion**, a note to tick it off appears instead.
+Badges arrive within a minute, no save needed. In HeartGold and SoulSilver only the eight Johto badges are recognised; the Kanto gyms stay manual. With **Badges: only as a suggestion**, a note to tick it off appears instead.
 
 ## The script cannot find Lockstep
 

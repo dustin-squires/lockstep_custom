@@ -52,7 +52,8 @@ Tode automatisch einzutragen ist möglich, aber ein Pokémon mit 0 KP gilt dann 
 - Ein **Fang**, dessen Ort genau zu einer freien Route passt, wird eingetragen. Hat ein Ort mehrere Routen oder ist die Route belegt, fragt eine Meldung über den Run-Seiten, welche Route es war. In einem randomisierten Spiel passiert das öfter, weil die Art nicht mehr verrät, welcher Eintrag eines Ortes gemeint ist.
 - Dein **erstes Pokémon** kommt auf die Starter-Route; umherstreifende Legendäre, Geschenke, Fossilien und Geschenk-Eier auf ihren eigenen Static-Ort.
 - **Entwicklungen** folgen dem Spiel, **Spitznamen** auch, außer du hast in Lockstep selbst einen eingetragen.
-- Ein **Orden** hakt seinen Kampf auf der Reise ab. In Generation 3 erst, nachdem du im Spiel **einmal gespeichert** hast: Lockstep findet die Orden über den Spielstand im Speicher.
+- Ein **Orden** hakt seinen Kampf auf der Reise ab, ohne dass du vorher speichern musst. In Generation 3 werden auch gewonnene Kämpfe gegen **Rivalen, Schurken und die Liga** abgehakt (sie folgen der Einstellung *Orden*).
+- Ein **laufender Kampf** erscheint in [Kampf & Fang](../../app/battle/): Art, Level, KP und Status des Gegners, mit einem Klick übernehmbar.
 - Ein Pokémon mit **0 KP** bringt eine Meldung: *Als tot markieren* (mit optionaler Todesursache) oder *Verwerfen*.
 - Was du **im PC ablegst**, verlässt das Team in Lockstep; was du herausholst, kommt dazu. Bei einem **SoulLink** folgt das gemeinsame Team den Spielen, sobald alle angeschlossenen Spieler dieselben Links im Team haben.
 - Eine **verworfene Meldung** bleibt verworfen. Ein Tod wird erst wieder gemeldet, wenn das Pokémon zwischendurch wieder KP hatte.
@@ -60,6 +61,6 @@ Tode automatisch einzutragen ist möglich, aber ein Pokémon mit 0 KP gilt dann 
 
 **Mitten im Run einschalten:** Was du vorher von Hand eingetragen hast, ordnet Lockstep den Pokémon im Spiel zu, statt sie doppelt anzulegen; deine eigenen Spitznamen bleiben. Steht ein Pokémon bei dir auf einer anderen Route, als das Spiel sagt, kommt eine Meldung statt eines zweiten Eintrags.
 
-Handarbeit bleiben: geflohene und besiegte Encounter, Rivalen, die Liga und in HeartGold/SoulSilver die acht Kanto-Arenen.
+Handarbeit bleiben: geflohene und besiegte Encounter, in Generation 4 Rivalen, Schurken und die Liga, und in HeartGold/SoulSilver die acht Kanto-Arenen.
 
 Mehr Details und die Umgebungsvariable zum Abschalten stehen in der [Dokumentation zur Übernahme](https://github.com/smiei/lockstep/blob/master/docs/auto-tracking.md) (Englisch).

@@ -18,7 +18,7 @@ Die Einstellungsseite (**Einstellungen → Aus dem Spiel übernehmen**) zeigt pr
 
 ## Der Orden wird nicht abgehakt
 
-In Generation 3 findet Lockstep die Orden über den Spielstand im Speicher, den es erst gibt, wenn du **einmal gespeichert** hast. Danach kommen sie innerhalb einer Minute. Bei HeartGold und SoulSilver werden nur die acht Johto-Orden erkannt, die Kanto-Arenen bleiben Handarbeit. Ist **Orden: Nur als Vorschlag** eingestellt, erscheint statt des Häkchens eine Meldung zum Abhaken.
+Orden kommen innerhalb einer Minute, ohne dass du speichern musst. Bei HeartGold und SoulSilver werden nur die acht Johto-Orden erkannt, die Kanto-Arenen bleiben Handarbeit. Ist **Orden: Nur als Vorschlag** eingestellt, erscheint statt des Häkchens eine Meldung zum Abhaken.
 
 ## Das Skript findet Lockstep nicht
 

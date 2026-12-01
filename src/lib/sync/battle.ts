@@ -97,3 +97,81 @@ export function readOpponent(battle: Uint8Array, engine: Engine, enemyPids: numb
     wild: view.getUint32(at + OT_ID, true) >>> 0 === playerId >>> 0,
   };
 }
+
+// Gen 4 (Diamond/Pearl/Platinum, HeartGold/SoulSilver). Read from HeartGold's
+// and Platinum's memory on 2026-12-01: the battle copies are 0xC0 bytes per
+// battler (0 and 2 the player's side, 1 and 3 the opponent's), with the
+// species as its national dex number. They live on the heap only while a
+// fight lasts - after it nothing of them was left in any memory read - so
+// "a valid array with the player's Pokémon in front" is the fight signal
+// (Gen 4 has no outcome byte next to them).
+export const GEN4_BATTLE_MON_SIZE = 0xc0;
+export const GEN4_BATTLE_SPAN = 4 * GEN4_BATTLE_MON_SIZE;
+const G4_SPECIES = 0x00;
+const G4_LEVEL = 0x34;
+const G4_HP = 0x4c;
+const G4_MAX_HP = 0x50;
+const G4_PERSONALITY = 0x68;
+const G4_STATUS = 0x6c;
+const G4_OT_ID = 0x74;
+
+// The trainer id as the battle copies and party structs store it: the
+// secret id in the upper half ("cbba570a" = id cbba, secret id 570a)
+export function gen4OtId(playerId: string): number {
+  return ((parseInt(playerId.slice(4, 8), 16) << 16) | parseInt(playerId.slice(0, 4), 16)) >>> 0;
+}
+
+function gen4BattleMonOk(view: DataView, at: number): boolean {
+  const species = view.getUint16(at + G4_SPECIES, true);
+  const level = view.getUint8(at + G4_LEVEL);
+  const hp = view.getInt32(at + G4_HP, true);
+  const maxHp = view.getUint32(at + G4_MAX_HP, true);
+  return species >= 1 && species <= 493 && level >= 1 && level <= 100 && maxHp > 0 && maxHp < 1000 && hp >= 0 && hp <= maxHp && view.getUint32(at + G4_PERSONALITY, true) !== 0;
+}
+
+// Battler 0 is one of the player's own team (by personality and trainer id),
+// battler 1 a Pokémon in a plausible state
+function gen4BattleAt(view: DataView, at: number, playerPids: Set<number>, otId: number): boolean {
+  return (
+    playerPids.has(view.getUint32(at + G4_PERSONALITY, true) >>> 0) &&
+    view.getUint32(at + G4_OT_ID, true) >>> 0 === otId &&
+    gen4BattleMonOk(view, at) &&
+    gen4BattleMonOk(view, at + GEN4_BATTLE_MON_SIZE)
+  );
+}
+
+// Where the battle copies start in a stretch of memory, or null
+export function findGen4BattleMons(mem: Uint8Array, base: number, playerPids: number[], otId: number): number | null {
+  if (playerPids.length === 0) return null;
+  const view = new DataView(mem.buffer, mem.byteOffset, mem.byteLength);
+  const player = new Set(playerPids.map((p) => p >>> 0));
+  for (let at = 0; at + 2 * GEN4_BATTLE_MON_SIZE <= mem.length; at += 4) {
+    if (gen4BattleAt(view, at, player, otId >>> 0)) return base + at;
+  }
+  return null;
+}
+
+// The opponent from memory read at the battle copies (GEN4_BATTLE_SPAN
+// bytes); null when no fight is on there. `enemyPids` is the opponent's whole
+// team when known (the fight's id); otherwise the fight is the Pokémon alone.
+export function readGen4Opponent(battle: Uint8Array, playerPids: number[], otId: number, enemyPids: number[] | null): Opponent | null {
+  if (battle.length < 2 * GEN4_BATTLE_MON_SIZE) return null;
+  const view = new DataView(battle.buffer, battle.byteOffset, battle.byteLength);
+  if (!gen4BattleAt(view, 0, new Set(playerPids.map((p) => p >>> 0)), otId >>> 0)) return null;
+  const at = GEN4_BATTLE_MON_SIZE;
+  const pid = view.getUint32(at + G4_PERSONALITY, true) >>> 0;
+  const team = enemyPids && enemyPids.some((p) => p >>> 0 === pid) ? enemyPids : [pid];
+  return {
+    pid,
+    battle: team
+      .map((p) => (p >>> 0).toString(16))
+      .sort()
+      .join("."),
+    species: view.getUint16(at + G4_SPECIES, true),
+    level: view.getUint8(at + G4_LEVEL),
+    hp: view.getInt32(at + G4_HP, true),
+    maxHp: view.getUint32(at + G4_MAX_HP, true),
+    status: statusOf(view.getUint32(at + G4_STATUS, true)),
+    wild: view.getUint32(at + G4_OT_ID, true) >>> 0 === otId >>> 0,
+  };
+}
