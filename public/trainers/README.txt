@@ -35,14 +35,13 @@ So: put a file in the flat ROOT to use it for ALL games; put one in a
 
 trainerSet SUBFOLDERS (one per base game; ROM hacks share their base game's
 folder, so a picture there serves all of them):
-  firered/                FireRed / LeafGreen, New Generations, Radical Red
-  emerald/                Emerald, Ruby, Sapphire, Emerald Kaizo, Inclement Emerald, Blazed Glazed, Glazed, Run & Bun, Blazing Emerald v1.5.1, Blazing Emerald v1.6
   red-blue/               Red / Blue, Yellow
-  gold-silver/            Crystal, Gold, Silver
-  platinum/               Platinum, Diamond / Pearl, Platinum Kaizo, Renegade Platinum
+  gold-silver/            Gold, Silver, Crystal
+  emerald/                Ruby, Sapphire, Emerald, Emerald Kaizo, Inclement Emerald, Blazed Glazed, Glazed, Run & Bun, Blazing Emerald v1.5.1, Blazing Emerald v1.6
+  firered/                FireRed / LeafGreen, New Generations, Radical Red
+  platinum/               Diamond / Pearl, Platinum, Platinum Kaizo, Renegade Platinum
   heartgold-soulsilver/   HeartGold, SoulSilver, Sacred Gold, Storm Silver
   black-white/            Black, White, Blaze Black, Volt White, Blaze Black 2 / Volt White 2 Redux, Blaze Black 2 / Volt White 2 Redux v1.4.1
-  infinite-fusion/        Pokémon Infinite Fusion (Classic), Pokémon Infinite Fusion (Remix)
   black-2-white-2/        Black 2 / White 2
   x-y/                    X / Y
   omega-ruby-alpha-sapphire/Omega Ruby, Alpha Sapphire, Rising Ruby, Sinking Sapphire
@@ -52,6 +51,7 @@ folder, so a picture there serves all of them):
   brilliant-diamond-shining-pearl/Brilliant Diamond / Shining Pearl
   scarlet-violet/         Scarlet / Violet
   unbound/                Unbound
+  infinite-fusion/        Pokémon Infinite Fusion (Classic), Pokémon Infinite Fusion (Remix)
 
 NOTE ON THE RIVAL: every game calls its rival "Rivale" -> slug "rivale", but
 it is a DIFFERENT character/look per game. Give each its own file in that
@@ -65,69 +65,49 @@ BY FOLDER - the games using it, then every trainer in journey order
 (405 distinct slugs, 119 entries marked * without an automatic picture).
 A name listed under several folders can live once in the root instead.
 
-  FireRed / LeafGreen, New Generations, Radical Red  ->  firered/   (59)
-    champ.png                   Rivale (Rival)
+  Red / Blue, Yellow  ->  red-blue/   (14)
+    rivale.png                  Rivale (Rival)
     rocko.png                   Rocko (Brock)
     misty.png                   Misty
     major-bob.png               Major Bob (Lt. Surge)
     erika.png                   Erika
     giovanni.png                Giovanni
-    sabrina.png                 Sabrina
     koga.png                    Koga
+    sabrina.png                 Sabrina
     pyro.png                    Pyro (Blaine)
     lorelei.png                 Lorelei
     bruno.png                   Bruno
     agathe.png                  Agathe (Agatha)
     siegfried.png               Siegfried (Lance)
-    roxanne.png                 Roxanne
-    gym-laeder-joey.png         Gym Laeder Joey   *
-    brawly.png                  Brawly
-    gym-leaders-duff-eda.png    Gym Leaders Duff & Eda   *
-    wattson.png                 Wattson
-    gym-leader-franklin.png     Gym Leader Franklin   *
-    flannery.png                Flannery
-    gym-leader-charles.png      Gym Leader Charles   *
-    norman.png                  Norman
-    gym-leader-aaaaaaahhh.png   Gym Leader AAAAAAAHHH   *
-    winona.png                  Winona
-    gym-leader-bob.png          Gym Leader Bob   *
-    tate-liza.png               Tate & Liza
-    gym-leader-deidara.png      Gym Leader Deidara   *
-    wallace.png                 Wallace
-    gym-leader-eevolove.png     Gym Leader Eevolove   *
-    gary.png                    Gary
-    brendan.png                 Brendan
-    falkner.png                 Falkner
-    admin-archer.png            Admin Archer
-    bugsy.png                   Bugsy
-    whitney.png                 Whitney
-    morty.png                   Morty
-    archer-ariana.png           Archer & Ariana
-    chuck.png                   Chuck
-    pryce-team-a.png            Pryce (Team A)
-    pryce-team-b.png            Pryce (Team B)
-    pryce-team-c.png            Pryce (Team C)
-    jasmine-team-a.png          Jasmine (Team A)
-    jasmine-team-b.png          Jasmine (Team B)
-    jasmine-team-c.png          Jasmine (Team C)
-    may.png                     May
-    clair.png                   Clair
-    lorelei-team-a.png          Lorelei (Team A)
-    lorelei-team-b.png          Lorelei (Team B)
-    bruno-team-a.png            Bruno (Team A)
-    bruno-team-b.png            Bruno (Team B)
-    agatha-team-a.png           Agatha (Team A)
-    agatha-team-b.png           Agatha (Team B)
-    lance-team-a.png            Lance (Team A)
-    lance-team-b.png            Lance (Team B)
-    brock-rematch.png           Brock Rematch
-    misty-rematch.png           Misty Rematch
-    lt-surge-rematch.png        Lt. Surge Rematch
-    erika-rematch.png           Erika Rematch
-    admin-ariana.png            Admin Ariana
+    champ.png                   Champ (Champion)
 
-  Emerald, Ruby, Sapphire, Emerald Kaizo, Inclement Emerald, Blazed Glazed, Glazed, Run & Bun, Blazing Emerald v1.5.1, Blazing Emerald v1.6  ->  emerald/   (93)
-    rivale.png                  Rivale (Rival)   *
+  Gold, Silver, Crystal  ->  gold-silver/   (23)
+    rivale.png                  Rivale (Rival)
+    falk.png                    Falk (Falkner)
+    kai.png                     Kai (Bugsy)
+    bianka.png                  Bianka (Whitney)
+    jens.png                    Jens (Morty)
+    hartwig.png                 Hartwig (Chuck)
+    jasmin.png                  Jasmin (Jasmine)
+    norbert.png                 Norbert (Pryce)
+    sandra.png                  Sandra (Clair)
+    willi.png                   Willi (Will)
+    koga.png                    Koga
+    bruno.png                   Bruno
+    melanie.png                 Melanie (Karen)
+    siegfried.png               Siegfried (Lance)
+    major-bob.png               Major Bob (Lt. Surge)
+    sabrina.png                 Sabrina
+    misty.png                   Misty
+    erika.png                   Erika
+    janina.png                  Janina (Janine)
+    rocko.png                   Rocko (Brock)
+    pyro.png                    Pyro (Blaine)
+    blau.png                    Blau (Blue)
+    rot.png                     Rot (Red)
+
+  Ruby, Sapphire, Emerald, Emerald Kaizo, Inclement Emerald, Blazed Glazed, Glazed, Run & Bun, Blazing Emerald v1.5.1, Blazing Emerald v1.6  ->  emerald/   (93)
+    maike.png                   Maike (May)
     felizia.png                 Felizia (Roxanne)
     kamillo.png                 Kamillo (Brawly)
     heiko.png                   Heiko (Wally)
@@ -136,21 +116,21 @@ A name listed under several folders can live once in the root instead.
     maxie.png                   Maxie
     flavia.png                  Flavia (Flannery)
     norman.png                  Norman
-    kordula.png                 Kordula (Shelly)
+    jordis.png                  Jördis (Courtney)
     wibke.png                   Wibke (Winona)
-    wolfgang.png                Wolfgang (Matt)
     ben-svenja.png              Ben & Svenja (Tate & Liza)
-    maxie-kalle.png             Maxie & Kalle (Maxie & Tabitha)
-    archie.png                  Archie
-    juan.png                    Juan
+    wassili.png                 Wassili (Wallace)
     ulrich.png                  Ulrich (Sidney)
     antonia.png                 Antonia (Phoebe)
     frosina.png                 Frosina (Glacia)
     dragan.png                  Dragan (Drake)
-    wassili.png                 Wassili (Wallace)
     troy-trumm.png              Troy Trumm (Steven)
-    maike.png                   Maike (May)
-    jordis.png                  Jördis (Courtney)
+    wolfgang.png                Wolfgang (Matt)
+    archie.png                  Archie
+    kordula.png                 Kordula (Shelly)
+    rivale.png                  Rivale (Rival)   *
+    maxie-kalle.png             Maxie & Kalle (Maxie & Tabitha)
+    juan.png                    Juan
     red.png                     Red
     brendan-optional.png        Brendan (optional)
     may-optional.png            May (optional)
@@ -221,60 +201,80 @@ A name listed under several folders can live once in the root instead.
     serena.png                  Serena
     bede.png                    Bede
 
-  Red / Blue, Yellow  ->  red-blue/   (14)
-    rivale.png                  Rivale (Rival)
+  FireRed / LeafGreen, New Generations, Radical Red  ->  firered/   (59)
+    champ.png                   Rivale (Rival)
     rocko.png                   Rocko (Brock)
     misty.png                   Misty
     major-bob.png               Major Bob (Lt. Surge)
     erika.png                   Erika
     giovanni.png                Giovanni
-    koga.png                    Koga
     sabrina.png                 Sabrina
+    koga.png                    Koga
     pyro.png                    Pyro (Blaine)
     lorelei.png                 Lorelei
     bruno.png                   Bruno
     agathe.png                  Agathe (Agatha)
     siegfried.png               Siegfried (Lance)
-    champ.png                   Champ (Champion)
+    roxanne.png                 Roxanne
+    gym-laeder-joey.png         Gym Laeder Joey   *
+    brawly.png                  Brawly
+    gym-leaders-duff-eda.png    Gym Leaders Duff & Eda   *
+    wattson.png                 Wattson
+    gym-leader-franklin.png     Gym Leader Franklin   *
+    flannery.png                Flannery
+    gym-leader-charles.png      Gym Leader Charles   *
+    norman.png                  Norman
+    gym-leader-aaaaaaahhh.png   Gym Leader AAAAAAAHHH   *
+    winona.png                  Winona
+    gym-leader-bob.png          Gym Leader Bob   *
+    tate-liza.png               Tate & Liza
+    gym-leader-deidara.png      Gym Leader Deidara   *
+    wallace.png                 Wallace
+    gym-leader-eevolove.png     Gym Leader Eevolove   *
+    gary.png                    Gary
+    brendan.png                 Brendan
+    falkner.png                 Falkner
+    admin-archer.png            Admin Archer
+    bugsy.png                   Bugsy
+    whitney.png                 Whitney
+    morty.png                   Morty
+    archer-ariana.png           Archer & Ariana
+    chuck.png                   Chuck
+    pryce-team-a.png            Pryce (Team A)
+    pryce-team-b.png            Pryce (Team B)
+    pryce-team-c.png            Pryce (Team C)
+    jasmine-team-a.png          Jasmine (Team A)
+    jasmine-team-b.png          Jasmine (Team B)
+    jasmine-team-c.png          Jasmine (Team C)
+    may.png                     May
+    clair.png                   Clair
+    lorelei-team-a.png          Lorelei (Team A)
+    lorelei-team-b.png          Lorelei (Team B)
+    bruno-team-a.png            Bruno (Team A)
+    bruno-team-b.png            Bruno (Team B)
+    agatha-team-a.png           Agatha (Team A)
+    agatha-team-b.png           Agatha (Team B)
+    lance-team-a.png            Lance (Team A)
+    lance-team-b.png            Lance (Team B)
+    brock-rematch.png           Brock Rematch
+    misty-rematch.png           Misty Rematch
+    lt-surge-rematch.png        Lt. Surge Rematch
+    erika-rematch.png           Erika Rematch
+    admin-ariana.png            Admin Ariana
 
-  Crystal, Gold, Silver  ->  gold-silver/   (23)
-    rivale.png                  Rivale (Rival)
-    falk.png                    Falk (Falkner)
-    kai.png                     Kai (Bugsy)
-    bianka.png                  Bianka (Whitney)
-    jens.png                    Jens (Morty)
-    hartwig.png                 Hartwig (Chuck)
-    jasmin.png                  Jasmin (Jasmine)
-    norbert.png                 Norbert (Pryce)
-    sandra.png                  Sandra (Clair)
-    willi.png                   Willi (Will)
-    koga.png                    Koga
-    bruno.png                   Bruno
-    melanie.png                 Melanie (Karen)
-    siegfried.png               Siegfried (Lance)
-    major-bob.png               Major Bob (Lt. Surge)
-    sabrina.png                 Sabrina
-    misty.png                   Misty
-    erika.png                   Erika
-    janina.png                  Janina (Janine)
-    rocko.png                   Rocko (Brock)
-    pyro.png                    Pyro (Blaine)
-    blau.png                    Blau (Blue)
-    rot.png                     Rot (Red)
-
-  Platinum, Diamond / Pearl, Platinum Kaizo, Renegade Platinum  ->  platinum/   (49)
-    rivale.png                  Rivale (Rival)
+  Diamond / Pearl, Platinum, Platinum Kaizo, Renegade Platinum  ->  platinum/   (49)
+    barry.png                   Barry
     veit.png                    Veit (Roark)
     mars.png                    Mars
     silvana.png                 Silvana (Gardenia)
     jupiter.png                 Jupiter
-    lamina.png                  Lamina (Fantina)
     hilda.png                   Hilda (Maylene)
     marinus.png                 Marinus (Crasher Wake)
-    zyrus.png                   Zyrus (Cyrus)
+    lamina.png                  Lamina (Fantina)
     adam.png                    Adam (Byron)
     saturn.png                  Saturn
     frida.png                   Frida (Candice)
+    zyrus.png                   Zyrus (Cyrus)
     mars-jupiter.png            Mars & Jupiter
     volkner.png                 Volkner
     herbaro.png                 Herbaro (Aaron)
@@ -282,7 +282,7 @@ A name listed under several folders can live once in the root instead.
     ignaz.png                   Ignaz (Flint)
     lucian.png                  Lucian
     cynthia.png                 Cynthia
-    barry.png                   Barry
+    rivale.png                  Rivale (Rival)
     sinister-hooded-figure.png  Sinister Hooded Figure   *
     cheryl.png                  Cheryl
     lucas.png                   Lucas
@@ -395,29 +395,6 @@ A name listed under several folders can live once in the root instead.
     rain-trainer-porta.png      Rain Trainer Porta   *
     sand-trainer-sterling.png   Sand Trainer Sterling   *
     iris.png                    Iris
-
-  Pokémon Infinite Fusion (Classic), Pokémon Infinite Fusion (Remix)  ->  infinite-fusion/   (21)
-    brock.png                   Brock
-    misty.png                   Misty
-    lt-surge.png                Lt. Surge
-    erika.png                   Erika
-    koga.png                    Koga
-    sabrina.png                 Sabrina
-    blaine.png                  Blaine
-    giovanni.png                Giovanni
-    falkner.png                 Falkner
-    kurt.png                    Kurt
-    whitney.png                 Whitney
-    morty.png                   Morty
-    chuck.png                   Chuck
-    jasmine.png                 Jasmine
-    pryce.png                   Pryce
-    clair.png                   Clair
-    lorelei.png                 Lorelei
-    bruno.png                   Bruno
-    agatha.png                  Agatha
-    lance.png                   Lance
-    champ.png                   Champion
 
   Black 2 / White 2  ->  black-2-white-2/   (20)
     matisse.png                 Matisse (Hugh)
@@ -665,5 +642,28 @@ A name listed under several folders can live once in the root instead.
     arabella.png                Arabella   *
     penny.png                   Penny
     jax.png                     Jax   *
+
+  Pokémon Infinite Fusion (Classic), Pokémon Infinite Fusion (Remix)  ->  infinite-fusion/   (21)
+    brock.png                   Brock
+    misty.png                   Misty
+    lt-surge.png                Lt. Surge
+    erika.png                   Erika
+    koga.png                    Koga
+    sabrina.png                 Sabrina
+    blaine.png                  Blaine
+    giovanni.png                Giovanni
+    falkner.png                 Falkner
+    kurt.png                    Kurt
+    whitney.png                 Whitney
+    morty.png                   Morty
+    chuck.png                   Chuck
+    jasmine.png                 Jasmine
+    pryce.png                   Pryce
+    clair.png                   Clair
+    lorelei.png                 Lorelei
+    bruno.png                   Bruno
+    agatha.png                  Agatha
+    lance.png                   Lance
+    champ.png                   Champion
 
 Generated by scripts/generate-trainer-readme.mjs (npm run generate:trainer-readme).

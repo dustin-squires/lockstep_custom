@@ -11,7 +11,7 @@ import { localizeName } from "@/lib/i18n/localize";
 import { parseRunSettings } from "@/lib/runSettings";
 import { runPlayers } from "@/lib/players";
 import { RunMode } from "@/generated/prisma/enums";
-import type { GameSummary, RunSummary } from "@/lib/types";
+import { DEFAULT_GAME_ID, type GameSummary, type RunSummary } from "@/lib/types";
 import { ChevronDownIcon, PlusIcon } from "@/components/ActionIcons";
 
 // A listed run, plus its settings when the layout has them (it passes the
@@ -33,7 +33,7 @@ export function RunSwitcher({ runs, games }: { runs: SwitcherRun[]; games: GameS
   const tPlayer = translations[lang].player;
 
   const activeRun = pickActiveRun(runs, searchParams.get("run"));
-  const defaultGameId = games[0]?.id;
+  const defaultGameId = DEFAULT_GAME_ID;
 
   // The list is position: fixed at coordinates measured from the box when it
   // opens. From lg the box sits in the rail, which scrolls (overflow-y-auto)

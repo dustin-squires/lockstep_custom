@@ -30,8 +30,12 @@ export type RunCapSummary = {
   badgesTotal: number;
 };
 
+// The pack a new run starts on and old backups without a game fall back to
+// (games are listed in release order, so it is no longer the first)
+export const DEFAULT_GAME_ID = "firered";
+
 // Client-safe slice of data.ts's GameInfo (components can't import data.ts -
-// it reads from node:fs). games[0] is the default pack (lowest sort).
+// it reads from node:fs), in the order of game.json's sort.
 export type GameSummary = {
   id: string;
   names: LocalizedNames;

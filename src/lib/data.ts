@@ -39,7 +39,8 @@ import {
 const DATA_DIR = path.join(process.cwd(), "data");
 const GAMES_DIR = path.join(DATA_DIR, "games");
 
-export const DEFAULT_GAME_ID = "firered";
+import { DEFAULT_GAME_ID } from "@/lib/types";
+export { DEFAULT_GAME_ID };
 
 export type GameInfo = {
   id: string;
