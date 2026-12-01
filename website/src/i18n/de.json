@@ -16,6 +16,9 @@
       "Open Source"
     ]
   },
+  "header": {
+    "guide": "Guide"
+  },
   "stage": {
     "tabs": [
       "Übersicht",

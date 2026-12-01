@@ -145,3 +145,63 @@ main:has(.ls-hero) {
   grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
   gap: 1rem;
 }
+
+/* The header's language and theme pickers: where the browser lets a select be
+   styled (appearance: base-select, Chromium 135+), the open list takes the
+   header's own colours instead of the operating system's grey popup.
+   Elsewhere the native list stays. */
+@supports (appearance: base-select) {
+  starlight-lang-select select,
+  starlight-lang-select select::picker(select),
+  starlight-theme-select select,
+  starlight-theme-select select::picker(select) {
+    appearance: base-select;
+  }
+  starlight-lang-select select::picker-icon,
+  starlight-theme-select select::picker-icon {
+    display: none;
+  }
+  starlight-lang-select select::picker(select),
+  starlight-theme-select select::picker(select) {
+    margin-top: 0.4rem;
+    padding: 0.3rem;
+    min-width: 10rem;
+    border: 1px solid var(--sl-color-gray-5);
+    border-radius: 8px;
+    background: var(--sl-color-bg-nav);
+    color: var(--sl-color-gray-1);
+    box-shadow: 0 14px 32px -10px rgb(0 0 0 / 0.5);
+  }
+  starlight-lang-select option,
+  starlight-theme-select option {
+    padding: 0.45rem 0.75rem;
+    border-radius: 5px;
+    background: transparent;
+    color: inherit;
+    font-size: var(--sl-text-sm);
+    cursor: pointer;
+  }
+  starlight-lang-select option::checkmark,
+  starlight-theme-select option::checkmark {
+    display: none;
+  }
+  starlight-lang-select option:hover,
+  starlight-lang-select option:focus-visible,
+  starlight-theme-select option:hover,
+  starlight-theme-select option:focus-visible {
+    background: var(--sl-color-gray-6);
+    color: var(--sl-color-white);
+    outline: none;
+  }
+  starlight-lang-select option:checked,
+  starlight-theme-select option:checked {
+    color: var(--sl-color-white);
+    font-weight: 600;
+    box-shadow: inset 3px 0 0 var(--sl-color-text-accent);
+  }
+}
+
+/* "Automático" and its siblings need more room than Starlight's 6.25em */
+starlight-theme-select select {
+  width: calc(8.5em + var(--sl-inline-padding, 0.5rem) * 2);
+}

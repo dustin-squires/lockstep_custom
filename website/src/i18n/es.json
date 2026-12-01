@@ -16,6 +16,9 @@
       "código abierto"
     ]
   },
+  "header": {
+    "guide": "Guía"
+  },
   "stage": {
     "tabs": [
       "Resumen",

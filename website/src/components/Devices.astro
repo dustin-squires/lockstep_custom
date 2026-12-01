@@ -254,6 +254,8 @@ const dead = words.rows.filter((row) => row.tone === "dead");
   }
   .ls-dphone {
     position: absolute;
+    /* always in front of the monitor (its screen sits above its stand) */
+    z-index: 2;
     right: 2%;
     bottom: 0;
     width: 23%;

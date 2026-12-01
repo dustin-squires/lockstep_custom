@@ -1,0 +1,50 @@
+---
+// Starlight's header icons (GitHub) with a "Guide" link in front of them, on
+// every page: the way in from the landing page, and back to the start of the
+// guide from anywhere in it.
+import Default from "@astrojs/starlight/components/SocialIcons.astro";
+import { langOf, strings } from "../lib/i18n";
+
+const lang = langOf(Astro.locals.starlightRoute.locale);
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const href = `${base}${lang === "en" ? "" : `/${lang}`}/start/getting-started/`;
+---
+
+<a class="ls-guide" href={href}>
+  <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+    <path
+      d="M12 6.5C10.3 5.2 7.9 4.5 4.5 4.5v13c3.4 0 5.8.7 7.5 2 1.7-1.3 4.1-2 7.5-2v-13c-3.4 0-5.8.7-7.5 2Zm0 0v13"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1.6"
+      stroke-linejoin="round"
+    />
+  </svg>
+  {strings(lang).header.guide}
+</a>
+<Default />
+
+<style>
+  .ls-guide {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.35rem 0.7rem;
+    margin-inline-end: 0.35rem;
+    border: 1px solid var(--sl-color-gray-5);
+    border-radius: 6px;
+    color: var(--sl-color-white);
+    font-size: var(--sl-text-sm);
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .ls-guide:hover {
+    border-color: var(--sl-color-text-accent);
+    color: var(--sl-color-white);
+  }
+  .ls-guide:focus-visible {
+    outline: 2px solid var(--sl-color-text-accent);
+    outline-offset: 2px;
+  }
+</style>

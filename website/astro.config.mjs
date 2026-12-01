@@ -44,7 +44,11 @@ export default defineConfig({
         "@fontsource/red-hat-mono/400.css",
         "./src/styles/lockstep.css",
       ],
-      components: { Footer: "./src/components/Footer.astro", Hero: "./src/components/Hero.astro" },
+      components: {
+        Footer: "./src/components/Footer.astro",
+        Hero: "./src/components/Hero.astro",
+        SocialIcons: "./src/components/SocialIcons.astro",
+      },
       sidebar: [
         group("start"),
         group("rules"),

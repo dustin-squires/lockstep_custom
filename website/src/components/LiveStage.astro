@@ -344,6 +344,8 @@ const t = strings(lang).stage;
   /* Phone */
   .ls-phone {
     position: absolute;
+    /* always in front of the monitor */
+    z-index: 2;
     right: 0;
     bottom: 0;
     width: 24%;
@@ -393,6 +395,8 @@ const t = strings(lang).stage;
   /* The travelling label */
   .ls-flyer {
     position: absolute;
+    /* above both devices on its way from the phone to the monitor */
+    z-index: 3;
     left: 49%;
     top: 12.5%;
     width: 15cqw;
@@ -533,7 +537,7 @@ const t = strings(lang).stage;
       background: #e3f0e7;
     }
   }
-  /* From the phone's Route 22 row to its resting place on the laptop's */
+  /* From the phone's Route 22 row to its resting place on the monitor's */
   @keyframes fly {
     0% {
       opacity: 0;
