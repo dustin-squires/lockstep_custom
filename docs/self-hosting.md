@@ -129,6 +129,7 @@ Everything else is optional and usually best left out:
 | `CUSTOM_GAMES_DIR` | Optional. Where games imported in the app are saved (default: `custom-games` next to the database, see [Backups](#backups)). |
 | `TRAINER_SPRITES` | Optional. `off` skips the trainer-picture download (see [Trainer pictures](#trainer-pictures)). |
 | `COVERS` | Optional. `off` skips the game-cover download (see [Game covers](#game-covers)). |
+| `STEAMGRIDDB_API_KEY` | Optional. Your own SteamGridDB API key: with it, the ROM hacks and Infinite Fusion get their covers too (see [ROM hack covers](#rom-hack-covers)). |
 | `LOCKSTEP_ACCOUNTS` | Optional. `off`: no accounts, and the first-start question is skipped. `on`: accounts are required. Unset (or `ask`, which the Unraid template sends): the app asks once on its first start (see [Accounts](#accounts-optional)). |
 | `LOCKSTEP_SYNC` | Optional. `off` switches off the [auto-tracking from the game](auto-tracking.md) for the whole installation. |
 | `LOCKSTEP_BRIDGE_PORT` | Optional. The TCP port the auto-tracking's emulator scripts (mGBA, BizHawk, DeSmuME) connect to, default `55356`. Publish it from the container if you use the scripts. |
@@ -262,6 +263,20 @@ The game picker, the start page and the Overview show each game's cover. On the 
 Most ROM hacks have no source we may use, so they show a drawn tile with the game's name. **Your own covers always win:** put `<game id>.webp` or `<game id>.png` into `public/covers/` (with Docker, the folder mounted at `/app/public/covers`), e.g. `radical-red.png`. The game ids are the folder names under `data/games/`. A file of yours is never overwritten. (The one exception: on the first start of 6.1 the covers of the two-game packs and of Sword and Shield are made once more; a `.webp` of yours for one of those nine games would be replaced then, a `.png` stays.)
 
 To skip the download, set `COVERS=off`.
+
+### ROM hack covers
+
+The covers of most ROM hacks and of Infinite Fusion come from [SteamGridDB](https://www.steamgriddb.com/), where fans upload box art. SteamGridDB shares its pictures with its own users, so Lockstep fetches them only with **your own API key**. Without one, the hacks show the drawn tile as before.
+
+1. Log in at steamgriddb.com (with a Steam account, free).
+2. Profile → **Preferences → API** → *Generate API Key*.
+3. Give the key to Lockstep as `STEAMGRIDDB_API_KEY` and restart it:
+   - **Docker:** an environment variable, e.g. `- STEAMGRIDDB_API_KEY=your-key` under `environment:`.
+   - **Unraid:** the template's *SteamGridDB API key* field (or add the variable by hand, see [Environment variables](#environment-variables)).
+   - **Windows app:** a Windows environment variable. Start menu → *Edit environment variables for your account* → *New*: name `STEAMGRIDDB_API_KEY`, value your key. Then quit Lockstep from the tray and start it again.
+   - **Without Docker and Pinokio:** a line `STEAMGRIDDB_API_KEY="your-key"` in the app's `.env`, then `npm run setup` (Pinokio: *Update*).
+
+Lockstep asks SteamGridDB once per game, takes the cover chosen for it (portrait art, set on a square with a blurred backdrop) and keeps it; later starts cost nothing. Covered: Radical Red, Unbound, Emerald Kaizo, Inclement Emerald, Glazed, Blazing Emerald, Renegade Platinum, Sacred Gold, Storm Silver, Blaze Black, Volt White, Blaze Black 2 / Volt White 2 Redux, Rising Ruby, Sinking Sapphire and Infinite Fusion. Run & Bun, Blazed Glazed, New Generations and Platinum Kaizo have none there; give them your own picture as above. Your own pictures always win here too.
 
 ## Custom app icon (optional)
 

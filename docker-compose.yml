@@ -34,6 +34,8 @@ services:
       # - LOCKSTEP_ACCOUNTS=off
       # Auto-tracking from RetroArch (docs/auto-tracking.md): off = never read a game.
       # - LOCKSTEP_SYNC=off
+      # ROM hack covers from SteamGridDB, with your own key (docs/self-hosting.md#rom-hack-covers).
+      # - STEAMGRIDDB_API_KEY=your-key
     restart: unless-stopped
 
 volumes:

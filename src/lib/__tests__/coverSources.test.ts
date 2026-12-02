@@ -7,8 +7,10 @@ import { describe, it, expect } from "vitest";
 // only where a source exists (else GameCover draws its tile). Only the two
 // sources THIRD_PARTY_NOTICES.md names may appear.
 const root = process.cwd();
-const { covers } = JSON.parse(readFileSync(path.join(root, "data", "cover-sources.json"), "utf-8")) as {
+type SteamGrid = { game: number; grid: number; by: string };
+const { covers, steamgriddb } = JSON.parse(readFileSync(path.join(root, "data", "cover-sources.json"), "utf-8")) as {
   covers: Record<string, string | string[] | { url: string; half?: string; halves?: boolean }>;
+  steamgriddb: Record<string, SteamGrid | SteamGrid[]>;
 };
 const urlsOf = (src: (typeof covers)[string]): string[] => (typeof src === "string" ? [src] : Array.isArray(src) ? src : [src.url]);
 const packs = readdirSync(path.join(root, "data", "games"), { withFileTypes: true })
@@ -43,6 +45,20 @@ describe("cover sources", () => {
         (Array.isArray(src) && src.length === 2) ||
         (!Array.isArray(src) && typeof src.url === "string" && (src.halves === true || src.half === "left" || src.half === "right"));
       expect(ok, id).toBe(true);
+    }
+  });
+
+  // ROM hacks and fan games: a chosen SteamGridDB grid, fetched only with the user's own key
+  it("name SteamGridDB grids only for existing ROM hacks and fan games", () => {
+    const kinds = new Map(packs.map((p) => [p.id, p.kind ?? "official"]));
+    for (const [id, src] of Object.entries(steamgriddb)) {
+      expect(["romhack", "fangame"], id).toContain(kinds.get(id));
+      const entries = Array.isArray(src) ? src : [src];
+      expect(entries.length, id).toBeLessThanOrEqual(2);
+      for (const entry of entries) {
+        expect(Number.isInteger(entry.game) && Number.isInteger(entry.grid), id).toBe(true);
+        expect(entry.by, id).toMatch(/\S/);
+      }
     }
   });
 });

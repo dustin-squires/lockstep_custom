@@ -24,10 +24,19 @@
 // remembers what each was made from); a combined source with no record yet was
 // made by an older version of this script, as a single picture, and is
 // replaced once.
+// ROM hacks and fan games: data/cover-sources.json's "steamgriddb" section names
+// one chosen SteamGridDB grid per game (portrait box art made by its uploader).
+// Those are fetched through the SteamGridDB API, and only with the user's own
+// key (STEAMGRIDDB_API_KEY in the environment or in .env): SteamGridDB grants
+// its images to its users through the service, so every install asks with its
+// own key. Without a key they keep the drawn tile. A portrait picture is set on
+// a square with a blurred, darkened copy of itself behind it, so it fills the
+// tile like the official games' box art.
+//
 // Off with COVERS=off. A read-only covers mount only produces one warning.
 // Failures never stop the start; GameCover then draws its tile.
 import { mkdir, readFile, writeFile, access } from "node:fs/promises";
-import { constants, existsSync } from "node:fs";
+import { constants, existsSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import sharp from "sharp";
@@ -39,6 +48,20 @@ const mapFile = path.join(rootDir, "data", "cover-sources.json");
 // Wikimedia asks for a User-Agent that names the tool and how to reach its author.
 const USER_AGENT = "Lockstep cover download (https://github.com/smiei/lockstep; self-hosted, one-time)";
 const SIZE = 400;
+const SGDB_API = "https://www.steamgriddb.com/api/v2";
+
+// The user's SteamGridDB key: the environment (Docker, Unraid, Windows), else
+// a STEAMGRIDDB_API_KEY= line in the app's .env (npm run setup, Pinokio)
+function steamGridKey() {
+  const fromEnv = (process.env.STEAMGRIDDB_API_KEY || "").trim();
+  if (fromEnv) return fromEnv;
+  try {
+    const line = readFileSync(path.join(rootDir, ".env"), "utf-8").split(/\r?\n/).find((l) => /^\s*STEAMGRIDDB_API_KEY\s*=/.test(l));
+    return line ? line.slice(line.indexOf("=") + 1).trim().replace(/^["']|["']$/g, "") : "";
+  } catch {
+    return "";
+  }
+}
 const CONCURRENCY = 4;
 
 // libretro-thumbnails keeps many box arts as git symlinks to another region's
@@ -84,6 +107,47 @@ async function diagonal(a, b) {
   return sharp(base).composite([{ input: lower }, { input: cut }]).webp({ quality: 82 }).toBuffer();
 }
 
+// A portrait (or any non-square) picture centred on a SIZE x SIZE square, the
+// rest filled with a blurred, darkened copy of the same picture
+async function square(buf) {
+  const front = await sharp(buf).resize(SIZE, SIZE, { fit: "inside" }).png().toBuffer();
+  const back = await sharp(buf).resize(SIZE, SIZE, { fit: "cover" }).blur(16).modulate({ brightness: 0.6 }).png().toBuffer();
+  return sharp(back).composite([{ input: front, gravity: "centre" }]).webp({ quality: 82 }).toBuffer();
+}
+
+// One SteamGridDB game's grids, asked once per game: the chosen grid's image
+// address, or the best-rated portrait grid when that one was removed
+function steamGridResolver(key) {
+  const games = new Map();
+  const grids = (game) => {
+    if (!games.has(game)) {
+      games.set(
+        game,
+        (async () => {
+          const res = await fetch(`${SGDB_API}/grids/game/${game}?dimensions=600x900&types=static&nsfw=false&humor=false`, {
+            headers: { Authorization: `Bearer ${key}`, "User-Agent": USER_AGENT },
+          });
+          if (res.status === 401 || res.status === 403) throw new Error("SteamGridDB refused the key (STEAMGRIDDB_API_KEY)");
+          if (!res.ok) throw new Error(`SteamGridDB HTTP ${res.status}`);
+          return (await res.json()).data ?? [];
+        })(),
+      );
+    }
+    return games.get(game);
+  };
+  return async ({ game, grid }) => {
+    const list = await grids(game);
+    const pick = list.find((g) => g.id === grid) ?? list[0];
+    if (!pick) throw new Error(`no SteamGridDB grid for game ${game}`);
+    return pick.url;
+  };
+}
+
+async function renderSteamGrid(src, load, resolve) {
+  if (Array.isArray(src)) return square(await diagonal(await load(await resolve(src[0])), await load(await resolve(src[1]))));
+  return square(await load(await resolve(src)));
+}
+
 async function render(src, load) {
   if (Array.isArray(src)) return diagonal(await load(src[0]), await load(src[1]));
   if (typeof src === "object" && src.halves) {
@@ -99,16 +163,30 @@ async function main() {
     console.log("covers: COVERS=off - skipped");
     return;
   }
-  const { covers } = JSON.parse(await readFile(mapFile, "utf-8"));
+  const { covers, steamgriddb = {} } = JSON.parse(await readFile(mapFile, "utf-8"));
   const madeFile = path.join(outDir, ".generated.json");
   const made = existsSync(madeFile) ? JSON.parse(await readFile(madeFile, "utf-8")) : {};
-  const todo = Object.entries(covers).filter(([gameId, src]) => {
+  const needed = ([gameId, src]) => {
     const webp = existsSync(path.join(outDir, `${gameId}.webp`));
     if (!webp && !existsSync(path.join(outDir, `${gameId}.png`))) return true;
     if (!webp) return false;   // the user's own .png
     if (made[gameId] !== undefined) return made[gameId] !== signature(src);
     return typeof src !== "string";
-  });
+  };
+  const key = steamGridKey();
+  // A hack's .webp without a record is the user's own picture and never
+  // replaced - unless the game also has a box-art source above, which made it
+  const hackTodo = Object.entries(steamgriddb)
+    .map(([gameId, src]) => [gameId, { steamgriddb: src }])
+    .filter(([gameId, src]) =>
+      existsSync(path.join(outDir, `${gameId}.webp`)) && made[gameId] === undefined && !covers[gameId] ? false : needed([gameId, src]),
+    );
+  // With a key, a game's SteamGridDB choice wins over its box-art source (Glazed)
+  const boxArt = Object.entries(covers).filter(([gameId]) => !(key && steamgriddb[gameId]));
+  const todo = [...boxArt.filter(needed), ...(key ? hackTodo : [])];
+  if (!key && hackTodo.length > 0) {
+    console.log(`covers: ${hackTodo.length} ROM hack covers need your own SteamGridDB key (STEAMGRIDDB_API_KEY) - they show a drawn tile`);
+  }
   if (todo.length === 0) {
     console.log("covers: all present");
     return;
@@ -129,6 +207,8 @@ async function main() {
     return fetched.get(url);
   };
 
+  const resolve = key ? steamGridResolver(key) : null;
+
   let done = 0;
   let failed = 0;
   const queue = [...todo];
@@ -136,7 +216,8 @@ async function main() {
     for (let next = queue.shift(); next; next = queue.shift()) {
       const [gameId, src] = next;
       try {
-        await writeFile(path.join(outDir, `${gameId}.webp`), await render(src, load));
+        const picture = src.steamgriddb ? await renderSteamGrid(src.steamgriddb, load, resolve) : await render(src, load);
+        await writeFile(path.join(outDir, `${gameId}.webp`), picture);
         made[gameId] = signature(src);
         done++;
       } catch (err) {

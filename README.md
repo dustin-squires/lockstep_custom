@@ -350,6 +350,6 @@ Copyright (C) 2026 smiei. From version 6.2 on, the source code is released under
 > - Infinite Fusion's ball icons come from the game's public repository at container start.
 > - Fusion sprites are loaded by the browser straight from the Infinite Fusion community's sprite server and never stored.
 > - Trainer pictures are downloaded from Pokémon Showdown when the app is set up, unless you bring your own.
-> - Game covers are downloaded from libretro-thumbnails and Wikipedia when the app is set up, unless you bring your own.
+> - Game covers are downloaded from libretro-thumbnails and Wikipedia when the app is set up, unless you bring your own. ROM hack covers come from SteamGridDB, and only with your own SteamGridDB API key.
 >
 > Rights holders or authors of a data source who want a credit corrected or material removed: lockstep.tracker@gmail.com. Security problems: see [SECURITY.md](SECURITY.md).

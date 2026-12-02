@@ -60,5 +60,112 @@
     },
     "glazed": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Pokemon%20-%20Glazed%20Version%20(Hack).png",
     "blazed-glazed": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Pokemon%20-%20Glazed%20Version%20(Hack).png"
+  },
+  "steamgriddbSource": "ROM hack and fan game covers from SteamGridDB (steamgriddb.com), one chosen portrait grid per game (game = SteamGridDB game id, grid = grid id, by = its uploader; two entries = a pack of two games, split diagonally). Fetched by scripts/download-covers.mjs through the SteamGridDB API only when STEAMGRIDDB_API_KEY holds the user's own key; set on a square with a blurred backdrop. Never shipped.",
+  "steamgriddb": {
+    "blaze-black": {
+      "game": 5313301,
+      "grid": 642209,
+      "by": "Gusto"
+    },
+    "blaze-black-2-volt-white-2-redux": [
+      {
+        "game": 5313303,
+        "grid": 359614,
+        "by": "Anon11926"
+      },
+      {
+        "game": 5313304,
+        "grid": 642175,
+        "by": "Gusto"
+      }
+    ],
+    "blaze-black-2-volt-white-2-redux-v1-4-1": [
+      {
+        "game": 5313303,
+        "grid": 359614,
+        "by": "Anon11926"
+      },
+      {
+        "game": 5313304,
+        "grid": 642175,
+        "by": "Gusto"
+      }
+    ],
+    "blazing-emerald": {
+      "game": 5468169,
+      "grid": 449144,
+      "by": "bryanm"
+    },
+    "blazing-emerald-v1-6": {
+      "game": 5468169,
+      "grid": 449144,
+      "by": "bryanm"
+    },
+    "emerald-kaizo": {
+      "game": 5360224,
+      "grid": 319598,
+      "by": "NickMa"
+    },
+    "glazed": {
+      "game": 5267499,
+      "grid": 108277,
+      "by": "Alfonso72394"
+    },
+    "inclement-emerald": {
+      "game": 5358619,
+      "grid": 263664,
+      "by": "telfax7"
+    },
+    "infinite-fusion-classic": {
+      "game": 5404428,
+      "grid": 303625,
+      "by": "ItzBadBones"
+    },
+    "infinite-fusion-remix": {
+      "game": 5404428,
+      "grid": 303625,
+      "by": "ItzBadBones"
+    },
+    "radical-red": {
+      "game": 5274514,
+      "grid": 194477,
+      "by": "IggniFyre"
+    },
+    "renegade-platinum": {
+      "game": 5284821,
+      "grid": 599687,
+      "by": "Gusto"
+    },
+    "rising-ruby": {
+      "game": 5352298,
+      "grid": 249899,
+      "by": "BroCookie"
+    },
+    "sacred-gold": {
+      "game": 5313299,
+      "grid": 653490,
+      "by": "acviper"
+    },
+    "sinking-sapphire": {
+      "game": 5352299,
+      "grid": 249902,
+      "by": "BroCookie"
+    },
+    "storm-silver": {
+      "game": 5313300,
+      "grid": 260402,
+      "by": "telfax7"
+    },
+    "unbound": {
+      "game": 5274554,
+      "grid": 326244,
+      "by": "IggniFyre"
+    },
+    "volt-white": {
+      "game": 5313302,
+      "grid": 599689,
+      "by": "Gusto"
+    }
   }
 }
