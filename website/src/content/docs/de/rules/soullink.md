@@ -5,7 +5,7 @@ sidebar:
   order: 2
 ---
 
-Ein **SoulLink** ist ein Nuzlocke, den zwei oder mehr Spieler gleichzeitig spielen, jeder in seinem eigenen Spiel. Die Fänge desselben Gebiets sind **verbunden**: Sie sind gemeinsam im Team, und stirbt einer, sterben seine Partner mit.
+Ein **SoulLink** ist eine Nuzlocke, die zwei oder mehr Spieler gleichzeitig spielen, jeder in seinem eigenen Spiel. Die Fänge desselben Gebiets sind **verbunden**: Sie sind gemeinsam im Team, und stirbt einer, sterben seine Partner mit.
 
 Lockstep unterstützt zwei, drei und vier Spieler.
 

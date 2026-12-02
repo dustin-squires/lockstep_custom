@@ -1,6 +1,6 @@
 ---
 title: Infinite Fusion
-description: Fusionen in einem Nuzlocke oder SoulLink, und die Regeln, die Lockstep dafür hat.
+description: Fusionen in einer Nuzlocke oder SoulLink, und die Regeln, die Lockstep dafür hat.
 sidebar:
   order: 6
 ---

@@ -49,7 +49,7 @@ Die drei Entwicklungs-Schalter gibt es für jedes offizielle Spiel von Gen 1 bis
 | Schalter | Standard | Was er tut |
 |---|---|---|
 | Static-Encounter | an | Static-Orte erscheinen im Tab Encounter und zählen für den Fortschritt. |
-| Freies Team (kein Nuzlocke) | aus | Für einen normalen Durchgang: Der Tab Team bekommt einen Knopf „Pokémon hinzufügen“. |
+| Freies Team (keine Nuzlocke) | aus | Für einen normalen Durchgang: Der Tab Team bekommt einen Knopf „Pokémon hinzufügen“. |
 | Kanto einschließen | an | Gold/Silber, HeartGold/SoulSilver und ihre Hacks: Der Run geht in Kanto weiter. |
 
 Infinite Fusion bringt vier eigene Schalter mit: siehe [Infinite Fusion](../fusion/).

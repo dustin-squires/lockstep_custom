@@ -140,9 +140,9 @@
       {
         "key": "solo",
         "title": "Allein genauso gut",
-        "text": "Ein klassischer Nuzlocke braucht keinen Partner. Wähle beim Anlegen Solo, und jede Ansicht ist für einen Spieler gemacht: Routen, Team, Box, Reise und Statistik.",
+        "text": "Eine klassische Nuzlocke braucht keinen Partner. Wähle beim Anlegen Solo, und jede Ansicht ist für einen Spieler gemacht: Routen, Team, Box, Reise und Statistik.",
         "checks": [
-          "Klassischer Nuzlocke für einen Spieler",
+          "Klassische Nuzlocke für einen Spieler",
           "Dieselben Clauses, Regelschalter und Level-Caps",
           "Solo- und SoulLink-Runs nebeneinander in einer Liste"
         ],

@@ -5,14 +5,14 @@ sidebar:
   order: 1
 ---
 
-Lockstep führt während des Spielens Buch über deinen Nuzlocke: welches Pokémon du wo gefangen hast, wer im Team ist, wer gestorben ist und welcher Kampf als Nächstes kommt. Bei einem SoulLink hat jeder Spieler den Run auf seinem eigenen Gerät offen und sieht die Änderungen der anderen live.
+Lockstep führt während des Spielens Buch über deine Nuzlocke: welches Pokémon du wo gefangen hast, wer im Team ist, wer gestorben ist und welcher Kampf als Nächstes kommt. Bei einem SoulLink hat jeder Spieler den Run auf seinem eigenen Gerät offen und sieht die Änderungen der anderen live.
 
 ## 1. Run anlegen
 
 Öffne Lockstep und wähle **Neuer Run**:
 
 - **Spiel.** Wähle es aus dem Raster der Cover. Ein Paket aus zwei Editionen (Rot/Blau, X/Y, Karmesin/Purpur) deckt beide ab.
-- **Modus.** *SoulLink* für zwei, drei oder vier Spieler, *Solo* für einen klassischen Nuzlocke. Beides steht fest, sobald der Run existiert.
+- **Modus.** *SoulLink* für zwei, drei oder vier Spieler, *Solo* für eine klassische Nuzlocke. Beides steht fest, sobald der Run existiert.
 - **Spieler.** Gib allen einen Namen; er ersetzt überall „Spieler 1“.
 - **Regeln.** Ein neuer Run übernimmt die Regeln des Runs, von dem aus du ihn anlegst, oder die Standardregeln. Jede Regel lässt sich später im Tab **Regeln** ändern.
 - **Randomizer?** Beantworte, ob du mit Randomizer spielst. Nur ein Run ohne Randomizer zeigt die wilden Pokémon jedes Orts und die Teams der Gegner, weil ein Randomizer beides verändert.

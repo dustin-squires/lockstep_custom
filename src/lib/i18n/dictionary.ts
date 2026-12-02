@@ -272,7 +272,7 @@ const de = {
     rules: {
       title: "Die Regeln erklärt",
       introTitle: "Die Regeln erklärt",
-      intro: "Ein Nuzlocke ist eine selbst auferlegte Herausforderung: Du fängst nur das erste Pokémon jeder Route, und ein besiegtes Pokémon gilt als tot. Alles Weitere sind Absprachen, die jede Gruppe anders trifft. Die App erzwingt keine davon – die Schalter legen nur fest, wovor sie warnt und was sie anzeigt.",
+      intro: "Eine Nuzlocke ist eine selbst auferlegte Herausforderung: Du fängst nur das erste Pokémon jeder Route, und ein besiegtes Pokémon gilt als tot. Alles Weitere sind Absprachen, die jede Gruppe anders trifft. Die App erzwingt keine davon – die Schalter legen nur fest, wovor sie warnt und was sie anzeigt.",
       summaryTitle: "Aktive Regeln",
       summary: "Dieses Etikett fasst zusammen, was in diesem Run gilt. Es folgt jedem Schalter darunter, so siehst du vor einem Kampf auf einen Blick, worauf ihr euch geeinigt habt.",
       catchingTitle: "Fangen & Clauses",
@@ -832,7 +832,7 @@ const de = {
     },
     toggles: {
       freeTeam: {
-        label: "Freies Team (kein Nuzlocke)",
+        label: "Freies Team (keine Nuzlocke)",
         description:
           "Für ganz normale Durchgänge: der Team-Tab bekommt einen „Pokémon hinzufügen“-Knopf, statt dass jedes Teammitglied über eine Route eingetragen werden muss. Der Encounter-Tab bleibt nutzbar.",
       },

@@ -1,11 +1,11 @@
 ---
 title: Nuzlocke-Grundregeln
-description: Die Regeln eines Nuzlocke, und was Lockstep davon für dich festhält.
+description: Die Regeln einer Nuzlocke, und was Lockstep davon für dich festhält.
 sidebar:
   order: 1
 ---
 
-Ein Nuzlocke ist eine selbst auferlegte Herausforderung für jedes Pokémon-Spiel. Ein offizielles Regelwerk gibt es nicht; jede Gruppe einigt sich selbst. Fast jeder Nuzlocke teilt die zwei Kernregeln, und die meisten nehmen ein paar der üblichen Zusätze dazu.
+Eine Nuzlocke ist eine selbst auferlegte Herausforderung für jedes Pokémon-Spiel. Ein offizielles Regelwerk gibt es nicht; jede Gruppe einigt sich selbst. Fast jede Nuzlocke teilt die zwei Kernregeln, und die meisten nehmen ein paar der üblichen Zusätze dazu.
 
 ## Die zwei Kernregeln
 

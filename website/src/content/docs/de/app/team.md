@@ -35,4 +35,4 @@ Der ganze Link wandert auf den Friedhof.
 
 ## Freies Team
 
-Mit der Regel **Freies Team (kein Nuzlocke)** bekommt der Tab einen Knopf „Pokémon hinzufügen“, für einen normalen Durchgang, der nur die Team-Werkzeuge will.
+Mit der Regel **Freies Team (keine Nuzlocke)** bekommt der Tab einen Knopf „Pokémon hinzufügen“, für einen normalen Durchgang, der nur die Team-Werkzeuge will.
