@@ -8,6 +8,7 @@ import { SHOTS, type ShotKey } from "../lib/shots";
 import { windowsDownload } from "../lib/release";
 import { strings, withVersion } from "../lib/i18n";
 import { SUPPORT_URL } from "../lib/support";
+import { gameGroups } from "../lib/games";
 
 interface Props {
   lang: string;
@@ -21,6 +22,8 @@ const video = Boolean(import.meta.env.PUBLIC_YOUTUBE_ID);
 
 const t = strings(lang).landing;
 const windowsLabel = withVersion(t.windows, windows.version);
+const games = gameGroups(lang, t.gameGen);
+const groupTitle = { official: t.games[0], romhack: t.games[1], fangame: t.games[2] };
 ---
 
 <div class="ls-landing not-content">
@@ -80,10 +83,23 @@ const windowsLabel = withVersion(t.windows, windows.version);
     <h2>{t.gamesTitle}</h2>
     <div class="ls-games-tray">
       {
-        t.games.map(([group, list]) => (
+        games.map((group) => (
           <div class="ls-game-row">
-            <h3>{group}</h3>
-            <p>{list}</p>
+            <h3>{groupTitle[group.kind]}</h3>
+            <dl>
+              {group.rows.map((row) => (
+                <div>
+                  <dt>{row.label}</dt>
+                  <dd>
+                    <ul>
+                      {row.games.map((game) => (
+                        <li>{game}</li>
+                      ))}
+                    </ul>
+                  </dd>
+                </div>
+              ))}
+            </dl>
           </div>
         ))
       }
@@ -292,16 +308,54 @@ const windowsLabel = withVersion(t.windows, windows.version);
     font-weight: 700;
     color: var(--sl-color-white);
   }
-  .ls-game-row p {
+  .ls-game-row dl {
     margin: 0;
+    display: grid;
+    gap: 0.6rem;
+  }
+  .ls-game-row dl > div {
+    display: grid;
+    grid-template-columns: 5.5rem 1fr;
+    gap: 0.75rem;
+    align-items: baseline;
+  }
+  .ls-game-row dt {
+    font-family: var(--sl-font-mono);
+    font-size: 0.85rem;
+    color: var(--sl-color-gray-3);
+    white-space: nowrap;
+  }
+  .ls-game-row dd {
+    margin: 0;
+  }
+  .ls-game-row ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+  .ls-game-row li {
+    margin: 0;
+    padding: 0.15rem 0.6rem;
+    border: 1px solid var(--sl-color-gray-5);
+    border-radius: 999px;
     color: var(--sl-color-gray-2);
-    line-height: 1.6;
-    max-width: 70ch;
+    font-size: 0.92rem;
+    line-height: 1.5;
   }
   @media (max-width: 40rem) {
     .ls-game-row {
       grid-template-columns: 1fr;
       gap: 0.35rem;
+    }
+    .ls-game-row {
+      gap: 0.75rem;
+    }
+    .ls-game-row dl > div {
+      grid-template-columns: 1fr;
+      gap: 0.3rem;
     }
   }
 

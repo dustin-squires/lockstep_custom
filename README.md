@@ -231,19 +231,35 @@ npm start
 
 ## Supported games
 
+### Main series
+
+Every main series game, the remakes included. A pack of two versions covers both. Brilliant Diamond / Shining Pearl has no TM list: the data source has none for it.
+
 | Generation | Games |
 | --- | --- |
 | 1 | Red / Blue, Yellow |
-| 2 | Gold / Silver / Crystal |
+| 2 | Gold, Silver, Crystal |
 | 3 | Ruby, Sapphire, FireRed / LeafGreen, Emerald |
 | 4 | Diamond / Pearl, Platinum, HeartGold, SoulSilver |
 | 5 | Black, White, Black 2 / White 2 |
 | 6 | X / Y, Omega Ruby, Alpha Sapphire |
 | 7 | Sun, Moon, Ultra Sun, Ultra Moon |
-| 8 | Sword, Shield, Brilliant Diamond / Shining Pearl (no TM list: the data source has none for it) |
+| 8 | Sword, Shield, Brilliant Diamond / Shining Pearl |
 | 9 | Scarlet / Violet |
-| Fan game | [Pokémon Infinite Fusion](#pokémon-infinite-fusion) (Classic and Remix), with fusions and the game's own data |
-| ROM hacks | Radical Red, Unbound, Run & Bun, Renegade Platinum, Platinum Kaizo, Sacred Gold, Storm Silver, Blaze Black, Volt White, Blaze Black 2 / Volt White 2 Redux, Emerald Kaizo, Inclement Emerald, Rising Ruby, Sinking Sapphire, Blazing Emerald (v1.5.1 and v1.6), Glazed, Blazed Glazed, New Generations, with each hack's own stats, types and moves, Pokémon up to Gen 9 and regional forms; named in English, as in the game |
+
+### ROM hacks
+
+Each with its own stats, types and moves, Pokémon up to Gen 9 and regional forms, and named in English, as in the game.
+
+| Console | Games |
+| --- | --- |
+| GBA | Emerald Kaizo, Inclement Emerald, Blazed Glazed, Glazed, New Generations, Radical Red, Unbound, Run & Bun, Blazing Emerald v1.5.1, Blazing Emerald v1.6 |
+| DS | Platinum Kaizo, Renegade Platinum, Sacred Gold, Storm Silver, Blaze Black, Volt White, Blaze Black 2 / Volt White 2 Redux, Blaze Black 2 / Volt White 2 Redux v1.4.1 |
+| 3DS | Rising Ruby, Sinking Sapphire |
+
+### Fan games
+
+- **[Pokémon Infinite Fusion](#pokémon-infinite-fusion)**, Classic and Remix, with fusions and the game's own data.
 
 Found a wrong route or name? Corrections are welcome as an issue.
 

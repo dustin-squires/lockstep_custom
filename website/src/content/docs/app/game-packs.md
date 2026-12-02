@@ -9,11 +9,37 @@ Each run plays one **game pack**: the game's places in playing order, its boss f
 
 ## Included
 
-- **Every main series game** from Red/Blue/Yellow to Scarlet/Violet, including the remakes. A pack of two versions covers both.
-- **ROM hacks**, among them Radical Red, Unbound, Emerald Kaizo, Platinum Kaizo, Renegade Platinum, Sacred Gold, Storm Silver, Run & Bun, Inclement Emerald, Blaze Black and Blazing Emerald.
+### Main series
+
+Every main series game, the remakes included. A pack of two versions covers both.
+
+| Generation | Games |
+| --- | --- |
+| 1 | Red / Blue, Yellow |
+| 2 | Gold, Silver, Crystal |
+| 3 | Ruby, Sapphire, FireRed / LeafGreen, Emerald |
+| 4 | Diamond / Pearl, Platinum, HeartGold, SoulSilver |
+| 5 | Black, White, Black 2 / White 2 |
+| 6 | X / Y, Omega Ruby, Alpha Sapphire |
+| 7 | Sun, Moon, Ultra Sun, Ultra Moon |
+| 8 | Sword, Shield, Brilliant Diamond / Shining Pearl |
+| 9 | Scarlet / Violet |
+
+### ROM hacks
+
+Under their English names, as in the game.
+
+| Console | Games |
+| --- | --- |
+| GBA | Emerald Kaizo, Inclement Emerald, Blazed Glazed, Glazed, New Generations, Radical Red, Unbound, Run & Bun, Blazing Emerald v1.5.1, Blazing Emerald v1.6 |
+| DS | Platinum Kaizo, Renegade Platinum, Sacred Gold, Storm Silver, Blaze Black, Volt White, Blaze Black 2 / Volt White 2 Redux, Blaze Black 2 / Volt White 2 Redux v1.4.1 |
+| 3DS | Rising Ruby, Sinking Sapphire |
+
+### Fan games
+
 - **Pokémon Infinite Fusion**, Classic and Remix.
 
-The full list is in the [README](https://github.com/smiei/lockstep#supported-games). Route lists, level caps and each hack's species, moves and evolutions were checked against the games' own data.
+Route lists, level caps and each hack's species, moves and evolutions were checked against the games' own data.
 
 ## Your own game
 

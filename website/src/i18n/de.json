@@ -319,19 +319,11 @@
     "videoTitle": "Ein Run in zwei Minuten",
     "gamesTitle": "Dein Spiel ist schon da",
     "games": [
-      [
-        "Hauptreihe",
-        "Rot/Blau, Gelb, Gold/Silber, Kristall, Rubin, Saphir, Feuerrot/Blattgrün, Smaragd, Diamant/Perl, Platin, HeartGold, SoulSilver, Schwarz, Weiß, Schwarz 2/Weiß 2, X/Y, Omega Rubin, Alpha Saphir, Sonne, Mond, Ultrasonne, Ultramond, Schwert, Schild, Strahlender Diamant/Leuchtende Perle, Karmesin/Purpur"
-      ],
-      [
-        "ROM-Hacks",
-        "Radical Red, Unbound, Run & Bun, Emerald Kaizo, Inclement Emerald, Platinum Kaizo, Renegade Platinum, Sacred Gold, Storm Silver, Blaze Black, Volt White und mehr"
-      ],
-      [
-        "Fangames",
-        "Pokémon Infinite Fusion, Classic und Remix, mit SoulLink-Regeln für Fusionen"
-      ]
+      "Hauptreihe",
+      "ROM-Hacks",
+      "Fangames"
     ],
+    "gameGen": "Gen. {n}",
     "closeTitle": "Kostenlos, und deins",
     "closeText": "Lockstep läuft auf deinem eigenen Rechner: als Windows-App, als Docker-Container (auch auf Unraid), mit Pinokio oder mit Node.js. Deine Runs bleiben bei dir. Open Source unter der GNU AGPL v3, ein nicht-kommerzielles Fanprojekt.",
     "docker": "Mit Docker installieren",

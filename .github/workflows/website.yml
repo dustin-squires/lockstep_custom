@@ -19,7 +19,7 @@ name: Website
 on:
   push:
     branches: [master]
-    paths: ["website/**", ".github/workflows/website.yml"]
+    paths: ["website/**", "data/games/*/game.json", ".github/workflows/website.yml"]
   # After every Windows app build (each published release attaches a new setup),
   # so the Windows download button links the new version once it exists
   workflow_run:

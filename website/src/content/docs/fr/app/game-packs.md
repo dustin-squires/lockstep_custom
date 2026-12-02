@@ -9,11 +9,37 @@ Chaque run joue un **pack de jeu** : les lieux du jeu dans l’ordre de progress
 
 ## Inclus
 
-- **Tous les jeux de la série principale**, de Rouge/Bleu/Jaune à Écarlate/Violet, remakes compris. Un pack de deux versions couvre les deux.
-- **Des ROM hacks**, parmi lesquels Radical Red, Unbound, Emerald Kaizo, Platinum Kaizo, Renegade Platinum, Sacred Gold, Storm Silver, Run & Bun, Inclement Emerald, Blaze Black et Blazing Emerald.
+### Série principale
+
+Tous les jeux de la série principale, remakes compris. Un pack de deux versions couvre les deux.
+
+| Génération | Jeux |
+| --- | --- |
+| 1 | Rouge / Bleu, Jaune |
+| 2 | Version Or, Version Argent, Cristal |
+| 3 | Rubis, Saphir, Rouge Feu / Vert Feuille, Émeraude |
+| 4 | Diamant / Perle, Platine, Version Or HeartGold, Version Argent SoulSilver |
+| 5 | Noire, Blanche, Noire 2 / Blanche 2 |
+| 6 | X / Y, Rubis Oméga, Saphir Alpha |
+| 7 | Soleil, Lune, Ultra-Soleil, Ultra-Lune |
+| 8 | Épée, Bouclier, Diamant Étincelant / Perle Scintillante |
+| 9 | Écarlate / Violet |
+
+### ROM hacks
+
+Sous leur nom anglais, comme dans le jeu.
+
+| Console | Jeux |
+| --- | --- |
+| GBA | Emerald Kaizo, Inclement Emerald, Blazed Glazed, Glazed, New Generations, Radical Red, Unbound, Run & Bun, Blazing Emerald v1.5.1, Blazing Emerald v1.6 |
+| DS | Platinum Kaizo, Renegade Platinum, Sacred Gold, Storm Silver, Blaze Black, Volt White, Blaze Black 2 / Volt White 2 Redux, Blaze Black 2 / Volt White 2 Redux v1.4.1 |
+| 3DS | Rising Ruby, Sinking Sapphire |
+
+### Jeux de fans
+
 - **Pokémon Infinite Fusion**, Classic et Remix.
 
-La liste complète se trouve dans le [README](https://github.com/smiei/lockstep#supported-games). Les listes de routes, les level caps ainsi que les espèces, capacités et évolutions de chaque hack ont été vérifiés directement sur les données des jeux.
+Les listes de routes, les level caps ainsi que les espèces, capacités et évolutions de chaque hack ont été vérifiés directement sur les données des jeux.
 
 ## Ton propre jeu
 
