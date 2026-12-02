@@ -32,6 +32,7 @@ import { shellColorBootScript } from "@/lib/shellColor";
 import { railBootScript } from "@/lib/railCollapsed";
 import { RailCollapseButton, RailExpandButton } from "@/components/RailToggle";
 import { runtimeConfigFromEnv, runtimeConfigScript } from "@/lib/runtimeConfig";
+import Script from "next/script";
 import { getViewer, isLockedOut } from "@/lib/auth";
 import { ACCOUNTS_ENV, accountsForcedByEnv } from "@/lib/accountRules";
 import { AccountGate } from "@/components/AccountGate";
@@ -305,6 +306,12 @@ export default async function RootLayout({
               </>
               )}
               <ServiceWorkerRegistrar />
+              {/* Vercel Web Analytics, public instance on Vercel only: counts page
+                  views without cookies or stored IP addresses. Vercel serves
+                  the script itself once Analytics is switched on for the project. */}
+              {IS_PUBLIC_INSTANCE && process.env.VERCEL === "1" && (
+                <Script src="/_vercel/insights/script.js" strategy="afterInteractive" />
+              )}
               {/* Watches a Cloudflare Access session, which only a private
                   instance sits behind. */}
               {!IS_PUBLIC_INSTANCE && <SessionWatch />}

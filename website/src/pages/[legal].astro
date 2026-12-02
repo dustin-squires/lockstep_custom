@@ -2,9 +2,9 @@
 // Impressum and Datenschutzerklärung, built only when the operator's details
 // are configured (src/lib/legal.ts). German is the binding text; an English
 // line introduces each page, and the privacy policy follows in English too. Drafted for this static site: GitHub Pages
-// hosting, no cookies, no tracking, YouTube only after a click.
+// hosting, no cookies, an optional cookieless page-view counter (GoatCounter), YouTube only after a click.
 import StarlightPage from "@astrojs/starlight/components/StarlightPage.astro";
-import { LEGAL, HAS_VIDEO, DEMO_HOST } from "../lib/legal";
+import { LEGAL, HAS_VIDEO, HAS_COUNTER, DEMO_HOST } from "../lib/legal";
 
 export function getStaticPaths() {
   if (!LEGAL) return [];
@@ -13,12 +13,14 @@ export function getStaticPaths() {
 const { legal } = Astro.params;
 const c = LEGAL!;
 const imprint = legal === "impressum";
-// Section numbers of the privacy policy: the video and the demo sections only
-// exist while their repository variables are set
-const videoNo = HAS_VIDEO ? 4 : 0;
-const demoNo = DEMO_HOST ? (HAS_VIDEO ? 5 : 4) : 0;
-const linksNo = 4 + Number(HAS_VIDEO) + Number(Boolean(DEMO_HOST));
-const rightsNo = linksNo + 1;
+// Section numbers of the privacy policy: the counter, video and demo sections
+// only exist while their repository variables are set
+let next = 4;
+const counterNo = HAS_COUNTER ? next++ : 0;
+const videoNo = HAS_VIDEO ? next++ : 0;
+const demoNo = DEMO_HOST ? next++ : 0;
+const linksNo = next++;
+const rightsNo = next;
 ---
 
 <StarlightPage frontmatter={{ title: imprint ? "Impressum" : "Datenschutzerklärung", template: "splash", pagefind: false }}>
@@ -50,7 +52,7 @@ const rightsNo = linksNo + 1;
       <>
         <p>
           <em>
-            Privacy policy under the GDPR. This website sets no cookies and uses no tracking. <a href="#english">English version below.</a>
+            Privacy policy under the GDPR. This website sets no cookies{HAS_COUNTER ? " and counts page views without storing IP addresses" : " and uses no tracking"}. <a href="#english">English version below.</a>
           </em>
         </p>
         <h2>1. Verantwortlicher</h2>
@@ -74,13 +76,27 @@ const rightsNo = linksNo + 1;
           Privacy Framework zertifiziert. Die Screenshots der App und die Pokémon-Bilder der Startseite werden ebenfalls von GitHub geladen (github.com, raw.githubusercontent.com). Näheres:{" "}
           <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>.
         </p>
-        <h2>3. Keine Cookies, kein Tracking</h2>
+        <h2>3. Keine Cookies{HAS_COUNTER ? "" : ", kein Tracking"}</h2>
         <p>
-          Diese Website setzt keine Cookies und verwendet keine Analyse- oder Werbedienste. Schriften und die Suche werden von dieser
+          Diese Website setzt keine Cookies und verwendet {HAS_COUNTER ? "keine Werbedienste" : "keine Analyse- oder Werbedienste"}. Schriften und die Suche werden von dieser
           Website selbst ausgeliefert. Im Speicher deines Browsers (localStorage) werden nur die von dir gewählte Sprache und das
           Farbschema abgelegt, damit die Seite sie beim nächsten Besuch beibehält. Diese Angaben verlassen dein Gerät nicht
           (§ 25 Abs. 2 Nr. 2 TDDDG).
         </p>
+        {HAS_COUNTER && (
+          <>
+            <h2>{counterNo}. Zählung der Seitenaufrufe</h2>
+            <p>
+              Um zu sehen, wie oft die Seiten aufgerufen werden, nutzt diese Website GoatCounter (goatcounter.com). Dein Browser lädt
+              dazu ein kleines Skript von gc.zgo.at und meldet GoatCounter die aufgerufene Seite, die Seite, von der du kommst
+              (Referrer), Browser, Betriebssystem und Bildschirmgröße; das Land wird aus der IP-Adresse abgeleitet. GoatCounter setzt
+              keine Cookies und speichert keine IP-Adressen; um Besuche zu unterscheiden, bildet es einen Hash, der nach kurzer Zeit
+              verworfen wird. Gezählt werden nur Summen, kein Profil einzelner Besucher. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f
+              DSGVO (berechtigtes Interesse daran, die Reichweite der Website zu kennen). Näheres:{" "}
+              <a href="https://www.goatcounter.com/help/privacy">Datenschutzerklärung von GoatCounter</a>.
+            </p>
+          </>
+        )}
         {HAS_VIDEO && (
           <>
             <h2>{videoNo}. YouTube-Video</h2>
@@ -115,7 +131,13 @@ const rightsNo = linksNo + 1;
               <li>
                 <strong>Cookies und Speicher im Browser:</strong> ein technisch notwendiges Cookie mit den zuletzt geöffneten Runs
                 (<code>nuzlocke_runs</code>, bis zu 400 Tage) und eines mit der gewählten Sprache; Einstellungen wie Farbschema,
-                Größe und deine Bild-Entscheidung im localStorage (§ 25 Abs. 2 Nr. 2 TDDDG). Kein Tracking, keine Konten.
+                Größe und deine Bild-Entscheidung im localStorage (§ 25 Abs. 2 Nr. 2 TDDDG). Keine Konten.
+              </li>
+              <li>
+                <strong>Zählung der Seitenaufrufe:</strong> Vercel Web Analytics zählt Seitenaufrufe (Seite, Herkunftsseite, Browser,
+                Betriebssystem, Gerätetyp, Land) ohne Cookies und ohne IP-Adressen zu speichern; Besuche werden über einen Hash
+                unterschieden, der nach 24 Stunden verworfen wird (Art. 6 Abs. 1 lit. f DSGVO). Näheres:{" "}
+                <a href="https://vercel.com/docs/analytics/privacy-policy">Vercel Web Analytics und Datenschutz</a>.
               </li>
               <li>
                 <strong>Bilder anderer Anbieter, nur nach deiner Zustimmung:</strong> Pokémon-Bilder und Spiele-Cover von GitHub
@@ -165,12 +187,25 @@ const rightsNo = linksNo + 1;
           pictures on the start page are loaded from GitHub as well (github.com, raw.githubusercontent.com). Details:{" "}
           <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>.
         </p>
-        <h3>3. No cookies, no tracking</h3>
+        <h3>3. No cookies{HAS_COUNTER ? "" : ", no tracking"}</h3>
         <p>
-          This website sets no cookies and uses no analytics or advertising services. Fonts and the search are served by this website
+          This website sets no cookies and uses {HAS_COUNTER ? "no advertising services" : "no analytics or advertising services"}. Fonts and the search are served by this website
           itself. Your browser's storage (localStorage) keeps only the language and colour scheme you chose, so the site remembers them on
           your next visit. This never leaves your device (§ 25(2) no. 2 TDDDG).
         </p>
+        {HAS_COUNTER && (
+          <>
+            <h3>{counterNo}. Counting page views</h3>
+            <p>
+              To see how often its pages are opened, this website uses GoatCounter (goatcounter.com). Your browser loads a small script
+              from gc.zgo.at and reports to GoatCounter the page opened, the page you came from (referrer), browser, operating system and
+              screen size; the country is derived from the IP address. GoatCounter sets no cookies and stores no IP addresses; to tell
+              visits apart it builds a hash that is discarded after a short time. Only totals are counted, no profile of any visitor. The
+              legal basis is Art. 6(1)(f) GDPR (legitimate interest in knowing the website's reach). Details:{" "}
+              <a href="https://www.goatcounter.com/help/privacy">GoatCounter's privacy policy</a>.
+            </p>
+          </>
+        )}
         {HAS_VIDEO && (
           <>
             <h3>{videoNo}. YouTube video</h3>
@@ -203,7 +238,13 @@ const rightsNo = linksNo + 1;
               <li>
                 <strong>Cookies and browser storage:</strong> one technically necessary cookie listing the runs you opened last
                 (<code>nuzlocke_runs</code>, up to 400 days) and one with your language; settings such as colour scheme, size and your
-                image choice in localStorage (§ 25(2) no. 2 TDDDG). No tracking, no accounts.
+                image choice in localStorage (§ 25(2) no. 2 TDDDG). No accounts.
+              </li>
+              <li>
+                <strong>Counting page views:</strong> Vercel Web Analytics counts page views (page, referrer, browser, operating
+                system, device type, country) without cookies and without storing IP addresses; visits are told apart by a hash that
+                is discarded after 24 hours (Art. 6(1)(f) GDPR). Details:{" "}
+                <a href="https://vercel.com/docs/analytics/privacy-policy">Vercel Web Analytics and privacy</a>.
               </li>
               <li>
                 <strong>Images from other providers, only after you agree:</strong> Pokémon pictures and game covers from GitHub

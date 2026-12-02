@@ -163,6 +163,13 @@ All of them were consulted for facts (names, numbers); no text or images were co
 | [Wikipedia](https://en.wikipedia.org/) | Covers of Sword/Shield, Brilliant Diamond/Shining Pearl and Scarlet/Violet (the infobox image of each article) | As above, via `upload.wikimedia.org` | Non-free images © Nintendo / Creatures Inc. / GAME FREAK inc. / The Pokémon Company, hosted by Wikipedia under its non-free content policy |
 | [Pokémon Showdown](https://play.pokemonshowdown.com/) | Boss trainer pictures | Self-hosted: downloaded once by `scripts/download-trainers.mjs` onto the user's own machine (never into the repo or image, never over the user's own files, off with `TRAINER_SPRITES=off`). Public instance: linked after the visitor agrees | © Nintendo / Creatures Inc. / GAME FREAK inc. / The Pokémon Company; hosted by Pokémon Showdown |
 
+## Services loaded at runtime (operator's deployments only)
+
+| Service | Used for | How it is loaded | Terms |
+| --- | --- | --- | --- |
+| [GoatCounter](https://www.goatcounter.com/) | Counting the website's page views (no cookies, no stored IP addresses) | The website loads `https://gc.zgo.at/count.js` only while the repository variable `GOATCOUNTER_CODE` is set | Service under [GoatCounter's terms](https://www.goatcounter.com/help/terms) and [privacy policy](https://www.goatcounter.com/help/privacy) |
+| [Vercel Web Analytics](https://vercel.com/docs/analytics) | Counting the public instance's page views (no cookies, no stored IP addresses) | `src/app/layout.tsx` loads `/_vercel/insights/script.js` only on a public instance running on Vercel; self-hosted instances never load it | Service under [Vercel's terms](https://vercel.com/legal/terms) and [privacy policy](https://vercel.com/legal/privacy-policy) |
+
 ## Bundled with the Windows app
 
 | Component | Used for | License |

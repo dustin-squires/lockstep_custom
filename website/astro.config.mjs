@@ -15,6 +15,10 @@ const words = Object.fromEntries(
     .map((file) => [file.slice(0, -5), JSON.parse(fs.readFileSync(new URL(`./src/i18n/${file}`, import.meta.url), "utf-8"))]),
 );
 const others = Object.keys(words).filter((lang) => lang !== "en");
+// GoatCounter (repository variable GOATCOUNTER_CODE): counts page views without
+// cookies and without storing IP addresses. Unset: no counter at all.
+const goatcounter = (process.env.PUBLIC_GOATCOUNTER_CODE ?? "").trim();
+if (goatcounter && !/^[a-z0-9-]+$/.test(goatcounter)) throw new Error("GOATCOUNTER_CODE: letters, digits and dashes only");
 
 const group = (key) => ({
   label: words.en.sidebar[key],
@@ -62,6 +66,9 @@ export default defineConfig({
       // of it) is remembered and wins over the browser's on later visits, so
       // choosing English in the language menu is never undone.
       head: [
+        ...(goatcounter
+          ? [{ tag: "script", attrs: { "data-goatcounter": `https://${goatcounter}.goatcounter.com/count`, async: true, src: "https://gc.zgo.at/count.js" } }]
+          : []),
         {
           tag: "script",
           content: `(() => {
