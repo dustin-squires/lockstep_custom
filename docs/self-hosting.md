@@ -4,7 +4,7 @@
 
 The tracker is one small web server with a SQLite database. Run it wherever suits you, then open it from any browser on your network. Your phone, a friend's laptop and the PC next to the game can all have the same run open; changes show up on every device live.
 
-To try Lockstep without installing anything, there is an experimental public instance at [lockstep-demo.vercel.app](https://lockstep-demo.vercel.app/) ([what is different online](https://smiei.github.io/lockstep/start/online/)). For real runs, install it as described here.
+To try Lockstep without installing anything, there is an experimental public instance at [try-lockstep.vercel.app](https://try-lockstep.vercel.app/) ([what is different online](https://smiei.github.io/lockstep/start/online/)). For real runs, install it as described here.
 
 - [Windows app](#windows-app) — one download for a Windows PC, runs in the system tray
 - [Docker](#docker) — recommended for home servers (Unraid, Synology, a Raspberry Pi, any Linux box)

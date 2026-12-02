@@ -19,7 +19,7 @@ Nein. Einer betreibt Lockstep; alle anderen öffnen den Link des Runs im Browser
 
 ## Geht es auch ohne Installation?
 
-Ja. [lockstep-demo.vercel.app](https://lockstep-demo.vercel.app/) ist ein öffentliches Lockstep für alle: Run anlegen und den Link teilen. Es ist ein Experiment, gut zum Ausprobieren; für deine echten Runs installiere Lockstep selbst. Auto-Tracking aus dem Spiel und eigene Spiele importieren gehen nur mit einer eigenen Installation. Siehe [Online nutzen](../../start/online/).
+Ja. [try-lockstep.vercel.app](https://try-lockstep.vercel.app/) ist ein öffentliches Lockstep für alle: Run anlegen und den Link teilen. Es ist ein Experiment, gut zum Ausprobieren; für deine echten Runs installiere Lockstep selbst. Auto-Tracking aus dem Spiel und eigene Spiele importieren gehen nur mit einer eigenen Installation. Siehe [Online nutzen](../../start/online/).
 
 ## Geht es auf dem Handy?
 

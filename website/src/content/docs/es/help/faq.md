@@ -19,7 +19,7 @@ No. Una persona ejecuta Lockstep y los demás abren el enlace del run en un nave
 
 ## ¿Puedo usarlo sin instalar nada?
 
-Sí. [lockstep-demo.vercel.app](https://lockstep-demo.vercel.app/) es un Lockstep público para todos: crea un run y comparte su enlace. Es un experimento, bueno para probar; para tus runs de verdad, instala Lockstep tú mismo. El seguimiento automático desde el juego y la importación de tus propios juegos necesitan tu propia instalación. Ver [Usarlo en línea](../../start/online/).
+Sí. [try-lockstep.vercel.app](https://try-lockstep.vercel.app/) es un Lockstep público para todos: crea un run y comparte su enlace. Es un experimento, bueno para probar; para tus runs de verdad, instala Lockstep tú mismo. El seguimiento automático desde el juego y la importación de tus propios juegos necesitan tu propia instalación. Ver [Usarlo en línea](../../start/online/).
 
 ## ¿Puedo usarlo en el móvil?
 

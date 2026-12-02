@@ -5,13 +5,13 @@ sidebar:
   order: 3
 ---
 
-Kein Rechner zu Hause, auf dem es laufen kann? Unter **[lockstep-demo.vercel.app](https://lockstep-demo.vercel.app/)** gibt es ein öffentliches Lockstep. Öffnen, einen Run anlegen und den Link an deine Gruppe schicken. Installieren musst du nichts.
+Kein Rechner zu Hause, auf dem es laufen kann? Unter **[try-lockstep.vercel.app](https://try-lockstep.vercel.app/)** gibt es ein öffentliches Lockstep. Öffnen, einen Run anlegen und den Link an deine Gruppe schicken. Installieren musst du nichts.
 
 :::caution[Ein Experiment]
 Die öffentliche Instanz ist ein Experiment. Sie läuft auf kostenlosem Hosting, kann langsam sein, kann pausieren, wenn das Gratis-Kontingent des Monats aufgebraucht ist, und kann sich ändern oder zurückgesetzt werden. Zum Ausprobieren ist sie gut. **Für deine echten Runs installiere Lockstep bei dir**: Deine Daten bleiben bei dir, und alles funktioniert.
 :::
 
-Zum Umschauen gibt dir **[die Demo](https://lockstep-demo.vercel.app/demo)** eine eigene Kopie eines Beispielruns (Feuerrot, Radical Red oder Infinite Fusion), die nach etwa einem Tag gelöscht wird.
+Zum Umschauen gibt dir **[die Demo](https://try-lockstep.vercel.app/demo)** eine eigene Kopie eines Beispielruns (Feuerrot, Radical Red oder Infinite Fusion), die nach etwa einem Tag gelöscht wird.
 
 ## So funktioniert es
 

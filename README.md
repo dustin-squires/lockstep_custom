@@ -10,9 +10,9 @@
 <p align="center">
   <a href="https://smiei.github.io/lockstep/"><img alt="Website and guide" src="https://img.shields.io/badge/Website_%26_guide-0f3d30?style=for-the-badge" height="34"></a>
   &nbsp;
-  <a href="https://lockstep-demo.vercel.app/"><img alt="Try it online (experimental)" src="https://img.shields.io/badge/Try_it_online-experimental-2e7d4f?style=for-the-badge" height="34"></a>
+  <a href="https://try-lockstep.vercel.app/"><img alt="Try it online (experimental)" src="https://img.shields.io/badge/Try_it_online-experimental-2e7d4f?style=for-the-badge" height="34"></a>
   &nbsp;
-  <a href="https://lockstep-demo.vercel.app/demo"><img alt="Try the demo" src="https://img.shields.io/badge/Try_the_demo-3f9a76?style=for-the-badge" height="34"></a>
+  <a href="https://try-lockstep.vercel.app/demo"><img alt="Try the demo" src="https://img.shields.io/badge/Try_the_demo-3f9a76?style=for-the-badge" height="34"></a>
   &nbsp;
   <a href="https://buymeacoffee.com/smiei"><img alt="Buy me a coffee" src="https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" height="34"></a>
 </p>
@@ -177,7 +177,7 @@ Details: [features](docs/features.md#pokémon-infinite-fusion).
 
 Pick whatever fits you best. All four give you the same app at `http://localhost:3000`, or at your server's address.
 
-**Just want to try it?** The public Lockstep at **[lockstep-demo.vercel.app](https://lockstep-demo.vercel.app/)** needs no install: create a run and share its link, or start [the demo](https://lockstep-demo.vercel.app/demo) with an example run. It is an **experiment** on free hosting: it can be slow, pause or be reset, and auto-tracking, your own games, rule presets and accounts are missing ([what is different online](https://smiei.github.io/lockstep/start/online/)). **For your real runs, install Lockstep** with one of the four ways below.
+**Just want to try it?** The public Lockstep at **[try-lockstep.vercel.app](https://try-lockstep.vercel.app/)** needs no install: create a run and share its link, or start [the demo](https://try-lockstep.vercel.app/demo) with an example run. It is an **experiment** on free hosting: it can be slow, pause or be reset, and auto-tracking, your own games, rule presets and accounts are missing ([what is different online](https://smiei.github.io/lockstep/start/online/)). **For your real runs, install Lockstep** with one of the four ways below.
 
 ### Windows app (one download)
 
