@@ -3,11 +3,15 @@ description: An idea for something the app should do, or do differently.
 title: "[Feature] "
 labels: ["enhancement"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the idea! Maybe it already exists: the [guide](https://smiei.github.io/lockstep/) explains every tab and rule switch.
   - type: textarea
     id: problem
     attributes:
       label: What would you like to do?
-      description: The situation in your run where the app is in the way or leaves you alone.
+      description: The situation in your run where the app is in the way or leaves you alone. This is the most important part.
       placeholder: 'We play with a rule that every player may revive one Pokémon per run, and there is no place to track that.'
     validations:
       required: true
@@ -15,7 +19,7 @@ body:
     id: idea
     attributes:
       label: Your idea
-      description: How it could look or work. Optional - the situation above is the important part.
+      description: How it could look or work. Optional. A sketch or a screenshot from another tool is welcome.
   - type: dropdown
     id: mode
     attributes:
@@ -24,8 +28,29 @@ body:
         - SoulLink
         - Solo
         - Both
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of the app?
+      options:
+        - Tracking the run (Encounter, Team, Journey)
+        - Battle & Catch
+        - Rules and clauses
+        - Overview and statistics
+        - Auto-tracking from the game
+        - Stream overlay
+        - Games and game packs
+        - Installing, accounts and settings
+        - Something new
   - type: input
     id: version
     attributes:
       label: App version
-      description: Settings (the gear) → About. The link in the app fills this in.
+      description: Settings (the gear) → About. The "Suggest a feature" link in the app fills this in.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send
+      options:
+        - label: I searched the existing issues and this idea is not there yet.
+          required: true

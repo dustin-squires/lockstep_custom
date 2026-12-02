@@ -1,13 +1,17 @@
 name: Report a data mistake
-description: A wrong or missing route, a wrong route order, a wrong level cap or a mistranslated name.
+description: A wrong or missing route, route order, level cap, wild Pokémon, trainer team or name.
 title: "[Data] "
 labels: ["data"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks! Some gaps are known and listed in [known limitations](https://github.com/smiei/lockstep/blob/master/docs/known-limitations.md), for example the newest games' route trainers. Wild Pokémon, trainers and opponent teams are only shown for runs that play **without a randomizer**.
   - type: input
     id: game
     attributes:
       label: Game
-      description: As shown in the app, e.g. "Gold / Silver / Crystal".
+      description: As shown in the app, e.g. "HeartGold" or "Radical Red".
     validations:
       required: true
   - type: dropdown
@@ -15,21 +19,33 @@ body:
     attributes:
       label: What is wrong?
       options:
-        - Route missing or extra
+        - A route or place is missing or extra
         - Route order
-        - Place or route name
-        - Level cap or boss
+        - Level cap or boss fight
+        - Wild Pokémon of a route ("Found here")
+        - Trainers of a route or their teams
+        - The opponent's team on the Journey
+        - Evolutions, moves, stats or types (ROM hack)
+        - Catch rate, ball or catch chance
+        - Name of a Pokémon, place, trainer or item
         - Translation of the interface
         - Something else
     validations:
       required: true
+  - type: input
+    id: where
+    attributes:
+      label: Route or fight
+      description: Where in the game, as named in the app.
+      placeholder: 'Route 30 / Falkner'
   - type: dropdown
     id: language
     attributes:
-      label: Language
+      label: App language
+      description: Only matters for names and translations.
       options:
-        - German
         - English
+        - German
         - French
         - Spanish
         - Italian
@@ -37,6 +53,7 @@ body:
     id: details
     attributes:
       label: What is shown, and what is right?
+      description: A screenshot of the app helps.
       placeholder: 'Route 46 is listed before Route 29, but you reach Route 29 first.'
     validations:
       required: true
@@ -44,4 +61,4 @@ body:
     id: source
     attributes:
       label: Source
-      description: Where the correct value comes from (the game itself, Bulbapedia, PokéWiki ...).
+      description: Where the correct value comes from (the game itself, the hack's own documentation, a wiki ...). Version numbers matter for ROM hacks.

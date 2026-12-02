@@ -6,8 +6,9 @@ body:
   - type: markdown
     attributes:
       value: |
-        A game pack is small: the routes in play order and the boss fights with their level caps. No encounter tables are needed.
-        See [docs/game-packs.md](https://github.com/smiei/lockstep/blob/master/docs/game-packs.md). With a plain text list you can build the pack yourself (`npm run pack -- from-text`).
+        First check the [list of supported games](https://github.com/smiei/lockstep#supported-games); a new version of a hack that is already there is welcome too.
+
+        A game pack is small: the places in playing order and the boss fights with their level caps. Lists of wild Pokémon and trainers are optional. See [docs/game-packs.md](https://github.com/smiei/lockstep/blob/master/docs/game-packs.md). From a plain text list you can build the pack yourself (`npm run pack -- from-text`), and **New Run → Import your own game** lets you play it right away, without waiting for this issue.
   - type: input
     id: game
     attributes:
@@ -26,6 +27,11 @@ body:
     validations:
       required: true
   - type: input
+    id: link
+    attributes:
+      label: Where the game is published
+      description: The hack's homepage, forum thread or repository (no download links to game files).
+  - type: input
     id: base
     attributes:
       label: Base game and mechanics
@@ -34,7 +40,7 @@ body:
     id: sources
     attributes:
       label: Data sources
-      description: Where route lists and level caps can be found (official docs, spreadsheets, wikis). Please say if a source has a license.
+      description: Where route lists and level caps can be found (the hack's own documents, spreadsheets, wikis). Please say if a source has a license.
   - type: textarea
     id: data
     attributes:
@@ -47,3 +53,5 @@ body:
       label: Can you help?
       options:
         - label: I can collect or check the route list and level caps.
+        - label: I can build the pack file.
+        - label: I can test it while playing the game.

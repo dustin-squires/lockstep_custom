@@ -3,11 +3,17 @@ description: Something in the app does not work, looks broken or behaves differe
 title: "[Bug] "
 labels: ["bug"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Two quick things first:
+        - Many setup questions are answered in the [guide and FAQ](https://smiei.github.io/lockstep/help/faq/).
+        - **Don't paste private links:** a run's address (`?run=...`), a stream overlay link, an invite code or your home IP give others access. Write `<run link>` instead. Security problems go [here](https://github.com/smiei/lockstep/security/advisories/new), not into an issue.
   - type: textarea
     id: what
     attributes:
       label: What happened?
-      description: What you did, what you expected and what happened instead. A screenshot helps.
+      description: What you did, what you expected and what happened instead. A screenshot or screen recording helps a lot (drag it in here).
       placeholder: 'I marked a link as dead on the Team tab, but it still shows in the team drawer.'
     validations:
       required: true
@@ -15,31 +21,72 @@ body:
     id: steps
     attributes:
       label: Steps to reproduce
+      description: Optional, but it makes the fix much faster.
       placeholder: |
         1. Open the Team tab of a SoulLink run
         2. ...
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where in the app?
+      options:
+        - Encounter
+        - Team
+        - Battle & Catch
+        - Journey
+        - Overview or Statistics
+        - Pokédex or TMs
+        - Rules or rule presets
+        - New run, start page or run list
+        - Auto-tracking from the game
+        - Stream overlay
+        - Settings, backup or import
+        - Login and accounts
+        - Installing, starting or updating
+        - Somewhere else
   - type: input
     id: version
     attributes:
       label: App version
-      description: Settings (the gear) → About. The link in the app fills this in.
+      description: Settings (the gear) → About. The "Report a bug" link in the app fills this in.
   - type: dropdown
     id: install
     attributes:
       label: How do you run Lockstep?
       options:
-        - Docker
         - Windows app
+        - Docker
+        - Unraid (Apps tab)
         - Pinokio
-        - npm (npm run setup)
+        - Node.js (npm run setup)
         - Something else
   - type: input
     id: device
     attributes:
       label: Device and browser
-      placeholder: 'Pixel 8, Chrome; installed app'
+      placeholder: 'Pixel 8, Chrome, installed app / Windows 11, Firefox'
   - type: input
     id: game
     attributes:
       label: Game of the run
-      description: If it only happens in one game, e.g. "Infinite Fusion (Classic)".
+      description: If it only happens in one game, e.g. "Infinite Fusion (Classic)". Say if the run is randomized.
+  - type: input
+    id: emulator
+    attributes:
+      label: Auto-tracking only - emulator and game
+      description: Emulator (and RetroArch core), how it connects, and the game's language.
+      placeholder: 'RetroArch 1.19, mGBA core, FireRed (English)'
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log (optional)
+      description: |
+        Error lines help with crashes and auto-tracking. Windows app: `%LOCALAPPDATA%\Lockstep\logs\server.log`. Docker: `docker compose logs lockstep`. Unraid: the container's log. Remove addresses and codes before pasting.
+      render: text
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send
+      options:
+        - label: I searched the existing issues and this is not one of them.
+          required: true
