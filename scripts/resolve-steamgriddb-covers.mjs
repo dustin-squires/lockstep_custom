@@ -22,10 +22,11 @@ async function main() {
     console.log("steamgriddb: no STEAMGRIDDB_API_KEY - ROM hacks keep the drawn tile");
     return;
   }
-  const { steamgriddb = {} } = JSON.parse(await readFile(path.join(rootDir, "data", "cover-sources.json"), "utf-8"));
+  // The hacks, plus the games whose box art a public instance may not link (Wikipedia's)
+  const { steamgriddb = {}, steamgriddbPublic = {} } = JSON.parse(await readFile(path.join(rootDir, "data", "cover-sources.json"), "utf-8"));
   const resolve = steamGridResolver(key, USER_AGENT);
   const urls = {};
-  for (const [gameId, src] of Object.entries(steamgriddb)) {
+  for (const [gameId, src] of Object.entries({ ...steamgriddb, ...steamgriddbPublic })) {
     try {
       urls[gameId] = Array.isArray(src) ? await Promise.all(src.map(resolve)) : await resolve(src);
     } catch (err) {

@@ -16,7 +16,7 @@ export function SpriteConsentBanner() {
   const t = translations[lang].spriteConsent;
 
   return (
-    <div role="region" aria-label={t.title} className="fixed inset-x-0 bottom-0 z-30 px-4 pb-4 sm:px-6">
+    <div role="region" aria-label={t.title} className="consent-bar fixed inset-x-0 bottom-0 z-30 px-4 pb-4 sm:px-6 lg:left-58">
       <div className="mx-auto flex max-w-3xl flex-wrap items-center gap-x-6 gap-y-3 rounded-lg border border-line-strong bg-panel p-4 shadow-lg">
         <p className="min-w-0 flex-1 basis-64 text-sm text-ink-muted">{t.text}</p>
         <div className="flex shrink-0 gap-2">

@@ -9,6 +9,7 @@
     "docker": "Instalar con Docker",
     "windows": "App de Windows {version}",
     "demo": "Probar la demo",
+    "online": "Probar en línea",
     "facts": [
       "Gen 1 a 9",
       "ROM hacks",

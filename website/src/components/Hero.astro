@@ -33,6 +33,8 @@ const windowsLabel = withVersion(t.windows, windows.version);
           {windowsLabel}
         </a>
         {demo && <a class="ls-btn" href={demo}>{t.demo}</a>}
+        {/* The public instance, through the guide page that says it is an experiment */}
+        <a class="ls-btn" href={`${prefix}/start/online/`}>{t.online}</a>
       </div>
       <ul class="ls-facts">
         {t.facts.map((fact) => <li>{fact}</li>)}

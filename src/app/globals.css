@@ -694,6 +694,12 @@ body {
   :root[data-rail="collapsed"] .rail-expand {
     display: flex;
   }
+
+  /* The image-consent bar sits centred over the page beside the rail
+     (lg:left-58); with the rail folded away, over the whole width */
+  :root[data-rail="collapsed"] .consent-bar {
+    left: 0;
+  }
 }
 
 /* A won run's card on the start page: an entry in the Hall of Fame. A double

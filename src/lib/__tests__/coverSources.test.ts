@@ -8,9 +8,10 @@ import { describe, it, expect } from "vitest";
 // sources THIRD_PARTY_NOTICES.md names may appear.
 const root = process.cwd();
 type SteamGrid = { game: number; grid: number; by: string };
-const { covers, steamgriddb } = JSON.parse(readFileSync(path.join(root, "data", "cover-sources.json"), "utf-8")) as {
+const { covers, steamgriddb, steamgriddbPublic } = JSON.parse(readFileSync(path.join(root, "data", "cover-sources.json"), "utf-8")) as {
   covers: Record<string, string | string[] | { url: string; half?: string; halves?: boolean }>;
   steamgriddb: Record<string, SteamGrid | SteamGrid[]>;
+  steamgriddbPublic: Record<string, SteamGrid | SteamGrid[]>;
 };
 const urlsOf = (src: (typeof covers)[string]): string[] => (typeof src === "string" ? [src] : Array.isArray(src) ? src : [src.url]);
 const packs = readdirSync(path.join(root, "data", "games"), { withFileTypes: true })
@@ -59,6 +60,16 @@ describe("cover sources", () => {
         expect(Number.isInteger(entry.game) && Number.isInteger(entry.grid), id).toBe(true);
         expect(entry.by, id).toMatch(/\S/);
       }
+    }
+  });
+
+  // Public instance only: games whose box art is a Wikipedia image, which it does not link
+  it("give SteamGridDB picks on the public instance only to games with a Wikipedia cover", () => {
+    for (const [id, src] of Object.entries(steamgriddbPublic)) {
+      const box = covers[id];
+      expect(box, id).toBeDefined();
+      expect(urlsOf(box).every((url) => url.startsWith("https://upload.wikimedia.org/")), id).toBe(true);
+      for (const entry of Array.isArray(src) ? src : [src]) expect(Number.isInteger(entry.grid), id).toBe(true);
     }
   });
 });

@@ -11,7 +11,7 @@
       "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/master/Named_Boxarts/Pokemon%20-%20Silver%20Version%20(USA%2C%20Europe)%20(SGB%20Enhanced)%20(GB%20Compatible).png"
     ],
     "silver": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/master/Named_Boxarts/Pokemon%20-%20Silver%20Version%20(USA%2C%20Europe)%20(SGB%20Enhanced)%20(GB%20Compatible).png",
-    "crystal": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/master/Named_Boxarts/Pokemon%20-%20Crystal%20Version%20(USA%2C%20Europe)%20(Rev%201).png",
+    "crystal": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/master/Named_Boxarts/Pokemon%20-%20Crystal%20Version%20(USA).png",
     "ruby": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Pokemon%20-%20Ruby%20Version%20(USA%2C%20Europe).png",
     "sapphire": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Pokemon%20-%20Sapphire%20Version%20(USA%2C%20Europe).png",
     "firered": [
@@ -167,5 +167,42 @@
       "grid": 599689,
       "by": "Gusto"
     }
+  },
+  "steamgriddbPublicSource": "Public instance only: SteamGridDB picks for the games whose box art comes from Wikipedia (the public instance links no Wikipedia images). Same format as steamgriddb; looked up by scripts/resolve-steamgriddb-covers.mjs.",
+  "steamgriddbPublic": {
+    "sword": {
+      "game": 5252446,
+      "grid": 421517,
+      "by": "Magnus69"
+    },
+    "shield": {
+      "game": 5261356,
+      "grid": 421516,
+      "by": "Magnus69"
+    },
+    "brilliant-diamond-shining-pearl": [
+      {
+        "game": 5303449,
+        "grid": 431956,
+        "by": "LDfrost"
+      },
+      {
+        "game": 5303448,
+        "grid": 431955,
+        "by": "LDfrost"
+      }
+    ],
+    "scarlet-violet": [
+      {
+        "game": 5331702,
+        "grid": 426477,
+        "by": "Pine"
+      },
+      {
+        "game": 5331703,
+        "grid": 426476,
+        "by": "Pine"
+      }
+    ]
   }
 }
