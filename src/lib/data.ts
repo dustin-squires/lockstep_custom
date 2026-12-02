@@ -401,8 +401,12 @@ const COVER_DIR = path.join(process.cwd(), "public", "covers");
 // data/cover-sources.json's entry: see scripts/download-covers.mjs
 type CoverSource = string | [string, string] | { url: string; half?: "left" | "right"; halves?: boolean };
 export function getGameCover(gameId: string): string | null {
+  // The file's time in the address: a cover made again (a new source, a split
+  // cover, a SteamGridDB pick) keeps its name, and the service worker and the
+  // browser would otherwise keep showing the old picture
   for (const ext of ["webp", "png"]) {
-    if (fs.existsSync(path.join(COVER_DIR, `${gameId}.${ext}`))) return `/covers/${gameId}.${ext}`;
+    const file = path.join(COVER_DIR, `${gameId}.${ext}`);
+    if (fs.existsSync(file)) return `/covers/${gameId}.${ext}?v=${Math.floor(fs.statSync(file).mtimeMs)}`;
   }
   if (!IS_PUBLIC_INSTANCE) return null;
   // A combined source (two games, a half picture) is made by the download; hotlinked, the first game's picture stands in
