@@ -4,6 +4,8 @@ The source code of this project is released under the [GNU Affero General Public
 
 Pokémon and all related names, characters and artwork are trademarks and © of Nintendo, Creatures Inc., GAME FREAK inc. and The Pokémon Company. This is an unofficial, non-commercial fan project and is not affiliated with or endorsed by any of them. The license of this project does not extend to any of that material.
 
+**Rights holders and authors of a source listed here:** if a credit is wrong or missing, or you want your material removed, write to lockstep.tracker@gmail.com and it will be corrected or taken out.
+
 ## Data
 
 ### PokéAPI

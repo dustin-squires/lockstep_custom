@@ -351,3 +351,5 @@ Copyright (C) 2026 smiei. From version 6.2 on, the source code is released under
 > - Fusion sprites are loaded by the browser straight from the Infinite Fusion community's sprite server and never stored.
 > - Trainer pictures are downloaded from Pokémon Showdown when the app is set up, unless you bring your own.
 > - Game covers are downloaded from libretro-thumbnails and Wikipedia when the app is set up, unless you bring your own.
+>
+> Rights holders or authors of a data source who want a credit corrected or material removed: lockstep.tracker@gmail.com. Security problems: see [SECURITY.md](SECURITY.md).

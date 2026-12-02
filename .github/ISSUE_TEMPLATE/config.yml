@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/smiei/lockstep/security/advisories/new
+    about: Please report security problems privately, not as a public issue. E-mail works too, see SECURITY.md.
+  - name: Guide and FAQ
+    url: https://smiei.github.io/lockstep/
+    about: How to install Lockstep, every tab and rule explained, and answers to common questions.
