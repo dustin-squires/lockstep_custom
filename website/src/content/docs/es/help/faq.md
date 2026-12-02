@@ -19,7 +19,10 @@ No. Una persona ejecuta Lockstep y los demás abren el enlace del run en un nave
 
 ## ¿Puedo usarlo en el móvil?
 
-Sí, desde el navegador. Con HTTPS también puedes instalarlo como aplicación en la pantalla de inicio.
+Sí, desde el navegador. Con HTTPS también puedes instalarlo como aplicación en la pantalla de inicio:
+
+- **Android:** en Chrome, menú (⋮) → *Instalar aplicación*. Edge, Samsung Internet y Firefox también lo ofrecen.
+- **iPhone y iPad:** en Safari, *Compartir* → *Añadir a pantalla de inicio*. Desde iOS 16.4, Chrome, Edge y Firefox también pueden hacerlo desde su menú de compartir.
 
 ## ¿Puedo probarlo sin instalar nada?
 

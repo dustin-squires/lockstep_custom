@@ -19,7 +19,10 @@ No. One person runs Lockstep; everybody else opens the run's link in a browser o
 
 ## Can I use it on my phone?
 
-Yes, in the browser. With HTTPS you can also install it as an app on the home screen.
+Yes, in the browser. With HTTPS you can also install it as an app on the home screen:
+
+- **Android:** in Chrome, menu (⋮) → *Install app*. Edge, Samsung Internet and Firefox offer it too.
+- **iPhone and iPad:** in Safari, *Share* → *Add to Home Screen*. Since iOS 16.4, Chrome, Edge and Firefox can do the same from their share menu.
 
 ## Can I try it without installing anything?
 

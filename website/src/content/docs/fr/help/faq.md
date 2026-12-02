@@ -19,7 +19,10 @@ Non. Une seule personne fait tourner Lockstep ; tous les autres ouvrent le lien 
 
 ## Puis-je l’utiliser sur mon téléphone ?
 
-Oui, dans le navigateur. Avec HTTPS, tu peux aussi l’installer comme application sur l’écran d’accueil.
+Oui, dans le navigateur. Avec HTTPS, tu peux aussi l’installer comme application sur l’écran d’accueil :
+
+- **Android :** dans Chrome, menu (⋮) → *Installer l’application*. Edge, Samsung Internet et Firefox le proposent aussi.
+- **iPhone et iPad :** dans Safari, *Partager* → *Sur l’écran d’accueil*. Depuis iOS 16.4, Chrome, Edge et Firefox le permettent aussi depuis leur menu de partage.
 
 ## Puis-je l’essayer sans rien installer ?
 

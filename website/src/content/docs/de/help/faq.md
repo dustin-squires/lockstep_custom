@@ -19,7 +19,10 @@ Nein. Einer betreibt Lockstep; alle anderen öffnen den Link des Runs im Browser
 
 ## Geht es auf dem Handy?
 
-Ja, im Browser. Mit HTTPS lässt es sich auch als App auf den Startbildschirm legen.
+Ja, im Browser. Mit HTTPS lässt es sich auch als App auf den Startbildschirm legen:
+
+- **Android:** in Chrome über das Menü (⋮) → *App installieren*. Edge, Samsung Internet und Firefox bieten das ebenfalls an.
+- **iPhone und iPad:** in Safari über *Teilen* → *Zum Home-Bildschirm*. Seit iOS 16.4 geht das auch in Chrome, Edge und Firefox über deren Teilen-Menü.
 
 ## Kann ich es ohne Installation ausprobieren?
 
