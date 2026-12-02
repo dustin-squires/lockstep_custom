@@ -52,6 +52,8 @@ Deutsch, Englisch, Französisch, Spanisch und Italienisch. Die Oberflächentexte
 
 Lockstep lädt sie beim ersten Start aus der Sprite-Sammlung von PokéAPI herunter. Sie sind nie Teil des Programms selbst.
 
+Runs in **Pokémon Infinite Fusion** zeigen stattdessen die Sprites der Community des Spiels: die handgezeichnete Fusion oder, wo noch niemand diese Fusion gezeichnet hat, das generierte Bild. Dein Browser lädt sie direkt vom Sprite-Server der Community; Lockstep speichert sie nicht.
+
 ## Ich habe einen Fehler gefunden oder eine Idee
 
 Öffne ein Issue auf [GitHub](https://github.com/smiei/lockstep/issues), oder nutze **Einstellungen → Fehler melden / Feature wünschen**.

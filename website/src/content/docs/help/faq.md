@@ -52,6 +52,8 @@ German, English, French, Spanish and Italian. French, Spanish and Italian interf
 
 Lockstep downloads them from PokéAPI's sprite collection on its first start. They are never part of the program itself.
 
+**Pokémon Infinite Fusion** runs show the sprites of the game's community instead: the hand-drawn fusion art, or the generated picture where nobody has drawn that fusion yet. Your browser loads them straight from the community's sprite server; Lockstep does not store them.
+
 ## I found a bug or have an idea
 
 Open an issue on [GitHub](https://github.com/smiei/lockstep/issues), or use **Settings → Report a bug / Suggest a feature**.
