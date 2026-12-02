@@ -44,7 +44,7 @@ volumes:
   covers:
 ```
 
-Lance `docker compose up -d` puis ouvre `http://<your-server>:3000`. Les migrations de base de données s’exécutent à chaque démarrage. Sur **Unraid**, le modèle Docker se trouve dans [smiei/unraid-templates](https://github.com/smiei/unraid-templates).
+Lance `docker compose up -d` puis ouvre `http://<your-server>:3000`. Les migrations de base de données s’exécutent à chaque démarrage. **Sur Unraid**, pas besoin de fichier compose : ouvre l’onglet **Apps**, cherche **Lockstep** et installe-le. Le modèle vient de [smiei/unraid-templates](https://github.com/smiei/unraid-templates).
 
 ## Pinokio
 

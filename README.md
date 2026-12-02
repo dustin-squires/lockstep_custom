@@ -217,6 +217,8 @@ volumes:
 
 Save that as `compose.yaml` and run `docker compose up -d`. The first start downloads the Pokémon sprites, trainer pictures and game covers, which takes a few minutes.
 
+**On Unraid** you need none of this: open the **Apps** tab, search for **Lockstep** and install it.
+
 ### Pinokio (one click, Windows / macOS / Linux)
 
 1. Install [Pinokio](https://pinokio.co/).

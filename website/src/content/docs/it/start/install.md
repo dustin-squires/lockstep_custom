@@ -44,7 +44,7 @@ volumes:
   covers:
 ```
 
-Esegui `docker compose up -d` e apri `http://<your-server>:3000`. Le migrazioni del database partono a ogni avvio. Su **Unraid**, il template Docker si trova in [smiei/unraid-templates](https://github.com/smiei/unraid-templates).
+Esegui `docker compose up -d` e apri `http://<your-server>:3000`. Le migrazioni del database partono a ogni avvio. **Su Unraid** non serve un file compose: apri la scheda **Apps**, cerca **Lockstep** e installalo. Il template viene da [smiei/unraid-templates](https://github.com/smiei/unraid-templates).
 
 ## Pinokio
 

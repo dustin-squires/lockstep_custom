@@ -44,7 +44,7 @@ volumes:
   covers:
 ```
 
-Ejecuta `docker compose up -d` y abre `http://<your-server>:3000`. Las migraciones de base de datos se ejecutan en cada arranque. En **Unraid**, la plantilla de Docker está en [smiei/unraid-templates](https://github.com/smiei/unraid-templates).
+Ejecuta `docker compose up -d` y abre `http://<your-server>:3000`. Las migraciones de base de datos se ejecutan en cada arranque. **En Unraid** no necesitas un archivo compose: abre la pestaña **Apps**, busca **Lockstep** e instálalo. La plantilla viene de [smiei/unraid-templates](https://github.com/smiei/unraid-templates).
 
 ## Pinokio
 

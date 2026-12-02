@@ -49,6 +49,8 @@ The image is [`ghcr.io/smiei/lockstep`](https://github.com/smiei/lockstep/pkgs/c
 
 It is built for `amd64` and `arm64`, so it runs on ordinary PCs and servers as well as on a Raspberry Pi 4 or 5 with a 64-bit OS, ARM-based NAS units and Apple Silicon Macs.
 
+**On Unraid**, open the **Apps** tab, search for **Lockstep** and install it; the template ([smiei/unraid-templates](https://github.com/smiei/unraid-templates)) fills in ports, folders and variables. The rest of this section is for setting it up by hand.
+
 ```yaml
 # compose.yaml
 services:
