@@ -8,7 +8,7 @@ import { SHOTS, type ShotKey } from "../lib/shots";
 import { windowsDownload } from "../lib/release";
 import { strings, withVersion } from "../lib/i18n";
 import { SUPPORT_URL } from "../lib/support";
-import { gameGroups } from "../lib/games";
+import { gameGroups, moreHacks } from "../lib/games";
 
 interface Props {
   lang: string;
@@ -32,7 +32,7 @@ const groupTitle = { official: t.games[0], romhack: t.games[1], fangame: t.games
       <section class:list={["ls-spread", { flip: i % 2 === 1 }]}>
         <div class="ls-spread-copy">
           <h2>{spread.title}</h2>
-          <p>{spread.text}</p>
+          <p>{spread.text.replace("{moreHacks}", String(moreHacks(3)))}</p>
           <ul class="ls-checks">
             {spread.checks.map((check) => (
               <li>{check}</li>

@@ -221,7 +221,7 @@
       {
         "key": "games",
         "title": "También ROM hacks y fusiones",
-        "text": "Radical Red, Unbound, Run & Bun y muchos más hacks traen sus propias rutas, límites de nivel y código de captura. En Pokémon Infinite Fusion dos capturas se fusionan en un solo miembro del equipo, y el SoulLink sigue a la fusión.",
+        "text": "Radical Red, Unbound, Run & Bun y {moreHacks} hacks más traen sus propias rutas, límites de nivel y código de captura. En Pokémon Infinite Fusion dos capturas se fusionan en un solo miembro del equipo, y el SoulLink sigue a la fusión.",
         "checks": [
           "ROM hacks con sus propias rutas, entrenadores y evoluciones",
           "Infinite Fusion Classic y Remix, fusiones incluidas",

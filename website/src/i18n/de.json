@@ -221,7 +221,7 @@
       {
         "key": "games",
         "title": "Auch ROM-Hacks und Fusionen",
-        "text": "Radical Red, Unbound, Run & Bun und viele weitere Hacks bringen ihre eigenen Routen, Level-Caps und Fangformeln mit. In Pokémon Infinite Fusion verschmelzen zwei Fänge zu einem Teammitglied, und der SoulLink folgt der Fusion.",
+        "text": "Radical Red, Unbound, Run & Bun und {moreHacks} weitere Hacks bringen ihre eigenen Routen, Level-Caps und Fangformeln mit. In Pokémon Infinite Fusion verschmelzen zwei Fänge zu einem Teammitglied, und der SoulLink folgt der Fusion.",
         "checks": [
           "ROM-Hacks mit eigenen Routen, Trainern und Entwicklungen",
           "Infinite Fusion Classic und Remix, mit Fusionen",

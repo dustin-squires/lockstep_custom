@@ -34,3 +34,10 @@ export function gameGroups(lang: string, genLabel: string): GameGroup[] {
     { kind: "fangame" as const, rows: rows(of("fangame"), () => "PC", lang) },
   ].filter((group) => group.rows.length > 0);
 }
+
+// How many ROM hacks the app knows besides the ones a sentence names: versions
+// of one hack ("Blazing Emerald v1.5.1" / "v1.6") count once
+export function moreHacks(named: number): number {
+  const hacks = new Set(packs.filter((p) => p.kind === "romhack").map((p) => p.names.en.replace(/\s+v\d[\d.]*$/, "")));
+  return Math.max(0, hacks.size - named);
+}
