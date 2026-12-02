@@ -325,9 +325,10 @@
     ],
     "gameGen": "Gen {n}",
     "closeTitle": "Free, and yours",
-    "closeText": "Lockstep runs on your own machine: as a Windows app, a Docker container (Unraid included), with Pinokio or with Node.js. Your runs stay with you. Open source under the GNU AGPL v3, a non-commercial fan project.",
+    "closeText": "Lockstep runs on your own machine: as a Windows app, a Docker container (Unraid included), with Pinokio or with Node.js. Your runs stay with you. Open source under the GNU AGPL v3, a non-commercial fan project. Just want to try it? Use it online, an experiment for now.",
     "docker": "Install with Docker",
     "windows": "Windows app {version}",
+    "online": "Use it online",
     "guide": "Read the guide",
     "support": {
       "text": "If Lockstep makes your runs a little easier:",

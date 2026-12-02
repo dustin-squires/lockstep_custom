@@ -137,6 +137,8 @@ const de = {
     settingOff: "Bilder von Fremdservern: aus (einschalten)",
   },
   legal: {
+    experimental: "Experimentelle öffentliche Instanz: Sie kann pausieren oder zurückgesetzt werden. Für deine echten Runs:",
+    install: "Lockstep installieren",
     imprint: "Impressum",
     privacy: "Datenschutz",
     disclaimer:
@@ -1488,6 +1490,8 @@ const en: Dictionary = {
     settingOff: "Images from third-party servers: off (turn on)",
   },
   legal: {
+    experimental: "Experimental public instance: it can pause or be reset. For your real runs:",
+    install: "install Lockstep",
     imprint: "Legal notice",
     privacy: "Privacy",
     disclaimer:
@@ -2823,6 +2827,8 @@ const fr: Dictionary = {
     settingOff: "Images de serveurs tiers : désactivées (activer)",
   },
   legal: {
+    experimental: "Instance publique expérimentale : elle peut se mettre en pause ou être réinitialisée. Pour tes vrais runs :",
+    install: "installe Lockstep",
     imprint: "Mentions légales",
     privacy: "Confidentialité",
     disclaimer:
@@ -4163,6 +4169,8 @@ const es: Dictionary = {
     settingOff: "Imágenes de servidores externos: desactivadas (activar)",
   },
   legal: {
+    experimental: "Instancia pública experimental: puede pausarse o reiniciarse. Para tus runs de verdad:",
+    install: "instala Lockstep",
     imprint: "Aviso legal",
     privacy: "Privacidad",
     disclaimer:
@@ -5503,6 +5511,8 @@ const it: Dictionary = {
     settingOff: "Immagini da server esterni: disattivate (attiva)",
   },
   legal: {
+    experimental: "Istanza pubblica sperimentale: può fermarsi o essere azzerata. Per le tue run vere:",
+    install: "installa Lockstep",
     imprint: "Note legali",
     privacy: "Privacy",
     disclaimer:

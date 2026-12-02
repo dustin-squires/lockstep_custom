@@ -11,11 +11,15 @@ No. It is free, open source under the GNU AGPL v3 and a non-commercial fan proje
 
 ## Where are my runs stored?
 
-On the computer that runs Lockstep, in one database file. Nothing is sent anywhere. **Settings → Backup & Import** saves a copy as a file.
+On the computer that runs Lockstep, in one database file. Nothing is sent anywhere. On the [public instance](../../start/online/), they are stored in its database in the EU. **Settings → Backup & Import** saves a copy as a file.
 
 ## Do my friends need to install anything?
 
 No. One person runs Lockstep; everybody else opens the run's link in a browser on the same network. To play over the internet, the host makes Lockstep reachable from outside (for example through a VPN such as Tailscale, or a reverse proxy with HTTPS).
+
+## Can I use it without installing anything?
+
+Yes. [lockstep-demo.vercel.app](https://lockstep-demo.vercel.app/) is a public Lockstep anyone can use: create a run and share its link. It is an experiment, good for trying things out; for your real runs, install Lockstep yourself. Auto-tracking from the game and importing your own games need your own install. See [Use it online](../../start/online/).
 
 ## Can I use it on my phone?
 

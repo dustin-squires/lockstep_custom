@@ -11,11 +11,15 @@ Nein. Es ist kostenlos, Open Source unter der GNU AGPL v3 und ein nicht kommerzi
 
 ## Wo liegen meine Runs?
 
-Auf dem Rechner, auf dem Lockstep läuft, in einer Datenbankdatei. Nichts wird irgendwohin geschickt. **Einstellungen → Backup & Import** speichert eine Kopie als Datei.
+Auf dem Rechner, auf dem Lockstep läuft, in einer Datenbankdatei. Nichts wird irgendwohin geschickt. Auf der [öffentlichen Instanz](../../start/online/) liegen sie in deren Datenbank in der EU. **Einstellungen → Backup & Import** speichert eine Kopie als Datei.
 
 ## Müssen meine Freunde etwas installieren?
 
 Nein. Einer betreibt Lockstep; alle anderen öffnen den Link des Runs im Browser im selben Netzwerk. Um übers Internet zu spielen, macht der Betreiber Lockstep von außen erreichbar (zum Beispiel über ein VPN wie Tailscale oder einen Reverse Proxy mit HTTPS).
+
+## Geht es auch ohne Installation?
+
+Ja. [lockstep-demo.vercel.app](https://lockstep-demo.vercel.app/) ist ein öffentliches Lockstep für alle: Run anlegen und den Link teilen. Es ist ein Experiment, gut zum Ausprobieren; für deine echten Runs installiere Lockstep selbst. Auto-Tracking aus dem Spiel und eigene Spiele importieren gehen nur mit einer eigenen Installation. Siehe [Online nutzen](../../start/online/).
 
 ## Geht es auf dem Handy?
 

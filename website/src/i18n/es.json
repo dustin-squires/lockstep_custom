@@ -325,9 +325,10 @@
     ],
     "gameGen": "Gen. {n}",
     "closeTitle": "Gratis, y tuyo",
-    "closeText": "Lockstep funciona en tu propia máquina: como aplicación de Windows, contenedor de Docker (Unraid incluido), con Pinokio o con Node.js. Tus runs se quedan contigo. Código abierto bajo la GNU AGPL v3, un proyecto de fans sin ánimo de lucro.",
+    "closeText": "Lockstep funciona en tu propia máquina: como aplicación de Windows, contenedor de Docker (Unraid incluido), con Pinokio o con Node.js. Tus runs se quedan contigo. Código abierto bajo la GNU AGPL v3, un proyecto de fans sin ánimo de lucro. ¿Solo quieres probarlo? Úsalo en línea, de momento un experimento.",
     "docker": "Instalar con Docker",
     "windows": "App de Windows {version}",
+    "online": "Usarlo en línea",
     "guide": "Leer la guía",
     "support": {
       "text": "Si Lockstep te facilita un poco tus runs:",
