@@ -4,7 +4,7 @@
 // line introduces each page, and the privacy policy follows in English too. Drafted for this static site: GitHub Pages
 // hosting, no cookies, no tracking, YouTube only after a click.
 import StarlightPage from "@astrojs/starlight/components/StarlightPage.astro";
-import { LEGAL, HAS_VIDEO } from "../lib/legal";
+import { LEGAL, HAS_VIDEO, DEMO_HOST } from "../lib/legal";
 
 export function getStaticPaths() {
   if (!LEGAL) return [];
@@ -13,6 +13,12 @@ export function getStaticPaths() {
 const { legal } = Astro.params;
 const c = LEGAL!;
 const imprint = legal === "impressum";
+// Section numbers of the privacy policy: the video and the demo sections only
+// exist while their repository variables are set
+const videoNo = HAS_VIDEO ? 4 : 0;
+const demoNo = DEMO_HOST ? (HAS_VIDEO ? 5 : 4) : 0;
+const linksNo = 4 + Number(HAS_VIDEO) + Number(Boolean(DEMO_HOST));
+const rightsNo = linksNo + 1;
 ---
 
 <StarlightPage frontmatter={{ title: imprint ? "Impressum" : "Datenschutzerklärung", template: "splash", pagefind: false }}>
@@ -77,7 +83,7 @@ const imprint = legal === "impressum";
         </p>
         {HAS_VIDEO && (
           <>
-            <h2>4. YouTube-Video</h2>
+            <h2>{videoNo}. YouTube-Video</h2>
             <p>
               Das Video auf der Startseite wird erst geladen, wenn du es anklickst. Erst dann wird eine Verbindung zu YouTube
               (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland) im erweiterten Datenschutzmodus
@@ -87,12 +93,45 @@ const imprint = legal === "impressum";
             </p>
           </>
         )}
-        <h2>{HAS_VIDEO ? "5" : "4"}. Links zu anderen Diensten</h2>
+        {DEMO_HOST && (
+          <>
+            <h2>{demoNo}. Online-Demo</h2>
+            <p>
+              Die Online-Demo von Lockstep unter <strong>{DEMO_HOST}</strong> ist ein eigener Dienst neben dieser Website, mit
+              denselben Verantwortlichen.
+            </p>
+            <ul>
+              <li>
+                <strong>Hosting:</strong> Vercel Inc. (USA), Rechenzentrum in Dublin (Irland). Vercel verarbeitet beim Aufruf
+                technisch notwendige Daten wie IP-Adresse, Datum und Uhrzeit, aufgerufene Seite und Browserangaben, um den Dienst
+                auszuliefern und abzusichern (Art. 6 Abs. 1 lit. f DSGVO). Näheres:{" "}
+                <a href="https://vercel.com/legal/privacy-policy">Datenschutzerklärung von Vercel</a>.
+              </li>
+              <li>
+                <strong>Datenbank:</strong> Turso (USA), Speicherort Irland. Gespeichert wird nur, was du selbst eingibst: Namen von
+                Runs und Spielern, Fänge, Regeln. Demo-Runs werden nach etwa einem Tag automatisch gelöscht, ein angelegter Run ohne
+                Einträge nach 30 Tagen. Bitte gib keine echten Namen ein: Wer den Link eines Runs kennt, kann ihn öffnen.
+              </li>
+              <li>
+                <strong>Cookies und Speicher im Browser:</strong> ein technisch notwendiges Cookie mit den zuletzt geöffneten Runs
+                (<code>nuzlocke_runs</code>, bis zu 400 Tage) und eines mit der gewählten Sprache; Einstellungen wie Farbschema,
+                Größe und deine Bild-Entscheidung im localStorage (§ 25 Abs. 2 Nr. 2 TDDDG). Kein Tracking, keine Konten.
+              </li>
+              <li>
+                <strong>Bilder anderer Anbieter, nur nach deiner Zustimmung:</strong> Pokémon-Bilder und Spiele-Cover von GitHub
+                (raw.githubusercontent.com), Trainerbilder von Pokémon Showdown (play.pokemonshowdown.com) und bei Infinite-Fusion-Runs
+                die Fusionsbilder vom Sprite-Server der Community. Diese Anbieter erhalten dabei deine IP-Adresse. Rechtsgrundlage ist
+                deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO); du kannst sie in den Einstellungen der Demo jederzeit zurücknehmen.
+              </li>
+            </ul>
+          </>
+        )}
+        <h2>{linksNo}. Links zu anderen Diensten</h2>
         <p>
           Links zu GitHub und Buy Me a Coffee sind gewöhnliche Links: Erst wenn du einem folgst, gelangen Daten an den jeweiligen Dienst,
           und es gilt dessen Datenschutzerklärung.
         </p>
-        <h2>{HAS_VIDEO ? "6" : "5"}. Deine Rechte</h2>
+        <h2>{rightsNo}. Deine Rechte</h2>
         <p>
           Du hast das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung
           (Art. 18) und Widerspruch gegen eine Verarbeitung aufgrund berechtigter Interessen (Art. 21). Außerdem kannst du dich bei
@@ -134,7 +173,7 @@ const imprint = legal === "impressum";
         </p>
         {HAS_VIDEO && (
           <>
-            <h3>4. YouTube video</h3>
+            <h3>{videoNo}. YouTube video</h3>
             <p>
               The video on the start page loads only when you click it. Only then does your browser connect to YouTube (Google Ireland
               Limited, Gordon House, Barrow Street, Dublin 4, Ireland) in its privacy-enhanced mode (youtube-nocookie.com), and Google
@@ -143,12 +182,44 @@ const imprint = legal === "impressum";
             </p>
           </>
         )}
-        <h3>{HAS_VIDEO ? "5" : "4"}. Links to other services</h3>
+        {DEMO_HOST && (
+          <>
+            <h3>{demoNo}. Online demo</h3>
+            <p>
+              Lockstep's online demo at <strong>{DEMO_HOST}</strong> is a service of its own beside this website, run by the same
+              controller.
+            </p>
+            <ul>
+              <li>
+                <strong>Hosting:</strong> Vercel Inc. (USA), data centre in Dublin (Ireland). Vercel processes technically necessary
+                data such as your IP address, date and time, the page requested and browser details to deliver and secure the service
+                (Art. 6(1)(f) GDPR). Details: <a href="https://vercel.com/legal/privacy-policy">Vercel's privacy policy</a>.
+              </li>
+              <li>
+                <strong>Database:</strong> Turso (USA), stored in Ireland. Only what you enter yourself is stored: names of runs and
+                players, catches, rules. Demo runs are deleted automatically after about a day, a created run without entries after 30
+                days. Please don't enter real names: anyone who knows a run's link can open it.
+              </li>
+              <li>
+                <strong>Cookies and browser storage:</strong> one technically necessary cookie listing the runs you opened last
+                (<code>nuzlocke_runs</code>, up to 400 days) and one with your language; settings such as colour scheme, size and your
+                image choice in localStorage (§ 25(2) no. 2 TDDDG). No tracking, no accounts.
+              </li>
+              <li>
+                <strong>Images from other providers, only after you agree:</strong> Pokémon pictures and game covers from GitHub
+                (raw.githubusercontent.com), trainer pictures from Pokémon Showdown (play.pokemonshowdown.com) and, in Infinite Fusion
+                runs, fusion pictures from the community's sprite server. These providers receive your IP address. The legal basis is
+                your consent (Art. 6(1)(a) GDPR); you can withdraw it in the demo's settings at any time.
+              </li>
+            </ul>
+          </>
+        )}
+        <h3>{linksNo}. Links to other services</h3>
         <p>
           Links to GitHub and Buy Me a Coffee are ordinary links: data reaches the service only when you follow one, and its own privacy
           policy applies.
         </p>
-        <h3>{HAS_VIDEO ? "6" : "5"}. Your rights</h3>
+        <h3>{rightsNo}. Your rights</h3>
         <p>
           You have the right of access (Art. 15 GDPR), rectification (Art. 16), erasure (Art. 17), restriction of processing (Art. 18) and
           to object to processing based on legitimate interests (Art. 21). You may also lodge a complaint with a data protection
