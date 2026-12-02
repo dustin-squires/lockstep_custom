@@ -17,9 +17,9 @@ export async function PublicFooter() {
     return link ? [{ kind, ...link }] : [];
   });
   return (
-    <footer className="mx-auto w-full max-w-6xl px-4 pb-8 pt-4 text-xs text-ink-subtle sm:px-6">
-      <p className="max-w-prose">{t.disclaimer}</p>
-      <nav className="mt-2 flex flex-wrap gap-x-4 gap-y-1">
+    <footer className="mx-auto w-full max-w-[96rem] px-4 pb-8 pt-4 text-center text-xs text-ink-subtle sm:px-6 lg:px-8">
+      <p className="mx-auto max-w-prose">{t.disclaimer}</p>
+      <nav className="mt-2 flex flex-wrap justify-center gap-x-4 gap-y-1">
         <SpriteConsentSetting />
         {links.map(({ kind, href, external }) =>
           external ? (
