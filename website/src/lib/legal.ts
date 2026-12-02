@@ -12,7 +12,7 @@ const address = ((env.PUBLIC_IMPRINT_ADDRESS as string | undefined) ?? "")
 const email = (env.PUBLIC_IMPRINT_EMAIL as string | undefined)?.trim() ?? "";
 
 export const LEGAL = name && address.length && email ? { name, address, email } : null;
-export const HAS_VIDEO = Boolean(env.PUBLIC_YOUTUBE_ID);
+export { HAS_ANY_VIDEO as HAS_VIDEO } from "./video";
 // The online demo's host (PUBLIC_DEMO_URL), for its section in the privacy policy
 const demoUrl = (env.PUBLIC_DEMO_URL as string | undefined)?.trim() ?? "";
 export const DEMO_HOST = (() => {

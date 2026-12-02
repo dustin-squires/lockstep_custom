@@ -9,6 +9,7 @@ import { windowsDownload } from "../lib/release";
 import { strings, withVersion } from "../lib/i18n";
 import { SUPPORT_URL } from "../lib/support";
 import { gameGroups, moreHacks } from "../lib/games";
+import { youtubeId } from "../lib/video";
 
 interface Props {
   lang: string;
@@ -17,8 +18,8 @@ const { lang } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 const prefix = lang === "en" ? base : `${base}/${lang}`;
 const windows = await windowsDownload();
-// The video section waits for the video (PUBLIC_YOUTUBE_ID)
-const video = Boolean(import.meta.env.PUBLIC_YOUTUBE_ID);
+// The video section waits for the video (this language's cut, else the English one)
+const video = Boolean(youtubeId(lang));
 
 const t = strings(lang).landing;
 const windowsLabel = withVersion(t.windows, windows.version);

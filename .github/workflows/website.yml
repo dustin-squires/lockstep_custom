@@ -8,7 +8,9 @@
 # Optional repository variables (Settings -> Secrets and variables -> Actions ->
 # Variables), each read at build time and simply left out while unset:
 #   DEMO_URL      the public instance's demo page, e.g. https://lockstep.vercel.app/demo
-#   YOUTUBE_ID    the demo video's YouTube id
+#   YOUTUBE_ID    the demo video's YouTube id (the English cut)
+#   YOUTUBE_ID_DE, YOUTUBE_ID_FR, YOUTUBE_ID_ES, YOUTUBE_ID_IT
+#                 that language's cut; unset: its pages show the English one
 #   IMPRINT_NAME     the operator's name      } all three set: the site builds
 #   IMPRINT_ADDRESS  street | postcode city   } its own /impressum/ and
 #   IMPRINT_EMAIL    a contact address        } /datenschutz/ pages
@@ -61,6 +63,10 @@ jobs:
         env:
           PUBLIC_DEMO_URL: ${{ vars.DEMO_URL }}
           PUBLIC_YOUTUBE_ID: ${{ vars.YOUTUBE_ID }}
+          PUBLIC_YOUTUBE_ID_DE: ${{ vars.YOUTUBE_ID_DE }}
+          PUBLIC_YOUTUBE_ID_FR: ${{ vars.YOUTUBE_ID_FR }}
+          PUBLIC_YOUTUBE_ID_ES: ${{ vars.YOUTUBE_ID_ES }}
+          PUBLIC_YOUTUBE_ID_IT: ${{ vars.YOUTUBE_ID_IT }}
           PUBLIC_IMPRINT_NAME: ${{ vars.IMPRINT_NAME }}
           PUBLIC_IMPRINT_ADDRESS: ${{ vars.IMPRINT_ADDRESS }}
           PUBLIC_IMPRINT_EMAIL: ${{ vars.IMPRINT_EMAIL }}

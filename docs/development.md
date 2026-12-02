@@ -95,7 +95,7 @@ npm run dev                 # or: npm run build
 - **Guide pages** are Markdown in `website/src/content/docs/` (English) and its language folders; the landing page's words are in `website/src/i18n/<lang>.json`.
 - **Translations:** `node scripts/translation-export.mjs` (in `website/`) writes every English text into one file for a translator, `translation-import.mjs` brings the translation back.
 - **Screenshots** on the landing page are files of the `website-assets` pre-release (`website/src/lib/shots.ts`), never part of the repository, because they show Pokémon sprites.
-- **Publishing:** [`.github/workflows/website.yml`](../.github/workflows/website.yml) builds and deploys to GitHub Pages when something under `website/` changes on `master`, after each Windows app build, or by hand. Optional repository variables add the demo button and video (`DEMO_URL`, `YOUTUBE_ID`) and the imprint and privacy pages (`IMPRINT_NAME`, `IMPRINT_ADDRESS`, `IMPRINT_EMAIL`).
+- **Publishing:** [`.github/workflows/website.yml`](../.github/workflows/website.yml) builds and deploys to GitHub Pages when something under `website/` changes on `master`, after each Windows app build, or by hand. Optional repository variables add the demo button and video (`DEMO_URL`, `YOUTUBE_ID`, and `YOUTUBE_ID_DE`/`_FR`/`_ES`/`_IT` for each language's own cut) and the imprint and privacy pages (`IMPRINT_NAME`, `IMPRINT_ADDRESS`, `IMPRINT_EMAIL`).
 
 ## Releasing
 
