@@ -19,7 +19,7 @@
   <a href="LICENSE"><img alt="License: AGPL-3.0" src="https://img.shields.io/badge/license-AGPL--3.0-blue"></a>
 </p>
 
-https://github.com/user-attachments/assets/69e4739a-88b1-46c9-a993-09df3dab7731
+https://github.com/user-attachments/assets/4779a7e7-4737-4941-a903-4d6ee552174a
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/edfe4e4e-8cb1-47b3-9c7c-328c7929fa9a" alt="Lockstep on a PC and a phone: a SoulLink's Team tab on the monitor, its Encounter tab on the phone" width="92%">
