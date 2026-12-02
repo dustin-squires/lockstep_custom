@@ -29,7 +29,7 @@ export default defineConfig({
     starlight({
       title: "Lockstep",
       description: "A self-hosted Nuzlocke and SoulLink tracker for one to four players.",
-      logo: { src: "./public/favicon.svg", alt: "" },
+      logo: { light: "./public/favicon.svg", dark: "./src/assets/logo-mark.svg", alt: "" },
       favicon: "/favicon.svg",
       defaultLocale: "root",
       locales: {
