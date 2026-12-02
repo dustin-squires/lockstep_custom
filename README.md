@@ -19,7 +19,11 @@
   <a href="LICENSE"><img alt="License: AGPL-3.0" src="https://img.shields.io/badge/license-AGPL--3.0-blue"></a>
 </p>
 
-https://github.com/user-attachments/assets/57994866-04c4-4575-b6bf-82af48a0ac17
+https://github.com/user-attachments/assets/69e4739a-88b1-46c9-a993-09df3dab7731
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/edfe4e4e-8cb1-47b3-9c7c-328c7929fa9a" alt="Lockstep on a PC and a phone: a SoulLink's Team tab on the monitor, its Encounter tab on the phone" width="92%">
+</p>
 
 <details>
 <summary>New to the format?</summary>
@@ -32,6 +36,7 @@ A **Nuzlocke** lets you catch only the first Pokémon in each area, and a fainte
 
 - [What sets it apart](#what-sets-it-apart)
 - [Screenshots](#screenshots)
+- [Auto-tracking and stream overlay](#auto-tracking-and-stream-overlay)
 - [Pokémon Infinite Fusion](#pokémon-infinite-fusion)
 - [Quick start](#quick-start): Windows app, Docker, Pinokio, or Node.js
 - [Supported games](#supported-games)
@@ -49,6 +54,12 @@ You know the rules. This is what the tracker handles so you don't have to.
 - **A link forms only once every player has caught on that route.** If one player's encounter fled or was knocked out, the pair never formed: the survivor stays in the box and never shows up as a link.
 - **Marking a link dead takes all of its Pokémon**, and records who lost theirs and how ("lost by Red · Lt. Surge's Raichu"). The run's **Memorial** keeps the list.
 - **Your team is linked too.** A team slot holds the whole link, and new catches fill free slots on their own.
+
+### Plays along with your game
+- **Auto-tracking:** catches, evolutions, nicknames, the team and badges are entered as you play, read from RetroArch or from a small Lua script in mGBA, BizHawk or DeSmuME. Every Generation 3 and 4 game, in any Western language.
+- **You choose what it does on its own:** catches, badges and deaths each automatically, only as a suggestion, or not at all. A catch that could belong to several routes comes as a note to pick the route.
+- **The fight in your game** shows up in Battle & Catch, ready to scout or to work out the catch chance.
+- **Stream overlay for OBS:** team, graveyard with a death counter per player, badges and the next fight, live on a see-through page.
 
 ### Clauses that know the difference
 - **Species Clause** in three variants:
@@ -94,12 +105,16 @@ You know the rules. This is what the tracker handles so you don't have to.
 
 <table>
   <tr>
-    <td><img src="https://github.com/user-attachments/assets/2292ecc2-53c4-448d-a66e-c2d2ff25f85c" alt="Team tab: the six team slots as specimen trays, each linked pair with its label, types, base stats and evolutions"></td>
-    <td><img src="https://github.com/user-attachments/assets/b98fb8e1-1ed3-4553-8dac-50a6b5cef376" alt="Encounter tab: one catch per route and player"></td>
+    <td><img src="https://github.com/user-attachments/assets/0db368d2-a032-4687-b14e-80aa9d68947e" alt="Team tab: the six team slots as specimen trays, each linked pair with its label, types, base stats and evolutions"></td>
+    <td><img src="https://github.com/user-attachments/assets/eef1c7c5-494d-428a-9dcc-0f8af936b6bb" alt="Encounter tab: a route with the wild Pokémon found there and its trainers, three of them ticked off"></td>
   </tr>
   <tr>
-    <td><img src="https://github.com/user-attachments/assets/31071a18-b6e4-433a-adad-6665f2784cde" alt="Battle & Catch: the opponent's attack types and how your team matches up"></td>
-    <td><img src="https://github.com/user-attachments/assets/893b5e32-e027-4a9d-ac80-83589592e938" alt="Overview: the next level cap, progress, badges and per-player figures"></td>
+    <td><img src="https://github.com/user-attachments/assets/d018e30b-a6ed-4ee5-bdd6-3ded134f1f82" alt="Battle & Catch following the fight in the game: Red is fighting Onix, with its types, attack types and weaknesses"></td>
+    <td><img src="https://github.com/user-attachments/assets/90515f67-70e6-4edc-9cc5-7a85d3032b92" alt="Journey: the level caps as a route with &quot;you are here&quot;, the next fight and the rival's team for each player's starter"></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/a43e798f-5eb8-4b54-b93b-2e0d8f58a6f3" alt="Overview: the next level cap, progress, badges and per-player figures"></td>
+    <td><img src="https://github.com/user-attachments/assets/2106b0be-cf2b-4c38-848d-cf4cd6dbb2ca" alt="Statistics: the run's verdict, a scorecard per player with the catches along the journey, and awards"></td>
   </tr>
 </table>
 
@@ -107,9 +122,29 @@ You know the rules. This is what the tracker handles so you don't have to.
   <img src="https://github.com/user-attachments/assets/5d241f85-9aca-4731-b1e4-84e3214fcfd0" alt="Memorial: who was lost, by whom, how and when" width="70%">
 </p>
 
+<table>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/f31d7685-a369-4772-bd9b-8989cfe99377" alt="Encounter tab on a phone"></td>
+    <td><img src="https://github.com/user-attachments/assets/28d2033e-3e07-4cd7-8276-0b5498ff75f1" alt="Team tab on a phone"></td>
+    <td><img src="https://github.com/user-attachments/assets/8e6c4d33-8d02-42e4-a4ca-cc0e9715e173" alt="Overview on a phone"></td>
+  </tr>
+</table>
+
+## Auto-tracking and stream overlay
+
+Connect your emulator under **Settings → Auto-tracking from the game**, and Lockstep fills in the run while you play. What it cannot decide alone, it asks:
+
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/4a5e9c50-baef-4df7-a380-8ecee6dc12f8" alt="The tracker on a phone: Encounter, Team and Overview" width="85%">
+  <img src="https://github.com/user-attachments/assets/79801cdf-4446-4b4f-8a44-2040edb513f8" alt="Notes from the game above the Encounter tab: Red caught Dusty, on which route? Leaf's Vulpix fainted, with a field for the cause" width="92%">
 </p>
+
+The **stream overlay** puts the run into OBS as a browser source, one source with every widget or one per widget:
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/5ef1100e-0fe4-4f35-9786-42b907df9a8b" alt="Stream overlay widgets on a dark scene: both players' teams, the graveyard with deaths per player, badges with the next fight, counters, and run and best" width="92%">
+</p>
+
+Details: [auto-tracking](docs/auto-tracking.md), [stream overlay](docs/overlay.md).
 
 ## Pokémon Infinite Fusion
 
@@ -234,8 +269,8 @@ Generations 1–5 and the ROM hacks are read from the games' own data. The 3DS g
 - [Guide on the website](https://smiei.github.io/lockstep/) — the rules and every feature explained, in English, German, French, Spanish and Italian
 - [Features in detail](docs/features.md) — every tab and rule explained
 - [Self-hosting](docs/self-hosting.md) — Windows app, Docker, Pinokio, Node.js, updates, backups, HTTPS
-- [Development](docs/development.md) — local setup, scripts, data, migrations, releasing
-- [Auto-tracking](docs/auto-tracking.md) — fill in the run from the game running in RetroArch (Gen 3 and 4)
+- [Development](docs/development.md) — local setup, scripts, data, migrations, the website, releasing
+- [Auto-tracking](docs/auto-tracking.md) — fill in the run from the game running in RetroArch, mGBA, BizHawk or DeSmuME (Gen 3 and 4)
 - [Stream overlay](docs/overlay.md) — show the run live in OBS, for one to three players
 - [Known limitations](docs/known-limitations.md) — what the route lists and opponent teams do not cover, and where their data comes from
 - [Game packs](docs/game-packs.md) — add a game or ROM hack, in the app or as a contribution ([CONTRIBUTING](CONTRIBUTING.md))
