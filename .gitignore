@@ -112,3 +112,6 @@ PUBLIC_RELEASE.md
 
 # scripts/import-nuzlocke-app.mjs: generated files it did not overwrite
 /tmp/
+
+# The public build's SteamGridDB cover addresses (scripts/resolve-steamgriddb-covers.mjs)
+/data/steamgriddb-covers.json

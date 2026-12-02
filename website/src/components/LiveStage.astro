@@ -26,7 +26,15 @@ const sprite = (id: number) =>
       <div class="ls-lid">
         <div class="ls-screen ls-app">
           <div class="ls-rail">
-            <div class="ls-logo"><i></i>Lockstep</div>
+            <div class="ls-logo">
+              <svg viewBox="56 134 400 244" aria-hidden="true">
+                <rect x="72" y="150" width="368" height="212" rx="20" fill="none" stroke="#dcebe1" stroke-width="26" />
+                <rect x="104" y="182" width="304" height="148" rx="6" fill="none" stroke="#dcebe1" stroke-width="8" />
+                <rect x="190" y="244" width="132" height="24" fill="#fff" />
+                <circle cx="190" cy="256" r="44" fill="#fff" />
+                <circle cx="322" cy="256" r="44" fill="#fff" />
+              </svg>Lockstep
+            </div>
             {t.tabs.map((tab, i) => <div class:list={["ls-tab", { on: i === 1 }]}>{tab}</div>)}
             <div class="ls-cap">
               <span>{t.next}</span>
@@ -235,12 +243,11 @@ const sprite = (id: number) =>
     font-size: 1.35cqw;
     margin-bottom: 0.9cqw;
   }
-  .ls-logo i {
-    width: 1.6cqw;
-    height: 1.6cqw;
-    border: 1px solid #fff;
-    outline: 1px solid #fff;
-    outline-offset: 1px;
+  /* Lockstep's mark (public/favicon.svg) without its tile, as on the app's rail */
+  .ls-logo svg {
+    width: 2.3cqw;
+    height: auto;
+    flex: none;
   }
   .ls-tab {
     padding: 0.45cqw 0.7cqw;

@@ -32,9 +32,16 @@ export function GameCover({
 
   if (src && (!external || externalImages)) {
     return (
-      <span className={cn(frame, "p-1")}>
+      <span className={cn(frame, "relative p-1")}>
+        {/* A hotlinked cover is not squared by the download: a portrait one
+            (a ROM hack's SteamGridDB art) gets a blurred copy of itself behind
+            it, so it fills the tile like the downloaded covers do */}
+        {external && (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img src={src} alt="" aria-hidden="true" loading="lazy" decoding="async" className="absolute inset-0 h-full w-full scale-110 object-cover blur-md brightness-[0.6]" />
+        )}
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={src} alt="" loading="lazy" decoding="async" className="max-h-full max-w-full object-contain" />
+        <img src={src} alt="" loading="lazy" decoding="async" className="relative max-h-full max-w-full object-contain" />
       </span>
     );
   }

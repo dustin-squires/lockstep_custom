@@ -36,10 +36,11 @@
 // Off with COVERS=off. A read-only covers mount only produces one warning.
 // Failures never stop the start; GameCover then draws its tile.
 import { mkdir, readFile, writeFile, access } from "node:fs/promises";
-import { constants, existsSync, readFileSync } from "node:fs";
+import { constants, existsSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import sharp from "sharp";
+import { steamGridKey, steamGridResolver } from "./steamgriddb.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.join(__dirname, "..");
@@ -48,22 +49,7 @@ const mapFile = path.join(rootDir, "data", "cover-sources.json");
 // Wikimedia asks for a User-Agent that names the tool and how to reach its author.
 const USER_AGENT = "Lockstep cover download (https://github.com/smiei/lockstep; self-hosted, one-time)";
 const SIZE = 400;
-const SGDB_API = "https://www.steamgriddb.com/api/v2";
-
-// The user's SteamGridDB key: the environment (Docker, Unraid, Windows), else
-// a STEAMGRIDDB_API_KEY= line in the app's .env (npm run setup, Pinokio)
-function steamGridKey() {
-  const fromEnv = (process.env.STEAMGRIDDB_API_KEY || "").trim();
-  if (fromEnv) return fromEnv;
-  try {
-    const line = readFileSync(path.join(rootDir, ".env"), "utf-8").split(/\r?\n/).find((l) => /^\s*STEAMGRIDDB_API_KEY\s*=/.test(l));
-    return line ? line.slice(line.indexOf("=") + 1).trim().replace(/^["']|["']$/g, "") : "";
-  } catch {
-    return "";
-  }
-}
 const CONCURRENCY = 4;
-
 // libretro-thumbnails keeps many box arts as git symlinks to another region's
 // file; raw.githubusercontent.com serves those as a short text body holding
 // the target's file name. Follow such a link (relative to the same folder)
@@ -115,34 +101,6 @@ async function square(buf) {
   return sharp(back).composite([{ input: front, gravity: "centre" }]).webp({ quality: 82 }).toBuffer();
 }
 
-// One SteamGridDB game's grids, asked once per game: the chosen grid's image
-// address, or the best-rated portrait grid when that one was removed
-function steamGridResolver(key) {
-  const games = new Map();
-  const grids = (game) => {
-    if (!games.has(game)) {
-      games.set(
-        game,
-        (async () => {
-          const res = await fetch(`${SGDB_API}/grids/game/${game}?dimensions=600x900&types=static&nsfw=false&humor=false`, {
-            headers: { Authorization: `Bearer ${key}`, "User-Agent": USER_AGENT },
-          });
-          if (res.status === 401 || res.status === 403) throw new Error("SteamGridDB refused the key (STEAMGRIDDB_API_KEY)");
-          if (!res.ok) throw new Error(`SteamGridDB HTTP ${res.status}`);
-          return (await res.json()).data ?? [];
-        })(),
-      );
-    }
-    return games.get(game);
-  };
-  return async ({ game, grid }) => {
-    const list = await grids(game);
-    const pick = list.find((g) => g.id === grid) ?? list[0];
-    if (!pick) throw new Error(`no SteamGridDB grid for game ${game}`);
-    return pick.url;
-  };
-}
-
 async function renderSteamGrid(src, load, resolve) {
   if (Array.isArray(src)) return square(await diagonal(await load(await resolve(src[0])), await load(await resolve(src[1]))));
   return square(await load(await resolve(src)));
@@ -173,7 +131,7 @@ async function main() {
     if (made[gameId] !== undefined) return made[gameId] !== signature(src);
     return typeof src !== "string";
   };
-  const key = steamGridKey();
+  const key = steamGridKey(rootDir);
   // A hack's .webp without a record is the user's own picture and never
   // replaced - unless the game also has a box-art source above, which made it
   const hackTodo = Object.entries(steamgriddb)
@@ -207,7 +165,7 @@ async function main() {
     return fetched.get(url);
   };
 
-  const resolve = key ? steamGridResolver(key) : null;
+  const resolve = key ? steamGridResolver(key, USER_AGENT) : null;
 
   let done = 0;
   let failed = 0;

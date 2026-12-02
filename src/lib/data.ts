@@ -409,6 +409,13 @@ export function getGameCover(gameId: string): string | null {
     if (fs.existsSync(file)) return `/covers/${gameId}.${ext}?v=${Math.floor(fs.statSync(file).mtimeMs)}`;
   }
   if (!IS_PUBLIC_INSTANCE) return null;
+  // ROM hacks: the SteamGridDB pick, looked up by the public build with the
+  // operator's key (scripts/resolve-steamgriddb-covers.mjs); absent without one
+  const hackFile = path.join(process.cwd(), "data", "steamgriddb-covers.json");
+  if (fs.existsSync(hackFile)) {
+    const hack = (JSON.parse(fs.readFileSync(hackFile, "utf-8")) as Record<string, string | string[]>)[gameId];
+    if (hack) return Array.isArray(hack) ? hack[0] : hack;
+  }
   // A combined source (two games, a half picture) is made by the download; hotlinked, the first game's picture stands in
   const src = readJson<{ covers: Record<string, CoverSource> }>("cover-sources.json").covers[gameId];
   const url = typeof src === "string" ? src : Array.isArray(src) ? src[0] : src?.url;

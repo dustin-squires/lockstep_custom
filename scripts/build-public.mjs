@@ -37,4 +37,6 @@ function run(command, args) {
 
 run("npx", ["prisma", "generate"]);
 run("node", ["scripts/download-badges.mjs"]);
+// ROM hack covers: their SteamGridDB image addresses, with the operator's key (never fails)
+run("node", ["scripts/resolve-steamgriddb-covers.mjs"]);
 run("npm", ["run", "build"]);
