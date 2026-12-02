@@ -17,6 +17,7 @@ import { LiveRefresh } from "@/components/LiveRefresh";
 import { PublicFooter } from "@/components/PublicFooter";
 import { SpriteConsentProvider } from "@/components/SpriteConsentProvider";
 import { SpriteConsentBanner } from "@/components/SpriteConsentBanner";
+import { PublicNotice } from "@/components/PublicNotice";
 import { ServiceWorkerRegistrar } from "@/components/ServiceWorkerRegistrar";
 import { ThemeColorSync } from "@/components/ThemeColorSync";
 import { TranslationNotice } from "@/components/TranslationNotice";
@@ -290,6 +291,7 @@ export default async function RootLayout({
               </div>
               <RailExpandButton />
               <SpriteConsentBanner />
+              <PublicNotice />
               <LiveRefresh />
               <ThemeColorSync />
               <TranslationNotice />
