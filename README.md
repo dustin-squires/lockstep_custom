@@ -12,6 +12,8 @@
   &nbsp;
   <a href="https://lockstep-demo.vercel.app/"><img alt="Try it online (experimental)" src="https://img.shields.io/badge/Try_it_online-experimental-2e7d4f?style=for-the-badge" height="34"></a>
   &nbsp;
+  <a href="https://lockstep-demo.vercel.app/demo"><img alt="Try the demo" src="https://img.shields.io/badge/Try_the_demo-3f9a76?style=for-the-badge" height="34"></a>
+  &nbsp;
   <a href="https://buymeacoffee.com/smiei"><img alt="Buy me a coffee" src="https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" height="34"></a>
 </p>
 
