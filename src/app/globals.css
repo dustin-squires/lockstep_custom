@@ -700,6 +700,11 @@ body {
   :root[data-rail="collapsed"] .consent-bar {
     left: 0;
   }
+
+  /* Dialogs likewise: centred beside the rail (lg:pl-[15.5rem]), or over the whole width */
+  :root[data-rail="collapsed"] .modal-layer {
+    padding-left: 1rem;
+  }
 }
 
 /* A won run's card on the start page: an entry in the Hall of Fame. A double

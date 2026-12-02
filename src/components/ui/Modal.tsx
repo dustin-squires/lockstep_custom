@@ -162,8 +162,11 @@ export function Modal({
   return (
     // `unshell`: a dialog opened from the green shell (run switcher, gear
     // menu) renders in place, so it would otherwise take the shell's colours.
+    // The backdrop covers the whole window, but on a desktop the panel is
+    // centred over the page beside the rail (14.5rem + the 1rem padding);
+    // with the rail folded away, over the whole width (globals.css).
     <div
-      className="unshell fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4"
+      className="unshell modal-layer fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4 lg:pl-[15.5rem]"
       onClick={dismissOnBackdrop ? onClose : undefined}
     >
       {onSubmit ? (
