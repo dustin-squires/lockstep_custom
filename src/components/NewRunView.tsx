@@ -142,7 +142,7 @@ export function NewRunView({
           frame in the shell colour and a soft shadow, set off from the
           trays of the games below. */}
       <div className="mb-8 rounded-md border-2 border-accent bg-panel p-4 shadow-md sm:p-5">
-        <div className="grid gap-x-6 gap-y-4 sm:grid-cols-2 xl:grid-cols-[minmax(0,1.1fr)_minmax(0,1.3fr)_minmax(0,1fr)_minmax(0,0.9fr)_minmax(0,0.9fr)_minmax(0,1fr)_minmax(0,1.2fr)_auto] xl:items-start">
+        <div className="grid gap-x-6 gap-y-4 sm:grid-cols-2 xl:grid-cols-[minmax(0,1.1fr)_minmax(0,1.3fr)_minmax(0,1fr)_minmax(0,0.9fr)_minmax(0,0.9fr)_minmax(0,1.2fr)_auto] xl:items-start">
           <div className="flex items-center gap-3 sm:col-span-2 xl:col-span-1">
             <GameCover src={picked?.cover} name={pickedName} size="sm" />
             <div className="min-w-0">
@@ -232,11 +232,42 @@ export function NewRunView({
             <p className="mt-1 text-xs text-ink-subtle">{translations[lang].randomized.hint}</p>
           </div>
 
-          {/* The Professor Oak Challenge replaces the Encounter tab with the
-              edition's list (Mewlax's), so it is chosen with the run. The
-              column stays for a game without a list, so the band does not
-              jump. */}
-          <div>
+          {runs.length > 0 && (
+            <div>
+              <FieldLabel htmlFor={`${ids}-rules`}>{tNew.rulesFrom}</FieldLabel>
+              <Select id={`${ids}-rules`} value={sourceKey} disabled={pending} onChange={(e) => setSourceKey(e.target.value)}>
+                {runs.map((run) => (
+                  <option key={run.accessKey} value={run.accessKey}>
+                    {run.name}
+                  </option>
+                ))}
+                <option value={DEFAULT_RULES}>{tNew.rulesDefault}</option>
+              </Select>
+              <p className="mt-1 text-xs text-ink-subtle">{tNew.rulesHint}</p>
+            </div>
+          )}
+
+          {/* In line with the fields from xl (the margin is a label's
+              height), at the band's end below that. */}
+          <div className="flex justify-end sm:col-span-2 xl:col-span-1 xl:col-start-7 xl:mt-5">{createButton}</div>
+        </div>
+        {picked?.kind === "romhack" && <EnglishOnlyNote lang={lang} className="mt-4" />}
+        {/* Rarer options, folded away under the band: the Professor Oak
+            Challenge replaces the Encounter tab with the edition's list
+            (Mewlax's), so it is chosen with the run. */}
+        <details className="group mt-4 border-t border-line pt-3">
+          <summary className="cursor-pointer list-none text-sm font-semibold text-ink-muted hover:text-ink [&::-webkit-details-marker]:hidden">
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 16 16"
+              className="mr-1 inline-block h-3 w-3 align-[-1px] transition-transform group-open:rotate-90 motion-reduce:transition-none"
+            >
+              <path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
+            {tNew.more}
+            {oakOn && <span className="ml-2 text-xs font-normal text-ink-subtle">· {translations[lang].oak.newRunLabel}</span>}
+          </summary>
+          <div className="mt-3 max-w-xs">
             <span className="mb-1 block text-xs font-medium text-ink-muted">{tNew.challengeLabel}</span>
             <label
               className={cn(
@@ -251,7 +282,11 @@ export function NewRunView({
                 type="checkbox"
                 checked={oakOn}
                 disabled={pending || editions.length === 0}
-                onChange={(e) => setOak(e.target.checked)}
+                onChange={(e) => {
+                  setOak(e.target.checked);
+                  // Mewlax's lists are the unrandomized game's
+                  if (e.target.checked) setRandomized(false);
+                }}
                 className="h-4 w-4 shrink-0 accent-success"
               />
               {translations[lang].oak.newRunLabel}
@@ -277,27 +312,7 @@ export function NewRunView({
               {editions.length === 0 ? translations[lang].oak.newRunUnavailable : translations[lang].oak.newRunHint}
             </p>
           </div>
-
-          {runs.length > 0 && (
-            <div>
-              <FieldLabel htmlFor={`${ids}-rules`}>{tNew.rulesFrom}</FieldLabel>
-              <Select id={`${ids}-rules`} value={sourceKey} disabled={pending} onChange={(e) => setSourceKey(e.target.value)}>
-                {runs.map((run) => (
-                  <option key={run.accessKey} value={run.accessKey}>
-                    {run.name}
-                  </option>
-                ))}
-                <option value={DEFAULT_RULES}>{tNew.rulesDefault}</option>
-              </Select>
-              <p className="mt-1 text-xs text-ink-subtle">{tNew.rulesHint}</p>
-            </div>
-          )}
-
-          {/* In line with the fields from xl (the margin is a label's
-              height), at the band's end below that. */}
-          <div className="flex justify-end sm:col-span-2 xl:col-span-1 xl:col-start-8 xl:mt-5">{createButton}</div>
-        </div>
-        {picked?.kind === "romhack" && <EnglishOnlyNote lang={lang} className="mt-4" />}
+        </details>
       </div>
 
       <div className="min-w-0">
