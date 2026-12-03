@@ -19,6 +19,17 @@ const others = Object.keys(words).filter((lang) => lang !== "en");
 // cookies and without storing IP addresses. Unset: no counter at all.
 const goatcounter = (process.env.PUBLIC_GOATCOUNTER_CODE ?? "").trim();
 if (goatcounter && !/^[a-z0-9-]+$/.test(goatcounter)) throw new Error("GOATCOUNTER_CODE: letters, digits and dashes only");
+// Search engine ownership checks (repository variables GOOGLE_SITE_VERIFICATION
+// and BING_SITE_VERIFICATION, the content of the meta tag each tool hands out),
+// so Google Search Console and Bing Webmaster Tools accept the site and its
+// sitemap. Unset: no tag.
+const verification = [
+  ["google-site-verification", (process.env.PUBLIC_GOOGLE_SITE_VERIFICATION ?? "").trim()],
+  ["msvalidate.01", (process.env.PUBLIC_BING_SITE_VERIFICATION ?? "").trim()],
+].filter(([, content]) => content);
+for (const [name, content] of verification) {
+  if (!/^[A-Za-z0-9_-]+$/.test(content)) throw new Error(`${name}: letters, digits, "_" and "-" only`);
+}
 
 const group = (key) => ({
   label: words.en.sidebar[key],
@@ -76,6 +87,7 @@ export default defineConfig({
           ["og:image:alt", "Lockstep, Nuzlocke & SoulLink tracker"],
         ].map(([property, content]) => ({ tag: "meta", attrs: { property, content } })),
         { tag: "meta", attrs: { name: "twitter:image", content: "https://smiei.github.io/lockstep/og.png" } },
+        ...verification.map(([name, content]) => ({ tag: "meta", attrs: { name, content } })),
         ...(goatcounter
           ? [{ tag: "script", attrs: { "data-goatcounter": `https://${goatcounter}.goatcounter.com/count`, async: true, src: "https://gc.zgo.at/count.js" } }]
           : []),
