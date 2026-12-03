@@ -429,6 +429,28 @@
     "type": "route"
   },
   {
+    "id": 147,
+    "names": {
+      "de": "Roaming (Raikou)",
+      "en": "Roaming (Raikou)",
+      "fr": "Roaming (Raikou)",
+      "es": "Roaming (Raikou)",
+      "it": "Roaming (Raikou)"
+    },
+    "type": "static"
+  },
+  {
+    "id": 148,
+    "names": {
+      "de": "Roaming (Entei)",
+      "en": "Roaming (Entei)",
+      "fr": "Roaming (Entei)",
+      "es": "Roaming (Entei)",
+      "it": "Roaming (Entei)"
+    },
+    "type": "static"
+  },
+  {
     "id": 27,
     "names": {
       "de": "Bell Tower",
@@ -1551,30 +1573,6 @@
       "fr": "Cerulean Cave (Mewtwo)",
       "es": "Cerulean Cave (Mewtwo)",
       "it": "Cerulean Cave (Mewtwo)"
-    },
-    "type": "static",
-    "postgame": true
-  },
-  {
-    "id": 147,
-    "names": {
-      "de": "Roaming (Raikou)",
-      "en": "Roaming (Raikou)",
-      "fr": "Roaming (Raikou)",
-      "es": "Roaming (Raikou)",
-      "it": "Roaming (Raikou)"
-    },
-    "type": "static",
-    "postgame": true
-  },
-  {
-    "id": 148,
-    "names": {
-      "de": "Roaming (Entei)",
-      "en": "Roaming (Entei)",
-      "fr": "Roaming (Entei)",
-      "es": "Roaming (Entei)",
-      "it": "Roaming (Entei)"
     },
     "type": "static",
     "postgame": true
