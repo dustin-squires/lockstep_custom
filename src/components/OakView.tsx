@@ -20,6 +20,11 @@ export type OakViewSection = {
   species: { id: number; name: string; how: string }[];
 };
 
+// The sections follow Mewlax's guides, used with their permission on the
+// condition of this credit (THIRD_PARTY_NOTICES.md): the link is the master
+// post they asked for.
+const MEWLAX_GUIDES = "https://www.reddit.com/r/ProfessorOak/comments/bj6yeh/professor_oak_challenge_guides/";
+
 // A tick drawn like the app's other icons (24 viewBox, 1.75 stroke)
 function Tick() {
   return (
@@ -97,6 +102,11 @@ export function OakView({
       </PageHeader>
       <p className="-mt-3 mb-6 max-w-prose text-xs text-ink-subtle">
         {t.prototype} {t.gaps}
+        <br />
+        {t.creditPrefix}
+        <a href={MEWLAX_GUIDES} target="_blank" rel="noopener noreferrer" className="font-semibold underline underline-offset-2 hover:text-ink">
+          Mewlax
+        </a>
       </p>
 
       {sections.map((section) => {

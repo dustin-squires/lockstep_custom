@@ -1251,6 +1251,7 @@ const de = {
     tradeFor: (wants: string, place: string) => `Tausch gegen ${wants} (${place})`,
     breedFrom: (from: string) => `Zucht aus ${from}`,
     unavailable: "Für dieses Spiel gibt es noch keine Daten zur Eich-Challenge.",
+    creditPrefix: "Abschnitte nach den Professor-Oak-Challenge-Guides von ",
     gaps: "Noch nicht enthalten: der umherstreifende Legendäre nach der Starterwahl und Event-Pokémon.",
   },
   overview: {
@@ -2618,6 +2619,7 @@ const en: Dictionary = {
     tradeFor: (wants: string, place: string) => `trade for ${wants} (${place})`,
     breedFrom: (from: string) => `breed from ${from}`,
     unavailable: "There is no Oak Challenge data for this game yet.",
+    creditPrefix: "Sections based on the Professor Oak Challenge guides by ",
     gaps: "Not included yet: the roaming legendary picked by your starter, and event Pokémon.",
   },
   overview: {
@@ -3987,6 +3989,7 @@ const fr: Dictionary = {
     tradeFor: (wants: string, place: string) => `échange contre ${wants} (${place})`,
     breedFrom: (from: string) => `reproduction de ${from}`,
     unavailable: "Pas encore de données du Défi Chen pour ce jeu.",
+    creditPrefix: "Sections d’après les guides du Professor Oak Challenge de ",
     gaps: "Pas encore inclus : le légendaire errant lié au starter et les Pokémon d'événement.",
   },
   overview: {
@@ -5357,6 +5360,7 @@ const es: Dictionary = {
     tradeFor: (wants: string, place: string) => `intercambio por ${wants} (${place})`,
     breedFrom: (from: string) => `crianza de ${from}`,
     unavailable: "Aún no hay datos del Desafío Oak para este juego.",
+    creditPrefix: "Secciones basadas en las guías del Professor Oak Challenge de ",
     gaps: "Aún no incluidos: el legendario errante según el inicial y los Pokémon de evento.",
   },
   overview: {
@@ -6727,6 +6731,7 @@ const it: Dictionary = {
     tradeFor: (wants: string, place: string) => `scambio con ${wants} (${place})`,
     breedFrom: (from: string) => `allevamento da ${from}`,
     unavailable: "Non ci sono ancora dati della Sfida Oak per questo gioco.",
+    creditPrefix: "Sezioni basate sulle guide della Professor Oak Challenge di ",
     gaps: "Non ancora inclusi: il leggendario vagante legato allo starter e i Pokémon evento.",
   },
   overview: {

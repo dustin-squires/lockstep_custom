@@ -127,6 +127,12 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
   - Blaze Black 2 / Volt White 2 Redux 1.4.1: the gift Pokémon page of the Redux wiki ([smilingzero.github.io/BlazeBlack2ReduxWiki](https://smilingzero.github.io/BlazeBlack2ReduxWiki/)).
 - **License:** none stated. The hacks and their documentation belong to their authors; they do not endorse this project.
 
+### Professor Oak Challenge guides by Mewlax
+
+- **What:** the sections of the Professor Oak Challenge (`data/games/<pack>/oak.json`): which badge order opens the most, where each section ends, and the challenge's rules (no trades with other games, in-game trades allowed). The species lists are computed from this project's own encounter and evolution data and checked against the guides.
+- **Source:** Mewlax's guides for the main series games and ROM hacks, listed in the [Professor Oak Challenge Guides](https://www.reddit.com/r/ProfessorOak/comments/bj6yeh/professor_oak_challenge_guides/) post on r/ProfessorOak.
+- **License:** none stated. Used with Mewlax's permission (December 2026), on the condition that Mewlax is credited; the app's Oak Challenge page links the guides as well.
+
 ### Pokémon Infinite Fusion (infinitefusion/infinitefusion-e18)
 
 - **What:** the fan game's own values, read from the compiled data files of its public project repository, version 6.2.4, by the `scripts/generate-infinite-fusion-*.mjs` scripts. These are:
