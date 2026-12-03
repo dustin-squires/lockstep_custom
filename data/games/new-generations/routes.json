@@ -110,6 +110,17 @@
     "type": "route"
   },
   {
+    "id": 82,
+    "names": {
+      "de": "Salesman Route 4",
+      "en": "Salesman Route 4",
+      "fr": "Salesman Route 4",
+      "es": "Salesman Route 4",
+      "it": "Salesman Route 4"
+    },
+    "type": "static"
+  },
+  {
     "id": 11,
     "names": {
       "de": "Cerulean City",
@@ -240,6 +251,17 @@
       "it": "Power Plant"
     },
     "type": "route"
+  },
+  {
+    "id": 83,
+    "names": {
+      "de": "Electrode Power Plant",
+      "en": "Electrode Power Plant",
+      "fr": "Electrode Power Plant",
+      "es": "Electrode Power Plant",
+      "it": "Electrode Power Plant"
+    },
+    "type": "static"
   },
   {
     "id": 22,
@@ -679,6 +701,17 @@
     "postgame": true
   },
   {
+    "id": 84,
+    "names": {
+      "de": "Hypno Berry Forest",
+      "en": "Hypno Berry Forest",
+      "fr": "Hypno Berry Forest",
+      "es": "Hypno Berry Forest",
+      "it": "Hypno Berry Forest"
+    },
+    "type": "static"
+  },
+  {
     "id": 63,
     "names": {
       "de": "Four Island",
@@ -916,6 +949,18 @@
       "it": "Cerulean Cave"
     },
     "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 85,
+    "names": {
+      "de": "Mewtwo Cerulean Cave",
+      "en": "Mewtwo Cerulean Cave",
+      "fr": "Mewtwo Cerulean Cave",
+      "es": "Mewtwo Cerulean Cave",
+      "it": "Mewtwo Cerulean Cave"
+    },
+    "type": "static",
     "postgame": true
   }
 ]

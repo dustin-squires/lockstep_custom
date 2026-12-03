@@ -473,6 +473,17 @@
     "type": "route"
   },
   {
+    "id": 82,
+    "names": {
+      "de": "Entei/Raikou/Suicune New Mauville",
+      "en": "Entei/Raikou/Suicune New Mauville",
+      "fr": "Entei/Raikou/Suicune New Mauville",
+      "es": "Entei/Raikou/Suicune New Mauville",
+      "it": "Entei/Raikou/Suicune New Mauville"
+    },
+    "type": "static"
+  },
+  {
     "id": 37,
     "names": {
       "de": "Route 119",
@@ -482,6 +493,17 @@
       "it": "Route 119"
     },
     "type": "route"
+  },
+  {
+    "id": 83,
+    "names": {
+      "de": "Kecleon Route 119",
+      "en": "Kecleon Route 119",
+      "fr": "Kecleon Route 119",
+      "es": "Kecleon Route 119",
+      "it": "Kecleon Route 119"
+    },
+    "type": "static"
   },
   {
     "id": 75,
@@ -515,6 +537,17 @@
       "it": "Route 120"
     },
     "type": "route"
+  },
+  {
+    "id": 84,
+    "names": {
+      "de": "Kecleon Route 120",
+      "en": "Kecleon Route 120",
+      "fr": "Kecleon Route 120",
+      "es": "Kecleon Route 120",
+      "it": "Kecleon Route 120"
+    },
+    "type": "static"
   },
   {
     "id": 76,
@@ -570,6 +603,17 @@
       "it": "Lilycove City"
     },
     "type": "route"
+  },
+  {
+    "id": 88,
+    "names": {
+      "de": "Celebi/Mewtwo Aqua Hideout",
+      "en": "Celebi/Mewtwo Aqua Hideout",
+      "fr": "Celebi/Mewtwo Aqua Hideout",
+      "es": "Celebi/Mewtwo Aqua Hideout",
+      "it": "Celebi/Mewtwo Aqua Hideout"
+    },
+    "type": "static"
   },
   {
     "id": 43,
@@ -812,6 +856,42 @@
       "it": "Rayquaza Sky Pillar"
     },
     "type": "static"
+  },
+  {
+    "id": 85,
+    "names": {
+      "de": "Groudon Terra Cave",
+      "en": "Groudon Terra Cave",
+      "fr": "Groudon Terra Cave",
+      "es": "Groudon Terra Cave",
+      "it": "Groudon Terra Cave"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 86,
+    "names": {
+      "de": "Kyogre Marine Cave",
+      "en": "Kyogre Marine Cave",
+      "fr": "Kyogre Marine Cave",
+      "es": "Kyogre Marine Cave",
+      "it": "Kyogre Marine Cave"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 87,
+    "names": {
+      "de": "Littleroot Town (Johto Starter)",
+      "en": "Littleroot Town (Johto Starter)",
+      "fr": "Littleroot Town (Johto Starter)",
+      "es": "Littleroot Town (Johto Starter)",
+      "it": "Littleroot Town (Johto Starter)"
+    },
+    "type": "static",
+    "postgame": true
   },
   {
     "id": 62,

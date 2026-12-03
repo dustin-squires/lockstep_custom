@@ -110,6 +110,17 @@
     "type": "route"
   },
   {
+    "id": 62,
+    "names": {
+      "de": "Salesman Route 4",
+      "en": "Salesman Route 4",
+      "fr": "Salesman Route 4",
+      "es": "Salesman Route 4",
+      "it": "Salesman Route 4"
+    },
+    "type": "static"
+  },
+  {
     "id": 11,
     "names": {
       "de": "Mt. Moon",
@@ -185,6 +196,17 @@
       "it": "Vermilion City"
     },
     "type": "route"
+  },
+  {
+    "id": 63,
+    "names": {
+      "de": "Fossil Vermilion City",
+      "en": "Fossil Vermilion City",
+      "fr": "Fossil Vermilion City",
+      "es": "Fossil Vermilion City",
+      "it": "Fossil Vermilion City"
+    },
+    "type": "static"
   },
   {
     "id": 18,
@@ -458,6 +480,17 @@
       "fr": "Zapdos Power Plant",
       "es": "Zapdos Power Plant",
       "it": "Zapdos Power Plant"
+    },
+    "type": "static"
+  },
+  {
+    "id": 64,
+    "names": {
+      "de": "Electrode Power Plant",
+      "en": "Electrode Power Plant",
+      "fr": "Electrode Power Plant",
+      "es": "Electrode Power Plant",
+      "it": "Electrode Power Plant"
     },
     "type": "static"
   },

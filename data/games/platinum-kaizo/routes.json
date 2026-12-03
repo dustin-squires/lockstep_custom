@@ -220,6 +220,17 @@
     "type": "route"
   },
   {
+    "id": 101,
+    "names": {
+      "de": "Drifloon Valley Windworks",
+      "en": "Drifloon Valley Windworks",
+      "fr": "Drifloon Valley Windworks",
+      "es": "Drifloon Valley Windworks",
+      "it": "Drifloon Valley Windworks"
+    },
+    "type": "static"
+  },
+  {
     "id": 21,
     "names": {
       "de": "Route 205",
@@ -297,6 +308,18 @@
     "type": "route"
   },
   {
+    "id": 105,
+    "names": {
+      "de": "Dialga/Palkia Spear Pillar",
+      "en": "Dialga/Palkia Spear Pillar",
+      "fr": "Dialga/Palkia Spear Pillar",
+      "es": "Dialga/Palkia Spear Pillar",
+      "it": "Dialga/Palkia Spear Pillar"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
     "id": 28,
     "names": {
       "de": "Route 208",
@@ -339,6 +362,17 @@
       "it": "Route 209"
     },
     "type": "route"
+  },
+  {
+    "id": 102,
+    "names": {
+      "de": "Spiritomb Route 209",
+      "en": "Spiritomb Route 209",
+      "fr": "Spiritomb Route 209",
+      "es": "Spiritomb Route 209",
+      "it": "Spiritomb Route 209"
+    },
+    "type": "static"
   },
   {
     "id": 32,
@@ -693,6 +727,17 @@
     "type": "route"
   },
   {
+    "id": 103,
+    "names": {
+      "de": "Magikarp Lake Valor",
+      "en": "Magikarp Lake Valor",
+      "fr": "Magikarp Lake Valor",
+      "es": "Magikarp Lake Valor",
+      "it": "Magikarp Lake Valor"
+    },
+    "type": "static"
+  },
+  {
     "id": 64,
     "names": {
       "de": "Route 216",
@@ -746,6 +791,18 @@
       "it": "Snowpoint Temple"
     },
     "type": "route"
+  },
+  {
+    "id": 107,
+    "names": {
+      "de": "Regigigas Snowpoint Temple",
+      "en": "Regigigas Snowpoint Temple",
+      "fr": "Regigigas Snowpoint Temple",
+      "es": "Regigigas Snowpoint Temple",
+      "it": "Regigigas Snowpoint Temple"
+    },
+    "type": "static",
+    "postgame": true
   },
   {
     "id": 69,
@@ -834,6 +891,18 @@
       "it": "Stark Mountain"
     },
     "type": "route"
+  },
+  {
+    "id": 106,
+    "names": {
+      "de": "Heatran Stark Mountain",
+      "en": "Heatran Stark Mountain",
+      "fr": "Heatran Stark Mountain",
+      "es": "Heatran Stark Mountain",
+      "it": "Heatran Stark Mountain"
+    },
+    "type": "static",
+    "postgame": true
   },
   {
     "id": 77,
@@ -1001,6 +1070,17 @@
     "type": "route"
   },
   {
+    "id": 104,
+    "names": {
+      "de": "Giratina Distortion World",
+      "en": "Giratina Distortion World",
+      "fr": "Giratina Distortion World",
+      "es": "Giratina Distortion World",
+      "it": "Giratina Distortion World"
+    },
+    "type": "static"
+  },
+  {
     "id": 92,
     "names": {
       "de": "Verity Cavern",
@@ -1009,7 +1089,7 @@
       "es": "Verity Cavern",
       "it": "Verity Cavern"
     },
-    "type": "route"
+    "type": "static"
   },
   {
     "id": 93,

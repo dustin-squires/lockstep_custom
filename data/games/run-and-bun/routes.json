@@ -419,6 +419,17 @@
     "type": "route"
   },
   {
+    "id": 87,
+    "names": {
+      "de": "Voltorb/Electrode New Mauville",
+      "en": "Voltorb/Electrode New Mauville",
+      "fr": "Voltorb/Electrode New Mauville",
+      "es": "Voltorb/Electrode New Mauville",
+      "it": "Voltorb/Electrode New Mauville"
+    },
+    "type": "static"
+  },
+  {
     "id": 34,
     "names": {
       "de": "Route 105",
@@ -519,6 +530,17 @@
     "type": "route"
   },
   {
+    "id": 88,
+    "names": {
+      "de": "Kecleon Route 119",
+      "en": "Kecleon Route 119",
+      "fr": "Kecleon Route 119",
+      "es": "Kecleon Route 119",
+      "it": "Kecleon Route 119"
+    },
+    "type": "static"
+  },
+  {
     "id": 77,
     "names": {
       "de": "Castform Route 119",
@@ -539,6 +561,17 @@
       "it": "Route 120"
     },
     "type": "route"
+  },
+  {
+    "id": 89,
+    "names": {
+      "de": "Kecleon Route 120",
+      "en": "Kecleon Route 120",
+      "fr": "Kecleon Route 120",
+      "es": "Kecleon Route 120",
+      "it": "Kecleon Route 120"
+    },
+    "type": "static"
   },
   {
     "id": 78,
@@ -649,6 +682,17 @@
       "it": "Team Aqua Hideout"
     },
     "type": "route"
+  },
+  {
+    "id": 90,
+    "names": {
+      "de": "Electrode Aqua Hideout",
+      "en": "Electrode Aqua Hideout",
+      "fr": "Electrode Aqua Hideout",
+      "es": "Electrode Aqua Hideout",
+      "it": "Electrode Aqua Hideout"
+    },
+    "type": "static"
   },
   {
     "id": 51,
@@ -913,6 +957,18 @@
       "it": "Rayquaza Sky Pillar"
     },
     "type": "static"
+  },
+  {
+    "id": 91,
+    "names": {
+      "de": "Littleroot Town (Johto Starter)",
+      "en": "Littleroot Town (Johto Starter)",
+      "fr": "Littleroot Town (Johto Starter)",
+      "es": "Littleroot Town (Johto Starter)",
+      "it": "Littleroot Town (Johto Starter)"
+    },
+    "type": "static",
+    "postgame": true
   },
   {
     "id": 69,

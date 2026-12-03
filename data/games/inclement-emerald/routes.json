@@ -452,6 +452,17 @@
     "type": "static"
   },
   {
+    "id": 95,
+    "names": {
+      "de": "Electrode/Rotom New Mauville",
+      "en": "Electrode/Rotom New Mauville",
+      "fr": "Electrode/Rotom New Mauville",
+      "es": "Electrode/Rotom New Mauville",
+      "it": "Electrode/Rotom New Mauville"
+    },
+    "type": "static"
+  },
+  {
     "id": 38,
     "names": {
       "de": "Route 118",
@@ -474,6 +485,17 @@
     "type": "route"
   },
   {
+    "id": 96,
+    "names": {
+      "de": "Kecleon Route 119",
+      "en": "Kecleon Route 119",
+      "fr": "Kecleon Route 119",
+      "es": "Kecleon Route 119",
+      "it": "Kecleon Route 119"
+    },
+    "type": "static"
+  },
+  {
     "id": 84,
     "names": {
       "de": "Castform Route 119",
@@ -494,6 +516,17 @@
       "it": "Route 120"
     },
     "type": "route"
+  },
+  {
+    "id": 97,
+    "names": {
+      "de": "Kecleon Route 120",
+      "en": "Kecleon Route 120",
+      "fr": "Kecleon Route 120",
+      "es": "Kecleon Route 120",
+      "it": "Kecleon Route 120"
+    },
+    "type": "static"
   },
   {
     "id": 85,
@@ -659,6 +692,17 @@
       "it": "Team Aqua Hideout"
     },
     "type": "route"
+  },
+  {
+    "id": 98,
+    "names": {
+      "de": "Electrode Aqua Hideout",
+      "en": "Electrode Aqua Hideout",
+      "fr": "Electrode Aqua Hideout",
+      "es": "Electrode Aqua Hideout",
+      "it": "Electrode Aqua Hideout"
+    },
+    "type": "static"
   },
   {
     "id": 55,
@@ -945,6 +989,42 @@
       "it": "Regigigas Sealed Chamber"
     },
     "type": "static"
+  },
+  {
+    "id": 99,
+    "names": {
+      "de": "Groudon Terra Cave",
+      "en": "Groudon Terra Cave",
+      "fr": "Groudon Terra Cave",
+      "es": "Groudon Terra Cave",
+      "it": "Groudon Terra Cave"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 100,
+    "names": {
+      "de": "Kyogre Marine Cave",
+      "en": "Kyogre Marine Cave",
+      "fr": "Kyogre Marine Cave",
+      "es": "Kyogre Marine Cave",
+      "it": "Kyogre Marine Cave"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 101,
+    "names": {
+      "de": "Littleroot Town (Johto Starter)",
+      "en": "Littleroot Town (Johto Starter)",
+      "fr": "Littleroot Town (Johto Starter)",
+      "es": "Littleroot Town (Johto Starter)",
+      "it": "Littleroot Town (Johto Starter)"
+    },
+    "type": "static",
+    "postgame": true
   },
   {
     "id": 75,

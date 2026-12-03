@@ -198,6 +198,17 @@
     "type": "route"
   },
   {
+    "id": 136,
+    "names": {
+      "de": "Union Cave (Lapras)",
+      "en": "Union Cave (Lapras)",
+      "fr": "Union Cave (Lapras)",
+      "es": "Union Cave (Lapras)",
+      "it": "Union Cave (Lapras)"
+    },
+    "type": "static"
+  },
+  {
     "id": 15,
     "names": {
       "de": "Route 33",
@@ -328,6 +339,17 @@
       "it": "Route 36"
     },
     "type": "route"
+  },
+  {
+    "id": 137,
+    "names": {
+      "de": "Route 36 (Sudowoodo)",
+      "en": "Route 36 (Sudowoodo)",
+      "fr": "Route 36 (Sudowoodo)",
+      "es": "Route 36 (Sudowoodo)",
+      "it": "Route 36 (Sudowoodo)"
+    },
+    "type": "static"
   },
   {
     "id": 24,
@@ -594,6 +616,17 @@
     "type": "route"
   },
   {
+    "id": 139,
+    "names": {
+      "de": "Team Rocket HQ (Electrode)",
+      "en": "Team Rocket HQ (Electrode)",
+      "fr": "Team Rocket HQ (Electrode)",
+      "es": "Team Rocket HQ (Electrode)",
+      "it": "Team Rocket HQ (Electrode)"
+    },
+    "type": "static"
+  },
+  {
     "id": 43,
     "names": {
       "de": "Route 43",
@@ -735,6 +768,18 @@
       "it": "Vermilion City"
     },
     "type": "route",
+    "region": "kanto"
+  },
+  {
+    "id": 138,
+    "names": {
+      "de": "Vermilion City (Snorlax)",
+      "en": "Vermilion City (Snorlax)",
+      "fr": "Vermilion City (Snorlax)",
+      "es": "Vermilion City (Snorlax)",
+      "it": "Vermilion City (Snorlax)"
+    },
+    "type": "static",
     "region": "kanto"
   },
   {

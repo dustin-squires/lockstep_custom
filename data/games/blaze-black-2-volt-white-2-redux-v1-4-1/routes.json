@@ -44,6 +44,17 @@
     "type": "route"
   },
   {
+    "id": 107,
+    "names": {
+      "de": "Monkey Gift, Floccesy Town",
+      "en": "Monkey Gift, Floccesy Town",
+      "fr": "Monkey Gift, Floccesy Town",
+      "es": "Monkey Gift, Floccesy Town",
+      "it": "Monkey Gift, Floccesy Town"
+    },
+    "type": "static"
+  },
+  {
     "id": 8,
     "names": {
       "de": "Virbank Complex",
@@ -64,6 +75,17 @@
       "it": "Castelia City"
     },
     "type": "route"
+  },
+  {
+    "id": 108,
+    "names": {
+      "de": "Rotom, Castelia Gardens",
+      "en": "Rotom, Castelia Gardens",
+      "fr": "Rotom, Castelia Gardens",
+      "es": "Rotom, Castelia Gardens",
+      "it": "Rotom, Castelia Gardens"
+    },
+    "type": "static"
   },
   {
     "id": 64,
@@ -475,6 +497,18 @@
     "postgame": true
   },
   {
+    "id": 111,
+    "names": {
+      "de": "Jellicent, Undella Bay",
+      "en": "Jellicent, Undella Bay",
+      "fr": "Jellicent, Undella Bay",
+      "es": "Jellicent, Undella Bay",
+      "it": "Jellicent, Undella Bay"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
     "id": 80,
     "names": {
       "de": "Lugia/Kyogre, Abyssal Ruins",
@@ -546,6 +580,17 @@
     "type": "route"
   },
   {
+    "id": 110,
+    "names": {
+      "de": "Crustle, Seaside Cave",
+      "en": "Crustle, Seaside Cave",
+      "fr": "Crustle, Seaside Cave",
+      "es": "Crustle, Seaside Cave",
+      "it": "Crustle, Seaside Cave"
+    },
+    "type": "static"
+  },
+  {
     "id": 34,
     "names": {
       "de": "Route 13",
@@ -604,6 +649,17 @@
     },
     "type": "route",
     "postgame": true
+  },
+  {
+    "id": 109,
+    "names": {
+      "de": "Lapras, Village Bridge",
+      "en": "Lapras, Village Bridge",
+      "fr": "Lapras, Village Bridge",
+      "es": "Lapras, Village Bridge",
+      "it": "Lapras, Village Bridge"
+    },
+    "type": "static"
   },
   {
     "id": 37,

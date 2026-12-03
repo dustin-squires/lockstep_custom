@@ -100,6 +100,17 @@
     "type": "route"
   },
   {
+    "id": 63,
+    "names": {
+      "de": "Fossil, Nacrene City",
+      "en": "Fossil, Nacrene City",
+      "fr": "Fossil, Nacrene City",
+      "es": "Fossil, Nacrene City",
+      "it": "Fossil, Nacrene City"
+    },
+    "type": "static"
+  },
+  {
     "id": 52,
     "names": {
       "de": "Virizion, Pinwheel Forest",
@@ -143,6 +154,17 @@
       "it": "Desert Resort"
     },
     "type": "route"
+  },
+  {
+    "id": 62,
+    "names": {
+      "de": "Darmanitan, Desert Resort",
+      "en": "Darmanitan, Desert Resort",
+      "fr": "Darmanitan, Desert Resort",
+      "es": "Darmanitan, Desert Resort",
+      "it": "Darmanitan, Desert Resort"
+    },
+    "type": "static"
   },
   {
     "id": 13,
