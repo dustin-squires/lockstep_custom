@@ -12,6 +12,7 @@ import type { LocalizedNames } from "@/lib/i18n/localize";
 import type { GameSummary } from "@/lib/types";
 import type { PackContext, PackKind } from "@/lib/gamePack";
 import type { EncounterTable, TrainerTable } from "@/lib/battleData";
+import type { OakPlan } from "@/lib/oakChallenge";
 import { isCustomPackId } from "@/lib/gamePack";
 import { customGameDir, listCustomGameIds } from "@/lib/customGames";
 import { IS_PUBLIC_INSTANCE } from "@/lib/instance";
@@ -325,6 +326,13 @@ export function getPackMoves(gameId: string): Record<string, MoveInfo> | null {
 export function getPackEncounters(gameId: string): EncounterTable | null {
   const file = path.join(gameDir(gameId), "encounters.json");
   return fs.existsSync(file) ? (parseFileCached(file) as EncounterTable) : null;
+}
+
+// The Professor Oak Challenge's sections (oakChallenge.ts): an optional pack
+// file, null when the pack has none; never a fallback to another pack.
+export function getOakPlan(gameId: string): OakPlan | null {
+  const file = path.join(gameDir(gameId), "oak.json");
+  return fs.existsSync(file) ? (parseFileCached(file) as OakPlan) : null;
 }
 
 export function getPackTrainers(gameId: string): TrainerTable | null {

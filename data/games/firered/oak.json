@@ -1,0 +1,69 @@
+{
+  "note": "Professor Oak Challenge sections for FireRed: catch and evolve everything reachable before the next badge is required, taking the badges in the order that opens the most first (Lt. Surge waits until the end). No trades with other games: trade evolutions and LeafGreen exclusives are out, in-game trades count. Routes accumulate: a route listed in an earlier section offers its surf or fishing encounters once that method is unlocked. Altering Cave offers only Zubat without a Mystery Gift event, and FireRed has no clock (no Espeon or Umbreon).",
+  "dexLimit": 151,
+  "clock": false,
+  "sections": [
+    {
+      "key": "brock",
+      "capIds": [1],
+      "routes": [1, 2, 3, 4, 5, 6, 7],
+      "methods": ["walk", "gift", "static"]
+    },
+    {
+      "key": "misty",
+      "capIds": [2],
+      "routes": [8, 9, 53, 10, 12, 13, 14, 15, 16, 85, 17, 18, 11],
+      "methods": ["old-rod"],
+      "items": ["moon-stone"]
+    },
+    {
+      "key": "koga",
+      "capIds": [5],
+      "routes": [19, 20, 21, 24, 25, 26, 56, 22, 55, 57, 28, 29, 30, 23, 35, 34, 33, 31, 32, 58, 59],
+      "methods": ["good-rod", "super-rod"],
+      "items": ["fire-stone", "thunder-stone", "water-stone", "leaf-stone"]
+    },
+    {
+      "key": "blaine",
+      "capIds": [7],
+      "routes": [37, 38, 45, 39, 36, 60, 86, 40, 54, 62, 41],
+      "methods": ["surf"]
+    },
+    {
+      "key": "erika",
+      "capIds": [4],
+      "routes": [42, 63, 64, 43, 66, 67, 87, 68, 69]
+    },
+    {
+      "key": "league",
+      "capIds": [3, 6, 8, 9, 10, 11, 12, 13],
+      "routes": [61, 65, 46, 47],
+      "methods": ["rock-smash"]
+    },
+    {
+      "key": "postgame",
+      "capIds": [],
+      "routes": [48, 70, 49, 88, 71, 72, 73, 74, 75, 76, 77, 78, 89, 79, 80, 90, 81, 82, 83, 91, 52, 84],
+      "methods": ["egg"],
+      "items": ["sun-stone"],
+      "dexLimit": 386,
+      "breeding": true
+    }
+  ],
+  "trades": [
+    { "routeId": 6, "gives": 122, "wants": 63 },
+    { "routeId": 16, "gives": 83, "wants": 21 },
+    { "routeId": 17, "gives": 30, "wants": 33 },
+    { "routeId": 11, "gives": 124, "wants": 61 },
+    { "routeId": 30, "gives": 108, "wants": 55 },
+    { "routeId": 40, "gives": 86, "wants": 77 },
+    { "routeId": 40, "gives": 101, "wants": 26 },
+    { "routeId": 40, "gives": 114, "wants": 48 }
+  ],
+  "exclude": [
+    {
+      "routeId": 80,
+      "pokemonIds": [179, 204, 228, 216, 190, 213, 234, 235]
+    }
+  ]
+}
