@@ -321,6 +321,7 @@ This project stands on the work of others. Thank you!
 - **[Pokémon Database](https://pokemondb.net/)** — the wild Pokémon of the Switch games.
 - **[WikiDex](https://www.wikidex.net/)**, **[Poképédia](https://www.pokepedia.fr/)** and **[Pokémon Central](https://wiki.pokemoncentral.it/)** — the trainer classes in Spanish, French and Italian.
 - **Platinum Kaizo's authors** (SinisterHoodedFigure and Mr. Keating) — the hack's documentation, the order of its places.
+- **Mewlax** — the [Professor Oak Challenge guides](https://www.reddit.com/r/ProfessorOak/comments/bj6yeh/professor_oak_challenge_guides/) and spreadsheets behind the Professor Oak Challenge lists, used with their permission.
 - **[Pokémon Showdown](https://pokemonshowdown.com/)** — the boss trainer pictures, downloaded on first start.
 - **[libretro-thumbnails](https://github.com/libretro-thumbnails)** and **[Wikipedia](https://en.wikipedia.org/)** — the game covers, downloaded on first start.
 - Built with [Next.js](https://nextjs.org/), [React](https://react.dev/), [Prisma](https://www.prisma.io/), [Tailwind CSS](https://tailwindcss.com/) and the [Familjen Grotesk](https://fonts.google.com/specimen/Familjen+Grotesk) and [Red Hat Mono](https://fonts.google.com/specimen/Red+Hat+Mono) fonts.
