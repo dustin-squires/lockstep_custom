@@ -163,6 +163,12 @@ On top of the toggles:
 - **SoulLink:** a pairing stays tied to the route.
 - **Game data:** stats, types, catch rates, move lists, TM compatibility, level caps and the capture formula with the game's 40 balls all come from the game's own data files.
 
+## Professor Oak Challenge
+
+- **A run option** (New Run → More): before each badge, catch and evolve every Pokémon the game lets you get by then. The Encounter tab shows the list instead of the routes.
+- **Mewlax's lists**, from their [Professor Oak Challenge Guides](https://www.reddit.com/r/ProfessorOak/comments/bj6yeh/professor_oak_challenge_guides/), used with their permission: every official game, each edition on its own (HeartGold/SoulSilver without the Pokéwalker, Sword/Shield with the Expansion Pass), and Emerald Kaizo, Inclement Emerald and Radical Red (read from the guides' text, marked approximate). Notes in English as in the guide, section titles in all five languages.
+- **Per player**, synced live and kept in backups; catches from the run count by themselves, with the stages they evolved through. Once a choice (starter, fossil) is started, the other options are greyed out.
+
 ## Auto-tracking from the game
 
 - **From the emulator:** RetroArch (mGBA and melonDS DS cores), or a Lua script in mGBA, BizHawk or DeSmuME; Generation 3 and 4, every Western language version: catches, evolutions, nicknames, the team and badges are entered from the running game; deaths and catches it cannot place come as notes to confirm.

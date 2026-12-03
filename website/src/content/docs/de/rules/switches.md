@@ -2,7 +2,7 @@
 title: Alle Regel-Schalter
 description: Jeder Schalter im Tab Regeln, was er tut und sein Standardwert.
 sidebar:
-  order: 7
+  order: 8
 ---
 
 Der Tab **Regeln** enthält die Regeln des Runs, nach Themen gruppiert. Ein Etikett oben fasst zusammen, was gilt. Alle Schalter sind **informativ**: Sie steuern Warnungen und was die App zeigt, und halten dich nie vom Speichern ab. Alle Spieler des Runs teilen sie.

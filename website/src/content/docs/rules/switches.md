@@ -2,7 +2,7 @@
 title: All rule switches
 description: Every switch on the Rules tab, what it does and its default.
 sidebar:
-  order: 7
+  order: 8
 ---
 
 The **Rules** tab holds the run's rules, grouped by theme. A label at the top sums up what is in force. All switches are **informational**: they drive warnings and what the app shows, and never stop you from saving. Every player of the run shares them.

@@ -2,7 +2,7 @@
 title: Tous les interrupteurs de règles
 description: Chaque interrupteur de l’onglet Règles, son effet et sa valeur par défaut.
 sidebar:
-  order: 7
+  order: 8
 ---
 
 L’onglet **Règles** rassemble les règles du run, regroupées par thème. Une étiquette en haut résume ce qui est actif. Tous les interrupteurs sont **informatifs** : ils pilotent les avertissements et l’affichage de l’application, sans jamais empêcher d’enregistrer. Tous les joueurs du run les partagent.

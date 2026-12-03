@@ -2,7 +2,7 @@
 title: Tutti gli interruttori delle regole
 description: Ogni interruttore nella scheda Regole, cosa fa e il suo valore predefinito.
 sidebar:
-  order: 7
+  order: 8
 ---
 
 La scheda **Regole** raccoglie le regole della run, raggruppate per tema. Un'etichetta in alto riassume cosa è attivo. Tutti gli interruttori sono **informativi**: gestiscono avvisi e visualizzazione, ma non ti impediscono mai di salvare. Tutti i giocatori della run li condividono.

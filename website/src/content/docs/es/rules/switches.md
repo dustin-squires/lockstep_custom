@@ -2,7 +2,7 @@
 title: Todos los interruptores de reglas
 description: Cada interruptor de la pestaña Reglas, qué hace y su valor predeterminado.
 sidebar:
-  order: 7
+  order: 8
 ---
 
 La pestaña **Reglas** reúne las normas del run, agrupadas por tema. Una etiqueta arriba resume qué está en vigor. Todos los interruptores son **informativos**: controlan avisos y lo que muestra la app, y nunca te impiden guardar. Todos los jugadores del run los comparten.
