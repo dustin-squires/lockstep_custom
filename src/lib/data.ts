@@ -12,7 +12,7 @@ import type { LocalizedNames } from "@/lib/i18n/localize";
 import type { GameSummary } from "@/lib/types";
 import type { PackContext, PackKind } from "@/lib/gamePack";
 import type { EncounterTable, TrainerTable } from "@/lib/battleData";
-import type { OakPlan } from "@/lib/oakChallenge";
+import type { OakPlan, OakTitles } from "@/lib/oakChallenge";
 import { isCustomPackId } from "@/lib/gamePack";
 import { customGameDir, listCustomGameIds } from "@/lib/customGames";
 import { IS_PUBLIC_INSTANCE } from "@/lib/instance";
@@ -333,6 +333,12 @@ export function getPackEncounters(gameId: string): EncounterTable | null {
 export function getOakPlan(gameId: string): OakPlan | null {
   const file = path.join(gameDir(gameId), "oak.json");
   return fs.existsSync(file) ? (parseFileCached(file) as OakPlan) : null;
+}
+
+// The Oak Challenge's section titles in the app's other languages, keyed by
+// Mewlax's English title (scripts/generate-oak-titles.mjs)
+export function getOakTitles(): OakTitles {
+  return parseFileCached(path.join(DATA_DIR, "oak-titles.json")) as OakTitles;
 }
 
 // The editions each pack's Oak Challenge list exists for (New Run page)

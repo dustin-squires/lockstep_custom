@@ -59,6 +59,19 @@ export type OakPlan = {
 
 export type OakProgress = { have: number; total: number };
 
+// Section titles in the app's other languages, keyed by Mewlax's English
+// title (data/oak-titles.json, scripts/generate-oak-titles.mjs). The rest of
+// the list (places, notes, group labels) stays in Mewlax's English.
+export type OakTitles = Record<string, Partial<Record<string, string>>>;
+
+export function localizeOakTitles(edition: OakEdition, titles: OakTitles, lang: string): OakEdition {
+  if (lang === "en") return edition;
+  return {
+    ...edition,
+    sections: edition.sections.map((s) => ({ ...s, title: titles[s.title]?.[lang] ?? s.title })),
+  };
+}
+
 // The run's edition, or the pack's first when the stored key is unknown
 export function oakEditionOf(plan: OakPlan, key: string | null): OakEdition | null {
   if (!key) return null;
@@ -129,6 +142,21 @@ export function oakChoiceSettled(group: OakGroup, owned: ReadonlySet<number>): b
   if (group.kind !== "choice") return false;
   const p = oakGroupProgress(group, owned);
   return p.have >= p.total;
+}
+
+// The options a choice has ruled out: once as many options are started (one
+// of their species owned) as the group needs, the untouched ones cannot count
+// any more (a second starter line). A "Remaining" group needs every option,
+// so it never rules one out.
+export function oakClosedSpecies(group: OakGroup, owned: ReadonlySet<number>): Set<number> {
+  const closed = new Set<number>();
+  if (group.kind !== "choice" || !group.options?.length) return closed;
+  const started = group.options.filter((o) => o.some((id) => owned.has(id)));
+  if (started.length < (group.need ?? group.pick ?? 1)) return closed;
+  for (const option of group.options) {
+    if (!started.includes(option)) for (const id of option) closed.add(id);
+  }
+  return closed;
 }
 
 // The species a player has from the run itself: every catch and every form

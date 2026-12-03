@@ -1,0 +1,752 @@
+{
+ "Delta Episode": {
+  "de": "Delta-Episode",
+  "fr": "Épisode Delta",
+  "es": "Episodio Delta",
+  "it": "Episodio Delta"
+ },
+ "GBA Insertion": {
+  "de": "GBA-Modul im Slot",
+  "fr": "Cartouche GBA insérée",
+  "es": "Cartucho de GBA insertado",
+  "it": "Cartuccia GBA inserita"
+ },
+ "Post Game": {
+  "de": "Nach der Hauptgeschichte",
+  "fr": "Après l'histoire principale",
+  "es": "Tras la historia principal",
+  "it": "Dopo la storia principale"
+ },
+ "Post Kanto Badges": {
+  "de": "Nach den Kanto-Orden",
+  "fr": "Après les badges de Kanto",
+  "es": "Después de las medallas de Kanto",
+  "it": "Dopo le medaglie di Kanto"
+ },
+ "Post Red": {
+  "de": "Nach Red",
+  "fr": "Après Red",
+  "es": "Después de Rojo",
+  "it": "Dopo Rosso"
+ },
+ "Pre Acerola's Trial/Ghostium Z": {
+  "de": "Vor der Prüfung von Lola",
+  "fr": "Avant l'épreuve de Margie",
+  "es": "Antes de la prueba de Zarala",
+  "it": "Prima della prova di Malpi"
+ },
+ "Pre Badge #1 (Pewter Gym)": {
+  "de": "Vor Orden 1 (Arena Marmoria City)",
+  "fr": "Avant le badge 1 (Arène d'Argenta)",
+  "es": "Antes de la medalla 1 (Gimnasio de Ciudad Plateada)",
+  "it": "Prima della medaglia 1 (Palestra di Plumbeopoli)"
+ },
+ "Pre Badge #2 (Cerulean Gym)": {
+  "de": "Vor Orden 2 (Arena Azuria City)",
+  "fr": "Avant le badge 2 (Arène d'Azuria)",
+  "es": "Antes de la medalla 2 (Gimnasio de Ciudad Celeste)",
+  "it": "Prima della medaglia 2 (Palestra di Celestopoli)"
+ },
+ "Pre Badge #2 (Dewford Gym)": {
+  "de": "Vor Orden 2 (Arena Faustauhaven)",
+  "fr": "Avant le badge 2 (Arène de Myokara)",
+  "es": "Antes de la medalla 2 (Gimnasio de Pueblo Azuliza)",
+  "it": "Prima della medaglia 2 (Palestra di Bluruvia)"
+ },
+ "Pre Badge #3 (Celadon Gym)": {
+  "de": "Vor Orden 3 (Arena Prismania City)",
+  "fr": "Avant le badge 3 (Arène de Céladopole)",
+  "es": "Antes de la medalla 3 (Gimnasio de Ciudad Azulona)",
+  "it": "Prima della medaglia 3 (Palestra di Azzurropoli)"
+ },
+ "Pre Badge #3 (Mauville Gym)": {
+  "de": "Vor Orden 3 (Arena Malvenfroh City)",
+  "fr": "Avant le badge 3 (Arène de Lavandia)",
+  "es": "Antes de la medalla 3 (Gimnasio de Ciudad Malvalona)",
+  "it": "Prima della medaglia 3 (Palestra di Ciclamipoli)"
+ },
+ "Pre Badge #4 (Lavaridge Gym)": {
+  "de": "Vor Orden 4 (Arena Bad Lavastadt)",
+  "fr": "Avant le badge 4 (Arène de Vermilava)",
+  "es": "Antes de la medalla 4 (Gimnasio de Pueblo Lavacalda)",
+  "it": "Prima della medaglia 4 (Palestra di Cuordilava)"
+ },
+ "Pre Badge #4 (Saffron Gym)": {
+  "de": "Vor Orden 4 (Arena Saffronia City)",
+  "fr": "Avant le badge 4 (Arène de Safrania)",
+  "es": "Antes de la medalla 4 (Gimnasio de Ciudad Azafrán)",
+  "it": "Prima della medaglia 4 (Palestra di Zafferanopoli)"
+ },
+ "Pre Badge #5 (Petalburg Gym)": {
+  "de": "Vor Orden 5 (Arena Blütenburg City)",
+  "fr": "Avant le badge 5 (Arène de Clémenti-Ville)",
+  "es": "Antes de la medalla 5 (Gimnasio de Ciudad Petalia)",
+  "it": "Prima della medaglia 5 (Palestra di Petalipoli)"
+ },
+ "Pre Badge #5 (Vermilion Gym)": {
+  "de": "Vor Orden 5 (Arena Orania City)",
+  "fr": "Avant le badge 5 (Arène de Carmin sur Mer)",
+  "es": "Antes de la medalla 5 (Gimnasio de Ciudad Carmín)",
+  "it": "Prima della medaglia 5 (Palestra di Aranciopoli)"
+ },
+ "Pre Badge #6 (Fortree Gym)": {
+  "de": "Vor Orden 6 (Arena Baumhausen City)",
+  "fr": "Avant le badge 6 (Arène de Cimetronelle)",
+  "es": "Antes de la medalla 6 (Gimnasio de Ciudad Arborada)",
+  "it": "Prima della medaglia 6 (Palestra di Forestopoli)"
+ },
+ "Pre Badge #6 (Fuchsia Gym)": {
+  "de": "Vor Orden 6 (Arena Fuchsania City)",
+  "fr": "Avant le badge 6 (Arène de Parmanie)",
+  "es": "Antes de la medalla 6 (Gimnasio de Ciudad Fucsia)",
+  "it": "Prima della medaglia 6 (Palestra di Fucsiapoli)"
+ },
+ "Pre Badge #6 (Mossdeep Gym)": {
+  "de": "Vor Orden 6 (Arena Moosbach City)",
+  "fr": "Avant le badge 6 (Arène d'Algatia)",
+  "es": "Antes de la medalla 6 (Gimnasio de Ciudad Algaria)",
+  "it": "Prima della medaglia 6 (Palestra di Verdeazzupoli)"
+ },
+ "Pre Badge #7 (Cinnabar Gym)": {
+  "de": "Vor Orden 7 (Arena Zinnoberinsel)",
+  "fr": "Avant le badge 7 (Arène de Cramois'île)",
+  "es": "Antes de la medalla 7 (Gimnasio de Isla Canela)",
+  "it": "Prima della medaglia 7 (Palestra di Isola Cannella)"
+ },
+ "Pre Badge #7 (Mossdeep Gym)": {
+  "de": "Vor Orden 7 (Arena Moosbach City)",
+  "fr": "Avant le badge 7 (Arène d'Algatia)",
+  "es": "Antes de la medalla 7 (Gimnasio de Ciudad Algaria)",
+  "it": "Prima della medaglia 7 (Palestra di Verdeazzupoli)"
+ },
+ "Pre Badge #7 (Sootopolis Gym)": {
+  "de": "Vor Orden 7 (Arena Xeneroville)",
+  "fr": "Avant le badge 7 (Arène d'Atalanopolis)",
+  "es": "Antes de la medalla 7 (Gimnasio de Arrecípolis)",
+  "it": "Prima della medaglia 7 (Palestra di Ceneride)"
+ },
+ "Pre Badge #8 (Fortree Gym) and Pre Elite Four": {
+  "de": "Vor Orden 8 (Arena Baumhausen City) und vor den Top Vier",
+  "fr": "Avant le badge 8 (Arène de Cimetronelle) et avant le Conseil 4",
+  "es": "Antes de la medalla 8 (Gimnasio de Ciudad Arborada) y antes del Alto Mando",
+  "it": "Prima della medaglia 8 (Palestra di Forestopoli) e prima dei Superquattro"
+ },
+ "Pre Badge #8 (Viridian Gym)": {
+  "de": "Vor Orden 8 (Arena Vertania City)",
+  "fr": "Avant le badge 8 (Arène de Jadielle)",
+  "es": "Antes de la medalla 8 (Gimnasio de Ciudad Verde)",
+  "it": "Prima della medaglia 8 (Palestra di Smeraldopoli)"
+ },
+ "Pre Badge #8 from Sootopolis Gym": {
+  "de": "Vor Orden 8 (Arena Xeneroville)",
+  "fr": "Avant le badge 8 (Arène d'Atalanopolis)",
+  "es": "Antes de la medalla 8 (Gimnasio de Arrecípolis)",
+  "it": "Prima della medaglia 8 (Palestra di Ceneride)"
+ },
+ "Pre Badge 1 (Rustboro Gym)": {
+  "de": "Vor Orden 1 (Arena Metarost City)",
+  "fr": "Avant le badge 1 (Arène de Mérouville)",
+  "es": "Antes de la medalla 1 (Gimnasio de Ciudad Férrica)",
+  "it": "Prima della medaglia 1 (Palestra di Ferrugipoli)"
+ },
+ "Pre Badge 1 from Aspertia Gym": {
+  "de": "Vor Orden 1 (Arena Eventura City)",
+  "fr": "Avant le badge 1 (Arène de Pavonnay)",
+  "es": "Antes de la medalla 1 (Gimnasio de Ciudad Engobe)",
+  "it": "Prima della medaglia 1 (Palestra di Alisopoli)"
+ },
+ "Pre Badge 1 from Lurking Steel Titan": {
+  "de": "Vor Orden 1 (Herrscher-Pokémon: Schlurm)",
+  "fr": "Avant le badge 1 (Pokémon Dominant : Ferdeter)",
+  "es": "Antes de la medalla 1 (Pokémon Dominante: Orthworm)",
+  "it": "Prima della medaglia 1 (Pokémon Dominante: Orthworm)"
+ },
+ "Pre Badge 1 from Oreburgh Gym": {
+  "de": "Vor Orden 1 (Arena Erzelingen)",
+  "fr": "Avant le badge 1 (Arène de Charbourg)",
+  "es": "Antes de la medalla 1 (Gimnasio de Ciudad Pirita)",
+  "it": "Prima della medaglia 1 (Palestra di Mineropoli)"
+ },
+ "Pre Badge 1 from Pewter Gym": {
+  "de": "Vor Orden 1 (Arena Marmoria City)",
+  "fr": "Avant le badge 1 (Arène d'Argenta)",
+  "es": "Antes de la medalla 1 (Gimnasio de Ciudad Plateada)",
+  "it": "Prima della medaglia 1 (Palestra di Plumbeopoli)"
+ },
+ "Pre Badge 1 from Rustboro Gym": {
+  "de": "Vor Orden 1 (Arena Metarost City)",
+  "fr": "Avant le badge 1 (Arène de Mérouville)",
+  "es": "Antes de la medalla 1 (Gimnasio de Ciudad Férrica)",
+  "it": "Prima della medaglia 1 (Palestra di Ferrugipoli)"
+ },
+ "Pre Badge 1 from Santalune Gym": {
+  "de": "Vor Orden 1 (Arena Nouvaria City)",
+  "fr": "Avant le badge 1 (Arène de Neuvartault)",
+  "es": "Antes de la medalla 1 (Gimnasio de Ciudad Novarte)",
+  "it": "Prima della medaglia 1 (Palestra di Novartopoli)"
+ },
+ "Pre Badge 1 from Striaton Gym": {
+  "de": "Vor Orden 1 (Arena Orion City)",
+  "fr": "Avant le badge 1 (Arène d'Ogoesse)",
+  "es": "Antes de la medalla 1 (Gimnasio de Ciudad Gres)",
+  "it": "Prima della medaglia 1 (Palestra di Levantopoli)"
+ },
+ "Pre Badge 1 from Turffield Gym": {
+  "de": "Vor Orden 1 (Arena Turffield)",
+  "fr": "Avant le badge 1 (Arène de Greenbury)",
+  "es": "Antes de la medalla 1 (Gimnasio de Pueblo Hoyuelo)",
+  "it": "Prima della medaglia 1 (Palestra di Turffield)"
+ },
+ "Pre Badge 1 from Violet Gym": {
+  "de": "Vor Orden 1 (Arena Viola City)",
+  "fr": "Avant le badge 1 (Arène de Mauville)",
+  "es": "Antes de la medalla 1 (Gimnasio de Ciudad Malva)",
+  "it": "Prima della medaglia 1 (Palestra di Violapoli)"
+ },
+ "Pre Badge 2 and 3 from Hulbury Gym and Motostoke Gym": {
+  "de": "Vor Orden 2 und 3 (Arenen Keelton und Engine City)",
+  "fr": "Avant les badges 2 et 3 (Arènes de Skifford et de Motorby)",
+  "es": "Antes de las medallas 2 y 3 (Gimnasios de Pueblo Amura y Ciudad Pistón)",
+  "it": "Prima delle medaglie 2 e 3 (Palestre di Keelford e Steamington)"
+ },
+ "Pre Badge 2 from Azalea Gym": {
+  "de": "Vor Orden 2 (Arena Azalea City)",
+  "fr": "Avant le badge 2 (Arène d'Écorcia)",
+  "es": "Antes de la medalla 2 (Gimnasio de Pueblo Azalea)",
+  "it": "Prima della medaglia 2 (Palestra di Azalina)"
+ },
+ "Pre Badge 2 from Cerulean Gym": {
+  "de": "Vor Orden 2 (Arena Azuria City)",
+  "fr": "Avant le badge 2 (Arène d'Azuria)",
+  "es": "Antes de la medalla 2 (Gimnasio de Ciudad Celeste)",
+  "it": "Prima della medaglia 2 (Palestra di Celestopoli)"
+ },
+ "Pre Badge 2 from Cyllage Gym": {
+  "de": "Vor Orden 2 (Arena Relievera City)",
+  "fr": "Avant le badge 2 (Arène de Relifac-le-Haut)",
+  "es": "Antes de la medalla 2 (Gimnasio de Ciudad Relieve)",
+  "it": "Prima della medaglia 2 (Palestra di Altoripoli)"
+ },
+ "Pre Badge 2 from Dewford Gym": {
+  "de": "Vor Orden 2 (Arena Faustauhaven)",
+  "fr": "Avant le badge 2 (Arène de Myokara)",
+  "es": "Antes de la medalla 2 (Gimnasio de Pueblo Azuliza)",
+  "it": "Prima della medaglia 2 (Palestra di Bluruvia)"
+ },
+ "Pre Badge 2 from Eterna Gym": {
+  "de": "Vor Orden 2 (Arena Ewigenau)",
+  "fr": "Avant le badge 2 (Arène de Vestigion)",
+  "es": "Antes de la medalla 2 (Gimnasio de Ciudad Vetusta)",
+  "it": "Prima della medaglia 2 (Palestra di Evopoli)"
+ },
+ "Pre Badge 2 from Hulbury Gym": {
+  "de": "Vor Orden 2 (Arena Keelton)",
+  "fr": "Avant le badge 2 (Arène de Skifford)",
+  "es": "Antes de la medalla 2 (Gimnasio de Pueblo Amura)",
+  "it": "Prima della medaglia 2 (Palestra di Keelford)"
+ },
+ "Pre Badge 2 from Mauville Gym": {
+  "de": "Vor Orden 2 (Arena Malvenfroh City)",
+  "fr": "Avant le badge 2 (Arène de Lavandia)",
+  "es": "Antes de la medalla 2 (Gimnasio de Ciudad Malvalona)",
+  "it": "Prima della medaglia 2 (Palestra di Ciclamipoli)"
+ },
+ "Pre Badge 2 from Nacrene Gym (HMs obtained - Cut)": {
+  "de": "Vor Orden 2 (Arena Septerna City; VM erhalten: Zerschneider)",
+  "fr": "Avant le badge 2 (Arène de Maillard; CS obtenues : Coupe)",
+  "es": "Antes de la medalla 2 (Gimnasio de Ciudad Esmalte; MO obtenidas: Corte)",
+  "it": "Prima della medaglia 2 (Palestra di Zefiropoli; MN ottenute: Taglio)"
+ },
+ "Pre Badge 2 from Quaking Earth Titan": {
+  "de": "Vor Orden 2 (Herrscher-Pokémon: Riesenzahn/Eisenrad)",
+  "fr": "Avant le badge 2 (Pokémon Dominant : Fort-Ivoire/Roue-de-Fer)",
+  "es": "Antes de la medalla 2 (Pokémon Dominante: Colmilargo/Ferrodada)",
+  "it": "Prima della medaglia 2 (Pokémon Dominante: Grandizanne/Solcoferreo)"
+ },
+ "Pre Badge 2 from Virbank Gym (HMs obtained - Cut)": {
+  "de": "Vor Orden 2 (Arena Vapydro City; VM erhalten: Zerschneider)",
+  "fr": "Avant le badge 2 (Arène d'Ondes-sur-Mer; CS obtenues : Coupe)",
+  "es": "Antes de la medalla 2 (Gimnasio de Ciudad Hormigón; MO obtenidas: Corte)",
+  "it": "Prima della medaglia 2 (Palestra di Zondopoli; MN ottenute: Taglio)"
+ },
+ "Pre Badge 3 and 4 from Veilstone Gym and Pastoria Gym": {
+  "de": "Vor Orden 3 und 4 (Arenen Schleiede und Weideburg)",
+  "fr": "Avant les badges 3 et 4 (Arènes de Voilaroc et de Verchamps)",
+  "es": "Antes de las medallas 3 y 4 (Gimnasios de Ciudad Rocavelo y Ciudad Pradera)",
+  "it": "Prima delle medaglie 3 e 4 (Palestre di Rupepoli e Pratopoli)"
+ },
+ "Pre Badge 3 from Castelia Gym": {
+  "de": "Vor Orden 3 (Arena Stratos City)",
+  "fr": "Avant le badge 3 (Arène de Volucité)",
+  "es": "Antes de la medalla 3 (Gimnasio de Ciudad Porcelana)",
+  "it": "Prima della medaglia 3 (Palestra di Austropoli)"
+ },
+ "Pre Badge 3 from Castelia Gym (HMs obtained - Strength)": {
+  "de": "Vor Orden 3 (Arena Stratos City; VM erhalten: Stärke)",
+  "fr": "Avant le badge 3 (Arène de Volucité; CS obtenues : Force)",
+  "es": "Antes de la medalla 3 (Gimnasio de Ciudad Porcelana; MO obtenidas: Fuerza)",
+  "it": "Prima della medaglia 3 (Palestra di Austropoli; MN ottenute: Forza)"
+ },
+ "Pre Badge 3 from Fuschia Gym": {
+  "de": "Vor Orden 3 (Arena Fuchsania City)",
+  "fr": "Avant le badge 3 (Arène de Parmanie)",
+  "es": "Antes de la medalla 3 (Gimnasio de Ciudad Fucsia)",
+  "it": "Prima della medaglia 3 (Palestra di Fucsiapoli)"
+ },
+ "Pre Badge 3 from Goldenrod Gym": {
+  "de": "Vor Orden 3 (Arena Dukatia City)",
+  "fr": "Avant le badge 3 (Arène de Doublonville)",
+  "es": "Antes de la medalla 3 (Gimnasio de Ciudad Trigal)",
+  "it": "Prima della medaglia 3 (Palestra di Fiordoropoli)"
+ },
+ "Pre Badge 3 from Hearthome Gym": {
+  "de": "Vor Orden 3 (Arena Herzhofen)",
+  "fr": "Avant le badge 3 (Arène d'Unionpolis)",
+  "es": "Antes de la medalla 3 (Gimnasio de Ciudad Corazón)",
+  "it": "Prima della medaglia 3 (Palestra di Cuoripoli)"
+ },
+ "Pre Badge 3 from Lavaridge Gym": {
+  "de": "Vor Orden 3 (Arena Bad Lavastadt)",
+  "fr": "Avant le badge 3 (Arène de Vermilava)",
+  "es": "Antes de la medalla 3 (Gimnasio de Pueblo Lavacalda)",
+  "it": "Prima della medaglia 3 (Palestra di Cuordilava)"
+ },
+ "Pre Badge 3 from Mauville Gym": {
+  "de": "Vor Orden 3 (Arena Malvenfroh City)",
+  "fr": "Avant le badge 3 (Arène de Lavandia)",
+  "es": "Antes de la medalla 3 (Gimnasio de Ciudad Malvalona)",
+  "it": "Prima della medaglia 3 (Palestra di Ciclamipoli)"
+ },
+ "Pre Badge 3 from Motostoke Gym": {
+  "de": "Vor Orden 3 (Arena Engine City)",
+  "fr": "Avant le badge 3 (Arène de Motorby)",
+  "es": "Antes de la medalla 3 (Gimnasio de Ciudad Pistón)",
+  "it": "Prima della medaglia 3 (Palestra di Steamington)"
+ },
+ "Pre Badge 3 from Open Sky Titan": {
+  "de": "Vor Orden 3 (Herrscher-Pokémon: Adebom)",
+  "fr": "Avant le badge 3 (Pokémon Dominant : Lestombaile)",
+  "es": "Antes de la medalla 3 (Pokémon Dominante: Bombirdier)",
+  "it": "Prima della medaglia 3 (Pokémon Dominante: Bombirdier)"
+ },
+ "Pre Badge 3 from Shalour Gym": {
+  "de": "Vor Orden 3 (Arena Yantara City)",
+  "fr": "Avant le badge 3 (Arène de Yantreizh)",
+  "es": "Antes de la medalla 3 (Gimnasio de Ciudad Yantra)",
+  "it": "Prima della medaglia 3 (Palestra di Yantaropoli)"
+ },
+ "Pre Badge 4 & 5 from Veilstone Gym and Pastoria Gym": {
+  "de": "Vor Orden 4 und 5 (Arenen Schleiede und Weideburg)",
+  "fr": "Avant les badges 4 et 5 (Arènes de Voilaroc et de Verchamps)",
+  "es": "Antes de las medallas 4 y 5 (Gimnasios de Ciudad Rocavelo y Ciudad Pradera)",
+  "it": "Prima delle medaglie 4 e 5 (Palestre di Rupepoli e Pratopoli)"
+ },
+ "Pre Badge 4 and 5 from Dewford and Petalburg Gyms": {
+  "de": "Vor Orden 4 und 5 (Arenen Faustauhaven und Blütenburg City)",
+  "fr": "Avant les badges 4 et 5 (Arènes de Myokara et de Clémenti-Ville)",
+  "es": "Antes de las medallas 4 y 5 (Gimnasios de Pueblo Azuliza y Ciudad Petalia)",
+  "it": "Prima delle medaglie 4 e 5 (Palestre di Bluruvia e Petalipoli)"
+ },
+ "Pre Badge 4 from Celadon Gym": {
+  "de": "Vor Orden 4 (Arena Prismania City)",
+  "fr": "Avant le badge 4 (Arène de Céladopole)",
+  "es": "Antes de la medalla 4 (Gimnasio de Ciudad Azulona)",
+  "it": "Prima della medaglia 4 (Palestra di Azzurropoli)"
+ },
+ "Pre Badge 4 from Cinnabar Gym": {
+  "de": "Vor Orden 4 (Arena Zinnoberinsel)",
+  "fr": "Avant le badge 4 (Arène de Cramois'île)",
+  "es": "Antes de la medalla 4 (Gimnasio de Isla Canela)",
+  "it": "Prima della medaglia 4 (Palestra di Isola Cannella)"
+ },
+ "Pre Badge 4 from Ecruteak Gym": {
+  "de": "Vor Orden 4 (Arena Teak City)",
+  "fr": "Avant le badge 4 (Arène de Rosalia)",
+  "es": "Antes de la medalla 4 (Gimnasio de Ciudad Iris)",
+  "it": "Prima della medaglia 4 (Palestra di Amarantopoli)"
+ },
+ "Pre Badge 4 from False Dragon Titan": {
+  "de": "Vor Orden 4 (Herrscher-Pokémon: Nigiragi)",
+  "fr": "Avant le badge 4 (Pokémon Dominant : Nigirigon)",
+  "es": "Antes de la medalla 4 (Pokémon Dominante: Tatsugiri)",
+  "it": "Prima della medaglia 4 (Pokémon Dominante: Tatsugiri)"
+ },
+ "Pre Badge 4 from Lavaridge Gym": {
+  "de": "Vor Orden 4 (Arena Bad Lavastadt)",
+  "fr": "Avant le badge 4 (Arène de Vermilava)",
+  "es": "Antes de la medalla 4 (Gimnasio de Pueblo Lavacalda)",
+  "it": "Prima della medaglia 4 (Palestra di Cuordilava)"
+ },
+ "Pre Badge 4 from Nimbasa Gym (HMs Received - Strength)": {
+  "de": "Vor Orden 4 (Arena Rayono City; VM erhalten: Stärke)",
+  "fr": "Avant le badge 4 (Arène de Méanville; CS obtenues : Force)",
+  "es": "Antes de la medalla 4 (Gimnasio de Ciudad Mayólica; MO obtenidas: Fuerza)",
+  "it": "Prima della medaglia 4 (Palestra di Sciroccopoli; MN ottenute: Forza)"
+ },
+ "Pre Badge 4 from Nimbasa Gym (HMs obtained - Fly)": {
+  "de": "Vor Orden 4 (Arena Rayono City; VM erhalten: Fliegen)",
+  "fr": "Avant le badge 4 (Arène de Méanville; CS obtenues : Vol)",
+  "es": "Antes de la medalla 4 (Gimnasio de Ciudad Mayólica; MO obtenidas: Vuelo)",
+  "it": "Prima della medaglia 4 (Palestra di Sciroccopoli; MN ottenute: Volo)"
+ },
+ "Pre Badge 4 from Stow-on-Side Gym": {
+  "de": "Vor Orden 4 (Arena Passbeck)",
+  "fr": "Avant le badge 4 (Arène d'Old Chister)",
+  "es": "Antes de la medalla 4 (Gimnasio de Pueblo Ladera)",
+  "it": "Prima della medaglia 4 (Palestra di Latermore)"
+ },
+ "Pre Badge 5 from Ballonlea Gym": {
+  "de": "Vor Orden 5 (Arena Fairballey)",
+  "fr": "Avant le badge 5 (Arène de Corrifey)",
+  "es": "Antes de la medalla 5 (Gimnasio de Pueblo Plié)",
+  "it": "Prima della medaglia 5 (Palestra di Piquedilly)"
+ },
+ "Pre Badge 5 from Celadon Gym": {
+  "de": "Vor Orden 5 (Arena Prismania City)",
+  "fr": "Avant le badge 5 (Arène de Céladopole)",
+  "es": "Antes de la medalla 5 (Gimnasio de Ciudad Azulona)",
+  "it": "Prima della medaglia 5 (Palestra di Azzurropoli)"
+ },
+ "Pre Badge 5 from Driftveil Gym": {
+  "de": "Vor Orden 5 (Arena Marea City)",
+  "fr": "Avant le badge 5 (Arène de Port Yoneuve)",
+  "es": "Antes de la medalla 5 (Gimnasio de Ciudad Fayenza)",
+  "it": "Prima della medaglia 5 (Palestra di Libecciopoli)"
+ },
+ "Pre Badge 5 from Driftveil Gym (HMs obtained - Fly)": {
+  "de": "Vor Orden 5 (Arena Marea City; VM erhalten: Fliegen)",
+  "fr": "Avant le badge 5 (Arène de Port Yoneuve; CS obtenues : Vol)",
+  "es": "Antes de la medalla 5 (Gimnasio de Ciudad Fayenza; MO obtenidas: Vuelo)",
+  "it": "Prima della medaglia 5 (Palestra di Libecciopoli; MN ottenute: Volo)"
+ },
+ "Pre Badge 5 from Hearthome Gym": {
+  "de": "Vor Orden 5 (Arena Herzhofen)",
+  "fr": "Avant le badge 5 (Arène d'Unionpolis)",
+  "es": "Antes de la medalla 5 (Gimnasio de Ciudad Corazón)",
+  "it": "Prima della medaglia 5 (Palestra di Cuoripoli)"
+ },
+ "Pre Badge 5 from Mahogany Gym": {
+  "de": "Vor Orden 5 (Arena Mahagonia City)",
+  "fr": "Avant le badge 5 (Arène d'Acajou)",
+  "es": "Antes de la medalla 5 (Gimnasio de Pueblo Caoba)",
+  "it": "Prima della medaglia 5 (Palestra di Mogania)"
+ },
+ "Pre Badge 5 from Petalburg Gym": {
+  "de": "Vor Orden 5 (Arena Blütenburg City)",
+  "fr": "Avant le badge 5 (Arène de Clémenti-Ville)",
+  "es": "Antes de la medalla 5 (Gimnasio de Ciudad Petalia)",
+  "it": "Prima della medaglia 5 (Palestra di Petalipoli)"
+ },
+ "Pre Badge 6 from Canalave Gym": {
+  "de": "Vor Orden 6 (Arena Fleetburg)",
+  "fr": "Avant le badge 6 (Arène de Joliberges)",
+  "es": "Antes de la medalla 6 (Gimnasio de Ciudad Canal)",
+  "it": "Prima della medaglia 6 (Palestra di Canalipoli)"
+ },
+ "Pre Badge 6 from Circhester Gym": {
+  "de": "Vor Orden 6 (Arena Circhester)",
+  "fr": "Avant le badge 6 (Arène de Ludester)",
+  "es": "Antes de la medalla 6 (Gimnasio de Pueblo Auriga)",
+  "it": "Prima della medaglia 6 (Palestra di Circhester)"
+ },
+ "Pre Badge 6 from Fortree Gym": {
+  "de": "Vor Orden 6 (Arena Baumhausen City)",
+  "fr": "Avant le badge 6 (Arène de Cimetronelle)",
+  "es": "Antes de la medalla 6 (Gimnasio de Ciudad Arborada)",
+  "it": "Prima della medaglia 6 (Palestra di Forestopoli)"
+ },
+ "Pre Badge 6 from Laverre Gym": {
+  "de": "Vor Orden 6 (Arena Romantia City)",
+  "fr": "Avant le badge 6 (Arène de Romant-sous-Bois)",
+  "es": "Antes de la medalla 6 (Gimnasio de Ciudad Romantis)",
+  "it": "Prima della medaglia 6 (Palestra di Romantopoli)"
+ },
+ "Pre Badge 6 from Mistralton Gym": {
+  "de": "Vor Orden 6 (Arena Panaero City)",
+  "fr": "Avant le badge 6 (Arène de Parsemille)",
+  "es": "Antes de la medalla 6 (Gimnasio de Ciudad Loza)",
+  "it": "Prima della medaglia 6 (Palestra di Ponentopoli)"
+ },
+ "Pre Badge 6 from Mistralton Gym (HMs obtained - Surf)": {
+  "de": "Vor Orden 6 (Arena Panaero City; VM erhalten: Surfer)",
+  "fr": "Avant le badge 6 (Arène de Parsemille; CS obtenues : Surf)",
+  "es": "Antes de la medalla 6 (Gimnasio de Ciudad Loza; MO obtenidas: Surf)",
+  "it": "Prima della medaglia 6 (Palestra di Ponentopoli; MN ottenute: Surf)"
+ },
+ "Pre Badge 6 from Mossdeep Gym": {
+  "de": "Vor Orden 6 (Arena Moosbach City)",
+  "fr": "Avant le badge 6 (Arène d'Algatia)",
+  "es": "Antes de la medalla 6 (Gimnasio de Ciudad Algaria)",
+  "it": "Prima della medaglia 6 (Palestra di Verdeazzupoli)"
+ },
+ "Pre Badge 7 and 8 from Spikemuth Gym and Hammerlocke Gym": {
+  "de": "Vor Orden 7 und 8 (Arenen Spikeford und Claw City)",
+  "fr": "Avant les badges 7 et 8 (Arènes de Smashings et de Kickenham)",
+  "es": "Antes de las medallas 7 y 8 (Gimnasios de Pueblo Crampón y Ciudad Artejo)",
+  "it": "Prima delle medaglie 7 e 8 (Palestre di Spikeville e Knuckleburgh)"
+ },
+ "Pre Badge 7 from Anistar Gym": {
+  "de": "Vor Orden 7 (Arena Fluxia City)",
+  "fr": "Avant le badge 7 (Arène de Flusselles)",
+  "es": "Antes de la medalla 7 (Gimnasio de Ciudad Fluxus)",
+  "it": "Prima della medaglia 7 (Palestra di Fluxopoli)"
+ },
+ "Pre Badge 7 from Icirrus Gym (HMs obtained - Surf, Waterfall)": {
+  "de": "Vor Orden 7 (Arena Nevaio City; VM erhalten: Surfer, Kaskade)",
+  "fr": "Avant le badge 7 (Arène de Flocombe; CS obtenues : Surf, Cascade)",
+  "es": "Antes de la medalla 7 (Gimnasio de Ciudad Teja; MO obtenidas: Surf, Cascada)",
+  "it": "Prima della medaglia 7 (Palestra di Mistralopoli; MN ottenute: Surf, Cascata)"
+ },
+ "Pre Badge 7 from Mossdeep Gym": {
+  "de": "Vor Orden 7 (Arena Moosbach City)",
+  "fr": "Avant le badge 7 (Arène d'Algatia)",
+  "es": "Antes de la medalla 7 (Gimnasio de Ciudad Algaria)",
+  "it": "Prima della medaglia 7 (Palestra di Verdeazzupoli)"
+ },
+ "Pre Badge 7 from Opelucid Gym": {
+  "de": "Vor Orden 7 (Arena Twindrake City)",
+  "fr": "Avant le badge 7 (Arène de Janusia)",
+  "es": "Antes de la medalla 7 (Gimnasio de Ciudad Caolín)",
+  "it": "Prima della medaglia 7 (Palestra di Boreduopoli)"
+ },
+ "Pre Badge 7 from Snowpoint Gym": {
+  "de": "Vor Orden 7 (Arena Blizzach)",
+  "fr": "Avant le badge 7 (Arène de Frimapic)",
+  "es": "Antes de la medalla 7 (Gimnasio de Ciudad Puntaneva)",
+  "it": "Prima della medaglia 7 (Palestra di Nevepoli)"
+ },
+ "Pre Badge 7 from Sootopolis Gym": {
+  "de": "Vor Orden 7 (Arena Xeneroville)",
+  "fr": "Avant le badge 7 (Arène d'Atalanopolis)",
+  "es": "Antes de la medalla 7 (Gimnasio de Arrecípolis)",
+  "it": "Prima della medaglia 7 (Palestra di Ceneride)"
+ },
+ "Pre Badge 8 from Blackthorn Gym": {
+  "de": "Vor Orden 8 (Arena Ebenholz City)",
+  "fr": "Avant le badge 8 (Arène d'Ébènelle)",
+  "es": "Antes de la medalla 8 (Gimnasio de Ciudad Endrino)",
+  "it": "Prima della medaglia 8 (Palestra di Ebanopoli)"
+ },
+ "Pre Badge 8 from Fortree Gym": {
+  "de": "Vor Orden 8 (Arena Baumhausen City)",
+  "fr": "Avant le badge 8 (Arène de Cimetronelle)",
+  "es": "Antes de la medalla 8 (Gimnasio de Ciudad Arborada)",
+  "it": "Prima della medaglia 8 (Palestra di Forestopoli)"
+ },
+ "Pre Badge 8 from Fortree Gym and Pre Elite Four": {
+  "de": "Vor Orden 8 (Arena Baumhausen City) und vor den Top Vier",
+  "fr": "Avant le badge 8 (Arène de Cimetronelle) et avant le Conseil 4",
+  "es": "Antes de la medalla 8 (Gimnasio de Ciudad Arborada) y antes del Alto Mando",
+  "it": "Prima della medaglia 8 (Palestra di Forestopoli) e prima dei Superquattro"
+ },
+ "Pre Badge 8 from Humilau Gym": {
+  "de": "Vor Orden 8 (Arena Abidaya City)",
+  "fr": "Avant le badge 8 (Arène de Papeloa)",
+  "es": "Antes de la medalla 8 (Gimnasio de Ciudad Marga)",
+  "it": "Prima della medaglia 8 (Palestra di Grecalopoli)"
+ },
+ "Pre Badge 8 from Opelucid Gym": {
+  "de": "Vor Orden 8 (Arena Twindrake City)",
+  "fr": "Avant le badge 8 (Arène de Janusia)",
+  "es": "Antes de la medalla 8 (Gimnasio de Ciudad Caolín)",
+  "it": "Prima della medaglia 8 (Palestra di Boreduopoli)"
+ },
+ "Pre Badge 8 from Snowbelle Gym": {
+  "de": "Vor Orden 8 (Arena Fractalia City)",
+  "fr": "Avant le badge 8 (Arène d'Auffrac-les-Congères)",
+  "es": "Antes de la medalla 8 (Gimnasio de Ciudad Fractal)",
+  "it": "Prima della medaglia 8 (Palestra di Fractalopoli)"
+ },
+ "Pre Badge 8 from Sootopolis Gym": {
+  "de": "Vor Orden 8 (Arena Xeneroville)",
+  "fr": "Avant le badge 8 (Arène d'Atalanopolis)",
+  "es": "Antes de la medalla 8 (Gimnasio de Arrecípolis)",
+  "it": "Prima della medaglia 8 (Palestra di Ceneride)"
+ },
+ "Pre Badge 8 from Sunyshore Gym": {
+  "de": "Vor Orden 8 (Arena Sonnewik)",
+  "fr": "Avant le badge 8 (Arène de Rivamar)",
+  "es": "Antes de la medalla 8 (Gimnasio de Ciudad Marina)",
+  "it": "Prima della medaglia 8 (Palestra di Arenipoli)"
+ },
+ "Pre Badge 8 from Sunyshore Gym and Pre Elite Four": {
+  "de": "Vor Orden 8 (Arena Sonnewik) und vor den Top Vier",
+  "fr": "Avant le badge 8 (Arène de Rivamar) et avant le Conseil 4",
+  "es": "Antes de la medalla 8 (Gimnasio de Ciudad Marina) y antes del Alto Mando",
+  "it": "Prima della medaglia 8 (Palestra di Arenipoli) e prima dei Superquattro"
+ },
+ "Pre Badges 12-18 and Pre Elite Four": {
+  "de": "Vor Orden 12–18 und vor den Top Vier",
+  "fr": "Avant les badges 12–18 et avant le Conseil 4",
+  "es": "Antes de las medallas 12–18 y antes del Alto Mando",
+  "it": "Prima delle medaglie 12–18 e prima dei Superquattro"
+ },
+ "Pre Badges 3-5 from Veilstone, Pastoria and Hearthome Gym": {
+  "de": "Vor Orden 3–5 (Arenen Schleiede, Weideburg und Herzhofen)",
+  "fr": "Avant les badges 3–5 (Arènes de Voilaroc, de Verchamps et d'Unionpolis)",
+  "es": "Antes de las medallas 3–5 (Gimnasios de Ciudad Rocavelo, Ciudad Pradera y Ciudad Corazón)",
+  "it": "Prima delle medaglie 3–5 (Palestre di Rupepoli, Pratopoli e Cuoripoli)"
+ },
+ "Pre Badges 4 and 5 from Coumarine Gym and Lumiose Gym": {
+  "de": "Vor Orden 4 und 5 (Arenen Tempera City und Illumina City)",
+  "fr": "Avant les badges 4 et 5 (Arènes de Port Tempères et d'Illumis)",
+  "es": "Antes de las medallas 4 y 5 (Gimnasios de Ciudad Témpera y Ciudad Luminalia)",
+  "it": "Prima delle medaglie 4 e 5 (Palestre di Temperopoli e Luminopoli)"
+ },
+ "Pre Badges 5 to 8": {
+  "de": "Vor Orden 5–8",
+  "fr": "Avant les badges 5–8",
+  "es": "Antes de las medallas 5–8",
+  "it": "Prima delle medaglie 5–8"
+ },
+ "Pre Badges 5-11 (Any gym badges)": {
+  "de": "Vor Orden 5–11 (beliebige Arenen)",
+  "fr": "Avant les badges 5–11 (arènes au choix)",
+  "es": "Antes de las medallas 5–11 (gimnasios a elegir)",
+  "it": "Prima delle medaglie 5–11 (palestre a scelta)"
+ },
+ "Pre Badges 6 and 7 from Cianwood and Olivine Gym": {
+  "de": "Vor Orden 6 und 7 (Arenen Anemonia City und Oliviana City)",
+  "fr": "Avant les badges 6 et 7 (Arènes d'Irisia et d'Oliville)",
+  "es": "Antes de las medallas 6 y 7 (Gimnasios de Ciudad Orquídea y Ciudad Olivo)",
+  "it": "Prima delle medaglie 6 e 7 (Palestre di Fiorlisopoli e Olivinopoli)"
+ },
+ "Pre Badges 6 to 8": {
+  "de": "Vor Orden 6–8",
+  "fr": "Avant les badges 6–8",
+  "es": "Antes de las medallas 6–8",
+  "it": "Prima delle medaglie 6–8"
+ },
+ "Pre Badges 6-8 and Elite Four": {
+  "de": "Vor Orden 6–8 und Top Vier",
+  "fr": "Avant les badges 6–8 et Conseil 4",
+  "es": "Antes de las medallas 6–8 y Alto Mando",
+  "it": "Prima delle medaglie 6–8 e Superquattro"
+ },
+ "Pre Champion Battle": {
+  "de": "Vor dem Kampf gegen den Champ",
+  "fr": "Avant le combat contre le Maître",
+  "es": "Antes del combate contra el Campeón",
+  "it": "Prima della lotta con il Campione"
+ },
+ "Pre Champion's Cup": {
+  "de": "Vor dem Champ-Cup",
+  "fr": "Avant la Coupe des Champions",
+  "es": "Antes de la Copa de Campeones",
+  "it": "Prima della Coppa Campioni"
+ },
+ "Pre Elite Four": {
+  "de": "Vor den Top Vier",
+  "fr": "Avant le Conseil 4",
+  "es": "Antes del Alto Mando",
+  "it": "Prima dei Superquattro"
+ },
+ "Pre Elite Four (HMs obtained - Waterfall)": {
+  "de": "Vor den Top Vier (VM erhalten: Kaskade)",
+  "fr": "Avant le Conseil 4 (CS obtenues : Cascade)",
+  "es": "Antes del Alto Mando (MO obtenidas: Cascada)",
+  "it": "Prima dei Superquattro (MN ottenute: Cascata)"
+ },
+ "Pre Final Showdown": {
+  "de": "Vor dem großen Finale",
+  "fr": "Avant l'affrontement final",
+  "es": "Antes del enfrentamiento final",
+  "it": "Prima dello scontro finale"
+ },
+ "Pre Hala's Grand Trial/Fightinium Z": {
+  "de": "Vor der großen Prüfung von Hala",
+  "fr": "Avant la grande épreuve de Pectorius",
+  "es": "Antes de la gran prueba de Kaudan",
+  "it": "Prima della grande prova di Hala"
+ },
+ "Pre Hapu's Grand Trial/Groundium Z": {
+  "de": "Vor der großen Prüfung von Hapu’u",
+  "fr": "Avant la grande épreuve de Paulie",
+  "es": "Antes de la gran prueba de Hela",
+  "it": "Prima della grande prova di Hapi"
+ },
+ "Pre Ilima's Trial/Normalium Z": {
+  "de": "Vor der Prüfung von Elima",
+  "fr": "Avant l'épreuve d'Althéo",
+  "es": "Antes de la prueba de Liam",
+  "it": "Prima della prova di Liam"
+ },
+ "Pre Kanto Badge 1 from Cerulean Gym": {
+  "de": "Vor Kanto-Orden 1 (Arena Azuria City)",
+  "fr": "Avant le badge 1 de Kanto (Arène d'Azuria)",
+  "es": "Antes de la medalla 1 de Kanto (Gimnasio de Ciudad Celeste)",
+  "it": "Prima della medaglia 1 di Kanto (Palestra di Celestopoli)"
+ },
+ "Pre Kanto Badges": {
+  "de": "Vor den Kanto-Orden",
+  "fr": "Avant les badges de Kanto",
+  "es": "Antes de las medallas de Kanto",
+  "it": "Prima delle medaglie di Kanto"
+ },
+ "Pre Kanto Badges 2-8": {
+  "de": "Vor Kanto-Orden 2–8",
+  "fr": "Avant les badges 2–8 de Kanto",
+  "es": "Antes de las medallas 2–8 de Kanto",
+  "it": "Prima delle medaglie 2–8 di Kanto"
+ },
+ "Pre Kiawe's Trial/Firium Z": {
+  "de": "Vor der Prüfung von Kiawe",
+  "fr": "Avant l'épreuve de Kiawe",
+  "es": "Antes de la prueba de Kiawe",
+  "it": "Prima della prova di Kawe"
+ },
+ "Pre Kommo-o's Trial/Dragonium Z": {
+  "de": "Vor der Prüfung von Grandiras",
+  "fr": "Avant l'épreuve d'Ékaïser",
+  "es": "Antes de la prueba de Kommo-o",
+  "it": "Prima della prova di Kommo-o"
+ },
+ "Pre Lana's Trial/Waterium Z": {
+  "de": "Vor der Prüfung von Tracy",
+  "fr": "Avant l'épreuve de Néphie",
+  "es": "Antes de la prueba de Nereida",
+  "it": "Prima della prova di Suiren"
+ },
+ "Pre Mallow's Trial/Grassium Z": {
+  "de": "Vor der Prüfung von Maho",
+  "fr": "Avant l'épreuve de Barbara",
+  "es": "Antes de la prueba de Lulú",
+  "it": "Prima della prova di Ibis"
+ },
+ "Pre Mina's Trial/Fairium Z and Hapu's Grand Trial/Groundium Z": {
+  "de": "Vor der Prüfung von Mina und der großen Prüfung von Hapu’u",
+  "fr": "Avant l'épreuve d'Oléa et la grande épreuve de Paulie",
+  "es": "Antes de la prueba de Mina y la gran prueba de Hela",
+  "it": "Prima della prova di Mina e della grande prova di Hapi"
+ },
+ "Pre Nanu's Grand Trial/Darkinium Z": {
+  "de": "Vor der großen Prüfung von Yasu",
+  "fr": "Avant la grande épreuve de Danh",
+  "es": "Antes de la gran prueba de Denio",
+  "it": "Prima della grande prova di Augusto"
+ },
+ "Pre Olivia's Grand Trial/Rockium Z": {
+  "de": "Vor der großen Prüfung von Mayla",
+  "fr": "Avant la grande épreuve d'Alyxia",
+  "es": "Antes de la gran prueba de Mayla",
+  "it": "Prima della grande prova di Alyxia"
+ },
+ "Pre Red": {
+  "de": "Vor Red",
+  "fr": "Avant Red",
+  "es": "Antes de Rojo",
+  "it": "Prima di Rosso"
+ },
+ "Pre Sophocles's Trial/Electrium Z": {
+  "de": "Vor der Prüfung von Chrys",
+  "fr": "Avant l'épreuve de Chrys",
+  "es": "Antes de la prueba de Chris",
+  "it": "Prima della prova di Chrys"
+ },
+ "The Way Home / Pre Area Zero Showdown": {
+  "de": "Der Weg nach Hause / Vor dem Kampf in Zone Null",
+  "fr": "Le chemin du retour / Avant l'affrontement de la Zone Zéro",
+  "es": "El camino a casa / Antes del combate del Área Cero",
+  "it": "La via di casa / Prima della sfida dell'Area Zero"
+ }
+}

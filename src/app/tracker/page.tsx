@@ -1,10 +1,10 @@
-import { getEvolutions, getGameOrDefault, getOakPlan } from "@/lib/data";
+import { getEvolutions, getGameOrDefault, getOakPlan, getOakTitles } from "@/lib/data";
 import {
   getPokemonByIdForGame,
   getPokemonListForGame,
 } from "@/lib/gameData";
 import { pokemonName } from "@/lib/i18n/localize";
-import { oakEditionOf, ownedFromCatches } from "@/lib/oakChallenge";
+import { localizeOakTitles, oakEditionOf, ownedFromCatches } from "@/lib/oakChallenge";
 import { EncounterStatus } from "@/generated/prisma/client";
 import { OakView } from "@/components/OakView";
 import { prisma } from "@/lib/prisma";
@@ -84,7 +84,7 @@ export default async function TrackerPage({
           lang={lang}
           runKey={runKey}
           players={players}
-          edition={oakEdition}
+          edition={localizeOakTitles(oakEdition, getOakTitles(), lang)}
           credit={oakPlan.credit}
           names={names}
           fromRun={fromRun}

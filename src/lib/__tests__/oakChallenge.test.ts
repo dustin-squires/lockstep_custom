@@ -3,14 +3,17 @@ import path from "node:path";
 import { describe, expect, it } from "vitest";
 import {
   oakChoiceSettled,
+  oakClosedSpecies,
   oakEditionOf,
   oakEditionProgress,
   oakGroupProgress,
   oakSectionProgress,
   oakSpeciesIds,
   ownedFromCatches,
+  localizeOakTitles,
   type OakGroup,
   type OakPlan,
+  type OakTitles,
 } from "@/lib/oakChallenge";
 import { parseOakEdition, parseRunSettings, withRunProperties } from "@/lib/runSettings";
 
@@ -70,6 +73,20 @@ describe("Oak Challenge lists (data/games/*/oak.json)", () => {
     }
   });
 
+  it("have every section title in every other language (data/oak-titles.json)", () => {
+    const titles = JSON.parse(fs.readFileSync(path.join(process.cwd(), "data", "oak-titles.json"), "utf8")) as OakTitles;
+    for (const id of packs) {
+      for (const edition of plan(id).editions) {
+        for (const section of edition.sections) {
+          for (const lang of ["de", "fr", "es", "it"]) expect(titles[section.title]?.[lang], `${section.title} (${lang})`).toBeTruthy();
+        }
+      }
+    }
+    const red = localizeOakTitles(plan("red-blue").editions[0], titles, "de");
+    expect(red.sections[0].title).toBe(titles[plan("red-blue").editions[0].sections[0].title].de);
+    expect(localizeOakTitles(plan("red-blue").editions[0], titles, "en").sections[0].title).toBe(plan("red-blue").editions[0].sections[0].title);
+  });
+
   it("count what the sheets' own totals say", () => {
     // "End of Part N - Total X Pokemon Caught" in Mewlax's sheets
     expect(cumulative("red-blue", "red")).toEqual([21, 47, 105, 121, 122, 123, 124]);
@@ -104,6 +121,14 @@ describe("progress", () => {
     expect(oakGroupProgress(starter, new Set([1, 2, 3, 4]))).toEqual({ have: 3, total: 3 });
     expect(oakChoiceSettled(starter, new Set([4, 5, 6]))).toBe(true);
     expect(oakChoiceSettled(starter, new Set([4, 5]))).toBe(false);
+  });
+
+  it("rules out the other options once a choice is made", () => {
+    expect([...oakClosedSpecies(starter, none)]).toEqual([]);
+    expect([...oakClosedSpecies(starter, new Set([4]))].sort()).toEqual([1, 2, 3]);
+    const remaining: OakGroup = { ...starter, label: "Remaining", need: 2 };
+    expect([...oakClosedSpecies(remaining, new Set([4]))]).toEqual([]);
+    expect([...oakClosedSpecies({ kind: "all", species: starter.species }, new Set([4]))]).toEqual([]);
   });
 
   it("puts a 'Remaining' group's first owned option down to the earlier pick", () => {

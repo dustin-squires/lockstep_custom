@@ -8,6 +8,7 @@ import { setOakCheck } from "@/lib/actions";
 import { formatActionError } from "@/lib/actionErrors";
 import {
   oakChoiceSettled,
+  oakClosedSpecies,
   oakEditionProgress,
   oakSectionProgress,
   type OakEdition,
@@ -125,12 +126,13 @@ export function OakView({
         const { required, optional } = oakSectionProgress(section, owned);
         const done = required.have >= required.total;
         const groups = section.groups
-          .map((group) => ({ group, settled: oakChoiceSettled(group, owned) }))
-          .map(({ group, settled }) => ({
+          .map((group) => ({ group, settled: oakChoiceSettled(group, owned), closed: oakClosedSpecies(group, owned) }))
+          .map(({ group, settled, closed }) => ({
             group,
             settled,
+            closed,
             shown: missingOnly
-              ? group.species.filter((e) => !owned.has(e.id) && !settled)
+              ? group.species.filter((e) => !owned.has(e.id) && !settled && !closed.has(e.id))
               : group.species,
           }))
           .filter(({ shown }) => shown.length > 0);
@@ -161,11 +163,12 @@ export function OakView({
                 {note}
               </p>
             ))}
-            {groups.map(({ group, settled, shown }, g) => (
+            {groups.map(({ group, settled, closed, shown }, g) => (
               <OakGroupBlock
                 key={g}
                 group={group}
                 settled={settled}
+                closed={closed}
                 shown={shown}
                 lang={lang}
                 runKey={runKey}
@@ -185,6 +188,7 @@ export function OakView({
 function OakGroupBlock({
   group,
   settled,
+  closed,
   shown,
   lang,
   runKey,
@@ -195,6 +199,7 @@ function OakGroupBlock({
 }: {
   group: OakGroup;
   settled: boolean;
+  closed: Set<number>;
   shown: OakEntry[];
   lang: Lang;
   runKey: string;
@@ -224,7 +229,7 @@ function OakGroupBlock({
               player={player}
               caught={caught.has(entry.id)}
               checked={checked.has(entry.id)}
-              notNeeded={settled && !caught.has(entry.id) && !checked.has(entry.id)}
+              notNeeded={(settled || closed.has(entry.id)) && !caught.has(entry.id) && !checked.has(entry.id)}
             />
           </li>
         ))}
@@ -259,9 +264,9 @@ function OakTile({
   const how = entry.how.split("\n");
   const body = (
     <>
-      <PokemonSprite pokemonId={entry.id} name={name} size="md" />
+      <PokemonSprite pokemonId={entry.id} name={name} size="md" className={notNeeded ? "grayscale" : ""} />
       <span className="min-w-0 flex-1">
-        <span className="flex items-center gap-1 text-sm font-semibold text-ink">
+        <span className={cn("flex items-center gap-1 text-sm font-semibold", notNeeded ? "text-ink-subtle" : "text-ink")}>
           <span className="truncate">{name}</span>
           {pending ? (
             <Spinner className="h-4 w-4" />
@@ -291,7 +296,7 @@ function OakTile({
   );
   const tile = cn(
     "flex h-full w-full items-start gap-2 rounded-md border p-2 text-left",
-    done ? "border-success-line bg-success-bg" : "border-line bg-panel",
+    done ? "border-success-line bg-success-bg" : notNeeded ? "border-dashed border-line bg-sunken" : "border-line bg-panel",
   );
   if (caught) return <div className={tile}>{body}</div>;
   return (
