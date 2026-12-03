@@ -1,0 +1,163 @@
+---
+// The Games page's table: every game pack with what Lockstep does for it
+// (src/lib/games.ts reads that from the app's own data at build time).
+import { supportGroups } from "../lib/games";
+import { langOf, strings } from "../lib/i18n";
+
+const lang = langOf(Astro.locals.starlightRoute.locale);
+const t = strings(lang);
+const s = t.support;
+const groups = supportGroups(lang, t.landing.gameGen);
+const titles = { official: t.landing.games[0], romhack: t.landing.games[1], fangame: t.landing.games[2] };
+---
+
+<dl class="ls-legend not-content">
+  <dt>{s.general}</dt>
+  <dd>{s.generalHint}</dd>
+  <dt>{s.emulator}</dt>
+  <dd>{s.emulatorHint}</dd>
+  <dt>{s.oak}</dt>
+  <dd>{s.oakHint} <span aria-hidden="true">*</span> = {s.approx}.</dd>
+</dl>
+
+{
+  groups.map((group) => (
+    <>
+      <h2 id={group.kind}>{titles[group.kind]}</h2>
+      <div class="ls-support-wrap">
+        <table class="ls-support">
+          <thead>
+            <tr>
+              <th scope="col">{s.game}</th>
+              <th scope="col">{s.general}</th>
+              <th scope="col">{s.emulator}</th>
+              <th scope="col">{s.oak}</th>
+            </tr>
+          </thead>
+          <tbody>
+            {group.rows.map((row) => (
+              <tr>
+                <th scope="row">
+                  {row.name}
+                  <span class="ls-sub">{row.label}</span>
+                </th>
+                {[row.general, row.emulator, row.oak].map((value) => (
+                  <td>
+                    {value ? (
+                      <span class="ls-yes">
+                        <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+                          <path d="M3 8.5l3.2 3L13 4.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        <span class="ls-sr">{s.yes}</span>
+                        {value === "approx" && (
+                          <>
+                            <span aria-hidden="true">*</span>
+                            <span class="ls-sr">({s.approx})</span>
+                          </>
+                        )}
+                      </span>
+                    ) : (
+                      <span class="ls-no">
+                        <span aria-hidden="true">–</span>
+                        <span class="ls-sr">{s.no}</span>
+                      </span>
+                    )}
+                  </td>
+                ))}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </>
+  ))
+}
+
+<style>
+  .ls-legend {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 0.25rem 1rem;
+    font-size: var(--sl-text-sm);
+  }
+  .ls-legend {
+    margin-block: 1.5rem 0.5rem;
+    line-height: 1.5;
+  }
+  .ls-legend dt {
+    font-weight: 600;
+    color: var(--sl-color-white);
+  }
+  .ls-legend dd {
+    margin: 0;
+  }
+  @media (max-width: 40rem) {
+    .ls-legend {
+      grid-template-columns: 1fr;
+    }
+    .ls-legend dd {
+      margin-block-end: 0.5rem;
+    }
+  }
+  .ls-support-wrap {
+    overflow-x: auto;
+  }
+  .ls-support {
+    display: table;
+    width: 100%;
+    table-layout: fixed;
+  }
+  .ls-support thead th:first-child {
+    width: 30%;
+  }
+  .ls-support thead th {
+    hyphens: auto;
+  }
+  @media (max-width: 40rem) {
+    .ls-support {
+      font-size: var(--sl-text-xs);
+    }
+    .ls-support th,
+    .ls-support td {
+      padding-inline: 0.35rem;
+    }
+  }
+  .ls-support th[scope="row"] {
+    font-weight: 600;
+    text-align: start;
+  }
+  .ls-support thead th:not(:first-child),
+  .ls-support td {
+    text-align: center;
+  }
+  .ls-sub {
+    display: block;
+    font-weight: 400;
+    font-size: var(--sl-text-xs);
+    color: var(--sl-color-gray-3);
+  }
+  .ls-yes {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.1rem;
+    color: var(--sl-color-text-accent);
+    font-weight: 700;
+  }
+  .ls-yes svg {
+    vertical-align: middle;
+  }
+  .ls-no {
+    color: var(--sl-color-gray-4);
+  }
+  .ls-sr {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+</style>

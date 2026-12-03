@@ -1,0 +1,163 @@
+---
+// Starlight's header, plus a menu button for narrow screens on pages without a
+// sidebar (the landing page). Starlight puts the header's links, the theme and
+// the language picker into the sidebar's mobile menu there; a page without a
+// sidebar has no menu, so on a phone the language, the guide and GitHub were out
+// of reach. The rest is Starlight's own Header.astro (0.43).
+import config from "virtual:starlight/user-config";
+import LanguageSelect from "virtual:starlight/components/LanguageSelect";
+import Search from "virtual:starlight/components/Search";
+import SiteTitle from "virtual:starlight/components/SiteTitle";
+import SocialIcons from "virtual:starlight/components/SocialIcons";
+import ThemeSelect from "virtual:starlight/components/ThemeSelect";
+import { langOf, strings } from "../lib/i18n";
+
+const shouldRenderSearch =
+  config.pagefind || config.components.Search !== "@astrojs/starlight/components/Search.astro";
+const { hasSidebar, locale } = Astro.locals.starlightRoute;
+const t = strings(langOf(locale));
+---
+
+<div class="header">
+  <div class="title-wrapper sl-flex"><SiteTitle /></div>
+  <div class="sl-flex print:hidden">{shouldRenderSearch && <Search />}</div>
+  <div class="sl-hidden md:sl-flex print:hidden right-group">
+    <div class="sl-flex social-icons"><SocialIcons /></div>
+    <ThemeSelect />
+    <LanguageSelect />
+  </div>
+  {
+    !hasSidebar && (
+      <>
+        <button
+          class="ls-menu-toggle print:hidden"
+          type="button"
+          popovertarget="ls-mobile-menu"
+          aria-label={t.header.menu}
+        >
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </button>
+        <div id="ls-mobile-menu" class="ls-mobile-menu" popover>
+          <div class="ls-mobile-links">
+            <SocialIcons />
+          </div>
+          <div class="ls-mobile-prefs">
+            <ThemeSelect />
+            <LanguageSelect />
+          </div>
+        </div>
+      </>
+    )
+  }
+</div>
+
+<style>
+  @layer starlight.core {
+    .header {
+      display: flex;
+      gap: var(--sl-nav-gap);
+      justify-content: space-between;
+      align-items: center;
+      height: 100%;
+    }
+
+    .title-wrapper {
+      overflow: clip;
+      padding: 0.25rem;
+      margin: -0.25rem;
+      min-width: 0;
+    }
+
+    .right-group,
+    .social-icons {
+      gap: 1rem;
+      align-items: center;
+    }
+    .social-icons::after {
+      content: "";
+      height: 2rem;
+      border-inline-end: 1px solid var(--sl-color-gray-5);
+    }
+
+    @media (min-width: 50rem) {
+      :global(:root[data-has-sidebar]) {
+        --__sidebar-pad: calc(2 * var(--sl-nav-pad-x));
+      }
+      :global(:root:not([data-has-toc])) {
+        --__toc-width: 0rem;
+      }
+      .header {
+        --__sidebar-width: max(0rem, var(--sl-content-inline-start, 0rem) - var(--sl-nav-pad-x));
+        --__main-column-fr: calc(
+          (
+              100% + var(--__sidebar-pad, 0rem) - var(--__toc-width, var(--sl-sidebar-width)) -
+                (2 * var(--__toc-width, var(--sl-nav-pad-x))) - var(--sl-content-inline-start, 0rem) -
+                var(--sl-content-width)
+            ) / 2
+        );
+        display: grid;
+        grid-template-columns:
+          minmax(calc(var(--__sidebar-width) + max(0rem, var(--__main-column-fr) - var(--sl-nav-gap))), auto)
+          1fr
+          auto;
+        align-content: center;
+      }
+    }
+  }
+
+  /* The menu button and its panel, phones only */
+  .ls-menu-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: var(--sl-menu-button-size);
+    height: var(--sl-menu-button-size);
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background-color: var(--sl-color-white);
+    color: var(--sl-color-black);
+    cursor: pointer;
+  }
+  .ls-menu-toggle:focus-visible {
+    outline: 2px solid var(--sl-color-text-accent);
+    outline-offset: 2px;
+  }
+  .ls-mobile-menu {
+    position: fixed;
+    inset: var(--sl-nav-height) 0 auto 0;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0.75rem var(--sl-nav-pad-x) 1rem;
+    border: 0;
+    border-bottom: 1px solid var(--sl-color-hairline-shade);
+    background-color: var(--sl-color-bg-nav);
+    color: var(--sl-color-white);
+    box-shadow: var(--sl-shadow-md);
+  }
+  .ls-mobile-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem;
+    padding-block-end: 0.75rem;
+  }
+  .ls-mobile-prefs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-block-start: 0.5rem;
+    border-top: 1px solid var(--sl-color-gray-6);
+  }
+  @media (min-width: 50rem) {
+    .ls-menu-toggle,
+    .ls-mobile-menu {
+      display: none;
+    }
+  }
+</style>

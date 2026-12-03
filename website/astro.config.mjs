@@ -63,9 +63,12 @@ export default defineConfig({
         Footer: "./src/components/Footer.astro",
         Hero: "./src/components/Hero.astro",
         SocialIcons: "./src/components/SocialIcons.astro",
+        Header: "./src/components/Header.astro",
       },
       sidebar: [
         group("start"),
+        // The table of games and what each supports (also linked in the header)
+        { slug: "games" },
         group("rules"),
         group("app"),
         group("tracking"),

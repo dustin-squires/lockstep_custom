@@ -18,7 +18,9 @@
     ]
   },
   "header": {
-    "guide": "Guide"
+    "guide": "Guide",
+    "games": "Spiele",
+    "menu": "Menü"
   },
   "stage": {
     "tabs": [
@@ -345,6 +347,18 @@
     "imprint": "Impressum",
     "privacy": "Datenschutz",
     "fan": "Lockstep ist ein kostenloses, nicht kommerzielles Fanprojekt ohne Verbindung zu Nintendo, Game Freak oder The Pokémon Company. Pokémon und alle zugehörigen Namen sind Marken ihrer Inhaber."
+  },
+  "support": {
+    "game": "Spiel",
+    "general": "Allgemeiner Support",
+    "generalHint": "Wilde Pokémon pro Route, Typen, Attacken und Werte der Generation des Spiels, Fangraten, Entwicklungen.",
+    "emulator": "Auto-Tracking",
+    "emulatorHint": "Liest Fänge, Team und Orden aus einem Emulator.",
+    "oak": "Oak Challenge",
+    "oakHint": "Mewlax' Liste aller Pokémon, die vor jedem Orden gefangen werden.",
+    "approx": "aus dem Text des Guides",
+    "yes": "Ja",
+    "no": "Nein"
   },
   "sidebar": {
     "start": "Erste Schritte",

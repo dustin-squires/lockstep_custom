@@ -18,7 +18,9 @@
     ]
   },
   "header": {
-    "guide": "Guide"
+    "guide": "Guide",
+    "games": "Jeux",
+    "menu": "Menu"
   },
   "stage": {
     "tabs": [
@@ -345,6 +347,18 @@
     "imprint": "Mentions légales",
     "privacy": "Confidentialité",
     "fan": "Lockstep est un projet de fans gratuit et non commercial, sans affiliation avec Nintendo, Game Freak ou The Pokémon Company. Pokémon et tous les noms associés sont des marques déposées de leurs propriétaires respectifs."
+  },
+  "support": {
+    "game": "Jeu",
+    "general": "Prise en charge générale",
+    "generalHint": "Pokémon sauvages par route, types, capacités et statistiques de la génération du jeu, taux de capture, évolutions.",
+    "emulator": "Suivi automatique",
+    "emulatorHint": "Lit les captures, l'équipe et les badges depuis un émulateur.",
+    "oak": "Oak Challenge",
+    "oakHint": "La liste de Mewlax de tous les Pokémon à capturer avant chaque badge.",
+    "approx": "d'après le texte du guide",
+    "yes": "Oui",
+    "no": "Non"
   },
   "sidebar": {
     "start": "Premiers pas",

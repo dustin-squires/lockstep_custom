@@ -18,7 +18,9 @@
     ]
   },
   "header": {
-    "guide": "Guida"
+    "guide": "Guida",
+    "games": "Giochi",
+    "menu": "Menu"
   },
   "stage": {
     "tabs": [
@@ -345,6 +347,18 @@
     "imprint": "Note legali",
     "privacy": "Privacy",
     "fan": "Lockstep è un progetto di fan gratuito e non commerciale, non affiliato a Nintendo, Game Freak o The Pokémon Company. Pokémon e tutti i nomi correlati sono marchi dei rispettivi proprietari."
+  },
+  "support": {
+    "game": "Gioco",
+    "general": "Supporto generale",
+    "generalHint": "Pokémon selvatici per percorso, tipi, mosse e statistiche della generazione del gioco, tassi di cattura, evoluzioni.",
+    "emulator": "Tracciamento automatico",
+    "emulatorHint": "Legge catture, squadra e medaglie da un emulatore.",
+    "oak": "Oak Challenge",
+    "oakHint": "La lista di Mewlax di tutti i Pokémon da catturare prima di ogni medaglia.",
+    "approx": "dal testo della guida",
+    "yes": "Sì",
+    "no": "No"
   },
   "sidebar": {
     "start": "Primi passi",
