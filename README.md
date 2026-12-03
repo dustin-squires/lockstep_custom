@@ -73,6 +73,7 @@ You know the rules. This is what the tracker handles so you don't have to.
 - The clauses warn, they never block: your group's house rules win
 - **Rule presets** carry a ruleset, written rules included, from one run to the next
 - **Free-team mode** for runs that aren't Nuzlockes, and **blind flight**, which hides every calculated hint
+- **Professor Oak Challenge:** catch and evolve everything before each badge, with Mewlax's lists for every official game and three ROM hacks
 
 #### Accurate to the generation
 
@@ -276,7 +277,7 @@ Every game lists the wild Pokémon per route. Trainers: every trainer on the rou
 
 ## Version history
 
-Docker tags follow `MAJOR.MINOR`: `latest` is always the newest release, and every version stays available under its own tag for rollbacks. The latest: **6.2** brings auto-tracking from the game, a stream overlay for OBS and the Lockstep website.
+Docker tags follow `MAJOR.MINOR`: `latest` is always the newest release, and every version stays available under its own tag for rollbacks. The latest: **6.3** brings the Professor Oak Challenge with Mewlax's lists, and corrected data for many ROM hacks.
 
 <details>
 <summary>Every version</summary>
@@ -303,6 +304,7 @@ Docker tags follow `MAJOR.MINOR`: `latest` is always the newest release, and eve
 | `6.0` | New Run and Settings are pages of their own: the games as a grid of covers, the run and the app's settings on one page, and links to report a bug or suggest a feature. The Rules tab groups its switches by theme under a label of the rules in force, with a guided tour that explains them; a tour through the app and one for Infinite Fusion are offered on a device's first visit. Level caps count only gyms and the League by default, with an adjustable distance for the rest of the team; rival and villain fights were checked against the games. A Statistics page in the style of a game-over screen (the verdict, scorecards with a catch curve per player, awards, and a hall of fame with the team that won each fight and the figures of its stretch); the Overview lists the evolution items every player still needs; the Pokédex card shows whether the Species Clause has used up a family, and for whom. Optional accounts for a self-hosted server, so that everybody lists only their own runs. A death in the Memorial names the fight that was next. The Journey is a route: every fight a station on one line, gyms as their badge, "you are here" before the next fight, which is shown large with its cap; capless fights keep their level in brackets. The side rail adds the old cap under the next one. Route search on the Encounter tab, and "Open only" keeps the newest catch in view. Under Blindflug, Battle & Catch keeps the team one tap from its info cards. Next.js security update. Backup format v7. |
 | `6.1` | Every route lists its wild Pokémon (method, levels, chance, time of day) and its trainers with their teams, read from the games' own data: wild Pokémon for every main game, the ROM hacks and Infinite Fusion; every trainer for Generations 1–7 and the GBA and DS hacks, only the level-cap fights for the Switch games, Rising Ruby, Sinking Sapphire and Infinite Fusion. Trainers can be ticked off as beaten, and a tap on a listed Pokémon enters it for the route. The Journey shows the next opponent's team. What the lists leave out is in the new known-limitations page. A new run is asked whether it plays with a randomizer, since the lists only fit an unrandomized game. Trainer classes in all five languages. New ROM hack: Platinum Kaizo. Two-game packs (Red/Blue, X/Y, ...) get a cover split diagonally between both games. Backup format v8. |
 | `6.2` | Auto-tracking: catches, evolutions, nicknames, the team and badges are entered from the game running in RetroArch, or with a Lua script in mGBA, BizHawk or DeSmuME, for every Generation 3 and 4 game in any Western language; per run you choose what is entered, only suggested or left alone. A stream overlay for OBS (team, graveyard, badges, counters, for one to three players). The Lockstep website with a guide in English, German, French, Spanish and Italian. Security hardening after an audit. A demo with FireRed, Radical Red and Infinite Fusion for the public instance. Backup format v9. |
+| `6.3` | The Professor Oak Challenge as a run option: before each badge, catch and evolve every Pokémon the game lets you get by then, with Mewlax's lists for every official game and for Emerald Kaizo, Inclement Emerald and Radical Red; ticks per player, synced live, catches from the run count by themselves. Inclement Emerald's opponent levels corrected; missing opponent teams, statics and gifts added for many ROM hacks. A Games page on the website shows what Lockstep supports per game. Backup format v10. |
 
 </details>
 
