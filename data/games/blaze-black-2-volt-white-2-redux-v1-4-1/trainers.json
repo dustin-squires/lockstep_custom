@@ -21020,6 +21020,89 @@
   },
   {
    "name": {
+    "en": "Portia"
+   },
+   "class": {
+    "en": "Veteran"
+   },
+   "levelCapId": 39,
+   "team": [
+    {
+     "pokemonId": 279,
+     "level": 72,
+     "moves": [
+      "scald",
+      "hurricane",
+      "u-turn",
+      "ice-beam"
+     ],
+     "item": "wacan-berry",
+     "ability": "drizzle"
+    },
+    {
+     "pokemonId": 537,
+     "level": 72,
+     "moves": [
+      "earthquake",
+      "drain-punch",
+      "sludge-wave",
+      "ice-punch"
+     ],
+     "item": "rindo-berry",
+     "ability": "swift-swim"
+    },
+    {
+     "pokemonId": 101,
+     "level": 72,
+     "moves": [
+      "thunder",
+      "aura-sphere",
+      "energy-ball",
+      "bug-buzz"
+     ],
+     "item": "air-balloon",
+     "ability": "aftermath"
+    },
+    {
+     "pokemonId": 186,
+     "level": 72,
+     "moves": [
+      "hypnosis",
+      "hydro-pump",
+      "psychic",
+      "focus-blast"
+     ],
+     "item": "zoom-lens",
+     "ability": "drizzle"
+    },
+    {
+     "pokemonId": 212,
+     "level": 72,
+     "moves": [
+      "crabhammer",
+      "bullet-punch",
+      "psycho-cut",
+      "u-turn"
+     ],
+     "item": "leftovers",
+     "ability": "technician"
+    },
+    {
+     "pokemonId": 230,
+     "level": 72,
+     "moves": [
+      "hydro-pump",
+      "hurricane",
+      "dragon-pulse",
+      "ice-beam"
+     ],
+     "item": "life-orb",
+     "ability": "swift-swim"
+    }
+   ]
+  },
+  {
+   "name": {
     "en": "Sterling"
    },
    "class": {

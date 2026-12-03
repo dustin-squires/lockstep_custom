@@ -6961,6 +6961,78 @@
   },
   {
    "name": {
+    "en": "Cameron"
+   },
+   "class": {
+    "en": "Pokémon Trainer"
+   },
+   "levelCapId": 20,
+   "optional": true,
+   "team": [
+    {
+     "pokemonId": 475,
+     "level": 50,
+     "moves": [
+      "brick-break",
+      "shadow-sneak",
+      "false-swipe",
+      "protect"
+     ]
+    },
+    {
+     "pokemonId": 214,
+     "level": 50,
+     "moves": [
+      "brick-break",
+      "reversal",
+      "take-down",
+      "swords-dance"
+     ]
+    },
+    {
+     "pokemonId": 286,
+     "level": 50,
+     "moves": [
+      "mind-reader",
+      "sky-uppercut",
+      "seed-bomb",
+      "spore"
+     ]
+    },
+    {
+     "pokemonId": 560,
+     "level": 50,
+     "moves": [
+      "brick-break",
+      "jump-kick",
+      "crunch",
+      "play-rough"
+     ]
+    },
+    {
+     "pokemonId": 68,
+     "level": 50,
+     "moves": [
+      "revenge",
+      "vital-throw",
+      "bulk-up",
+      "cross-chop"
+     ]
+    },
+    {
+     "pokemonId": 392,
+     "level": 50,
+     "moves": [
+      "fire-punch",
+      "will-o-wisp",
+      "jump-kick",
+      "calm-mind"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
     "en": "Percy"
    },
    "class": {
@@ -25514,6 +25586,223 @@
       "earthquake",
       "rock-slide",
       "facade"
+     ],
+     "item": "leftovers"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Soul"
+   },
+   "class": {
+    "en": "Champion"
+   },
+   "levelCapId": 80,
+   "team": [
+    {
+     "pokemonId": 467,
+     "level": 87,
+     "moves": [
+      "thunderbolt",
+      "earthquake",
+      "fire-blast",
+      "psychic"
+     ],
+     "item": "leftovers"
+    },
+    {
+     "pokemonId": 649,
+     "level": 87,
+     "moves": [
+      "iron-head",
+      "bug-buzz",
+      "ice-beam",
+      "thunderbolt"
+     ],
+     "item": "leftovers"
+    },
+    {
+     "pokemonId": 635,
+     "level": 87,
+     "moves": [
+      "dark-pulse",
+      "superpower",
+      "draco-meteor",
+      "earth-power"
+     ],
+     "item": "white-herb"
+    },
+    {
+     "pokemonId": 472,
+     "level": 87,
+     "moves": [
+      "earthquake",
+      "knock-off",
+      "swords-dance",
+      "roost"
+     ],
+     "item": "leftovers"
+    },
+    {
+     "pokemonId": 407,
+     "level": 87,
+     "moves": [
+      "giga-drain",
+      "leech-seed",
+      "rest",
+      "sludge-bomb"
+     ],
+     "item": "leftovers"
+    },
+    {
+     "pokemonId": 395,
+     "level": 88,
+     "moves": [
+      "ice-beam",
+      "flash-cannon",
+      "scald",
+      "grass-knot"
+     ],
+     "item": "leftovers"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Tye"
+   },
+   "class": {
+    "en": "Pokémon Trainer"
+   },
+   "levelCapId": 78,
+   "team": [
+    {
+     "pokemonId": 470,
+     "level": 79,
+     "moves": [
+      "swords-dance",
+      "knock-off",
+      "baton-pass",
+      "leaf-blade"
+     ],
+     "item": "leftovers"
+    },
+    {
+     "pokemonId": 471,
+     "level": 79,
+     "moves": [
+      "surf",
+      "baton-pass",
+      "ice-beam",
+      "shadow-ball"
+     ]
+    },
+    {
+     "pokemonId": 196,
+     "level": 79,
+     "moves": [
+      "psychic",
+      "calm-mind",
+      "signal-beam",
+      "baton-pass"
+     ],
+     "item": "leftovers"
+    },
+    {
+     "pokemonId": 136,
+     "level": 79,
+     "moves": [
+      "baton-pass",
+      "flare-blitz",
+      "knock-off",
+      "quick-attack"
+     ],
+     "item": "choice-band"
+    },
+    {
+     "pokemonId": 134,
+     "level": 79,
+     "moves": [
+      "surf",
+      "substitute",
+      "ice-beam",
+      "baton-pass"
+     ],
+     "item": "leftovers"
+    },
+    {
+     "pokemonId": 135,
+     "level": 79,
+     "moves": [
+      "thunderbolt",
+      "substitute",
+      "baton-pass",
+      "grass-knot"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Chelle"
+   },
+   "class": {
+    "en": "Pokémon Trainer"
+   },
+   "levelCapId": 79,
+   "team": [
+    {
+     "pokemonId": 154,
+     "level": 80,
+     "moves": [
+      "earth-power",
+      "calm-mind",
+      "moonblast",
+      "giga-drain"
+     ],
+     "item": "leftovers"
+    },
+    {
+     "pokemonId": 445,
+     "level": 80,
+     "moves": [
+      "outrage",
+      "earthquake",
+      "dragon-claw",
+      "rock-climb"
+     ]
+    },
+    {
+     "pokemonId": 78,
+     "level": 80,
+     "moves": [
+      "flare-blitz",
+      "wild-charge",
+      "earthquake",
+      "megahorn"
+     ],
+     "item": "leftovers"
+    },
+    {
+     "pokemonId": 227,
+     "level": 80,
+     "moves": [
+      "spikes",
+      "roost",
+      "toxic",
+      "brave-bird"
+     ],
+     "item": "leftovers"
+    },
+    {
+     "pokemonId": 248,
+     "level": 80,
+     "moves": [
+      "dragon-dance",
+      "rock-slide",
+      "earthquake",
+      "crunch"
      ],
      "item": "leftovers"
     }

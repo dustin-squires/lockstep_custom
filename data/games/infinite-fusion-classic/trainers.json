@@ -1365,6 +1365,156 @@
      "item": "big-root"
     }
    ]
+  },
+  {
+   "name": {
+    "de": "Chuck",
+    "en": "Chuck",
+    "fr": "Chuck",
+    "es": "Chuck",
+    "it": "Chuck"
+   },
+   "class": {
+    "en": "Leader"
+   },
+   "levelCapId": 13,
+   "team": [
+    {
+     "pokemonId": 141,
+     "level": 62,
+     "bodyId": 68,
+     "moves": [
+      "dynamic-punch",
+      "waterfall",
+      "stone-edge",
+      "slash"
+     ],
+     "item": "muscle-band"
+    },
+    {
+     "pokemonId": 257,
+     "level": 62,
+     "bodyId": 392,
+     "moves": [
+      "close-combat",
+      "blaze-kick",
+      "brave-bird",
+      "taunt"
+     ],
+     "item": "expert-belt"
+    },
+    {
+     "pokemonId": 62,
+     "level": 64,
+     "bodyId": 57,
+     "moves": [
+      "circle-throw",
+      "belly-drum",
+      "close-combat",
+      "thrash"
+     ],
+     "item": "expert-belt"
+    },
+    {
+     "pokemonId": 448,
+     "level": 63,
+     "bodyId": 330,
+     "moves": [
+      "aura-sphere",
+      "dragon-pulse",
+      "detect",
+      "earth-power"
+     ],
+     "item": "wise-glasses"
+    },
+    {
+     "pokemonId": 107,
+     "level": 64,
+     "bodyId": 143,
+     "moves": [
+      "rest",
+      "dizzy-punch",
+      "sky-uppercut",
+      "counter"
+     ],
+     "item": "leftovers"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Jasmine",
+    "en": "Jasmine",
+    "fr": "Jasmine",
+    "es": "Jasmine",
+    "it": "Jasmine"
+   },
+   "class": {
+    "en": "Leader"
+   },
+   "levelCapId": 14,
+   "team": [
+    {
+     "pokemonId": 227,
+     "level": 66,
+     "bodyId": 85,
+     "moves": [
+      "steel-wing",
+      "whirlwind",
+      "air-slash",
+      "spikes"
+     ],
+     "item": "metal-coat"
+    },
+    {
+     "pokemonId": 376,
+     "level": 67,
+     "bodyId": 112,
+     "moves": [
+      "stone-edge",
+      "magnet-rise",
+      "meteor-mash",
+      "iron-defense"
+     ],
+     "item": "eviolite"
+    },
+    {
+     "pokemonId": 462,
+     "level": 66,
+     "bodyId": 9,
+     "moves": [
+      "iron-defense",
+      "hydro-cannon",
+      "lock-on",
+      "mirror-shot"
+     ],
+     "item": "zoom-lens"
+    },
+    {
+     "pokemonId": 212,
+     "level": 67,
+     "bodyId": 625,
+     "moves": [
+      "swords-dance",
+      "night-slash",
+      "x-scissor",
+      "focus-energy"
+     ],
+     "item": "razor-claw"
+    },
+    {
+     "pokemonId": 306,
+     "level": 68,
+     "bodyId": 208,
+     "moves": [
+      "earthquake",
+      "double-edge",
+      "heavy-slam",
+      "head-smash"
+     ],
+     "item": "metal-coat"
+    }
+   ]
   }
  ],
  "122": [

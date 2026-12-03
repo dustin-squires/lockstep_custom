@@ -1233,6 +1233,45 @@
    ]
   }
  ],
+ "7": [
+  {
+   "name": {
+    "de": "Prüfung von Elima",
+    "en": "Ilima's trial",
+    "fr": "Épreuve de Althéo",
+    "es": "Prueba de Liam",
+    "it": "Prova di Liam"
+   },
+   "levelCapId": 4,
+   "team": [
+    {
+     "pokemonId": 10092,
+     "level": 12,
+     "moves": [
+      "tackle",
+      "bite",
+      "tail-whip",
+      "scary-face"
+     ],
+     "item": "pecha-berry",
+     "ability": "gluttony",
+     "nature": "mild"
+    },
+    {
+     "pokemonId": 10091,
+     "level": 10,
+     "moves": [
+      "tackle",
+      "tail-whip",
+      "quick-attack",
+      "focus-energy"
+     ],
+     "ability": "hustle",
+     "nature": "hasty"
+    }
+   ]
+  }
+ ],
  "8": [
   {
    "name": {
@@ -2562,6 +2601,55 @@
      "ability": "water-bubble"
     }
    ]
+  },
+  {
+   "name": {
+    "de": "Prüfung von Tracy",
+    "en": "Lana's trial",
+    "fr": "Épreuve de Néphie",
+    "es": "Prueba de Nereida",
+    "it": "Prova di Suiren"
+   },
+   "levelCapId": 10,
+   "team": [
+    {
+     "pokemonId": 746,
+     "level": 20,
+     "moves": [
+      "water-gun",
+      "growl",
+      "rain-dance",
+      "soak"
+     ],
+     "item": "sitrus-berry",
+     "ability": "schooling",
+     "nature": "naughty"
+    },
+    {
+     "pokemonId": 594,
+     "level": 18,
+     "moves": [
+      "helping-hand",
+      "double-slap",
+      "heal-pulse",
+      "water-gun"
+     ],
+     "ability": "healer",
+     "nature": "bold"
+    },
+    {
+     "pokemonId": 746,
+     "level": 18,
+     "moves": [
+      "helping-hand",
+      "feint-attack",
+      "brine",
+      "aqua-ring"
+     ],
+     "ability": "schooling",
+     "nature": "hardy"
+    }
+   ]
   }
  ],
  "70": [
@@ -3109,6 +3197,43 @@
       "revenge"
      ],
      "ability": "no-guard"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Prüfung von Kiawe",
+    "en": "Kiawe's trial",
+    "fr": "Épreuve de Kiawe",
+    "es": "Prueba de Kiawe",
+    "it": "Prova di Kawe"
+   },
+   "levelCapId": 11,
+   "team": [
+    {
+     "pokemonId": 758,
+     "level": 22,
+     "moves": [
+      "torment",
+      "venom-drench",
+      "toxic",
+      "flame-burst"
+     ],
+     "item": "petaya-berry",
+     "ability": "corrosion",
+     "nature": "gentle"
+    },
+    {
+     "pokemonId": 757,
+     "level": 20,
+     "moves": [
+      "poison-gas",
+      "venoshock",
+      "taunt",
+      "scratch"
+     ],
+     "ability": "corrosion",
+     "nature": "bashful"
     }
    ]
   }
@@ -3728,6 +3853,55 @@
       "rapid-spin"
      ],
      "ability": "leaf-guard"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Prüfung von Maho",
+    "en": "Mallow's trial",
+    "fr": "Épreuve de Barbara",
+    "es": "Prueba de Lulú",
+    "it": "Prova di Ibis"
+   },
+   "levelCapId": 12,
+   "team": [
+    {
+     "pokemonId": 754,
+     "level": 24,
+     "moves": [
+      "razor-leaf",
+      "x-scissor",
+      "solar-blade",
+      "synthesis"
+     ],
+     "item": "power-herb",
+     "ability": "leaf-guard",
+     "nature": "lax"
+    },
+    {
+     "pokemonId": 351,
+     "level": 22,
+     "moves": [
+      "sunny-day",
+      "water-gun",
+      "headbutt",
+      "weather-ball"
+     ],
+     "ability": "forecast",
+     "nature": "bashful"
+    },
+    {
+     "pokemonId": 732,
+     "level": 22,
+     "moves": [
+      "rock-blast",
+      "pluck",
+      "supersonic",
+      "screech"
+     ],
+     "ability": "keen-eye",
+     "nature": "docile"
     }
    ]
   }
@@ -5568,6 +5742,55 @@
      "ability": "super-luck"
     }
    ]
+  },
+  {
+   "name": {
+    "de": "Sophocles' trial",
+    "en": "Sophocles' trial",
+    "fr": "Sophocles' trial",
+    "es": "Sophocles' trial",
+    "it": "Sophocles' trial"
+   },
+   "levelCapId": 17,
+   "team": [
+    {
+     "pokemonId": 738,
+     "level": 29,
+     "moves": [
+      "vice-grip",
+      "charge",
+      "bug-bite",
+      "spark"
+     ],
+     "item": "occa-berry",
+     "ability": "levitate",
+     "nature": "careful"
+    },
+    {
+     "pokemonId": 737,
+     "level": 28,
+     "moves": [
+      "bite",
+      "thunder-wave",
+      "mud-slap",
+      "spark"
+     ],
+     "ability": "battery",
+     "nature": "adamant"
+    },
+    {
+     "pokemonId": 737,
+     "level": 27,
+     "moves": [
+      "string-shot",
+      "vice-grip",
+      "mud-slap",
+      "thunder-wave"
+     ],
+     "ability": "battery",
+     "nature": "naive"
+    }
+   ]
   }
  ],
  "37": [
@@ -6471,6 +6694,57 @@
       "gastro-acid"
      ],
      "ability": "innards-out"
+    }
+   ]
+  }
+ ],
+ "46": [
+  {
+   "name": {
+    "de": "Prüfung von Lola",
+    "en": "Acerola's Trial",
+    "fr": "Épreuve de Margie",
+    "es": "Prueba de Zarala",
+    "it": "Prova di Malpi"
+   },
+   "levelCapId": 19,
+   "team": [
+    {
+     "pokemonId": 778,
+     "level": 33,
+     "moves": [
+      "shadow-claw",
+      "play-rough",
+      "astonish",
+      "mimic"
+     ],
+     "item": "lum-berry",
+     "ability": "disguise",
+     "nature": "modest"
+    },
+    {
+     "pokemonId": 94,
+     "level": 27,
+     "moves": [
+      "night-shade",
+      "shadow-punch",
+      "shadow-ball",
+      "hypnosis"
+     ],
+     "ability": "cursed-body",
+     "nature": "naive"
+    },
+    {
+     "pokemonId": 93,
+     "level": 27,
+     "moves": [
+      "lick",
+      "night-shade",
+      "sucker-punch",
+      "hypnosis"
+     ],
+     "ability": "levitate",
+     "nature": "modest"
     }
    ]
   }
@@ -8080,6 +8354,55 @@
       "dark-pulse"
      ],
      "ability": "cursed-body"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Kommo-o's Trial",
+    "en": "Kommo-o's Trial",
+    "fr": "Kommo-o's Trial",
+    "es": "Kommo-o's Trial",
+    "it": "Kommo-o's Trial"
+   },
+   "levelCapId": 29,
+   "team": [
+    {
+     "pokemonId": 784,
+     "level": 45,
+     "moves": [
+      "clanging-scales",
+      "sky-uppercut",
+      "flash-cannon",
+      "protect"
+     ],
+     "item": "mental-herb",
+     "ability": "soundproof",
+     "nature": "naughty"
+    },
+    {
+     "pokemonId": 212,
+     "level": 32,
+     "moves": [
+      "metal-claw",
+      "pursuit",
+      "leer",
+      "fury-cutter"
+     ],
+     "ability": "technician",
+     "nature": "adamant"
+    },
+    {
+     "pokemonId": 783,
+     "level": 32,
+     "moves": [
+      "sky-uppercut",
+      "autotomize",
+      "work-up",
+      "bide"
+     ],
+     "ability": "bulletproof",
+     "nature": "naughty"
     }
    ]
   }

@@ -9240,80 +9240,6 @@
   },
   {
    "name": {
-    "en": "Aaaaahhhhh"
-   },
-   "class": {
-    "en": "Leader"
-   },
-   "double": true,
-   "team": [
-    {
-     "pokemonId": 200,
-     "level": 55,
-     "moves": [
-      "shadow-rage",
-      "dark-pulse",
-      "perish-song"
-     ],
-     "item": "lum-berry"
-    },
-    {
-     "pokemonId": 94,
-     "level": 55,
-     "moves": [
-      "self-destruct",
-      "shadow-rage",
-      "sludge-bomb"
-     ],
-     "item": "silk-scarf"
-    },
-    {
-     "pokemonId": 154,
-     "level": 55,
-     "moves": [
-      "giga-drain",
-      "shadow-ball",
-      "light-screen",
-      "synthesis"
-     ],
-     "item": "miracle-seed"
-    },
-    {
-     "pokemonId": 354,
-     "level": 55,
-     "moves": [
-      "shadow-ball",
-      "return",
-      "will-o-wisp"
-     ],
-     "item": "spell-tag"
-    },
-    {
-     "pokemonId": 301,
-     "level": 55,
-     "moves": [
-      "shadow-rage",
-      "return",
-      "moonlight",
-      "iron-tail"
-     ],
-     "item": "lum-berry"
-    },
-    {
-     "pokemonId": 105,
-     "level": 55,
-     "moves": [
-      "shadow-rage",
-      "bonemerang",
-      "double-edge",
-      "brick-break"
-     ],
-     "item": "leftovers"
-    }
-   ]
-  },
-  {
-   "name": {
     "en": "Norman"
    },
    "class": {
@@ -9385,6 +9311,81 @@
       "hidden-power-ground"
      ],
      "item": "silk-scarf"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Gym Leader AAAAAAAHHH"
+   },
+   "class": {
+    "en": "Leader"
+   },
+   "levelCapId": 18,
+   "double": true,
+   "team": [
+    {
+     "pokemonId": 200,
+     "level": 55,
+     "moves": [
+      "shadow-rage",
+      "dark-pulse",
+      "perish-song"
+     ],
+     "item": "lum-berry"
+    },
+    {
+     "pokemonId": 94,
+     "level": 55,
+     "moves": [
+      "self-destruct",
+      "shadow-rage",
+      "sludge-bomb"
+     ],
+     "item": "silk-scarf"
+    },
+    {
+     "pokemonId": 154,
+     "level": 55,
+     "moves": [
+      "giga-drain",
+      "shadow-ball",
+      "light-screen",
+      "synthesis"
+     ],
+     "item": "miracle-seed"
+    },
+    {
+     "pokemonId": 354,
+     "level": 55,
+     "moves": [
+      "shadow-ball",
+      "return",
+      "will-o-wisp"
+     ],
+     "item": "spell-tag"
+    },
+    {
+     "pokemonId": 301,
+     "level": 55,
+     "moves": [
+      "shadow-rage",
+      "return",
+      "moonlight",
+      "iron-tail"
+     ],
+     "item": "lum-berry"
+    },
+    {
+     "pokemonId": 105,
+     "level": 55,
+     "moves": [
+      "shadow-rage",
+      "bonemerang",
+      "double-edge",
+      "brick-break"
+     ],
+     "item": "leftovers"
     }
    ]
   },

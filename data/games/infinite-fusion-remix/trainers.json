@@ -1409,6 +1409,177 @@
      "item": "air-balloon"
     }
    ]
+  },
+  {
+   "name": {
+    "de": "Chuck",
+    "en": "Chuck",
+    "fr": "Chuck",
+    "es": "Chuck",
+    "it": "Chuck"
+   },
+   "class": {
+    "en": "Leader"
+   },
+   "levelCapId": 13,
+   "team": [
+    {
+     "pokemonId": 770,
+     "level": 63,
+     "bodyId": 706,
+     "moves": [
+      "shore-up",
+      "earth-power",
+      "shadow-ball",
+      "ice-beam"
+     ],
+     "item": "leftovers"
+    },
+    {
+     "pokemonId": 464,
+     "level": 63,
+     "bodyId": 226,
+     "moves": [
+      "agility",
+      "rock-slide",
+      "waterfall",
+      "rock-wrecker"
+     ],
+     "item": "yache-berry"
+    },
+    {
+     "pokemonId": 219,
+     "level": 64,
+     "bodyId": 31,
+     "moves": [
+      "shell-smash",
+      "earth-power",
+      "flamethrower",
+      "sludge-bomb"
+     ],
+     "item": "focus-sash"
+    },
+    {
+     "pokemonId": 103,
+     "level": 64,
+     "bodyId": 34,
+     "moves": [
+      "earth-power",
+      "sludge-bomb",
+      "psyshock",
+      "solar-beam"
+     ],
+     "item": "power-herb"
+    },
+    {
+     "pokemonId": 635,
+     "level": 64,
+     "bodyId": 51,
+     "moves": [
+      "earth-power",
+      "dragon-pulse",
+      "fire-blast",
+      "blizzard"
+     ],
+     "item": "sitrus-berry"
+    },
+    {
+     "pokemonId": 623,
+     "level": 64,
+     "bodyId": 62,
+     "moves": [
+      "drain-punch",
+      "shadow-punch",
+      "ice-punch",
+      "mega-punch"
+     ],
+     "item": "rindo-berry"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Jasmine",
+    "en": "Jasmine",
+    "fr": "Jasmine",
+    "es": "Jasmine",
+    "it": "Jasmine"
+   },
+   "class": {
+    "en": "Leader"
+   },
+   "levelCapId": 14,
+   "team": [
+    {
+     "pokemonId": 171,
+     "level": 66,
+     "bodyId": 571,
+     "moves": [
+      "volt-switch",
+      "hydro-pump",
+      "sucker-punch",
+      "scald"
+     ],
+     "item": "focus-sash"
+    },
+    {
+     "pokemonId": 700,
+     "level": 66,
+     "bodyId": 462,
+     "moves": [
+      "volt-switch",
+      "moonblast",
+      "flash-cannon",
+      "reflect"
+     ],
+     "item": "air-balloon"
+    },
+    {
+     "pokemonId": 479,
+     "level": 67,
+     "bodyId": 149,
+     "moves": [
+      "parabolic-charge",
+      "volt-switch",
+      "shadow-ball",
+      "dragon-pulse"
+     ],
+     "item": "life-orb"
+    },
+    {
+     "pokemonId": 181,
+     "level": 66,
+     "bodyId": 770,
+     "moves": [
+      "earthquake",
+      "thunderbolt",
+      "shadow-ball",
+      "signal-beam"
+     ],
+     "item": "passho-berry"
+    },
+    {
+     "pokemonId": 466,
+     "level": 67,
+     "bodyId": 226,
+     "moves": [
+      "discharge",
+      "hydro-pump",
+      "fire-punch",
+      "air-slash"
+     ],
+     "item": "leftovers"
+    },
+    {
+     "pokemonId": 101,
+     "level": 68,
+     "bodyId": 208,
+     "moves": [
+      "explosion"
+     ],
+     "item": "normal-gem"
+    }
+   ]
   }
  ],
  "154": [

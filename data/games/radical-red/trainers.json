@@ -4197,6 +4197,82 @@
   },
   {
    "name": {
+    "en": "Lt. Surge Rematch"
+   },
+   "class": {
+    "en": "Leader"
+   },
+   "levelCapId": 45,
+   "team": [
+    {
+     "pokemonId": 417,
+     "level": 54,
+     "moves": [
+      "reflect",
+      "light-screen",
+      "nuzzle",
+      "u-turn"
+     ],
+     "item": "light-clay"
+    },
+    {
+     "pokemonId": 880,
+     "level": 55,
+     "moves": [
+      "bolt-beak",
+      "dragon-claw",
+      "crunch",
+      "fire-fang"
+     ],
+     "item": "choice-scarf"
+    },
+    {
+     "pokemonId": 10009,
+     "level": 54,
+     "moves": [
+      "nasty-plot",
+      "rising-voltage",
+      "hidden-power",
+      "hydro-pump"
+     ],
+     "item": "life-orb"
+    },
+    {
+     "pokemonId": 702,
+     "level": 55,
+     "moves": [
+      "rising-voltage",
+      "volt-switch",
+      "dazzling-gleam",
+      "grass-knot"
+     ]
+    },
+    {
+     "pokemonId": 10012,
+     "level": 54,
+     "moves": [
+      "thunderbolt",
+      "leaf-storm",
+      "hidden-power",
+      "nasty-plot"
+     ],
+     "item": "life-orb"
+    },
+    {
+     "pokemonId": 310,
+     "level": 54,
+     "moves": [
+      "volt-switch",
+      "rising-voltage",
+      "flamethrower",
+      "hidden-power"
+     ],
+     "item": "manectite"
+    }
+   ]
+  },
+  {
+   "name": {
     "en": "Lt. Surge"
    },
    "class": {
@@ -12394,6 +12470,205 @@
       "thunderbolt"
      ],
      "item": "gardevoirite"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Gary"
+   },
+   "class": {
+    "en": "Rival"
+   },
+   "levelCapId": 16,
+   "variant": "starter-fire",
+   "team": [
+    {
+     "pokemonId": 398,
+     "level": 54,
+     "moves": [
+      "brave-bird",
+      "quick-attack",
+      "close-combat",
+      "u-turn"
+     ],
+     "item": "sharp-beak"
+    },
+    {
+     "pokemonId": 466,
+     "level": 55,
+     "moves": [
+      "volt-switch",
+      "mach-punch",
+      "close-combat",
+      "ice-punch"
+     ],
+     "item": "expert-belt"
+    },
+    {
+     "pokemonId": 555,
+     "level": 55,
+     "moves": [
+      "flare-blitz",
+      "rock-slide",
+      "u-turn",
+      "earthquake"
+     ],
+     "item": "charcoal"
+    },
+    {
+     "pokemonId": 189,
+     "level": 55,
+     "moves": [
+      "sleep-powder",
+      "double-edge",
+      "seed-bomb",
+      "swords-dance"
+     ],
+     "item": "sharp-beak"
+    },
+    {
+     "pokemonId": 9,
+     "level": 55,
+     "moves": [
+      "shell-smash",
+      "water-pulse",
+      "aura-sphere",
+      "ice-beam"
+     ]
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Gary"
+   },
+   "class": {
+    "en": "Rival"
+   },
+   "levelCapId": 16,
+   "variant": "starter-water",
+   "team": [
+    {
+     "pokemonId": 398,
+     "level": 54,
+     "moves": [
+      "brave-bird",
+      "close-combat",
+      "u-turn",
+      "quick-attack"
+     ],
+     "item": "sharp-beak"
+    },
+    {
+     "pokemonId": 555,
+     "level": 55,
+     "moves": [
+      "flare-blitz",
+      "rock-slide",
+      "earthquake",
+      "u-turn"
+     ],
+     "item": "charcoal"
+    },
+    {
+     "pokemonId": 184,
+     "level": 55,
+     "moves": [
+      "liquidation",
+      "aqua-jet",
+      "play-rough",
+      "ice-punch"
+     ],
+     "item": "sitrus-berry"
+    },
+    {
+     "pokemonId": 466,
+     "level": 55,
+     "moves": [
+      "plasma-fists",
+      "close-combat",
+      "mach-punch",
+      "ice-punch"
+     ],
+     "item": "expert-belt"
+    },
+    {
+     "pokemonId": 3,
+     "level": 55,
+     "moves": [
+      "sleep-powder",
+      "giga-drain",
+      "sludge-bomb",
+      "earth-power"
+     ],
+     "item": "venusaurite"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Gary"
+   },
+   "class": {
+    "en": "Rival"
+   },
+   "levelCapId": 16,
+   "variant": "starter-grass",
+   "team": [
+    {
+     "pokemonId": 398,
+     "level": 54,
+     "moves": [
+      "brave-bird",
+      "u-turn",
+      "quick-attack",
+      "close-combat"
+     ],
+     "item": "sharp-beak"
+    },
+    {
+     "pokemonId": 189,
+     "level": 55,
+     "moves": [
+      "sleep-powder",
+      "swords-dance",
+      "double-edge",
+      "seed-bomb"
+     ],
+     "item": "sharp-beak"
+    },
+    {
+     "pokemonId": 184,
+     "level": 55,
+     "moves": [
+      "play-rough",
+      "liquidation",
+      "aqua-jet",
+      "ice-punch"
+     ],
+     "item": "mystic-water"
+    },
+    {
+     "pokemonId": 466,
+     "level": 55,
+     "moves": [
+      "plasma-fists",
+      "close-combat",
+      "ice-punch",
+      "mach-punch"
+     ],
+     "item": "expert-belt"
+    },
+    {
+     "pokemonId": 6,
+     "level": 55,
+     "moves": [
+      "flamethrower",
+      "solar-beam",
+      "air-slash",
+      "dragon-pulse"
+     ]
     }
    ]
   }

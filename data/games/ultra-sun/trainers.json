@@ -1839,6 +1839,43 @@
      "ability": "insomnia"
     }
    ]
+  },
+  {
+   "name": {
+    "de": "Prüfung von Elima",
+    "en": "Ilima's Trial",
+    "fr": "Épreuve de Althéo",
+    "es": "Prueba de Liam",
+    "it": "Prova di Liam"
+   },
+   "levelCapId": 4,
+   "team": [
+    {
+     "pokemonId": 735,
+     "level": 12,
+     "moves": [
+      "super-fang",
+      "bite",
+      "tackle",
+      "scary-face"
+     ],
+     "item": "pecha-berry",
+     "ability": "adaptability",
+     "nature": "mild"
+    },
+    {
+     "pokemonId": 734,
+     "level": 10,
+     "moves": [
+      "leer",
+      "tackle",
+      "pursuit",
+      "odor-sleuth"
+     ],
+     "ability": "stakeout",
+     "nature": "hasty"
+    }
+   ]
   }
  ],
  "10": [
@@ -3759,6 +3796,55 @@
      "ability": "water-bubble"
     }
    ]
+  },
+  {
+   "name": {
+    "de": "Prüfung von Tracy",
+    "en": "Lana's Trial",
+    "fr": "Épreuve de Néphie",
+    "es": "Prueba de Nereida",
+    "it": "Prova di Suiren"
+   },
+   "levelCapId": 11,
+   "team": [
+    {
+     "pokemonId": 752,
+     "level": 20,
+     "moves": [
+      "leech-life",
+      "bubble",
+      "bite",
+      "aurora-beam"
+     ],
+     "item": "wacan-berry",
+     "ability": "water-bubble",
+     "nature": "docile"
+    },
+    {
+     "pokemonId": 284,
+     "level": 18,
+     "moves": [
+      "scary-face",
+      "stun-spore",
+      "tailwind",
+      "bug-bite"
+     ],
+     "ability": "intimidate",
+     "nature": "hasty"
+    },
+    {
+     "pokemonId": 751,
+     "level": 18,
+     "moves": [
+      "sticky-web",
+      "rain-dance",
+      "bug-bite",
+      "bubble"
+     ],
+     "ability": "water-bubble",
+     "nature": "jolly"
+    }
+   ]
   }
  ],
  "20": [
@@ -4198,6 +4284,43 @@
       "sunny-day"
      ],
      "ability": "flame-body"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Prüfung von Kiawe",
+    "en": "Kiawe's Trial",
+    "fr": "Épreuve de Kiawe",
+    "es": "Prueba de Kiawe",
+    "it": "Prova di Kawe"
+   },
+   "levelCapId": 13,
+   "team": [
+    {
+     "pokemonId": 758,
+     "level": 22,
+     "moves": [
+      "torment",
+      "venom-drench",
+      "toxic",
+      "flame-burst"
+     ],
+     "item": "petaya-berry",
+     "ability": "corrosion",
+     "nature": "gentle"
+    },
+    {
+     "pokemonId": 757,
+     "level": 20,
+     "moves": [
+      "poison-gas",
+      "venoshock",
+      "taunt",
+      "scratch"
+     ],
+     "ability": "corrosion",
+     "nature": "bashful"
     }
    ]
   }
@@ -4793,6 +4916,55 @@
      ],
      "item": "grassium-z--held",
      "ability": "leaf-guard"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Prüfung von Maho",
+    "en": "Mallow's Trial",
+    "fr": "Épreuve de Barbara",
+    "es": "Prueba de Lulú",
+    "it": "Prova di Ibis"
+   },
+   "levelCapId": 14,
+   "team": [
+    {
+     "pokemonId": 754,
+     "level": 24,
+     "moves": [
+      "low-sweep",
+      "x-scissor",
+      "solar-blade",
+      "synthesis"
+     ],
+     "item": "power-herb",
+     "ability": "leaf-guard",
+     "nature": "docile"
+    },
+    {
+     "pokemonId": 764,
+     "level": 22,
+     "moves": [
+      "sunny-day",
+      "floral-healing",
+      "flower-shield",
+      "magical-leaf"
+     ],
+     "ability": "flower-veil",
+     "nature": "hasty"
+    },
+    {
+     "pokemonId": 352,
+     "level": 22,
+     "moves": [
+      "sunny-day",
+      "ancient-power",
+      "dizzy-punch",
+      "screech"
+     ],
+     "ability": "color-change",
+     "nature": "naive"
     }
    ]
   }
@@ -7420,6 +7592,55 @@
      "ability": "super-luck"
     }
    ]
+  },
+  {
+   "name": {
+    "de": "Sophocles' Trial",
+    "en": "Sophocles' Trial",
+    "fr": "Sophocles' Trial",
+    "es": "Sophocles' Trial",
+    "it": "Sophocles' Trial"
+   },
+   "levelCapId": 19,
+   "team": [
+    {
+     "pokemonId": 777,
+     "level": 33,
+     "moves": [
+      "zing-zap",
+      "spiky-shield",
+      "iron-head",
+      "bounce"
+     ],
+     "item": "sitrus-berry",
+     "ability": "lightning-rod",
+     "nature": "docile"
+    },
+    {
+     "pokemonId": 702,
+     "level": 31,
+     "moves": [
+      "super-fang",
+      "eerie-impulse",
+      "charm",
+      "discharge"
+     ],
+     "ability": "pickup",
+     "nature": "gentle"
+    },
+    {
+     "pokemonId": 227,
+     "level": 32,
+     "moves": [
+      "stealth-rock",
+      "steel-wing",
+      "tailwind",
+      "torment"
+     ],
+     "ability": "sturdy",
+     "nature": "careful"
+    }
+   ]
   }
  ],
  "40": [
@@ -8242,6 +8463,57 @@
    ]
   }
  ],
+ "48": [
+  {
+   "name": {
+    "de": "Prüfung von Lola",
+    "en": "Acerola's Trial",
+    "fr": "Épreuve de Margie",
+    "es": "Prueba de Zarala",
+    "it": "Prova di Malpi"
+   },
+   "levelCapId": 21,
+   "team": [
+    {
+     "pokemonId": 778,
+     "level": 35,
+     "moves": [
+      "shadow-claw",
+      "play-rough",
+      "leech-life",
+      "slash"
+     ],
+     "item": "lum-berry",
+     "ability": "disguise",
+     "nature": "lax"
+    },
+    {
+     "pokemonId": 593,
+     "level": 33,
+     "moves": [
+      "water-pulse",
+      "snore",
+      "spite",
+      "night-shade"
+     ],
+     "ability": "cursed-body",
+     "nature": "bold"
+    },
+    {
+     "pokemonId": 354,
+     "level": 32,
+     "moves": [
+      "screech",
+      "will-o-wisp",
+      "feint-attack",
+      "curse"
+     ],
+     "ability": "insomnia",
+     "nature": "naive"
+    }
+   ]
+  }
+ ],
  "50": [
   {
    "name": {
@@ -8885,6 +9157,55 @@
       "psych-up"
      ],
      "ability": "cute-charm"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Prüfung von Matsurika",
+    "en": "Mina's Trial",
+    "fr": "Épreuve de Oléa",
+    "es": "Prueba de Rika",
+    "it": "Prova di Rika"
+   },
+   "levelCapId": 40,
+   "team": [
+    {
+     "pokemonId": 743,
+     "level": 55,
+     "moves": [
+      "bug-buzz",
+      "draining-kiss",
+      "quiver-dance",
+      "dazzling-gleam"
+     ],
+     "item": "occa-berry",
+     "ability": "shield-dust",
+     "nature": "lax"
+    },
+    {
+     "pokemonId": 242,
+     "level": 53,
+     "moves": [
+      "heal-pulse",
+      "light-screen",
+      "helping-hand",
+      "dazzling-gleam"
+     ],
+     "ability": "serene-grace",
+     "nature": "bold"
+    },
+    {
+     "pokemonId": 279,
+     "level": 52,
+     "moves": [
+      "stockpile",
+      "scald",
+      "spit-up",
+      "seed-bomb"
+     ],
+     "ability": "drizzle",
+     "nature": "hasty"
     }
    ]
   }
@@ -9947,6 +10268,81 @@
       "earthquake"
      ],
      "ability": "levitate"
+    }
+   ]
+  },
+  {
+   "name": {
+    "de": "Kommo-o's Trial",
+    "en": "Kommo-o's Trial",
+    "fr": "Kommo-o's Trial",
+    "es": "Kommo-o's Trial",
+    "it": "Kommo-o's Trial"
+   },
+   "levelCapId": 32,
+   "team": [
+    {
+     "pokemonId": 784,
+     "level": 49,
+     "moves": [
+      "drain-punch",
+      "dragon-claw",
+      "thunder-punch",
+      "poison-jab"
+     ],
+     "item": "roseli-berry",
+     "ability": "soundproof",
+     "nature": "gentle"
+    },
+    {
+     "pokemonId": 212,
+     "level": 46,
+     "moves": [
+      "light-screen",
+      "pursuit",
+      "bullet-punch",
+      "x-scissor"
+     ],
+     "ability": "technician",
+     "nature": "adamant"
+    },
+    {
+     "pokemonId": 715,
+     "level": 48,
+     "moves": [
+      "boomburst",
+      "screech",
+      "dragon-pulse",
+      "air-slash"
+     ],
+     "ability": "infiltrator",
+     "nature": "hasty"
+    }
+   ]
+  }
+ ],
+ "59": [
+  {
+   "name": {
+    "de": "Necrozma",
+    "en": "Necrozma",
+    "fr": "Necrozma",
+    "es": "Necrozma",
+    "it": "Necrozma"
+   },
+   "levelCapId": 33,
+   "team": [
+    {
+     "pokemonId": 10157,
+     "level": 60,
+     "moves": [
+      "photon-geyser",
+      "smart-strike",
+      "power-gem",
+      "dragon-pulse"
+     ],
+     "ability": "neuroforce",
+     "nature": "docile"
     }
    ]
   }

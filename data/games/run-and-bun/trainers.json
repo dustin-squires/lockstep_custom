@@ -607,49 +607,6 @@
  "7": [
   {
    "name": {
-    "en": "Grunt"
-   },
-   "class": {
-    "en": "Team Aqua"
-   },
-   "team": [
-    {
-     "pokemonId": 318,
-     "level": 11,
-     "moves": [
-      "bite",
-      "water-pulse",
-      "aqua-jet",
-      "poison-fang"
-     ],
-     "item": "oran-berry"
-    },
-    {
-     "pokemonId": 453,
-     "level": 12,
-     "moves": [
-      "belch",
-      "rock-smash",
-      "poison-sting",
-      "fake-out"
-     ],
-     "item": "salac-berry"
-    },
-    {
-     "pokemonId": 102,
-     "level": 11,
-     "moves": [
-      "confusion",
-      "bullet-seed",
-      "leech-seed",
-      "stun-spore"
-     ],
-     "item": "oran-berry"
-    }
-   ]
-  },
-  {
-   "name": {
     "en": "Cindy"
    },
    "class": {
@@ -998,6 +955,50 @@
     {
      "pokemonId": 382,
      "level": 5
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Aqua Grunt"
+   },
+   "class": {
+    "en": "Team Aqua"
+   },
+   "levelCapId": 2,
+   "team": [
+    {
+     "pokemonId": 318,
+     "level": 11,
+     "moves": [
+      "bite",
+      "water-pulse",
+      "aqua-jet",
+      "poison-fang"
+     ],
+     "item": "oran-berry"
+    },
+    {
+     "pokemonId": 453,
+     "level": 12,
+     "moves": [
+      "belch",
+      "rock-smash",
+      "poison-sting",
+      "fake-out"
+     ],
+     "item": "salac-berry"
+    },
+    {
+     "pokemonId": 102,
+     "level": 11,
+     "moves": [
+      "confusion",
+      "bullet-seed",
+      "leech-seed",
+      "stun-spore"
+     ],
+     "item": "oran-berry"
     }
    ]
   }
@@ -2181,11 +2182,12 @@
  "12": [
   {
    "name": {
-    "en": "Grunt"
+    "en": "Aqua Grunt"
    },
    "class": {
     "en": "Team Aqua"
    },
+   "levelCapId": 3,
    "team": [
     {
      "pokemonId": 198,
@@ -2223,11 +2225,12 @@
   },
   {
    "name": {
-    "en": "Grunt"
+    "en": "Aqua Grunt"
    },
    "class": {
     "en": "Team Aqua"
    },
+   "levelCapId": 4,
    "team": [
     {
      "pokemonId": 747,
