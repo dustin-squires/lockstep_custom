@@ -16,7 +16,7 @@ const { covers, steamgriddb, steamgriddbPublic } = JSON.parse(readFileSync(path.
 const urlsOf = (src: (typeof covers)[string]): string[] => (typeof src === "string" ? [src] : Array.isArray(src) ? src : [src.url]);
 const packs = readdirSync(path.join(root, "data", "games"), { withFileTypes: true })
   .filter((entry) => entry.isDirectory())
-  .map((entry) => JSON.parse(readFileSync(path.join(root, "data", "games", entry.name, "game.json"), "utf-8")) as { id: string; kind?: string });
+  .map((entry) => JSON.parse(readFileSync(path.join(root, "data", "games", entry.name, "game.json"), "utf-8")) as { id: string; kind?: string; names: { en: string } });
 
 describe("cover sources", () => {
   it("name only existing packs", () => {
@@ -46,6 +46,16 @@ describe("cover sources", () => {
         (Array.isArray(src) && src.length === 2) ||
         (!Array.isArray(src) && typeof src.url === "string" && (src.halves === true || src.half === "left" || src.half === "right"));
       expect(ok, id).toBe(true);
+    }
+  });
+
+  // A combined cover belongs to a pack of two games ("Red / Blue"), never to
+  // one game (Gold kept the Gold/Silver picture after Silver got its own pack)
+  it("combine two covers only for a pack of two games", () => {
+    const names = new Map(packs.map((p) => [p.id, p.names.en]));
+    for (const [id, src] of Object.entries(covers)) {
+      const combined = Array.isArray(src) || (typeof src !== "string" && src.halves === true);
+      expect(combined, `${id} (${names.get(id)})`).toBe(names.get(id)!.includes(" / "));
     }
   });
 
