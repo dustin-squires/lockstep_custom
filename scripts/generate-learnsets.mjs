@@ -240,6 +240,9 @@ async function addMoves(slugs) {
 }
 
 // The HM moves of each version group (everything else a machine teaches is a TM).
+// The forme a Gen 3 edition's Deoxys is (see its use below).
+const GEN3_DEOXYS = { "firered-leafgreen": 10001, emerald: 10003 };
+
 const HM_MOVES = {
   "red-blue": ["cut", "fly", "surf", "strength", "flash"],
   "yellow": ["cut", "fly", "surf", "strength", "flash"],
@@ -334,10 +337,9 @@ async function main() {
           for (const v of m.version_group_details) {
             const rawVg = v.version_group.name;
             // Known PokeAPI gap: Deoxys (386) is only tagged "ruby-sapphire"
-            // for its Gen 3 moves, never "emerald"/"firered-leafgreen" - even
-            // though the in-game Gen 3 movepool is identical across all
-            // three. Mirror ruby-sapphire onto both so it doesn't silently
-            // end up with an empty moveset again.
+            // for its Gen 3 moves, never "emerald"/"firered-leafgreen".
+            // Mirror ruby-sapphire onto both so it never ends up with an empty
+            // moveset; GEN3_DEOXYS below then puts in the edition's forme.
             const effectiveVgs =
               pid === 386 && rawVg === "ruby-sapphire"
                 ? ["emerald", "firered-leafgreen"]
@@ -422,6 +424,29 @@ async function main() {
     );
     console.log(`pokemon ${Math.min(index + batchSize, allIds.length)}/${allIds.length}`);
     await new Promise((r) => setTimeout(r, 120));
+  }
+
+  // A Gen 3 Deoxys is the forme of the cartridge it is in, and the game data
+  // stores that forme's moves in Deoxys' own slot: FireRed the Attack Forme's
+  // (LeafGreen the Defense Forme's), Emerald the Speed Forme's; only
+  // Ruby/Sapphire have the Normal Forme. So 386 takes the edition's forme rows
+  // (FireRed's for the shared FireRed/LeafGreen group), tutors included.
+  for (const [vg, forme] of Object.entries(GEN3_DEOXYS)) {
+    if (!movesets.has(vg) || !movesets.get(vg)[forme]) continue;
+    movesets.get(vg)[386] = [...movesets.get(vg)[forme]];
+    const types = typeLearnsets.get(vg);
+    if (types[forme]) types[386] = { ...types[forme] };
+    else delete types[386];
+    for (const entry of Object.values(tmCompat.get(vg))) {
+      if (entry.machine) {
+        entry.machine.ids = entry.machine.ids.filter((id) => id !== 386);
+        if (entry.machine.ids.includes(forme)) entry.machine.ids.push(386);
+      }
+      if (entry.tutor) {
+        entry.tutor = entry.tutor.filter((id) => id !== 386);
+        if (entry.tutor.includes(forme)) entry.tutor.push(386);
+      }
+    }
   }
 
   await mkdir(learnsetsDir, { recursive: true });
