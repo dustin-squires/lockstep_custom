@@ -415,25 +415,6 @@
     "max_level": 50
   },
   {
-    "id": 21,
-    "names": {
-      "de": "Colress",
-      "en": "Colress",
-      "fr": "Colress",
-      "es": "Colress",
-      "it": "Colress"
-    },
-    "location": {
-      "de": "Twist Mountain",
-      "en": "Twist Mountain",
-      "fr": "Twist Mountain",
-      "es": "Twist Mountain",
-      "it": "Twist Mountain"
-    },
-    "badge": null,
-    "max_level": 52
-  },
-  {
     "id": 22,
     "names": {
       "de": "Juan",

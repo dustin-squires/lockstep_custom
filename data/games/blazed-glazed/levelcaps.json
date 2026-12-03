@@ -1374,25 +1374,6 @@
     "max_level": 79
   },
   {
-    "id": 72,
-    "names": {
-      "de": "PokeFan X",
-      "en": "PokeFan X",
-      "fr": "PokeFan X",
-      "es": "PokeFan X",
-      "it": "PokeFan X"
-    },
-    "location": {
-      "de": "Mt. Frozon",
-      "en": "Mt. Frozon",
-      "fr": "Mt. Frozon",
-      "es": "Mt. Frozon",
-      "it": "Mt. Frozon"
-    },
-    "badge": null,
-    "max_level": 82
-  },
-  {
     "id": 73,
     "names": {
       "de": "Makunouchi",

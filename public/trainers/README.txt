@@ -190,12 +190,12 @@ A name listed under several folders can live once in the root instead.
     ricky.png                   Ricky   *
     gym-guardian-will.png       Gym Guardian Will   *
     sora.png                    Sora   *
-    pokefan-x.png               PokeFan X   *
     makunouchi.png              Makunouchi   *
     alpha-sexton.png            Alpha Sexton   *
     alpha-leader-pius.png       Alpha Leader Pius   *
     soul.png                    Soul   *
     pokemon-trainer-red.png     Pokemon Trainer Red
+    pokefan-x.png               PokeFan X   *
     aqua-grunt.png              Aqua Grunt
     winstrate-vito.png          Winstrate Vito   *
     serena.png                  Serena
