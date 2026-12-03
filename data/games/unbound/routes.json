@@ -89,6 +89,18 @@
     "type": "route"
   },
   {
+    "id": 112,
+    "names": {
+      "de": "Shaymin Flower Paradise",
+      "en": "Shaymin Flower Paradise",
+      "fr": "Shaymin Flower Paradise",
+      "es": "Shaymin Flower Paradise",
+      "it": "Shaymin Flower Paradise"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
     "id": 9,
     "names": {
       "de": "Route 4",
@@ -146,6 +158,42 @@
     "postgame": true
   },
   {
+    "id": 113,
+    "names": {
+      "de": "Moltres Cinder Volcano",
+      "en": "Moltres Cinder Volcano",
+      "fr": "Moltres Cinder Volcano",
+      "es": "Moltres Cinder Volcano",
+      "it": "Moltres Cinder Volcano"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 114,
+    "names": {
+      "de": "Groudon Cinder Volcano",
+      "en": "Groudon Cinder Volcano",
+      "fr": "Groudon Cinder Volcano",
+      "es": "Groudon Cinder Volcano",
+      "it": "Groudon Cinder Volcano"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 115,
+    "names": {
+      "de": "Heatran Cinder Volcano",
+      "en": "Heatran Cinder Volcano",
+      "fr": "Heatran Cinder Volcano",
+      "es": "Heatran Cinder Volcano",
+      "it": "Heatran Cinder Volcano"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
     "id": 12,
     "names": {
       "de": "Route 5",
@@ -155,6 +203,39 @@
       "it": "Route 5"
     },
     "type": "route"
+  },
+  {
+    "id": 99,
+    "names": {
+      "de": "Unova Starter Route 5",
+      "en": "Unova Starter Route 5",
+      "fr": "Unova Starter Route 5",
+      "es": "Unova Starter Route 5",
+      "it": "Unova Starter Route 5"
+    },
+    "type": "static"
+  },
+  {
+    "id": 100,
+    "names": {
+      "de": "Purrloin Route 5",
+      "en": "Purrloin Route 5",
+      "fr": "Purrloin Route 5",
+      "es": "Purrloin Route 5",
+      "it": "Purrloin Route 5"
+    },
+    "type": "static"
+  },
+  {
+    "id": 101,
+    "names": {
+      "de": "Magby Egg Day Care",
+      "en": "Magby Egg Day Care",
+      "fr": "Magby Egg Day Care",
+      "es": "Magby Egg Day Care",
+      "it": "Magby Egg Day Care"
+    },
+    "type": "static"
   },
   {
     "id": 13,
@@ -190,6 +271,18 @@
       "it": "KBT Expressway"
     },
     "type": "route"
+  },
+  {
+    "id": 116,
+    "names": {
+      "de": "Diancie KBT Expressway",
+      "en": "Diancie KBT Expressway",
+      "fr": "Diancie KBT Expressway",
+      "es": "Diancie KBT Expressway",
+      "it": "Diancie KBT Expressway"
+    },
+    "type": "static",
+    "postgame": true
   },
   {
     "id": 15,
@@ -271,6 +364,18 @@
     "postgame": true
   },
   {
+    "id": 117,
+    "names": {
+      "de": "Articuno Frozen Heights",
+      "en": "Articuno Frozen Heights",
+      "fr": "Articuno Frozen Heights",
+      "es": "Articuno Frozen Heights",
+      "it": "Articuno Frozen Heights"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
     "id": 19,
     "names": {
       "de": "Route 8",
@@ -302,6 +407,29 @@
       "it": "Frozen Forest"
     },
     "type": "route"
+  },
+  {
+    "id": 102,
+    "names": {
+      "de": "Crabominable Frozen Forest",
+      "en": "Crabominable Frozen Forest",
+      "fr": "Crabominable Frozen Forest",
+      "es": "Crabominable Frozen Forest",
+      "it": "Crabominable Frozen Forest"
+    },
+    "type": "static"
+  },
+  {
+    "id": 118,
+    "names": {
+      "de": "Regice Frozen Tomb",
+      "en": "Regice Frozen Tomb",
+      "fr": "Regice Frozen Tomb",
+      "es": "Regice Frozen Tomb",
+      "it": "Regice Frozen Tomb"
+    },
+    "type": "static",
+    "postgame": true
   },
   {
     "id": 22,
@@ -473,6 +601,18 @@
     "postgame": true
   },
   {
+    "id": 119,
+    "names": {
+      "de": "Uxie Tarmigan Town",
+      "en": "Uxie Tarmigan Town",
+      "fr": "Uxie Tarmigan Town",
+      "es": "Uxie Tarmigan Town",
+      "it": "Uxie Tarmigan Town"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
     "id": 30,
     "names": {
       "de": "Thundercap Mt.",
@@ -491,6 +631,30 @@
       "fr": "Xurkitree Thundercap Mt.",
       "es": "Xurkitree Thundercap Mt.",
       "it": "Xurkitree Thundercap Mt."
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 120,
+    "names": {
+      "de": "Zapdos Thundercap Mt.",
+      "en": "Zapdos Thundercap Mt.",
+      "fr": "Zapdos Thundercap Mt.",
+      "es": "Zapdos Thundercap Mt.",
+      "it": "Zapdos Thundercap Mt."
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 121,
+    "names": {
+      "de": "Zeraora Thundercap Mt.",
+      "en": "Zeraora Thundercap Mt.",
+      "fr": "Zeraora Thundercap Mt.",
+      "es": "Zeraora Thundercap Mt.",
+      "it": "Zeraora Thundercap Mt."
     },
     "type": "static",
     "postgame": true
@@ -553,6 +717,28 @@
     "type": "route"
   },
   {
+    "id": 103,
+    "names": {
+      "de": "Sinnoh Starter Dehara City",
+      "en": "Sinnoh Starter Dehara City",
+      "fr": "Sinnoh Starter Dehara City",
+      "es": "Sinnoh Starter Dehara City",
+      "it": "Sinnoh Starter Dehara City"
+    },
+    "type": "static"
+  },
+  {
+    "id": 104,
+    "names": {
+      "de": "Voltorb/Electrode Dehara City",
+      "en": "Voltorb/Electrode Dehara City",
+      "fr": "Voltorb/Electrode Dehara City",
+      "es": "Voltorb/Electrode Dehara City",
+      "it": "Voltorb/Electrode Dehara City"
+    },
+    "type": "static"
+  },
+  {
     "id": 33,
     "names": {
       "de": "Ruins of Void",
@@ -562,6 +748,78 @@
       "it": "Ruins of Void"
     },
     "type": "route"
+  },
+  {
+    "id": 122,
+    "names": {
+      "de": "Ho-Oh Ruins of Void",
+      "en": "Ho-Oh Ruins of Void",
+      "fr": "Ho-Oh Ruins of Void",
+      "es": "Ho-Oh Ruins of Void",
+      "it": "Ho-Oh Ruins of Void"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 123,
+    "names": {
+      "de": "Lugia Ruins of Void",
+      "en": "Lugia Ruins of Void",
+      "fr": "Lugia Ruins of Void",
+      "es": "Lugia Ruins of Void",
+      "it": "Lugia Ruins of Void"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 124,
+    "names": {
+      "de": "Raikou Ruins of Void",
+      "en": "Raikou Ruins of Void",
+      "fr": "Raikou Ruins of Void",
+      "es": "Raikou Ruins of Void",
+      "it": "Raikou Ruins of Void"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 125,
+    "names": {
+      "de": "Entei Ruins of Void",
+      "en": "Entei Ruins of Void",
+      "fr": "Entei Ruins of Void",
+      "es": "Entei Ruins of Void",
+      "it": "Entei Ruins of Void"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 126,
+    "names": {
+      "de": "Suicune Ruins of Void",
+      "en": "Suicune Ruins of Void",
+      "fr": "Suicune Ruins of Void",
+      "es": "Suicune Ruins of Void",
+      "it": "Suicune Ruins of Void"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 127,
+    "names": {
+      "de": "Manaphy Egg Ruins of Void",
+      "en": "Manaphy Egg Ruins of Void",
+      "fr": "Manaphy Egg Ruins of Void",
+      "es": "Manaphy Egg Ruins of Void",
+      "it": "Manaphy Egg Ruins of Void"
+    },
+    "type": "static",
+    "postgame": true
   },
   {
     "id": 34,
@@ -655,6 +913,18 @@
     "postgame": true
   },
   {
+    "id": 128,
+    "names": {
+      "de": "Regirock Desert Ruins",
+      "en": "Regirock Desert Ruins",
+      "fr": "Regirock Desert Ruins",
+      "es": "Regirock Desert Ruins",
+      "it": "Regirock Desert Ruins"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
     "id": 39,
     "names": {
       "de": "Gurun Town",
@@ -673,6 +943,17 @@
       "fr": "Larvesta Gurun Town",
       "es": "Larvesta Gurun Town",
       "it": "Larvesta Gurun Town"
+    },
+    "type": "static"
+  },
+  {
+    "id": 105,
+    "names": {
+      "de": "Spiritomb Gurun Town",
+      "en": "Spiritomb Gurun Town",
+      "fr": "Spiritomb Gurun Town",
+      "es": "Spiritomb Gurun Town",
+      "it": "Spiritomb Gurun Town"
     },
     "type": "static"
   },
@@ -745,6 +1026,17 @@
     "type": "route"
   },
   {
+    "id": 106,
+    "names": {
+      "de": "Kecleon Route 16",
+      "en": "Kecleon Route 16",
+      "fr": "Kecleon Route 16",
+      "es": "Kecleon Route 16",
+      "it": "Kecleon Route 16"
+    },
+    "type": "static"
+  },
+  {
     "id": 44,
     "names": {
       "de": "Antisis City",
@@ -754,6 +1046,17 @@
       "it": "Antisis City"
     },
     "type": "route"
+  },
+  {
+    "id": 107,
+    "names": {
+      "de": "Trubbish/Garbodor Antisis City",
+      "en": "Trubbish/Garbodor Antisis City",
+      "fr": "Trubbish/Garbodor Antisis City",
+      "es": "Trubbish/Garbodor Antisis City",
+      "it": "Trubbish/Garbodor Antisis City"
+    },
+    "type": "static"
   },
   {
     "id": 45,
@@ -790,6 +1093,18 @@
     "type": "route"
   },
   {
+    "id": 129,
+    "names": {
+      "de": "Regigigas Icy Hole",
+      "en": "Regigigas Icy Hole",
+      "fr": "Regigigas Icy Hole",
+      "es": "Regigigas Icy Hole",
+      "it": "Regigigas Icy Hole"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
     "id": 47,
     "names": {
       "de": "Seaport City",
@@ -812,6 +1127,17 @@
     "type": "static"
   },
   {
+    "id": 108,
+    "names": {
+      "de": "Mimikyu Seaport City",
+      "en": "Mimikyu Seaport City",
+      "fr": "Mimikyu Seaport City",
+      "es": "Mimikyu Seaport City",
+      "it": "Mimikyu Seaport City"
+    },
+    "type": "static"
+  },
+  {
     "id": 69,
     "names": {
       "de": "Route 17",
@@ -821,6 +1147,30 @@
       "it": "Route 17"
     },
     "type": "route"
+  },
+  {
+    "id": 130,
+    "names": {
+      "de": "Keldeo Route 17",
+      "en": "Keldeo Route 17",
+      "fr": "Keldeo Route 17",
+      "es": "Keldeo Route 17",
+      "it": "Keldeo Route 17"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 131,
+    "names": {
+      "de": "Tapu Lele Route 17",
+      "en": "Tapu Lele Route 17",
+      "fr": "Tapu Lele Route 17",
+      "es": "Tapu Lele Route 17",
+      "it": "Tapu Lele Route 17"
+    },
+    "type": "static",
+    "postgame": true
   },
   {
     "id": 48,
@@ -924,6 +1274,30 @@
     "postgame": true
   },
   {
+    "id": 132,
+    "names": {
+      "de": "Reshiram Crystal Peak",
+      "en": "Reshiram Crystal Peak",
+      "fr": "Reshiram Crystal Peak",
+      "es": "Reshiram Crystal Peak",
+      "it": "Reshiram Crystal Peak"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 133,
+    "names": {
+      "de": "Zekrom Crystal Peak",
+      "en": "Zekrom Crystal Peak",
+      "fr": "Zekrom Crystal Peak",
+      "es": "Zekrom Crystal Peak",
+      "it": "Zekrom Crystal Peak"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
     "id": 53,
     "names": {
       "de": "Magnolia Fields",
@@ -959,6 +1333,30 @@
     "postgame": true
   },
   {
+    "id": 134,
+    "names": {
+      "de": "Tornadus Magnolia Fields",
+      "en": "Tornadus Magnolia Fields",
+      "fr": "Tornadus Magnolia Fields",
+      "es": "Tornadus Magnolia Fields",
+      "it": "Tornadus Magnolia Fields"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 135,
+    "names": {
+      "de": "Thundurus Magnolia Fields",
+      "en": "Thundurus Magnolia Fields",
+      "fr": "Thundurus Magnolia Fields",
+      "es": "Thundurus Magnolia Fields",
+      "it": "Thundurus Magnolia Fields"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
     "id": 54,
     "names": {
       "de": "Redwood Village",
@@ -970,6 +1368,29 @@
     "type": "route"
   },
   {
+    "id": 109,
+    "names": {
+      "de": "Magikarp Redwood Village",
+      "en": "Magikarp Redwood Village",
+      "fr": "Magikarp Redwood Village",
+      "es": "Magikarp Redwood Village",
+      "it": "Magikarp Redwood Village"
+    },
+    "type": "static"
+  },
+  {
+    "id": 136,
+    "names": {
+      "de": "Celebi Redwood Village",
+      "en": "Celebi Redwood Village",
+      "fr": "Celebi Redwood Village",
+      "es": "Celebi Redwood Village",
+      "it": "Celebi Redwood Village"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
     "id": 55,
     "names": {
       "de": "Route 18",
@@ -979,6 +1400,18 @@
       "it": "Route 18"
     },
     "type": "route"
+  },
+  {
+    "id": 137,
+    "names": {
+      "de": "Azelf Route 18",
+      "en": "Azelf Route 18",
+      "fr": "Azelf Route 18",
+      "es": "Azelf Route 18",
+      "it": "Azelf Route 18"
+    },
+    "type": "static",
+    "postgame": true
   },
   {
     "id": 56,
@@ -1004,6 +1437,42 @@
     "postgame": true
   },
   {
+    "id": 138,
+    "names": {
+      "de": "Cobalion Victory Road",
+      "en": "Cobalion Victory Road",
+      "fr": "Cobalion Victory Road",
+      "es": "Cobalion Victory Road",
+      "it": "Cobalion Victory Road"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 139,
+    "names": {
+      "de": "Terrakion Victory Road",
+      "en": "Terrakion Victory Road",
+      "fr": "Terrakion Victory Road",
+      "es": "Terrakion Victory Road",
+      "it": "Terrakion Victory Road"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 140,
+    "names": {
+      "de": "Virizion Victory Road",
+      "en": "Virizion Victory Road",
+      "fr": "Virizion Victory Road",
+      "es": "Virizion Victory Road",
+      "it": "Virizion Victory Road"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
     "id": 57,
     "names": {
       "de": "Tomb of Borrius",
@@ -1013,6 +1482,18 @@
       "it": "Tomb of Borrius"
     },
     "type": "route"
+  },
+  {
+    "id": 141,
+    "names": {
+      "de": "Magearna Tomb of Borrius",
+      "en": "Magearna Tomb of Borrius",
+      "fr": "Magearna Tomb of Borrius",
+      "es": "Magearna Tomb of Borrius",
+      "it": "Magearna Tomb of Borrius"
+    },
+    "type": "static",
+    "postgame": true
   },
   {
     "id": 58,
@@ -1049,6 +1530,17 @@
     "type": "route"
   },
   {
+    "id": 110,
+    "names": {
+      "de": "Snorlax Redwood Forest",
+      "en": "Snorlax Redwood Forest",
+      "fr": "Snorlax Redwood Forest",
+      "es": "Snorlax Redwood Forest",
+      "it": "Snorlax Redwood Forest"
+    },
+    "type": "static"
+  },
+  {
     "id": 97,
     "names": {
       "de": "Xerneas Redwood Forest",
@@ -1083,6 +1575,17 @@
     "type": "route"
   },
   {
+    "id": 111,
+    "names": {
+      "de": "Type: Null Cube Corp.",
+      "en": "Type: Null Cube Corp.",
+      "fr": "Type: Null Cube Corp.",
+      "es": "Type: Null Cube Corp.",
+      "it": "Type: Null Cube Corp."
+    },
+    "type": "static"
+  },
+  {
     "id": 98,
     "names": {
       "de": "Distortion World",
@@ -1092,6 +1595,78 @@
       "it": "Distortion World"
     },
     "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 142,
+    "names": {
+      "de": "Giratina Distortion World",
+      "en": "Giratina Distortion World",
+      "fr": "Giratina Distortion World",
+      "es": "Giratina Distortion World",
+      "it": "Giratina Distortion World"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 143,
+    "names": {
+      "de": "Cresselia Fullmoon Island",
+      "en": "Cresselia Fullmoon Island",
+      "fr": "Cresselia Fullmoon Island",
+      "es": "Cresselia Fullmoon Island",
+      "it": "Cresselia Fullmoon Island"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 144,
+    "names": {
+      "de": "Mesprit Shadow Base",
+      "en": "Mesprit Shadow Base",
+      "fr": "Mesprit Shadow Base",
+      "es": "Mesprit Shadow Base",
+      "it": "Mesprit Shadow Base"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 145,
+    "names": {
+      "de": "Dialga Cave of Being",
+      "en": "Dialga Cave of Being",
+      "fr": "Dialga Cave of Being",
+      "es": "Dialga Cave of Being",
+      "it": "Dialga Cave of Being"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 146,
+    "names": {
+      "de": "Registeel Island Cave",
+      "en": "Registeel Island Cave",
+      "fr": "Registeel Island Cave",
+      "es": "Registeel Island Cave",
+      "it": "Registeel Island Cave"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 147,
+    "names": {
+      "de": "Victini Battleground",
+      "en": "Victini Battleground",
+      "fr": "Victini Battleground",
+      "es": "Victini Battleground",
+      "it": "Victini Battleground"
+    },
+    "type": "static",
     "postgame": true
   }
 ]
