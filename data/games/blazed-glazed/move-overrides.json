@@ -8,6 +8,9 @@
   "astonish": {
     "power": 60
   },
+  "beat-up": {
+    "power": 10
+  },
   "blizzard": {
     "accuracy": 80
   },

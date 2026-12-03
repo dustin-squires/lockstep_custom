@@ -3,6 +3,9 @@
     "power": 90,
     "accuracy": 100
   },
+  "beat-up": {
+    "power": 10
+  },
   "dynamic-punch": {
     "power": 120
   },
