@@ -55,6 +55,28 @@
     "type": "route"
   },
   {
+    "id": 129,
+    "names": {
+      "de": "Jirachi Wish Island",
+      "en": "Jirachi Wish Island",
+      "fr": "Jirachi Wish Island",
+      "es": "Jirachi Wish Island",
+      "it": "Jirachi Wish Island"
+    },
+    "type": "static"
+  },
+  {
+    "id": 130,
+    "names": {
+      "de": "Onix Oceanview City",
+      "en": "Onix Oceanview City",
+      "fr": "Onix Oceanview City",
+      "es": "Onix Oceanview City",
+      "it": "Onix Oceanview City"
+    },
+    "type": "static"
+  },
+  {
     "id": 8,
     "names": {
       "de": "Serenity Isle",
@@ -165,6 +187,17 @@
     "type": "route"
   },
   {
+    "id": 131,
+    "names": {
+      "de": "Grovyle Stormy City",
+      "en": "Grovyle Stormy City",
+      "fr": "Grovyle Stormy City",
+      "es": "Grovyle Stormy City",
+      "it": "Grovyle Stormy City"
+    },
+    "type": "static"
+  },
+  {
     "id": 18,
     "names": {
       "de": "Icebound Chasm",
@@ -185,6 +218,17 @@
       "it": "Northcoast Town"
     },
     "type": "route"
+  },
+  {
+    "id": 132,
+    "names": {
+      "de": "Rotom Northcoast Town",
+      "en": "Rotom Northcoast Town",
+      "fr": "Rotom Northcoast Town",
+      "es": "Rotom Northcoast Town",
+      "it": "Rotom Northcoast Town"
+    },
+    "type": "static"
   },
   {
     "id": 2,
@@ -262,6 +306,17 @@
       "it": "Cape Azure"
     },
     "type": "route"
+  },
+  {
+    "id": 133,
+    "names": {
+      "de": "Larvesta Cape Azure",
+      "en": "Larvesta Cape Azure",
+      "fr": "Larvesta Cape Azure",
+      "es": "Larvesta Cape Azure",
+      "it": "Larvesta Cape Azure"
+    },
+    "type": "static"
   },
   {
     "id": 4,
@@ -418,6 +473,28 @@
     "type": "route"
   },
   {
+    "id": 134,
+    "names": {
+      "de": "Mew Fusion Labs",
+      "en": "Mew Fusion Labs",
+      "fr": "Mew Fusion Labs",
+      "es": "Mew Fusion Labs",
+      "it": "Mew Fusion Labs"
+    },
+    "type": "static"
+  },
+  {
+    "id": 135,
+    "names": {
+      "de": "Genesect Mt. Stratus",
+      "en": "Genesect Mt. Stratus",
+      "fr": "Genesect Mt. Stratus",
+      "es": "Genesect Mt. Stratus",
+      "it": "Genesect Mt. Stratus"
+    },
+    "type": "static"
+  },
+  {
     "id": 33,
     "names": {
       "de": "Darkwood Grotto",
@@ -429,6 +506,17 @@
     "type": "route"
   },
   {
+    "id": 136,
+    "names": {
+      "de": "Chespin Darkwood Grotto",
+      "en": "Chespin Darkwood Grotto",
+      "fr": "Chespin Darkwood Grotto",
+      "es": "Chespin Darkwood Grotto",
+      "it": "Chespin Darkwood Grotto"
+    },
+    "type": "static"
+  },
+  {
     "id": 34,
     "names": {
       "de": "Darkwood Town",
@@ -438,6 +526,17 @@
       "it": "Darkwood Town"
     },
     "type": "route"
+  },
+  {
+    "id": 137,
+    "names": {
+      "de": "Blaziken Darkwood Town",
+      "en": "Blaziken Darkwood Town",
+      "fr": "Blaziken Darkwood Town",
+      "es": "Blaziken Darkwood Town",
+      "it": "Blaziken Darkwood Town"
+    },
+    "type": "static"
   },
   {
     "id": 35,
@@ -616,6 +715,28 @@
     "type": "route"
   },
   {
+    "id": 138,
+    "names": {
+      "de": "Quilava Path of Victory",
+      "en": "Quilava Path of Victory",
+      "fr": "Quilava Path of Victory",
+      "es": "Quilava Path of Victory",
+      "it": "Quilava Path of Victory"
+    },
+    "type": "static"
+  },
+  {
+    "id": 139,
+    "names": {
+      "de": "Mawile Path of Victory",
+      "en": "Mawile Path of Victory",
+      "fr": "Mawile Path of Victory",
+      "es": "Mawile Path of Victory",
+      "it": "Mawile Path of Victory"
+    },
+    "type": "static"
+  },
+  {
     "id": 46,
     "names": {
       "de": "Sinistrus Forest",
@@ -625,6 +746,17 @@
       "it": "Sinistrus Forest"
     },
     "type": "route"
+  },
+  {
+    "id": 140,
+    "names": {
+      "de": "Froakie Sinistrus Forest",
+      "en": "Froakie Sinistrus Forest",
+      "fr": "Froakie Sinistrus Forest",
+      "es": "Froakie Sinistrus Forest",
+      "it": "Froakie Sinistrus Forest"
+    },
+    "type": "static"
   },
   {
     "id": 47,
@@ -647,6 +779,28 @@
       "it": "Tunod League"
     },
     "type": "route"
+  },
+  {
+    "id": 141,
+    "names": {
+      "de": "Cresselia Mystery Island",
+      "en": "Cresselia Mystery Island",
+      "fr": "Cresselia Mystery Island",
+      "es": "Cresselia Mystery Island",
+      "it": "Cresselia Mystery Island"
+    },
+    "type": "static"
+  },
+  {
+    "id": 142,
+    "names": {
+      "de": "Darkrai Egg Mystery Island",
+      "en": "Darkrai Egg Mystery Island",
+      "fr": "Darkrai Egg Mystery Island",
+      "es": "Darkrai Egg Mystery Island",
+      "it": "Darkrai Egg Mystery Island"
+    },
+    "type": "static"
   },
   {
     "id": 48,
@@ -691,6 +845,17 @@
       "it": "New Bark Town"
     },
     "type": "route"
+  },
+  {
+    "id": 143,
+    "names": {
+      "de": "Johto Starter New Bark Town",
+      "en": "Johto Starter New Bark Town",
+      "fr": "Johto Starter New Bark Town",
+      "es": "Johto Starter New Bark Town",
+      "it": "Johto Starter New Bark Town"
+    },
+    "type": "static"
   },
   {
     "id": 52,
@@ -757,6 +922,61 @@
       "it": "Violet City"
     },
     "type": "route"
+  },
+  {
+    "id": 144,
+    "names": {
+      "de": "Latios Nitchside Cove",
+      "en": "Latios Nitchside Cove",
+      "fr": "Latios Nitchside Cove",
+      "es": "Latios Nitchside Cove",
+      "it": "Latios Nitchside Cove"
+    },
+    "type": "static"
+  },
+  {
+    "id": 145,
+    "names": {
+      "de": "Latias Springside Path",
+      "en": "Latias Springside Path",
+      "fr": "Latias Springside Path",
+      "es": "Latias Springside Path",
+      "it": "Latias Springside Path"
+    },
+    "type": "static"
+  },
+  {
+    "id": 146,
+    "names": {
+      "de": "Dialga Adamant Cave",
+      "en": "Dialga Adamant Cave",
+      "fr": "Dialga Adamant Cave",
+      "es": "Dialga Adamant Cave",
+      "it": "Dialga Adamant Cave"
+    },
+    "type": "static"
+  },
+  {
+    "id": 147,
+    "names": {
+      "de": "Palkia Lustrous Cave",
+      "en": "Palkia Lustrous Cave",
+      "fr": "Palkia Lustrous Cave",
+      "es": "Palkia Lustrous Cave",
+      "it": "Palkia Lustrous Cave"
+    },
+    "type": "static"
+  },
+  {
+    "id": 148,
+    "names": {
+      "de": "Giratina Griseous Cave",
+      "en": "Giratina Griseous Cave",
+      "fr": "Giratina Griseous Cave",
+      "es": "Giratina Griseous Cave",
+      "it": "Giratina Griseous Cave"
+    },
+    "type": "static"
   },
   {
     "id": 57,
@@ -924,6 +1144,17 @@
     "type": "route"
   },
   {
+    "id": 149,
+    "names": {
+      "de": "Miltank Route 39",
+      "en": "Miltank Route 39",
+      "fr": "Miltank Route 39",
+      "es": "Miltank Route 39",
+      "it": "Miltank Route 39"
+    },
+    "type": "static"
+  },
+  {
     "id": 71,
     "names": {
       "de": "Route 34",
@@ -944,6 +1175,39 @@
       "it": "Ilex Forest"
     },
     "type": "route"
+  },
+  {
+    "id": 165,
+    "names": {
+      "de": "Xerneas Ilex Forest",
+      "en": "Xerneas Ilex Forest",
+      "fr": "Xerneas Ilex Forest",
+      "es": "Xerneas Ilex Forest",
+      "it": "Xerneas Ilex Forest"
+    },
+    "type": "static"
+  },
+  {
+    "id": 166,
+    "names": {
+      "de": "Yveltal Ilex Forest",
+      "en": "Yveltal Ilex Forest",
+      "fr": "Yveltal Ilex Forest",
+      "es": "Yveltal Ilex Forest",
+      "it": "Yveltal Ilex Forest"
+    },
+    "type": "static"
+  },
+  {
+    "id": 167,
+    "names": {
+      "de": "Zygarde Ilex Forest",
+      "en": "Zygarde Ilex Forest",
+      "fr": "Zygarde Ilex Forest",
+      "es": "Zygarde Ilex Forest",
+      "it": "Zygarde Ilex Forest"
+    },
+    "type": "static"
   },
   {
     "id": 73,
@@ -999,17 +1263,6 @@
       "it": "Whirl Islands"
     },
     "type": "route"
-  },
-  {
-    "id": 112,
-    "names": {
-      "de": "Lugia Whirl Islands",
-      "en": "Lugia Whirl Islands",
-      "fr": "Lugia Whirl Islands",
-      "es": "Lugia Whirl Islands",
-      "it": "Lugia Whirl Islands"
-    },
-    "type": "static"
   },
   {
     "id": 81,
@@ -1144,6 +1397,17 @@
     "type": "route"
   },
   {
+    "id": 150,
+    "names": {
+      "de": "Dragonair Blackthorn City",
+      "en": "Dragonair Blackthorn City",
+      "fr": "Dragonair Blackthorn City",
+      "es": "Dragonair Blackthorn City",
+      "it": "Dragonair Blackthorn City"
+    },
+    "type": "static"
+  },
+  {
     "id": 91,
     "names": {
       "de": "Dragon's Den",
@@ -1177,6 +1441,28 @@
     "type": "route"
   },
   {
+    "id": 151,
+    "names": {
+      "de": "Celebi Ilex Forest",
+      "en": "Celebi Ilex Forest",
+      "fr": "Celebi Ilex Forest",
+      "es": "Celebi Ilex Forest",
+      "it": "Celebi Ilex Forest"
+    },
+    "type": "static"
+  },
+  {
+    "id": 152,
+    "names": {
+      "de": "Manaphy Tunod Sea Floor",
+      "en": "Manaphy Tunod Sea Floor",
+      "fr": "Manaphy Tunod Sea Floor",
+      "es": "Manaphy Tunod Sea Floor",
+      "it": "Manaphy Tunod Sea Floor"
+    },
+    "type": "static"
+  },
+  {
     "id": 94,
     "names": {
       "de": "Johto Sea Floor",
@@ -1188,6 +1474,72 @@
     "type": "route"
   },
   {
+    "id": 153,
+    "names": {
+      "de": "Mewtwo New Island",
+      "en": "Mewtwo New Island",
+      "fr": "Mewtwo New Island",
+      "es": "Mewtwo New Island",
+      "it": "Mewtwo New Island"
+    },
+    "type": "static"
+  },
+  {
+    "id": 154,
+    "names": {
+      "de": "Shaymin Espo Forest",
+      "en": "Shaymin Espo Forest",
+      "fr": "Shaymin Espo Forest",
+      "es": "Shaymin Espo Forest",
+      "it": "Shaymin Espo Forest"
+    },
+    "type": "static"
+  },
+  {
+    "id": 155,
+    "names": {
+      "de": "Regirock Cave of Regi",
+      "en": "Regirock Cave of Regi",
+      "fr": "Regirock Cave of Regi",
+      "es": "Regirock Cave of Regi",
+      "it": "Regirock Cave of Regi"
+    },
+    "type": "static"
+  },
+  {
+    "id": 156,
+    "names": {
+      "de": "Registeel Cave of Regi",
+      "en": "Registeel Cave of Regi",
+      "fr": "Registeel Cave of Regi",
+      "es": "Registeel Cave of Regi",
+      "it": "Registeel Cave of Regi"
+    },
+    "type": "static"
+  },
+  {
+    "id": 157,
+    "names": {
+      "de": "Regice Cave of Regi",
+      "en": "Regice Cave of Regi",
+      "fr": "Regice Cave of Regi",
+      "es": "Regice Cave of Regi",
+      "it": "Regice Cave of Regi"
+    },
+    "type": "static"
+  },
+  {
+    "id": 158,
+    "names": {
+      "de": "Regigigas Cave of Regi",
+      "en": "Regigigas Cave of Regi",
+      "fr": "Regigigas Cave of Regi",
+      "es": "Regigigas Cave of Regi",
+      "it": "Regigigas Cave of Regi"
+    },
+    "type": "static"
+  },
+  {
     "id": 96,
     "names": {
       "de": "Olcan Isle",
@@ -1197,17 +1549,6 @@
       "it": "Olcan Isle"
     },
     "type": "route"
-  },
-  {
-    "id": 116,
-    "names": {
-      "de": "Moltres Olcan Isle",
-      "en": "Moltres Olcan Isle",
-      "fr": "Moltres Olcan Isle",
-      "es": "Moltres Olcan Isle",
-      "it": "Moltres Olcan Isle"
-    },
-    "type": "static"
   },
   {
     "id": 97,
@@ -1232,13 +1573,24 @@
     "type": "route"
   },
   {
-    "id": 117,
+    "id": 159,
     "names": {
-      "de": "Zapdos Nitro Isle",
-      "en": "Zapdos Nitro Isle",
-      "fr": "Zapdos Nitro Isle",
-      "es": "Zapdos Nitro Isle",
-      "it": "Zapdos Nitro Isle"
+      "de": "Weezing Nitro Isle",
+      "en": "Weezing Nitro Isle",
+      "fr": "Weezing Nitro Isle",
+      "es": "Weezing Nitro Isle",
+      "it": "Weezing Nitro Isle"
+    },
+    "type": "static"
+  },
+  {
+    "id": 160,
+    "names": {
+      "de": "Honchkrow Nitro Isle",
+      "en": "Honchkrow Nitro Isle",
+      "fr": "Honchkrow Nitro Isle",
+      "es": "Honchkrow Nitro Isle",
+      "it": "Honchkrow Nitro Isle"
     },
     "type": "static"
   },
@@ -1265,6 +1617,39 @@
     "type": "route"
   },
   {
+    "id": 161,
+    "names": {
+      "de": "Absol Alpha Isle",
+      "en": "Absol Alpha Isle",
+      "fr": "Absol Alpha Isle",
+      "es": "Absol Alpha Isle",
+      "it": "Absol Alpha Isle"
+    },
+    "type": "static"
+  },
+  {
+    "id": 162,
+    "names": {
+      "de": "Mienshao Alpha Isle",
+      "en": "Mienshao Alpha Isle",
+      "fr": "Mienshao Alpha Isle",
+      "es": "Mienshao Alpha Isle",
+      "it": "Mienshao Alpha Isle"
+    },
+    "type": "static"
+  },
+  {
+    "id": 163,
+    "names": {
+      "de": "Magikarp Alpha Isle",
+      "en": "Magikarp Alpha Isle",
+      "fr": "Magikarp Alpha Isle",
+      "es": "Magikarp Alpha Isle",
+      "it": "Magikarp Alpha Isle"
+    },
+    "type": "static"
+  },
+  {
     "id": 101,
     "names": {
       "de": "Mt. Frozon",
@@ -1287,6 +1672,17 @@
     "type": "route"
   },
   {
+    "id": 164,
+    "names": {
+      "de": "Kalos Starter Reign Isle",
+      "en": "Kalos Starter Reign Isle",
+      "fr": "Kalos Starter Reign Isle",
+      "es": "Kalos Starter Reign Isle",
+      "it": "Kalos Starter Reign Isle"
+    },
+    "type": "static"
+  },
+  {
     "id": 103,
     "names": {
       "de": "Peaks of Alpha",
@@ -1298,6 +1694,161 @@
     "type": "route"
   },
   {
+    "id": 104,
+    "names": {
+      "de": "Mt. Silver",
+      "en": "Mt. Silver",
+      "fr": "Mt. Silver",
+      "es": "Mt. Silver",
+      "it": "Mt. Silver"
+    },
+    "type": "route"
+  },
+  {
+    "id": 112,
+    "names": {
+      "de": "Lugia Whirl Islands",
+      "en": "Lugia Whirl Islands",
+      "fr": "Lugia Whirl Islands",
+      "es": "Lugia Whirl Islands",
+      "it": "Lugia Whirl Islands"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 168,
+    "names": {
+      "de": "Ho-Oh Bell Tower",
+      "en": "Ho-Oh Bell Tower",
+      "fr": "Ho-Oh Bell Tower",
+      "es": "Ho-Oh Bell Tower",
+      "it": "Ho-Oh Bell Tower"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 169,
+    "names": {
+      "de": "Virizion Darkwood Grotto",
+      "en": "Virizion Darkwood Grotto",
+      "fr": "Virizion Darkwood Grotto",
+      "es": "Virizion Darkwood Grotto",
+      "it": "Virizion Darkwood Grotto"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 170,
+    "names": {
+      "de": "Terrakion Darkwood Grotto",
+      "en": "Terrakion Darkwood Grotto",
+      "fr": "Terrakion Darkwood Grotto",
+      "es": "Terrakion Darkwood Grotto",
+      "it": "Terrakion Darkwood Grotto"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 171,
+    "names": {
+      "de": "Cobalion Darkwood Grotto",
+      "en": "Cobalion Darkwood Grotto",
+      "fr": "Cobalion Darkwood Grotto",
+      "es": "Cobalion Darkwood Grotto",
+      "it": "Cobalion Darkwood Grotto"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 172,
+    "names": {
+      "de": "Keldeo Cave of Justice",
+      "en": "Keldeo Cave of Justice",
+      "fr": "Keldeo Cave of Justice",
+      "es": "Keldeo Cave of Justice",
+      "it": "Keldeo Cave of Justice"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 173,
+    "names": {
+      "de": "Reshiram Mt. Furnace",
+      "en": "Reshiram Mt. Furnace",
+      "fr": "Reshiram Mt. Furnace",
+      "es": "Reshiram Mt. Furnace",
+      "it": "Reshiram Mt. Furnace"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 174,
+    "names": {
+      "de": "Zekrom Oceanview City",
+      "en": "Zekrom Oceanview City",
+      "fr": "Zekrom Oceanview City",
+      "es": "Zekrom Oceanview City",
+      "it": "Zekrom Oceanview City"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 175,
+    "names": {
+      "de": "Kyurem Icicle Tunnel",
+      "en": "Kyurem Icicle Tunnel",
+      "fr": "Kyurem Icicle Tunnel",
+      "es": "Kyurem Icicle Tunnel",
+      "it": "Kyurem Icicle Tunnel"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 117,
+    "names": {
+      "de": "Zapdos Nitro Isle",
+      "en": "Zapdos Nitro Isle",
+      "fr": "Zapdos Nitro Isle",
+      "es": "Zapdos Nitro Isle",
+      "it": "Zapdos Nitro Isle"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 176,
+    "names": {
+      "de": "Articuno Kolo Isle",
+      "en": "Articuno Kolo Isle",
+      "fr": "Articuno Kolo Isle",
+      "es": "Articuno Kolo Isle",
+      "it": "Articuno Kolo Isle"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 116,
+    "names": {
+      "de": "Moltres Olcan Isle",
+      "en": "Moltres Olcan Isle",
+      "fr": "Moltres Olcan Isle",
+      "es": "Moltres Olcan Isle",
+      "it": "Moltres Olcan Isle"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
     "id": 118,
     "names": {
       "de": "Uxie Peaks of Alpha",
@@ -1306,7 +1857,8 @@
       "es": "Uxie Peaks of Alpha",
       "it": "Uxie Peaks of Alpha"
     },
-    "type": "static"
+    "type": "static",
+    "postgame": true
   },
   {
     "id": 119,
@@ -1317,7 +1869,8 @@
       "es": "Azelf Peaks of Alpha",
       "it": "Azelf Peaks of Alpha"
     },
-    "type": "static"
+    "type": "static",
+    "postgame": true
   },
   {
     "id": 120,
@@ -1328,17 +1881,79 @@
       "es": "Mesprit Peaks of Alpha",
       "it": "Mesprit Peaks of Alpha"
     },
-    "type": "static"
+    "type": "static",
+    "postgame": true
   },
   {
-    "id": 104,
+    "id": 177,
     "names": {
-      "de": "Mt. Silver",
-      "en": "Mt. Silver",
-      "fr": "Mt. Silver",
-      "es": "Mt. Silver",
-      "it": "Mt. Silver"
+      "de": "Deoxys Undersea Grotto",
+      "en": "Deoxys Undersea Grotto",
+      "fr": "Deoxys Undersea Grotto",
+      "es": "Deoxys Undersea Grotto",
+      "it": "Deoxys Undersea Grotto"
     },
-    "type": "route"
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 178,
+    "names": {
+      "de": "Kyogre Embedded Tower",
+      "en": "Kyogre Embedded Tower",
+      "fr": "Kyogre Embedded Tower",
+      "es": "Kyogre Embedded Tower",
+      "it": "Kyogre Embedded Tower"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 179,
+    "names": {
+      "de": "Heatran Mt. Silver",
+      "en": "Heatran Mt. Silver",
+      "fr": "Heatran Mt. Silver",
+      "es": "Heatran Mt. Silver",
+      "it": "Heatran Mt. Silver"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 180,
+    "names": {
+      "de": "Groudon Embedded Tower",
+      "en": "Groudon Embedded Tower",
+      "fr": "Groudon Embedded Tower",
+      "es": "Groudon Embedded Tower",
+      "it": "Groudon Embedded Tower"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 181,
+    "names": {
+      "de": "Rayquaza Embedded Tower",
+      "en": "Rayquaza Embedded Tower",
+      "fr": "Rayquaza Embedded Tower",
+      "es": "Rayquaza Embedded Tower",
+      "it": "Rayquaza Embedded Tower"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 182,
+    "names": {
+      "de": "Arceus Mt. Stratus Peak",
+      "en": "Arceus Mt. Stratus Peak",
+      "fr": "Arceus Mt. Stratus Peak",
+      "es": "Arceus Mt. Stratus Peak",
+      "it": "Arceus Mt. Stratus Peak"
+    },
+    "type": "static",
+    "postgame": true
   }
 ]

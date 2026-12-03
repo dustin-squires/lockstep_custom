@@ -117,6 +117,16 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 - **Source:** the hack's public Google Sheets, linked from the hack's community pages.
 - **License:** none stated. The hack and its documentation belong to its authors; they do not endorse this project.
 
+### ROM hack documentation and walkthroughs (gift and legendary encounters)
+
+- **What:** which gifts, eggs and one-time encounters a hack pack lists as `type: "static"` places (`data/games/<pack>/routes.json`), where they are and whether they come after the hack's story, checked against the game data. Only facts are taken, no text:
+  - Sacred Gold / Storm Silver: the "Special Event Guide" shipped with the patch;
+  - Radical Red: the "Pokémon Locations & Raid Dens" sheet (v4.0) shipped with the hack;
+  - Glazed: Allen's walkthrough for Pokémon Glazed 9.1.0; Blazed Glazed: the change notes shipped with its patch;
+  - Unbound: the changelog shipped with version 2.1.1;
+  - Blaze Black 2 / Volt White 2 Redux 1.4.1: the gift Pokémon page of the Redux wiki ([smilingzero.github.io/BlazeBlack2ReduxWiki](https://smilingzero.github.io/BlazeBlack2ReduxWiki/)).
+- **License:** none stated. The hacks and their documentation belong to their authors; they do not endorse this project.
+
 ### Pokémon Infinite Fusion (infinitefusion/infinitefusion-e18)
 
 - **What:** the fan game's own values, read from the compiled data files of its public project repository, version 6.2.4, by the `scripts/generate-infinite-fusion-*.mjs` scripts. These are:

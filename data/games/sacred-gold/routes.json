@@ -154,6 +154,28 @@
     "type": "static"
   },
   {
+    "id": 140,
+    "names": {
+      "de": "Violet City (Togepi Egg)",
+      "en": "Violet City (Togepi Egg)",
+      "fr": "Violet City (Togepi Egg)",
+      "es": "Violet City (Togepi Egg)",
+      "it": "Violet City (Togepi Egg)"
+    },
+    "type": "static"
+  },
+  {
+    "id": 117,
+    "names": {
+      "de": "Violet City (Kanto Starter)",
+      "en": "Violet City (Kanto Starter)",
+      "fr": "Violet City (Kanto Starter)",
+      "es": "Violet City (Kanto Starter)",
+      "it": "Violet City (Kanto Starter)"
+    },
+    "type": "static"
+  },
+  {
     "id": 11,
     "names": {
       "de": "Sprout Tower",
@@ -231,6 +253,28 @@
     "type": "route"
   },
   {
+    "id": 141,
+    "names": {
+      "de": "Slowpoke Well (Spiritomb)",
+      "en": "Slowpoke Well (Spiritomb)",
+      "fr": "Slowpoke Well (Spiritomb)",
+      "es": "Slowpoke Well (Spiritomb)",
+      "it": "Slowpoke Well (Spiritomb)"
+    },
+    "type": "static"
+  },
+  {
+    "id": 104,
+    "names": {
+      "de": "Azalea Town (Hoenn Starter)",
+      "en": "Azalea Town (Hoenn Starter)",
+      "fr": "Azalea Town (Hoenn Starter)",
+      "es": "Azalea Town (Hoenn Starter)",
+      "it": "Azalea Town (Hoenn Starter)"
+    },
+    "type": "static"
+  },
+  {
     "id": 18,
     "names": {
       "de": "Ilex Forest",
@@ -286,6 +330,17 @@
     "type": "static"
   },
   {
+    "id": 142,
+    "names": {
+      "de": "Goldenrod City (Spearow)",
+      "en": "Goldenrod City (Spearow)",
+      "fr": "Goldenrod City (Spearow)",
+      "es": "Goldenrod City (Spearow)",
+      "it": "Goldenrod City (Spearow)"
+    },
+    "type": "static"
+  },
+  {
     "id": 21,
     "names": {
       "de": "Route 35",
@@ -306,17 +361,6 @@
       "it": "National Park"
     },
     "type": "route"
-  },
-  {
-    "id": 104,
-    "names": {
-      "de": "National Park (Hoenn Starter)",
-      "en": "National Park (Hoenn Starter)",
-      "fr": "National Park (Hoenn Starter)",
-      "es": "National Park (Hoenn Starter)",
-      "it": "National Park (Hoenn Starter)"
-    },
-    "type": "static"
   },
   {
     "id": 105,
@@ -506,6 +550,17 @@
     "type": "static"
   },
   {
+    "id": 143,
+    "names": {
+      "de": "Cianwood City (Shuckle)",
+      "en": "Cianwood City (Shuckle)",
+      "fr": "Cianwood City (Shuckle)",
+      "es": "Cianwood City (Shuckle)",
+      "it": "Cianwood City (Shuckle)"
+    },
+    "type": "static"
+  },
+  {
     "id": 35,
     "names": {
       "de": "Route 47",
@@ -605,6 +660,17 @@
     "type": "static"
   },
   {
+    "id": 144,
+    "names": {
+      "de": "Mahogany Town (Riolu Egg)",
+      "en": "Mahogany Town (Riolu Egg)",
+      "fr": "Mahogany Town (Riolu Egg)",
+      "es": "Mahogany Town (Riolu Egg)",
+      "it": "Mahogany Town (Riolu Egg)"
+    },
+    "type": "static"
+  },
+  {
     "id": 42,
     "names": {
       "de": "Lake of Rage",
@@ -614,6 +680,17 @@
       "it": "Lake of Rage"
     },
     "type": "route"
+  },
+  {
+    "id": 145,
+    "names": {
+      "de": "Lake of Rage (Red Gyarados)",
+      "en": "Lake of Rage (Red Gyarados)",
+      "fr": "Lake of Rage (Red Gyarados)",
+      "es": "Lake of Rage (Red Gyarados)",
+      "it": "Lake of Rage (Red Gyarados)"
+    },
+    "type": "static"
   },
   {
     "id": 139,
@@ -939,18 +1016,6 @@
     "region": "kanto"
   },
   {
-    "id": 117,
-    "names": {
-      "de": "Route 12 (Kanto Starter)",
-      "en": "Route 12 (Kanto Starter)",
-      "fr": "Route 12 (Kanto Starter)",
-      "es": "Route 12 (Kanto Starter)",
-      "it": "Route 12 (Kanto Starter)"
-    },
-    "type": "static",
-    "region": "kanto"
-  },
-  {
     "id": 68,
     "names": {
       "de": "Route 8",
@@ -1200,6 +1265,18 @@
       "it": "Viridian City"
     },
     "type": "route",
+    "region": "kanto"
+  },
+  {
+    "id": 146,
+    "names": {
+      "de": "Tohjo Falls (Shiny Pseudo-Legendary)",
+      "en": "Tohjo Falls (Shiny Pseudo-Legendary)",
+      "fr": "Tohjo Falls (Shiny Pseudo-Legendary)",
+      "es": "Tohjo Falls (Shiny Pseudo-Legendary)",
+      "it": "Tohjo Falls (Shiny Pseudo-Legendary)"
+    },
+    "type": "static",
     "region": "kanto"
   },
   {
@@ -1474,6 +1551,30 @@
       "fr": "Cerulean Cave (Mewtwo)",
       "es": "Cerulean Cave (Mewtwo)",
       "it": "Cerulean Cave (Mewtwo)"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 147,
+    "names": {
+      "de": "Roaming (Raikou)",
+      "en": "Roaming (Raikou)",
+      "fr": "Roaming (Raikou)",
+      "es": "Roaming (Raikou)",
+      "it": "Roaming (Raikou)"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 148,
+    "names": {
+      "de": "Roaming (Entei)",
+      "en": "Roaming (Entei)",
+      "fr": "Roaming (Entei)",
+      "es": "Roaming (Entei)",
+      "it": "Roaming (Entei)"
     },
     "type": "static",
     "postgame": true

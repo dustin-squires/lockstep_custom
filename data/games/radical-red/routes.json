@@ -77,6 +77,17 @@
     "type": "route"
   },
   {
+    "id": 65,
+    "names": {
+      "de": "Virizion Viridian Forest",
+      "en": "Virizion Viridian Forest",
+      "fr": "Virizion Viridian Forest",
+      "es": "Virizion Viridian Forest",
+      "it": "Virizion Viridian Forest"
+    },
+    "type": "static"
+  },
+  {
     "id": 8,
     "names": {
       "de": "Pewter City",
@@ -86,6 +97,17 @@
       "it": "Pewter City"
     },
     "type": "route"
+  },
+  {
+    "id": 66,
+    "names": {
+      "de": "Old Amber Pewter City",
+      "en": "Old Amber Pewter City",
+      "fr": "Old Amber Pewter City",
+      "es": "Old Amber Pewter City",
+      "it": "Old Amber Pewter City"
+    },
+    "type": "static"
   },
   {
     "id": 9,
@@ -132,6 +154,28 @@
     "type": "route"
   },
   {
+    "id": 67,
+    "names": {
+      "de": "Fossil Mt. Moon",
+      "en": "Fossil Mt. Moon",
+      "fr": "Fossil Mt. Moon",
+      "es": "Fossil Mt. Moon",
+      "it": "Fossil Mt. Moon"
+    },
+    "type": "static"
+  },
+  {
+    "id": 68,
+    "names": {
+      "de": "Cobalion Mt. Moon",
+      "en": "Cobalion Mt. Moon",
+      "fr": "Cobalion Mt. Moon",
+      "es": "Cobalion Mt. Moon",
+      "it": "Cobalion Mt. Moon"
+    },
+    "type": "static"
+  },
+  {
     "id": 12,
     "names": {
       "de": "Route 24",
@@ -165,6 +209,17 @@
     "type": "route"
   },
   {
+    "id": 69,
+    "names": {
+      "de": "Finizen Cerulean City",
+      "en": "Finizen Cerulean City",
+      "fr": "Finizen Cerulean City",
+      "es": "Finizen Cerulean City",
+      "it": "Finizen Cerulean City"
+    },
+    "type": "static"
+  },
+  {
     "id": 15,
     "names": {
       "de": "Route 5",
@@ -174,6 +229,17 @@
       "it": "Route 5"
     },
     "type": "route"
+  },
+  {
+    "id": 70,
+    "names": {
+      "de": "Eevee Route 5",
+      "en": "Eevee Route 5",
+      "fr": "Eevee Route 5",
+      "es": "Eevee Route 5",
+      "it": "Eevee Route 5"
+    },
+    "type": "static"
   },
   {
     "id": 16,
@@ -262,6 +328,17 @@
       "it": "Rock Tunnel"
     },
     "type": "route"
+  },
+  {
+    "id": 71,
+    "names": {
+      "de": "Terrakion Rock Tunnel",
+      "en": "Terrakion Rock Tunnel",
+      "fr": "Terrakion Rock Tunnel",
+      "es": "Terrakion Rock Tunnel",
+      "it": "Terrakion Rock Tunnel"
+    },
+    "type": "static"
   },
   {
     "id": 23,
@@ -359,6 +436,17 @@
       "fr": "Lapras Saffron City",
       "es": "Lapras Saffron City",
       "it": "Lapras Saffron City"
+    },
+    "type": "static"
+  },
+  {
+    "id": 72,
+    "names": {
+      "de": "Paldean Tauros Saffron City",
+      "en": "Paldean Tauros Saffron City",
+      "fr": "Paldean Tauros Saffron City",
+      "es": "Paldean Tauros Saffron City",
+      "it": "Paldean Tauros Saffron City"
     },
     "type": "static"
   },
@@ -495,6 +583,17 @@
     "type": "static"
   },
   {
+    "id": 73,
+    "names": {
+      "de": "Galarian Zapdos Power Plant",
+      "en": "Galarian Zapdos Power Plant",
+      "fr": "Galarian Zapdos Power Plant",
+      "es": "Galarian Zapdos Power Plant",
+      "it": "Galarian Zapdos Power Plant"
+    },
+    "type": "static"
+  },
+  {
     "id": 39,
     "names": {
       "de": "Route 19",
@@ -535,6 +634,28 @@
       "fr": "Articuno Seafoam Islands",
       "es": "Articuno Seafoam Islands",
       "it": "Articuno Seafoam Islands"
+    },
+    "type": "static"
+  },
+  {
+    "id": 74,
+    "names": {
+      "de": "Galarian Articuno Seafoam Islands",
+      "en": "Galarian Articuno Seafoam Islands",
+      "fr": "Galarian Articuno Seafoam Islands",
+      "es": "Galarian Articuno Seafoam Islands",
+      "it": "Galarian Articuno Seafoam Islands"
+    },
+    "type": "static"
+  },
+  {
+    "id": 75,
+    "names": {
+      "de": "Keldeo Seafoam Islands",
+      "en": "Keldeo Seafoam Islands",
+      "fr": "Keldeo Seafoam Islands",
+      "es": "Keldeo Seafoam Islands",
+      "it": "Keldeo Seafoam Islands"
     },
     "type": "static"
   },
@@ -605,6 +726,61 @@
     "type": "static"
   },
   {
+    "id": 76,
+    "names": {
+      "de": "Galarian Moltres Victory Road",
+      "en": "Galarian Moltres Victory Road",
+      "fr": "Galarian Moltres Victory Road",
+      "es": "Galarian Moltres Victory Road",
+      "it": "Galarian Moltres Victory Road"
+    },
+    "type": "static"
+  },
+  {
+    "id": 77,
+    "names": {
+      "de": "Latias/Latios (Roaming)",
+      "en": "Latias/Latios (Roaming)",
+      "fr": "Latias/Latios (Roaming)",
+      "es": "Latias/Latios (Roaming)",
+      "it": "Latias/Latios (Roaming)"
+    },
+    "type": "static"
+  },
+  {
+    "id": 78,
+    "names": {
+      "de": "Tornadus/Thundurus/Landorus (Roaming)",
+      "en": "Tornadus/Thundurus/Landorus (Roaming)",
+      "fr": "Tornadus/Thundurus/Landorus (Roaming)",
+      "es": "Tornadus/Thundurus/Landorus (Roaming)",
+      "it": "Tornadus/Thundurus/Landorus (Roaming)"
+    },
+    "type": "static"
+  },
+  {
+    "id": 79,
+    "names": {
+      "de": "Walking Wake (Roaming)",
+      "en": "Walking Wake (Roaming)",
+      "fr": "Walking Wake (Roaming)",
+      "es": "Walking Wake (Roaming)",
+      "it": "Walking Wake (Roaming)"
+    },
+    "type": "static"
+  },
+  {
+    "id": 80,
+    "names": {
+      "de": "Ting-Lu/Chien-Pao/Wo-Chien/Chi-Yu (Roaming)",
+      "en": "Ting-Lu/Chien-Pao/Wo-Chien/Chi-Yu (Roaming)",
+      "fr": "Ting-Lu/Chien-Pao/Wo-Chien/Chi-Yu (Roaming)",
+      "es": "Ting-Lu/Chien-Pao/Wo-Chien/Chi-Yu (Roaming)",
+      "it": "Ting-Lu/Chien-Pao/Wo-Chien/Chi-Yu (Roaming)"
+    },
+    "type": "static"
+  },
+  {
     "id": 49,
     "names": {
       "de": "Treasure Beach",
@@ -646,6 +822,174 @@
       "fr": "Mewtwo Cerulean Cave",
       "es": "Mewtwo Cerulean Cave",
       "it": "Mewtwo Cerulean Cave"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 81,
+    "names": {
+      "de": "Kubfu Cerulean Cave",
+      "en": "Kubfu Cerulean Cave",
+      "fr": "Kubfu Cerulean Cave",
+      "es": "Kubfu Cerulean Cave",
+      "it": "Kubfu Cerulean Cave"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 82,
+    "names": {
+      "de": "Mew Berry Forest",
+      "en": "Mew Berry Forest",
+      "fr": "Mew Berry Forest",
+      "es": "Mew Berry Forest",
+      "it": "Mew Berry Forest"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 83,
+    "names": {
+      "de": "Kyogre Seafoam Islands",
+      "en": "Kyogre Seafoam Islands",
+      "fr": "Kyogre Seafoam Islands",
+      "es": "Kyogre Seafoam Islands",
+      "it": "Kyogre Seafoam Islands"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 84,
+    "names": {
+      "de": "Heatran Mt. Ember",
+      "en": "Heatran Mt. Ember",
+      "fr": "Heatran Mt. Ember",
+      "es": "Heatran Mt. Ember",
+      "it": "Heatran Mt. Ember"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 85,
+    "names": {
+      "de": "Magearna Rock Tunnel",
+      "en": "Magearna Rock Tunnel",
+      "fr": "Magearna Rock Tunnel",
+      "es": "Magearna Rock Tunnel",
+      "it": "Magearna Rock Tunnel"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 86,
+    "names": {
+      "de": "Marshadow Pokémon Tower",
+      "en": "Marshadow Pokémon Tower",
+      "fr": "Marshadow Pokémon Tower",
+      "es": "Marshadow Pokémon Tower",
+      "it": "Marshadow Pokémon Tower"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 87,
+    "names": {
+      "de": "Cosmog Saffron City",
+      "en": "Cosmog Saffron City",
+      "fr": "Cosmog Saffron City",
+      "es": "Cosmog Saffron City",
+      "it": "Cosmog Saffron City"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 88,
+    "names": {
+      "de": "Enamorus (Roaming)",
+      "en": "Enamorus (Roaming)",
+      "fr": "Enamorus (Roaming)",
+      "es": "Enamorus (Roaming)",
+      "it": "Enamorus (Roaming)"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 89,
+    "names": {
+      "de": "Dragapult Viridian City",
+      "en": "Dragapult Viridian City",
+      "fr": "Dragapult Viridian City",
+      "es": "Dragapult Viridian City",
+      "it": "Dragapult Viridian City"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 90,
+    "names": {
+      "de": "Drednaw Cerulean City",
+      "en": "Drednaw Cerulean City",
+      "fr": "Drednaw Cerulean City",
+      "es": "Drednaw Cerulean City",
+      "it": "Drednaw Cerulean City"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 91,
+    "names": {
+      "de": "Pinsir Kindle Road",
+      "en": "Pinsir Kindle Road",
+      "fr": "Pinsir Kindle Road",
+      "es": "Pinsir Kindle Road",
+      "it": "Pinsir Kindle Road"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 92,
+    "names": {
+      "de": "Aerodactyl Mt. Ember",
+      "en": "Aerodactyl Mt. Ember",
+      "fr": "Aerodactyl Mt. Ember",
+      "es": "Aerodactyl Mt. Ember",
+      "it": "Aerodactyl Mt. Ember"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 93,
+    "names": {
+      "de": "Clefable Two Island",
+      "en": "Clefable Two Island",
+      "fr": "Clefable Two Island",
+      "es": "Clefable Two Island",
+      "it": "Clefable Two Island"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 94,
+    "names": {
+      "de": "Pikachu-Libre Treasure Beach",
+      "en": "Pikachu-Libre Treasure Beach",
+      "fr": "Pikachu-Libre Treasure Beach",
+      "es": "Pikachu-Libre Treasure Beach",
+      "it": "Pikachu-Libre Treasure Beach"
     },
     "type": "static",
     "postgame": true
