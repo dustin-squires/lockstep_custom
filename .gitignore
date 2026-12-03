@@ -26,6 +26,8 @@
 .DS_Store
 *.pem
 *.png
+# The website's social card: Lockstep's own logo and text, no game artwork.
+!website/public/og.png
 
 # debug
 npm-debug.log*

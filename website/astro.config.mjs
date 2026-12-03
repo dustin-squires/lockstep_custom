@@ -66,6 +66,16 @@ export default defineConfig({
       // of it) is remembered and wins over the browser's on later visits, so
       // choosing English in the language menu is never undone.
       head: [
+        // The social card for links on Discord, Reddit, Mastodon and in chats:
+        // the logo and the tagline on the shell green, no game artwork
+        // (public/og.png, rendered from logo-mark.svg).
+        ...[
+          ["og:image", "https://smiei.github.io/lockstep/og.png"],
+          ["og:image:width", "1200"],
+          ["og:image:height", "630"],
+          ["og:image:alt", "Lockstep, Nuzlocke & SoulLink tracker"],
+        ].map(([property, content]) => ({ tag: "meta", attrs: { property, content } })),
+        { tag: "meta", attrs: { name: "twitter:image", content: "https://smiei.github.io/lockstep/og.png" } },
         ...(goatcounter
           ? [{ tag: "script", attrs: { "data-goatcounter": `https://${goatcounter}.goatcounter.com/count`, async: true, src: "https://gc.zgo.at/count.js" } }]
           : []),

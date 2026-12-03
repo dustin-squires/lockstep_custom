@@ -1,0 +1,24 @@
+# Lockstep
+
+> Lockstep is a free, self-hosted tracker for Pokémon Nuzlocke runs, built around SoulLink: 2–4 players or solo, linked deaths, the rules of the generation being played, and every change live on every device at the table. It is open source (AGPL-3.0), an unofficial, non-commercial fan project.
+
+Lockstep runs as a Windows app, a Docker container (ghcr.io/smiei/lockstep, amd64 and arm64; also in the Unraid Community Applications store), with Pinokio, or with Node.js. An experimental public instance at https://try-lockstep.vercel.app/ needs no install.
+
+It supports every main series game from Red/Blue to Scarlet/Violet, 20 ROM hacks (GBA: Emerald Kaizo, Inclement Emerald, Blazed Glazed, Glazed, New Generations, Radical Red, Unbound, Run & Bun, Blazing Emerald v1.5.1 and v1.6; DS: Platinum Kaizo, Renegade Platinum, Sacred Gold, Storm Silver, Blaze Black, Volt White, Blaze Black 2 / Volt White 2 Redux and its v1.4.1; 3DS: Rising Ruby, Sinking Sapphire) and the fan game Pokémon Infinite Fusion (Classic and Remix, with fusions). Features: SoulLink pairs that form only when every player caught, Species and Shiny Clause variants, generation-accurate type charts, stats and catch rates, wild Pokémon and trainers per route, level caps, battle scout, team coverage, statistics, a memorial, auto-tracking from RetroArch, mGBA, BizHawk and DeSmuME (Generation 3 and 4), and a stream overlay for OBS. Interface in English, German, French, Spanish and Italian.
+
+## Guide
+
+- [Getting started](https://smiei.github.io/lockstep/start/getting-started/): the first run, step by step
+- [Install](https://smiei.github.io/lockstep/start/install/): Windows app, Docker, Pinokio, Node.js
+- [Use it online](https://smiei.github.io/lockstep/start/online/): the experimental public instance and what it lacks
+- [Nuzlocke basics](https://smiei.github.io/lockstep/rules/nuzlocke/) and [SoulLink](https://smiei.github.io/lockstep/rules/soullink/): the rules and how Lockstep applies them
+- [Clauses](https://smiei.github.io/lockstep/rules/clauses/) and [level caps](https://smiei.github.io/lockstep/rules/level-caps/)
+- [Auto-tracking](https://smiei.github.io/lockstep/tracking/overview/): from the emulator into the run
+- [Stream overlay](https://smiei.github.io/lockstep/app/overlay/)
+- [FAQ](https://smiei.github.io/lockstep/help/faq/) and [known limitations](https://smiei.github.io/lockstep/help/limitations/)
+
+## Source
+
+- [GitHub repository and README](https://github.com/smiei/lockstep): supported games, version history, license
+- [Releases](https://github.com/smiei/lockstep/releases): Windows installer, release notes
+- [Game packs](https://github.com/smiei/lockstep/blob/master/docs/game-packs.md): adding a game or ROM hack
