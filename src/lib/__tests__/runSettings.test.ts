@@ -6,7 +6,7 @@ import {
   DEFAULT_RUN_SETTINGS,
   NEW_RUN_SETTINGS_JSON,
   showsGameKnowledge,
-  withRandomized,
+  withRunProperties,
 } from "@/lib/runSettings";
 
 describe("parseRunSettings", () => {
@@ -172,8 +172,8 @@ describe("randomized (does the run play a randomized copy?)", () => {
 
   it("lets a new run answer for itself instead of inheriting the answer", () => {
     const inherited = JSON.stringify({ blindflug: true, randomized: true });
-    expect(parseRunSettings(withRandomized(inherited, false))).toMatchObject({ blindflug: true, randomized: false });
-    expect(parseRunSettings(withRandomized(inherited, null)).randomized).toBeNull();
-    expect(parseRunSettings(withRandomized("not json", true)).randomized).toBe(true);
+    expect(parseRunSettings(withRunProperties(inherited, false))).toMatchObject({ blindflug: true, randomized: false });
+    expect(parseRunSettings(withRunProperties(inherited, null)).randomized).toBeNull();
+    expect(parseRunSettings(withRunProperties("not json", true)).randomized).toBe(true);
   });
 });

@@ -1,0 +1,2741 @@
+{
+ "source": "Mewlax's Professor Oak Challenge lists",
+ "credit": "https://www.reddit.com/r/ProfessorOak/comments/bj6yeh/professor_oak_challenge_guides/",
+ "editions": [
+  {
+   "key": "sword",
+   "name": "Sword",
+   "guide": "https://docs.google.com/document/d/1T_uEmg2k18uBgD6dqSEzlRg1ER_rDO-jRng7Eru9mII",
+   "sheet": "https://docs.google.com/spreadsheets/d/1VW0RngK-fTej52qUps6qOwvJ4FJhPfox8IB2yTccSUQ",
+   "sections": [
+    {
+     "title": "Pre Badge 1 from Turffield Gym",
+     "groups": [
+      {
+       "kind": "choice",
+       "label": "Pick one starter",
+       "species": [
+        {
+         "id": 810,
+         "how": "Postwick (Starter Lv 5)"
+        },
+        {
+         "id": 811,
+         "how": "Evolve Grookey at Lv 16"
+        },
+        {
+         "id": 812,
+         "how": "Evolve Thwackey at Lv 35"
+        },
+        {
+         "id": 813,
+         "how": "Postwick (Starter Lv 5)"
+        },
+        {
+         "id": 814,
+         "how": "Evolve Scorbunny at Lv 16"
+        },
+        {
+         "id": 815,
+         "how": "Evolve Raboot at Lv 35"
+        },
+        {
+         "id": 816,
+         "how": "Postwick (Starter Lv 5)"
+        },
+        {
+         "id": 817,
+         "how": "Evolve Sobble at Lv 16"
+        },
+        {
+         "id": 818,
+         "how": "Evolve Drizzile at Lv 36"
+        }
+       ],
+       "options": [
+        [
+         810,
+         811,
+         812
+        ],
+        [
+         813,
+         814,
+         815
+        ],
+        [
+         816,
+         817,
+         818
+        ]
+       ],
+       "pick": 1
+      },
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 824,
+         "how": "Breed Orbeetle\nRoute 1 Random Encounter (30% Lv 2-5)\nRoute 2 Random Encounter (40% Lv 4-6)\nFields of Honor Random Encounter (30% Lv 13-18 All Weather)\nChallenge Beach Random Encounter (30% Lv 13-18 All Weather)\nChallenge Road Random Encounter (30% Lv 19-20+ All Weather)\nLoop Lagoon Random Encounter (30% Lv 19-20+ All Weather)\nTraining Lowlands Random Encounter (30% Lv 16-20+ All Weather)\n1 Star Max Raid Battle - Den #13 (35% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #5 (10% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #149 (60% Lv 15-20 Purple Beam)\n1 Star Max Raid Battle - Den #46, #92 (35% Lv 15-20 Purple Beam)\n1 Star Max Raid Battle - Den #90 (20% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 825,
+         "how": "Evolve Blipbug at Lv 10"
+        },
+        {
+         "id": 826,
+         "how": "Evolve Dottler at Lv 30\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 10,
+         "how": "Breed Metapod/Butterfree\nRoute 1 Random Encounter (15% Lv 2-5)\n1 Star Max Raid Battle - Den #4, #5 (35% Lv 15-20 Red Beam)"
+        },
+        {
+         "id": 11,
+         "how": "Evolve Caterpie at Lv 7\nRolling Fields Random Encounter (5% Lv 7-9 Clear, Cloud, Rain)\nRolling Fields Overworld Encounter (10% Lv 7-10 All Weather)"
+        },
+        {
+         "id": 12,
+         "how": "Evolve Metapod at Lv 10\nRolling Fields Flying Encounter (75% Lv 8-10 Clear, Cloud)\nRolling Fields Flying Encounter (25% Lv 8-10 Rain, Thunder, Snow, Sun)\nEast Lake Axewell Flying Encounter (30% Lv 12-15)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 736,
+         "how": "Breed Charjabug/Vikavolt\nRoute 1 Random Encounter (10% Lv 2-5)\nDappled Grove Random Encounter (35% Lv 11-15 Rain, Thunder)\nWatchtower Ruins Random Encounter (30% Lv 11-14 Thunder)\nEast Lake Axewell Random Encounter (30% Lv 8-12 Rain)\nEast Lake Axewell Overworld Encounter (15% Lv 10-15 Rain)\nNorth Lake Miloch Random Encounter (40% Lv 14-16 Thunder)\nNorth Lake Miloch Random Encounter (30% Lv 14-16 Rain)\n1 Star Max Raid Battle - Den #4 (35% Lv 15-20 Red Beam)"
+        },
+        {
+         "id": 737,
+         "how": "Evolve Grubbin at Lv 20\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 738,
+         "how": "Evolve Charjabug with a Thunder Stone\nDynamax Adventures (Lv 65)",
+         "note": "All evolution stones can be obtained from the digging duo in the Wild Area"
+        },
+        {
+         "id": 163,
+         "how": "Breed Noctowl\nRoute 1 Random Encounter (5% Lv 2-5)\nRoute 2 Random Encounter (5% Lv 4-6)\nDappled Grove Overworld Encounter (28% Lv 13-15 Cloud)\nDappled Grove Overworld Encounter (25% Lv 13-15 Clear)\nDappled Grove Overworld Encounter (10% Lv 13-15 Snow)\n1 Star Max Raid Battle - Den #31, #39 (35% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #108 (60% Lv 15-20 Purple Beam)\n1 Star Max Raid Battle - Den #61, #89 (35% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 164,
+         "how": "Evolve Hoothoot at Lv 20\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 821,
+         "how": "Breed Corvisquire/Corviknight\nRoute 1 Overworld Encounter (30% Lv 3-6)\nRoute 2 Random Encounter (25% Lv 4-6)\nRoute 2 Overworld Encounter (30% Lv 5-7)\nRoute 3 Random Encounter (35% Lv 8-13)\n1 Star Max Raid Battle - Den #32 (35% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #61, #89 (20% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 822,
+         "how": "Evolve Rookidee at Lv 18\nRoute 3 Wanderer (Lv 18)",
+         "note": "Where Sonia was. Only appears after she has left the route"
+        },
+        {
+         "id": 823,
+         "how": "Evolve Corvisquire at Lv 38"
+        },
+        {
+         "id": 819,
+         "how": "Breed Greedent\nRoute 1 Random Encounter (40% Lv 2-5)\nRoute 1 Overworld Encounter (50% Lv 3-6)\nRoute 2 Overworld Encounter (38% Lv 5-7)\nMotostoke - Trade for Bunnelby (Lv 10)\nBerry Tree - Route 3 (80% Lv 8-13)\nBerry Tree - Route 4 (100% Lv 13-15)\nBerry Tree - Rolling Fields (80% Lv 7-10)\nBerry Tree - Dappled Grove (70% Lv 11-15)\nBerry Tree - Watchtower Ruins (50% Lv 11-14)\nBerry Tree - North Lake Miloch (50% Lv 14-16)\nBerry Tree - Fields of Honor (70% Lv 13-18)\nBerry Tree - Soothing Wetlands (70% Lv 13-18)\nBerry Tree - Forest of Focus (60% Lv 13-18)\nBerry Tree - Challenge Beach (70% Lv 13-18)\nBerry Tree - Loop Lagoon (70% Lv 19-20+)\nBerry Tree - Training Lowlands (70% Lv 16-20+)\n1 Star Max Raid Battle - Den #40 (35% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #159 (40% Lv 15-20 Purple Beam)\n1 Star Max Raid Battle - Den #65 (20% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 820,
+         "how": "Evolve Skwovet at Lv 24\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 519,
+         "how": "Breed Unfezant\nRolling Fields Flying Encounter (75% Lv 8-10 Rain, Thunder, Snow, Sun)\nRolling Fields Flying Encounter (25% Lv 8-10 Clear, Cloud)\nWatchtower Ruins Random Encounter (10% Lv 11-14 Clear, Rain, Thunder)\nEast Lake Axewell Random Encounter (20% Lv 8-12 Clear)\nEast Lake Axewell Flying Encounter (70% Lv 12-15)\nNorth Lake Miloch Random Encounter (20% Lv 14-16 Clear)\n1 Star Max Raid Battle - Den #31 (35% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #39 (20% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #108 (40% Lv 15-20 Purple Beam)\n1 Star Max Raid Battle - Den #65 (35% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 520,
+         "how": "Evolve Pidove at Lv 21"
+        },
+        {
+         "id": 521,
+         "how": "Evolve Tranquill at Lv 32\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 827,
+         "how": "Breed Thievul\nRoute 1 Overworld Encounter (5% Lv 3-6)\nRoute 2 Overworld Encounter (15% Lv 5-7)\n1 Star Max Raid Battle - Den #36 (35% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #63, #69, #88 (35% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 828,
+         "how": "Evolve Nickit at Lv 18\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 263,
+         "how": "Breed Linoone/Obstagoon\nRoute 2 Overworld Encounter (2% Lv 5-7)\nRoute 3 Overworld Encounter (38% Lv 10-14)\n1 Star Max Raid Battle - Den #36 (35% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #40 (20% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #63, #69, #88 (35% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 264,
+         "how": "Evolve Zigzagoon at Lv 20\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 862,
+         "how": "Evolve Galarian Linoone at Lv 35 during the night\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 831,
+         "how": "Breed Dubwool\nRoute 1 Overworld Encounter (15% Lv 3-6)\nRoute 4 Random Encounter (25% Lv 13-15)\n1 Star Max Raid Battle - Den #158 (40% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #40 (35% Lv 15-20 Red Beam)"
+        },
+        {
+         "id": 832,
+         "how": "Evolve Wooloo at Lv 24\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 273,
+         "how": "Breed Nuzleaf/Shiftry\nRoute 2 Random Encounter (20% Lv 4-6)\nDappled Grove Random Encounter (40% Lv 11-15 Clear)\nDappled Grove Random Encounter (20% Lv 11-15 Cloud, Rain, Thunder)\nWest Lake Axewell Overworld Encounter (60% Lv 8-14 Clear)\n1 Star Max Raid Battle - Den #26 (35% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #58, #59, #79 (35% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 274,
+         "how": "Evolve Seedot at Lv 14\nRolling Fields Random Encounter (40% Lv 7-9 Rain)\nDappled Grove Overworld Encounter (10% Lv 13-15 Cloud, Sun)\nDappled Grove Overworld Encounter (5% Lv 13-15 Clear, Rain, Thunder, Snow)\nSouth Lake Miloch Overworld Encounter (5% Lv 14-16 Clear, Cloud)"
+        },
+        {
+         "id": 275,
+         "how": "Evolve Nuzleaf with a Leaf Stone",
+         "note": "All evolution stones can be obtained from the digging duo in the Wild Area"
+        },
+        {
+         "id": 833,
+         "how": "Breed Drednaw\nFishing - Route 2 (15% Lv 4-6)\nRoute 2 Overworld Encounter (10% Lv 5-7)\nRoute 2 Wanderer (Lv 8)\nFishing - Motostoke (40% Lv 7-11)\nFishing - Route 4 (20% Lv 13-15)\nSoothing Wetlands Puddles (50% Lv 10-15)\nCourageous Cavern Overworld Encounter (56% Lv 13-18 Al Weather)\n1 Star Max Raid Battle - Den #135 (40% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #9 (35% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #148 (60% Lv 15-20 Purple Beam)\n1 Star Max Raid Battle - Den #78 (20% Lv 15-20 Purple Beam)\n1 Star Max Raid Battle - Den #91 (10% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 834,
+         "how": "Evolve Chewtle at Lv 22\nFields of Honor Wanderer (Lv 20 Sun)\nSoothing Wetlands Wanderer (Lv 20 Clear, Cloud, Sun)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 509,
+         "how": "Breed Liepard\nRoute 2 Random Encounter (10% Lv 4-6)\nWest Lake Axewell Overworld Encounter (10% Lv 8-14 Cloud)\nWest Lake Axewell Overworld Encounter (5% Lv 8-14 Clear, Snow, Sun)\n1 Star Max Raid Battle - Den #35 (35% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #36 (20% Lv 15-20 Red Beam)"
+        },
+        {
+         "id": 510,
+         "how": "Evolve Purrloin at Lv 20\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 835,
+         "how": "Breed Boltund\nRoute 2 Overworld Encounter (5% Lv 5-7)\nRoute 2 Wanderer (Lv 8)\nRoute 4 Overworld Encounter (20% Lv 14-16)\n1 Star Max Raid Battle - Den #25 (35% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #56, #72 (35% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 836,
+         "how": "Evolve Yamper at Lv 25\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 659,
+         "how": "Breed Diggersby\nRolling Fields Random Encounter (40% Lv 7-9 Clear)\nRolling Fields Random Encounter (20% Lv 7-9 Cloud, Rain, Thunder, Snow)\nRolling Fields Random Encounter (5% Lv 7-9 Sun)\nRolling Fields Overworld Encounter (60% Lv 7-10 Cloud)\nRolling Fields Overworld Encounter (25% Lv 7-10 Clear, Rain, Snow, Sun)\nDappled Grove Random Encounter (20% Lv 11-15 Clear, Sun)\nDappled Grove Random Encounter (5% Lv 11-15 Snow)\nDappled Grove Overworld Encounter (28% Lv 13-15 Sun)\nDappled Grove Overworld Encounter (25% Lv 13-15 Snow)\nDappled Grove Overworld Encounter (10% Lv 13-15 Clear, Rain)\nEast Lake Axewell Random Encounter (30% Lv 8-12 Clear)\nWest Lake Axewell Random Encounter (20% Lv 7-11 Sun)\nWest Lake Axewell Overworld Encounter (20% Lv 8-14 Sun)\n1 Star Max Raid Battle - Den #39 (35% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #65 (35% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 660,
+         "how": "Evolve Bunnelby at Lv 20\nRolling Fields Wanderer (Lv 15 All Weather)\nWest Lake Axewell Wanderer (Lv 15 Snow, Sun)\nNorth Lake Miloch Random Encounter (10% Lv 14-16 Clear)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 572,
+         "how": "Breed Cinccino\nRolling Fields Random Encounter (35% Lv 7-9 Clear)\nRolling Fields Random Encounter (5% Lv 7-9 Snow)\nEast Lake Axewell Random Encounter (20% Lv 8-12 Cloud, Snow)\nEast Lake Axewell Random Encounter (15% Lv 8-12 Sun)\n1 Star Max Raid Battle - Den #39 (10% Lv 15-20 Red Beam)"
+        },
+        {
+         "id": 573,
+         "how": "Evolve Minccino with a Shiny Stone\nDynamax Adventures (Lv 65)",
+         "note": "All evolution stones can be obtained from the digging duo in the Wild Area"
+        },
+        {
+         "id": 761,
+         "how": "Breed Tsareena\nRolling Fields Random Encounter (20% Lv 7-9 Clear)\nDappled Grove Random Encounter (5% Lv 11-15 Clear)\nWatchtower Ruins Random Encounter (20% Lv 11-14 Clear, Cloud)\nEast Lake Axewell Overworld Encounter (15% Lv 10-15 Clear)\nWest Lake Axewell Random Encounter (10% Lv 7-11 Clear)\n1 Star Max Raid Battle - Den #26 (20% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #70 (35% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 762,
+         "how": "Evolve Bounsweet at Lv 18"
+        },
+        {
+         "id": 763,
+         "how": "Evolve Steenee by level up whilst knowing Stomp\nDynamax Adventures (Lv 65)",
+         "note": "Learns the move at Lv 28"
+        },
+        {
+         "id": 43,
+         "how": "Breed Gloom/Vileplume/Bellossom\nRolling Fields Random Encounter (40% Lv 7-9 Cloud)\nDappled Grove Overworld Encounter (60% Lv 13-15 Clear, Cloud)\nDappled Grove Overworld Encounter (25% Lv 13-15 Rain)\nDappled Grove Overworld Encounter (10% Lv 13-15 Thunder)\nEast Lake Axewell Random Encounter (45% Lv 8-12 Clear)\nEast Lake Axewell Random Encounter (30% Lv 8-12 Cloud)\nEast Lake Axewell Random Encounter (20% Lv 8-12 Rain, Thunder)\nEast Lake Axewell Overworld Encounter (35% Lv 10-15 Clear)\nEast Lake Axewell Overworld Encounter (15% Lv 10-15 Cloud)\nEast Lake Axewell Overworld Encounter (10% Lv 10-15 Thunder)\n1 Star Max Raid Battle - Den #26 (20% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #30 (10% Lv 15-20 Red Beam)",
+         "note": "Catch/breed a spare for a branched evolution"
+        },
+        {
+         "id": 44,
+         "how": "Evolve Oddish at Lv 21\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 45,
+         "how": "Evolve Gloom with a Leaf Stone\nDynamax Adventures (Lv 65)",
+         "note": "All evolution stones can be obtained from the digging duo in the Wild Area"
+        },
+        {
+         "id": 182,
+         "how": "Evolve Gloom with a Sun Stone\nDynamax Adventures (Lv 65)",
+         "note": "All evolution stones can be obtained from the digging duo in the Wild Area"
+        },
+        {
+         "id": 406,
+         "how": "Route 4 Random Encounter (4% Lv 13-15)\nRolling Fields Random Encounter (35% Lv 7-9 Cloud)\nDappled Grove Random Encounter (35% Lv 11-15 Clear)\nDappled Grove Random Encounter (5% Lv 11-15 Cloud, Rain, Thunder, Sun)\nEast Lake Axewell Random Encounter (45% Lv 8-12 Cloud)\nWest Lake Axewell Overworld Encounter (5% Lv 8-14 Cloud)\n1 Star Max Raid Battle - Den #26, #27 (35% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #58, #79 (35% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 315,
+         "how": "Evolve Budew with high happiness/friendship (160+)\nRolling Fields Wanderer (Lv 15 Clear, Cloud, Rain, Snow, Sun)\nSouth Lake Miloch Random Encounter (30% Lv 11-13 Cloud)\nSouth Lake Miloch Random Encounter (20% Lv 11-13 Sun)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 407,
+         "how": "Evolve Roselia with a Shiny Stone",
+         "note": "All evolution stones can be obtained from the digging duo in the Wild Area"
+        },
+        {
+         "id": 278,
+         "how": "Breed Pelipper\nRolling Fields Random Encounter (35% Lv 7-9 Rain)\nRolling Fields East Overworld Encounter (60% Lv 7-10 Rain)\nRolling Fields East Overworld Encounter (25% Lv 7-10 Thunder)\nRolling Fields West Overworld Encounter (25% Lv 7-10 Rain)\nWatchtower Ruins Random Encounter (20% Lv 11-14 Rain)\nEast Lake Axewell Random Encounter (45% Lv 8-12 Rain)\nEast Lake Axewell Overworld Encounter (50% Lv 10-15 Rain)\nWest Lake Axewell Random Encounter (20% Lv 7-11 Clear, Snow)\nWest Lake Axewell Random Encounter (10% Lv 7-11 Rain)\nWest Lake Axewell Overworld Encounter (35% Lv 8-14 Rain, Thunder)\nSouth Lake Miloch Random Encounter (30% Lv 11-13 Clear)\nSouth Lake Miloch Random Encounter (10% Lv 11-13 Sun)\nSouth Lake Miloch Flying Encounter (85% Lv 14-16)\nLoop Lagoon Random Encounter (30% Lv 19-20+ Clear, Sand)\nLoop Lagoon Random Encounter (15% Lv 19-20+ Cloud, Rain, Thunder, Sun, Fog)\nLoop Lagoon Overworld Encounter (16% Lv 16-20+ All Weather)\n1 Star Max Raid Battle - Den #32 (20% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #61, #89 (10% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 279,
+         "how": "Evolve Wingull at Lv 25\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 595,
+         "how": "Breed Galvantula\nRoute 4 Random Encounter (10% Lv 13-15)\nRolling Fields Random Encounter (40% Lv 7-9 Thunder)\nDappled Grove Random Encounter (40% Lv 11-15 Thunder)\nEast Lake Axewell Random Encounter (45% Lv 8-12 Thunder)\nWest Lake Axewell Random Encounter (10% Lv 7-11 Thunder)\nSouth Lake Miloch Random Encounter (30% Lv 11-13 Thunder)\nSouth Lake Miloch Overworld Encounter (10% Lv 14-16 Thunder)\nNorth Lake Miloch Random Encounter (30% Lv 14-16 Thunder)\n1 Star Max Raid Battle - Den #164 (40% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #24 (20% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #4 (10% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #56 (10% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 596,
+         "how": "Evolve Joltik at Lv 36\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 309,
+         "how": "Breed Manectric\nRoute 4 Overworld Encounter (30% Lv 14-16)\nRolling Fields Random Encounter (35% Lv 7-9 Thunder)\nRolling Fields East Overworld Encounter (60% Lv 7-10 Thunder)\nRolling Fields West Overworld Encounter (25% Lv 7-10 Thunder)\nDappled Grove Overworld Encounter (25% Lv 13-15 Thunder)\nWatchtower Ruins Random Encounter (40% Lv 11-14 Thunder)\nEast Lake Axewell Random Encounter (30% Lv 8-12 Thunder)\nEast Lake Axewell Overworld Encounter (60% Lv 10-15 Thunder)\nWest Lake Axewell Random Encounter (40% Lv 7-11 Thunder)\nWest Lake Axewell Overworld Encounter (10% Lv 8-14 Thunder)\nSouth Lake Miloch Random Encounter (40% Lv 11-13 Thunder)\n1 Star Max Raid Battle - Den #24 (35% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #57 (35% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 310,
+         "how": "Evolve Electrike at Lv 26\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 37,
+         "how": "Route 3 Overworld Encounter (15% Lv 10-14)\nRolling Fields Random Encounter (20% Lv 7-9 Sun)\nRolling Fields East Overworld Encounter (60% Lv 7-10 Sun)\nRolling Fields West Overworld Encounter (25% Lv 7-10 Sun)\nDappled Grove Random Encounter (40% Lv 11-15 Sun)\nDappled Grove Overworld Encounter (2% Lv 13-15 Sun)\nWatchtower Ruins Random Encounter (20% Lv 11-14 Sun)\nEast Lake Axewell Random Encounter (30% Lv 8-12 Sun)\nEast Lake Axewell Overworld Encounter (25% Lv 10-15 Sun)\nWest Lake Axewell Random Encounter (40% Lv 7-11 Sun)\nWest Lake Axewell Overworld Encounter (35% Lv 8-14 Sun)\nSouth Lake Miloch Random Encounter (30% Lv 11-13 Sun)\nSouth Lake Miloch Central/North Overworld Encounter (15% Lv 14-16 Sun)\nSouth Lake Miloch South Overworld Encounter (25% Lv 14-16 Sun)\n(Alolan) Gift - Fields of Honor for finding 20 Diglett (Lv 5)\n1 Star Max Raid Battle - Den #19 (45% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #18, #20 (35% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #71 (45% Lv 15-20 Purple Beam)\n1 Star Max Raid Battle - Den #53, #54, #80 (35% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 38,
+         "how": "Evolve Kantonian Vulpix with a Fire Stone\nEvolve Alolan Vulpix with an Ice Stone",
+         "note": "All evolution stones can be obtained from the digging duo in the Wild Area"
+        },
+        {
+         "id": 582,
+         "how": "Breed Vanillish/Vanilluxe\nRolling Fields East Overworld Encounter (60% Lv 7-10 Snow)\nRolling Fields West Overworld Encounter (25% Lv 7-10 Snow)\nDappled Grove Random Encounter (35% Lv 11-15 Snow)\nWest Lake Axewell Random Encounter (40% Lv 7-11 Snow)\nWest Lake Axewell Overworld Encounter (10% Lv 8-14 Snow)\nSouth Lake Miloch Random Encounter (30% Lv 11-13 Snow)\nSouth Lake Miloch Overworld Encounter (45% Lv 14-16 Snow)\n1 Star Max Raid Battle - Den #21 (35% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #55, #73 (35% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 583,
+         "how": "Evolve Vanillite at Lv 35\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 584,
+         "how": "Evolve Vanillish at Lv 47"
+        },
+        {
+         "id": 220,
+         "how": "Breed Piloswine/Mamoswine\nRolling Fields Random Encounter (35% Lv 7-9 Snow)\n1 Star Max Raid Battle - Den #21, #22 (35% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #17 (10% Lv 15-20 Red Beam)"
+        },
+        {
+         "id": 221,
+         "how": "Evolve Swinub at Lv 33\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 473,
+         "how": "Evolve Piloswine by level up whilst knowing Ancient Power",
+         "note": "Requires the move re-learner at any Pokemon Center"
+        },
+        {
+         "id": 225,
+         "how": "Dappled Grove Overworld Encounter (60% Lv 13-15 Snow)\nWest Lake Axewell Random Encounter (10% Lv 7-11 Snow)"
+        },
+        {
+         "id": 361,
+         "how": "Breed Glalie/Froslass\nDappled Grove Random Encounter (20% Lv 11-15 Snow)\nWatchtower Ruins Random Encounter (40% Lv 11-14 Snow)\nEast Lake Axewell Random Encounter (45% Lv 8-12 Snow)\nEast Lake Axewell Overworld Encounter (5% Lv 10-15 Snow)\nWest Lake Axewell Random Encounter (30% Lv 7-11 Snow)\nWest Lake Axewell Overworld Encounter (60% Lv 8-14 Snow)\nSouth Lake Miloch Random Encounter (40% Lv 11-13 Snow)\nNorth Lake Miloch Random Encounter (40% Lv 14-16 Snow)\n1 Star Max Raid Battle - Den #23 (35% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #169 (60% Lv 15-20 Purple Beam)",
+         "note": "Catch/breed two for a branched evolution, one specifically being female"
+        },
+        {
+         "id": 362,
+         "how": "Evolve Snorunt at Lv 42\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 478,
+         "how": "Evolve a female Snorunt with a Dawn Stone\nDynamax Adventures (Lv 65)",
+         "note": "All evolution stones can be obtained from the digging duo in the Wild Area"
+        },
+        {
+         "id": 343,
+         "how": "Breed Claydol\nRolling Fields Random Encounter (40% Lv 7-9 Sun)\nDappled Grove Overworld Encounter (60% Lv 13-15 Sun)\nWest Lake Axewell Random Encounter (30% Lv 7-11 Sun)\nSouth Lake Miloch Random Encounter (40% Lv 11-13 Sun)\nNorth Lake Miloch Random Encounter (20% Lv 14-16 Sun)\n1 Star Max Raid Battle - Den #178 (40% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #14 (10% Lv 15-20 Red Beam)"
+        },
+        {
+         "id": 344,
+         "how": "Evolve Baltoy at Lv 36\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 749,
+         "how": "Breed Mudsdale\nRoute 3 Random Encounter (15% Lv 8-13)\nRolling Fields Random Encounter (35% Lv 7-9 Sun)\nDappled Grove Random Encounter (35% Lv 11-15 Sun)\nEast Lake Axewell Random Encounter (40% Lv 8-12 Sun)\nEast Lake Axewell Overworld Encounter (60% Lv 10-15 Sun)\nSouth Lake Miloch Overworld Encounter (10% Lv 14-16 Sun)\nNorth Lake Miloch Random Encounter (40% Lv 14-16 Sun)\n1 Star Max Raid Battle - Den #16 (35% Lv 15-20 Red Beam)"
+        },
+        {
+         "id": 750,
+         "how": "Evolve Mudbray at Lv 30\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 557,
+         "how": "West Lake Axewell Overworld Encounter (40% Lv 8-14 Sun)\nCourageous Cavern Overworld Encounter (5% Lv 13-18 All Weather)\nLoop Lagoon Overworld Encounter (5% Lv 16-20+ All Weather)\n1 Star Max Raid Battle - Den #109 (40% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #15 (20% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #3 (10% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #51, #83 (35% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 558,
+         "how": "Evolve Dwebble at Lv 34"
+        },
+        {
+         "id": 622,
+         "how": "Breed Golurk\nWatchtower Ruins Random Encounter (40% Lv 11-14 Clear, Sun)\n1 Star Max Raid Battle - Den #172 (40% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #52, #93 (10% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 623,
+         "how": "Evolve Golett at Lv 43\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 517,
+         "how": "Breed Musharna\n1 Star Max Raid Battle - Den #2 (30% Lv 15-20 Red Beam)"
+        },
+        {
+         "id": 518,
+         "how": "Evolve Munna with a Moon Stone\nDynamax Adventures (Lv 65)",
+         "note": "All evolution stones can be obtained from the digging duo in the Wild Area"
+        },
+        {
+         "id": 177,
+         "how": "Breed Xatu\n1 Star Max Raid Battle - Den #13, #14, #31 (20% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #32 (10% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #61, #89 (35% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 178,
+         "how": "Evolve Natu at Lv 25\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 759,
+         "how": "Breed Bewear\nDappled Grove Random Encounter (40% Lv 11-15 Cloud)\nEast Lake Axewell Random Encounter (5% Lv 8-12 All Weather)\nEast Lake Axewell Overworld Encounter (50% Lv 10-15 Clear, Cloud)\nEast Lake Axewell Overworld Encounter (35% Lv 10-15 Rain)\nEast Lake Axewell Overworld Encounter (25% Lv 10-15 Thunder, Snow)\nEast Lake Axewell Overworld Encounter (10% Lv 10-15 Sun)\nNorth Lake Miloch Random Encounter (30% Lv 14-16 Clear)\nNorth Lake Miloch Random Encounter (20% Lv 14-16 Cloud)\nNorth Lake Miloch Random Encounter (10% Lv 14-16 Rain, Thunder, Snow, Sun)\n1 Star Max Raid Battle - Den #10 (35% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #100 (40% Lv 15-20 Purple Beam)\n1 Star Max Raid Battle - Den #81 (20% Lv 15-20 Purple Beam)\n1 Star Max Raid Battle - Den #48 (10% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 760,
+         "how": "Evolve Stufful at Lv 27\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 459,
+         "how": "Breed Abomasnow\nDappled Grove Random Encounter (40% Lv 11-15 Snow)\nWatchtower Ruins Random Encounter (20% Lv 11-14 Snow)\nEast Lake Axewell Random Encounter (30% Lv 8-12 Snow)\nEast Lake Axewell Overworld Encounter (60% Lv 10-15 Snow)\nSouth Lake Miloch Overworld Encounter (15% Lv 14-16 Snow)\nSouth Lake Miloch Overworld Encounter (25% Lv 14-16 Snow)\nNorth Lake Miloch Random Encounter (30% Lv 14-16 Snow)\n1 Star Max Raid Battle - Den #21 (20% Lv 15-20 Red Beam)"
+        },
+        {
+         "id": 460,
+         "how": "Evolve Snover at Lv 40\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 98,
+         "how": "Breed Kingler\nWest Lake Axewell Random Encounter (40% Lv 7-11 Cloud)\nWest Lake Axewell Random Encounter (30% Lv 7-11 Clear)\nWest Lake Axewell Random Encounter (20% Lv 7-11 Rain, Thunder)\nWest Lake Axewell Overworld Encounter (10% Lv 8-14 Clear, Rain)\nSouth Lake Miloch Overworld Encounter (30% Lv 14-16 Clear, Thunder)\nSouth Lake Miloch Overworld Encounter (10% Lv 14-16 Cloud, Rain, Snow)\nFields of Honor Random Encounter (15% Lv 13-18 Rain, Thunder)\nFields of Honor Overworld Encounter (20% Lv 10-15 Rain, Thunder)\nLoop Lagoon Random Encounter (15% Lv 19-20+ Rain, Thunder)\nLoop Lagoon Overworld Encounter (20% Lv 16-20+ Rain, Thunder)\n1 Star Max Raid Battle - Den #137 (40% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #91 (25% Lv 15-20 Purple Beam)\n1 Star Max Raid Battle - Den #78 (10% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 99,
+         "how": "Evolve Krabby at Lv 28\nFields of Honor Wanderer (Lv 20 Clear, Cloud, Rain, Thunder, Sun)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 194,
+         "how": "Breed Quagsire\nWest Lake Axewell Random Encounter (40% Lv 7-11 Clear, Rain)\nWest Lake Axewell Random Encounter (30% Lv 7-11 Cloud)\nWest Lake Axewell Overworld Encounter (50% Lv 8-14 Rain, Thunder)\nWest Lake Axewell Overworld Encounter (25% Lv 8-14 Clear)\nSoothing Wetlands Overworld Encounter (16% Lv 10-15 All Weather)\nSoothing Wetlands Puddles (50% Lv 10-15)\n1 Star Max Raid Battle - Den #133 (40% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #9 (35% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #52, #93 (35% Lv 15-20 Purple Beam)\n1 Star Max Raid Battle - Den #75 (20% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 195,
+         "how": "Evolve Wooper at Lv 20\nWest Lake Axewell Wanderer (Lv 15 Clear, Cloud, Rain, Thunder)\nSoothing Wetlands Wanderer (Lv 20 Clear, Cloud, Rain, Sun, Fog)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 341,
+         "how": "Breed Crawdaunt\nSouth Lake Miloch Random Encounter (40% Lv 11-13 Cloud)\nSouth Lake Miloch Random Encounter (30% Lv 11-13 Rain)\nSouth Lake Miloch Random Encounter (20% Lv 11-13 Thunder, Snow)\nSouth Lake Miloch Random Encounter (10% Lv 11-13 Clear)\nSouth Lake Miloch Overworld Encounter (30% Lv 14-16 Clear, Thunder)\nSouth Lake Miloch Overworld Encounter (10% Lv 14-16 Cloud, Rain, Snow)\nSoothing Wetlands Random Encounter (15% Lv 13-18 Rain, Thunder)\nSoothing Wetlands Overworld Encounter (20% Lv 10-15 Rain, Thunder)\nForest of Focus Random Encounter (15% Lv 13-18 Rain, Thunder)\nForest of Focus Overworld Encounter (20% Lv 10-15 Rain)\nForest of Focus Overworld Encounter (20% Lv 10-15 Thunder)\n1 Star Max Raid Battle - Den #9 (10% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #134 (60% Lv 15-20 Purple Beam)\n1 Star Max Raid Battle - Den #91 (40% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 342,
+         "how": "Evolve Corphish at Lv 30\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 290,
+         "how": "Breed Ninjask\nSouth Lake Miloch Random Encounter (10% Lv 11-13 Sun)\n1 Star Max Raid Battle - Den #4, #16 (20% Lv 15-20 Red Beam)"
+        },
+        {
+         "id": 291,
+         "how": "Evolve Nincada at Lv 20\nRolling Fields Wanderer (Lv 15 All Weather)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 292,
+         "how": "Evolve Nincada at Lv 20 with a spare slot in the party and a pokeball in the bag"
+        },
+        {
+         "id": 236,
+         "how": "Breed Hitmonlee/Hitmonchan/Hitmontop\nRoute 3 Overworld Encounter (2% Lv 10-14)\nRolling Fields Overworld Encounter (28% Lv 7-10 Cloud)\nRolling Fields Overworld Encounter (5% Lv 7-10 Clear, Rain, Thunder, Snow, Sun)\nDappled Grove Overworld Encounter (2% Lv 13-15 Cloud)\nWest Lake Axewell Random Encounter (5% Lv 7-11 Cloud)\nSouth Lake Miloch Random Encounter (10% Lv 11-13 Cloud)\nSouth Lake Miloch Overworld Encounter (5% Lv 14-16 All Weather)\n1 Star Max Raid Battle - Den #1, #10 (35% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #173 (40% Lv 15-20 Purple Beam)",
+         "note": "Multiple required for a branch evolution"
+        },
+        {
+         "id": 106,
+         "how": "Evolve Tyrogue at Lv 20 with Attack higher than Defense\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 107,
+         "how": "Evolve Tyrogue at Lv 20 with Defense higher than Attack\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 237,
+         "how": "Evolve Tyrogue at Lv 20 with equal Attack and Defense\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 674,
+         "how": "Breed Pangoro\nRoute 3 Random Encounter (20% Lv 8-13)\nRolling Fields West Overworld Encounter (60% Lv 7-10 All Weather)\nEast Lake Axewell Overworld Encounter (35% Lv 10-15 Cloud)\nEast Lake Axewell Overworld Encounter (10% Lv 10-15 Snow)\nEast Lake Axewell Overworld Encounter (5% Lv 10-15 Thunder, Sun)\nWest Lake Axewell Random Encounter (25% Lv 7-11 Cloud)\nWest Lake Axewell Random Encounter (10% Lv 7-11 Sun)\n1 Star Max Raid Battle - Den #10 (10% Lv 15-20 Red Beam)"
+        },
+        {
+         "id": 675,
+         "how": "Evolve Pancham at Lv 32 with a Dark type in the party\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 599,
+         "how": "Breed Klang/Klinklang\nRoute 3 Random Encounter (9% Lv 8-13)\n1 Star Max Raid Battle - Den #11, #12 (35% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #45, #84 (10% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 600,
+         "how": "Evolve Klink at Lv 38\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 601,
+         "how": "Evolve Klang at Lv 49\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 415,
+         "how": "Breed Vespiquen\nRolling Fields East Overworld Encounter (60% Lv 7-10 Clear)\nRolling Fields West Overworld Encounter (25% Lv 7-10 Clear)\n1 Star Max Raid Battle - Den #5 (35% Lv 15-20 Red Beam)"
+        },
+        {
+         "id": 416,
+         "how": "Evolve a female Combee at Lv 21\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 436,
+         "how": "Breed Bronzong\n1 Star Max Raid Battle - Den #12 (35% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #11 (20% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #45, #49, #68, #84, #85 (35% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 437,
+         "how": "Evolve Bronzor at Lv 33\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 280,
+         "how": "Rolling Fields Overworld Encounter (2% Lv 7-10 Cloud)\nFields of Honor Random Encounter (15% Lv 13-18 Fog)\nFields of Honor Overworld Encounter (20% Lv 10-15 Fog)\n1 Star Max Raid Battle - Den #2 (35% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #34 (10% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #50 (35% Lv 15-20 Purple Beam)\n1 Star Max Raid Battle - Den #62, #82, #87 (10% Lv 15-20 Purple Beam)",
+         "note": "Catch/breed a spare for a branched evolution, one specifically being male"
+        },
+        {
+         "id": 281,
+         "how": "Evolve Ralts at Lv 20"
+        },
+        {
+         "id": 282,
+         "how": "Evolve Kirlia at Lv 30"
+        },
+        {
+         "id": 475,
+         "how": "Evolve a male Kirlia with a Dawn Stone",
+         "note": "All evolution stones can be obtained from the digging duo in the Wild Area"
+        },
+        {
+         "id": 425,
+         "how": "Breed Drifblim\nWatchtower Ruins Random Encounter (30% Lv 11-14 Clear)\nWatchtower Ruins Random Encounter (10% Lv 11-14 Snow, Sun)\nSouth Lake Miloch Flying Encounter (15% Lv 14-16)\nLoop Lagoon Random Encounter (15% Lv 19-20+ Fog)\nLoop Lagoon Overworld Encounter (20% Lv 16-20+ Fog)\n1 Star Max Raid Battle - Den #6 (20% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #47 (10% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 426,
+         "how": "Evolve Drifloon at Lv 28\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 829,
+         "how": "Breed Eldegoss\nRoute 3 Overworld Encounter (30% Lv 10-14)\n1 Star Max Raid Battle - Den #166 (60% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #27 (35% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #58, #59, #70, #79 (20% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 830,
+         "how": "Evolve Gossifleur at Lv 20\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 420,
+         "how": "Breed Cherrim\nBerry Tree - Route 3 (20% Lv 8-13)\nBerry Tree - Rolling Fields (20% Lv 7-10)\nBerry Tree - Dappled Grove (30% Lv 11-15)\nBerry Tree - Watchtower Ruins (50% Lv 11-14)\nBerry Tree - North Lake Miloch (50% Lv 14-16)\n1 Star Max Raid Battle - Den #59, #70 (35% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 421,
+         "how": "Evolve Cherubi at Lv 25\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 434,
+         "how": "Breed Skuntank\nRoute 3 Overworld Encounter (10% Lv 10-14)\nDappled Grove Random Encounter (35% Lv 11-15 Cloud)\nSouth Lake Miloch Overworld Encounter (35% Lv 14-16 Cloud, Thunder)\nSouth Lake Miloch Overworld Encounter (25% Lv 14-16 Rain)\nSouth Lake Miloch Overworld Encounter (15% Lv 14-16 Clear)\nSouth Lake Miloch Overworld Encounter (25% Lv 14-16 Clear, Cloud)\nSouth Lake Miloch Overworld Encounter (5% Lv 14-16 Sun)\nNorth Lake Miloch Random Encounter (40% Lv 14-16 Clear, Cloud)\nNorth Lake Miloch Random Encounter (30% Lv 14-16 Sun)\nNorth Lake Miloch Random Encounter (20% Lv 14-16 Rain, Thunder, Snow)\n1 Star Max Raid Battle - Den #29, #35 (35% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #60, #86 (35% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 435,
+         "how": "Evolve Stunky at Lv 34\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 535,
+         "how": "Breed Palpitoad/Seismitoad\nDappled Grove Random Encounter (40% Lv 11-15 Rain)\nDappled Grove Overworld Encounter (60% Lv 13-15 Rain, Thunder)\nWatchtower Ruins Random Encounter (30% Lv 11-14 Rain)\nWest Lake Axewell Random Encounter (30% Lv 7-11 Rain, Thunder)\nWest Lake Axewell Overworld Encounter (60% Lv 8-14 Clear)\nWest Lake Axewell Overworld Encounter (25% Lv 8-14 Cloud, Snow)\nWest Lake Axewell Overworld Encounter (5% Lv 8-14 Rain, Thunder)\nSouth Lake Miloch Random Encounter (40% Lv 11-13 Rain)\nSouth Lake Miloch Random Encounter (20% Lv 11-13 Clear)\nSouth Lake Miloch Overworld Encounter (45% Lv 14-16 Rain)\nSouth Lake Miloch Overworld Encounter (28% Lv 14-16 Thunder)\nNorth Lake Miloch Random Encounter (40% Lv 14-16 Rain)\n1 Star Max Raid Battle - Den #9 (20% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #136 (40% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 536,
+         "how": "Evolve Tympole at Lv 25\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 537,
+         "how": "Evolve Palpitoad at Lv 36\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 355,
+         "how": "Breed Dusclops\nWatchtower Ruins Random Encounter (40% Lv 11-14 Cloud, Rain)\nWatchtower Ruins Random Encounter (30% Lv 11-14 Snow, Sun)\nWatchtower Ruins Random Encounter (20% Lv 11-14 Thunder)\n1 Star Max Raid Battle - Den #6 (30% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #43 (10% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 356,
+         "how": "Evolve Duskull at Lv 37\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 66,
+         "how": "Breed Machoke\nRoute 2 Random Encounter (20% Lv 8-13)\nWatchtower Ruins Random Encounter (30% Lv 11-14 Cloud)\nSouth Lake Miloch Random Encounter (40% Lv 11-13 Clear)\nSouth Lake Miloch Random Encounter (20% Lv 11-13 Cloud, Rain)\nSouth Lake Miloch Random Encounter (10% Lv 11-13 Thunder, Snow)\nSouth Lake Miloch Central/North Overworld Encounter (80% Lv 14-16 Clear, Snow, Sun)\nSouth Lake Miloch Central/NorthOverworld Encounter (70% Lv 14-16 Rain)\nSouth Lake Miloch Central/North Overworld Encounter (60% Lv 14-16 Cloud, Thunder)\nSouth Lake Miloch South Overworld Encounter (60% Lv 14-16 Sun)\nSouth Lake Miloch South Overworld Encounter (50% Lv 14-16 Cloud)\nSouth Lake Miloch Overworld Encounter (10% Lv 14-16 Clear, Rain, Snow)\nNorth Lake Miloch Random Encounter (30% Lv 14-16 Cloud)\n1 Star Max Raid Battle - Den #1 (35% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #48, #81 (35% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 67,
+         "how": "Evolve Machop at Lv 28\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 92,
+         "how": "Breed Haunter\nWatchtower Ruins Random Encounter (10% Lv 11-14 Cloud)\nNorth Lake Miloch Random Encounter (10% Lv 14-16 Cloud)\n1 Star Max Raid Battle - Den #6, #30 (35% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #43 (35% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 93,
+         "how": "Evolve Gastly at Lv 25\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 129,
+         "how": "Fishing - Route 2 (80% Lv 4-6)\nFishing - Motostoke (50% Lv 7-11)\nFishing - Route 4 (70% Lv 13-15)\nFishing - East Lake Axewell (50% Lv 8-12)\nFishing - West Lake Axewell (50% Lv 7-11)\nFishing - South Lake Miloch (50% Lv 11-13)\nSouth Lake Miloch Overworld Encounter (25% Lv 14-16 Rain)\nFishing - North Lake Miloch (58% Lv 14-16)\nFishing - Fields of Honor (50% Lv 13-18)\nFishing - Soothing Wetlands (50% Lv 13-18)\nFishing - Forest of Focus (40% Lv 13-18)\nFishing - Challenge Beach (50% Lv 13-18)\nFishing - Courageous Cavern (50% Lv 16-20+)\nFishing - Loop Lagoon (50% Lv 19-20+)\nFishing - Training Lowlands (50% Lv 16-20+)\n1 Star Max Raid Battle - Den #75 (68% Lv 15-20 Purple Beam)\n1 Star Max Raid Battle - Den #78 (35% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 130,
+         "how": "Evolve Magikarp at Lv 20"
+        },
+        {
+         "id": 118,
+         "how": "Breed Seaking\nFishing - Route 4 (10% Lv 13-15)\nFishing - East Lake Axewell (25% Lv 8-12)\nFishing - West Lake Axewell (35% Lv 7-11)\nFishing - Forest of Focus (40% Lv 13-18)"
+        },
+        {
+         "id": 119,
+         "how": "Evolve Goldeen at Lv 33\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 223,
+         "how": "Breed Octillery\nFishing - West Lake Axewell (10% Lv 7-11)\nFishing - South Lake Miloch (40% Lv 11-13)\nFishing - Fields of Honor (40% Lv 13-18)"
+        },
+        {
+         "id": 224,
+         "how": "Evolve Remoraid at Lv 25\nFishing - Fields of Honor (10% Lv 13-18)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 90,
+         "how": "Breed Cloyster\nFishing - East Lake Axewell (20% Lv 8-12)\nFishing - Courageous Cavern (40% Lv 16-20+)\nFishing - Loop Lagoon (40% Lv 19-20+)\n1 Star Max Raid Battle - Den #138 (60% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 91,
+         "how": "Evolve Shellder with a Water Stone\nFishing - Courageous Cavern (10% Lv 16-20+)\nFishing - Loop Lagoon (10% Lv 19-20+)",
+         "note": "All evolution stones can be obtained from the digging duo in the Wild Area"
+        },
+        {
+         "id": 349,
+         "how": "1 Star Max Raid Battle - Den #162 (40% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #163 (60% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 550,
+         "how": "Fishing - North Lake Miloch (2% Lv 14-16)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 746,
+         "how": "Fishing - East Lake Axewell (5% Lv 8-12)\nFishing - West Lake Axewell (5% Lv 7-11)\nFishing - Challenge Beach (40% Lv 13-18)"
+        },
+        {
+         "id": 771,
+         "how": "Fishing - South Lake Miloch (1% Lv 11-13)\nSouth Lake Miloch Overworld Encounter (2% Lv 14-16 Thunder)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 568,
+         "how": "Breed Garbodor\nRoute 3 Overworld Encounter (5% Lv 10-14)\nRoute 3 (West) Overworld Encounter (1% Lv 10-13)\n1 Star Max Raid Battle - Den #29 (35% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #175 (40% Lv 15-20 Purple Beam)\n1 Star Max Raid Battle - Den #60, #86 (35% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 569,
+         "how": "Evolve Trubbish at Lv 36\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 850,
+         "how": "Breed Centiskorch\nRoute 3 Random Encounter (1% Lv 8-13)\n1 Star Max Raid Battle - Den #160 (40% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #18, #20 (35% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #53, #54, #71, #80 (35% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 851,
+         "how": "Evolve Sizzlipede at Lv 28\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 837,
+         "how": "Breed Carkol/Coalossal\nRoute 3 (West) Overworld Encounter (99% Lv 10-13)\nGalar Mine Overworld Encounter (35% Lv 11-14)\n1 Star Max Raid Battle - Den #180 (60% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #15 (35% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #5, #83 (20% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 838,
+         "how": "Evolve Rolycoly at Lv 18\nGalar Mine Wanderer (Lv 18)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 839,
+         "how": "Evolve Carkol at Lv 34\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 50,
+         "how": "Breed Dugtrio\nGalar Mine Overworld Encounter (10% Lv 11-14)\nRoute 4 Wanderer (Lv 17)\nRolling Fields Dirt Encounter (80% Lv 8-10 Clear, Rain, Thunder, Snow)\nRolling Fields Dirt Encounter (20% Lv 8-10 Cloud, Sun)\n1 Star Max Raid Battle - Den #16 (35% Lv 15-20 Red Beam)"
+        },
+        {
+         "id": 51,
+         "how": "Evolve Diglett at Lv 26\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 529,
+         "how": "Galar Mine Overworld Encounter (10% Lv 11-14)\n1 Star Max Raid Battle - Den #16 (10% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #150 (40% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 530,
+         "how": "Evolve Drilbur at Lv 31"
+        },
+        {
+         "id": 524,
+         "how": "Breed Boldore\nGalar Mine Overworld Encounter (5% Lv 11-14)\nRolling Fields Dirt Encounter (20% Lv 8-10 Clear, Rain, Thunder, Snow)\nRolling Fields Dirt Encounter (80% Lv 8-10 Cloud, Sun)\nChallenge Road Random Encounter (30% Lv 19-20+ All Weather)\nChallenge Road Overworld Encounter (56% Lv 16-20+ Clear, Fog)\nChallenge Road Overworld Encounter (36% Lv 16-20+ Cloud, Rain, Thunder, Sun, Sand)\n1 Star Max Raid Battle - Den #115 (60% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #3, #15 (35% Lv 15-20 Red Beam)"
+        },
+        {
+         "id": 525,
+         "how": "Evolve Roggenrola at Lv 25\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 532,
+         "how": "Breed Gurdurr\nGalar Mine Overworld Encounter (25% Lv 11-14)\n1 Star Max Raid Battle - Den #172 (60% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #1 (20% Lv 15-20 Red Beam)"
+        },
+        {
+         "id": 533,
+         "how": "Evolve Timburr at Lv 25\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 527,
+         "how": "Breed Swoobat\nGalar Mine Overworld Encounter (15% Lv 11-14)\nGalar Mine Wanderer (Lv 16) - Over the bridge\nBrawler's Cave Overworld Encounter (16% Lv 13-18 All Weather)\nCourageous Cavern Overworld Encounter (16% Lv 13-18 All Weather)\n1 Star Max Raid Battle - Den #107 (40% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #177 (40% Lv 15-20 Purple Beam)\n1 Star Max Raid Battle - Den #50, #68 (10% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 528,
+         "how": "Evolve Woobat with high happiness/friendship (160+)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 714,
+         "how": "1 Star Max Raid Battle - Den #37 (45% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #176 (40% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #32 (35% Lv 15-20 Red Beam)"
+        },
+        {
+         "id": 715,
+         "how": "Evolve Noibat at Lv 48"
+        },
+        {
+         "id": 95,
+         "how": "East Lake Axewell Random Encounter (10% Lv 8-12 Sun)"
+        },
+        {
+         "id": 846,
+         "how": "Breed Barraskewda\nFishing - Route 2 (5% Lv 4-6)\nFishing - Forest of Focus (20% Lv 13-18)\n1 Star Max Raid Battle - Den #136 (60% Lv 15-20 Purple Beam)\n1 Star Max Raid Battle - Den #78 (35% Lv 15-20 Purple Beam)\n1 Star Max Raid Battle - Den #91 (25% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 847,
+         "how": "Evolve Arrokuda at Lv 26\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 52,
+         "how": "Breed Persian/Perrserker\nRoute 4 Random Encounter (35% Lv 13-15)\nRoute 4 Overworld Encounter (23% Lv 14-16)\n(Kantonian) Turffield Stadium - Trade for Galarian Meowth (Lv 18)\n(Alolan) Gift - Fields of Honor for finding 5 Diglett (Lv 5)\n1 Star Max Raid Battle - Den #11 (35% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #189 (40% Lv 15-20 Purple Beam)\n1 Star Max Raid Battle - Den #49, #85 (35% Lv 15-20 Purple Beam)",
+         "note": "Catch a spare for a trade"
+        },
+        {
+         "id": 863,
+         "how": "Evolve Galarian Meowth at Lv 28\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 53,
+         "how": "Evolve Kantonian Meowth at Lv 28\nEvolve Alolan Meowth with high happiness/friendship (160+)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 868,
+         "how": "Breed Alcremie\nRoute 4 Random Encounter (20% Lv 13-15)\n1 Star Max Raid Battle - Den #34 (35% Lv 15-20 Red Beam)"
+        },
+        {
+         "id": 869,
+         "how": "Spin on the spot with Milcery in the party whilst it holds a Sweet item\nDynamax Adventures (Lv 65)",
+         "note": "You will need to defeat the Battle Cafe in Motostoke and hope to get a Sweet as one of the random daily rewards or use the Cram-o-matic at the Master Dojo. Refer to a guide if you are looking for a specific Acremie form!"
+        },
+        {
+         "id": 742,
+         "how": "Breed Ribombee\nRoute 4 Random Encounter (5% Lv 13-15)\n1 Star Max Raid Battle - Den #5, #33 (20% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #149 (40% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 743,
+         "how": "Evolve Cutiefly at Lv 25\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 597,
+         "how": "Route 4 Random Encounter (1% Lv 13-15)\n1 Star Max Raid Battle - Den #12 (20% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #11 (10% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #49, #58, #79, #85 (10% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 598,
+         "how": "Evolve Ferroseed at Lv 40"
+        },
+        {
+         "id": 710,
+         "how": "Breed Gourgeist\nRoute 4 Overworld Encounter (21% Lv 14-16)\n1 Star Max Raid Battle - Den #28 (50% Lv 15-20 Red Beam)"
+        },
+        {
+         "id": 711,
+         "how": "Dynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 172,
+         "how": "Breed Pikachu/Raichu\nForest of Focus Wanderer (Lv 20 Thunder)\n1 Star Max Raid Battle - Den #24 (35% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #106 (40% Lv 15-20 Purple Beam)\n1 Star Max Raid Battle - Den #57 (35% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 25,
+         "how": "Evolve Pichu with high happiness/friendship (160+)\nRoute 4 Overworld Encounter (5% Lv 14-16)\nFields of Honor Wanderer (Lv 15 Thunder)\nRolling Fields Wanderer (Lv 15 Thunder)\nSoothing Wetlands Wanderer (Lv 15 Thunder)\nForest of Focus Overworld Encounter (5% Lv 10-15 All Weather)\n1 Star Max Raid Battle - Den #56, #72 (20% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 26,
+         "how": "Evolve Pikachu with a Thunder Stone\n(Alolan) Gift - Fields of Honor for finding 40 Diglett (Lv 30)\nDynamax Adventures (Lv 65)",
+         "note": "All evolution stones can be obtained from the digging duo in the Wild Area"
+        },
+        {
+         "id": 133,
+         "how": "Breed an Eeveelution\nRoute 4 Overworld Encounter (1% Lv 14-16)\n1 Star Max Raid Battle - Den #65 (10% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 134,
+         "how": "Evolve Eevee with a Water Stone\nDynamax Adventures (Lv 65)",
+         "note": "All evolution stones can be obtained from the digging duo in the Wild Area"
+        },
+        {
+         "id": 135,
+         "how": "Evolve Eevee with a Thunder Stone\nDynamax Adventures (Lv 65)",
+         "note": "All evolution stones can be obtained from the digging duo in the Wild Area"
+        },
+        {
+         "id": 136,
+         "how": "Evolve Eevee with a Fire Stone\nDynamax Adventures (Lv 65)",
+         "note": "All evolution stones can be obtained from the digging duo in the Wild Area"
+        },
+        {
+         "id": 196,
+         "how": "Evolve Eevee with high happiness/friendship (160+) during the day",
+         "note": "Be sure to remove any known Fairy type moves!"
+        },
+        {
+         "id": 197,
+         "how": "Evolve Eevee with high happiness/friendship (160+) during the day",
+         "note": "Be sure to remove any known Fairy type moves!"
+        },
+        {
+         "id": 470,
+         "how": "Evolve Eevee with a Leaf Stone",
+         "note": "All evolution stones can be obtained from the digging duo in the Wild Area"
+        },
+        {
+         "id": 471,
+         "how": "Evolve Eevee with an Ice Stone",
+         "note": "All evolution stones can be obtained from the digging duo in the Wild Area"
+        },
+        {
+         "id": 700,
+         "how": "Evolve Eevee with high happiness/friendship (160+) whilst knowing a Fairy type move"
+        },
+        {
+         "id": 840,
+         "how": "Berry Tree - Fields of Honor (30% Lv 13-18)\nBerry Tree - Soothing Wetlands (30% Lv 13-18)\nBerry Tree - Forest of Focus (30% Lv 13-18)\nBerry Tree - Challenge Beach (30% Lv 13-18)\nBerry Tree - Loop Lagoon (30% Lv 19-20+)\nBerry Tree - Training Lowlands (30% Lv 16-20+)\n1 Star Max Raid Battle - Den #27 (10% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #64 (35% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 841,
+         "how": "Evolve Applin with a Tart Apple",
+         "note": "Evolution item is a potential sparkling item in Soothing Wetlands"
+        },
+        {
+         "id": 677,
+         "how": "1 Star Max Raid Battle - Den #2 (20% Lv 15-20 Red Beam)"
+        },
+        {
+         "id": 678,
+         "how": "Evolve Espurr at Lv 25"
+        },
+        {
+         "id": 684,
+         "how": "1 Star Max Raid Battle - Den #33 (10% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #87 (35% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 751,
+         "how": "Breed Araquanid\n1 Star Max Raid Battle - Den #134 (40% Lv 15-20 Purple Beam)\n1 Star Max Raid Battle - Den #90 (20% Lv 15-20 Purple Beam)\n1 Star Max Raid Battle - Den #46, #92 (10% Lv 15-20 Purple Beam)\n1 Star Max Raid Battle - Den #75 (2% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 752,
+         "how": "Evolve Dewpider at Lv 22\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 360,
+         "how": "1 Star Max Raid Battle - Den #14 (35% Lv 15-20 Red Beam)"
+        },
+        {
+         "id": 202,
+         "how": "Evolve Wynaut at Lv 15"
+        },
+        {
+         "id": 83,
+         "how": "1 Star Max Raid Battle - Den #81 (10% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 865,
+         "how": "Evolve Galarian Farfetch'd by level up after landing three critical hits in one battle"
+        },
+        {
+         "id": 170,
+         "how": "Breed Lanturn\n1 Star Max Raid Battle - Den #24, #25 (10% Lv 15-20 Red Beam)"
+        },
+        {
+         "id": 171,
+         "how": "Evolve Chinchou at Lv 27\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 559,
+         "how": "Soothing Wetlands Wanderer (Lv 20 Cloud)\nChallenge Road Overworld Encounter (10% Lv 16-20+ Sand)\nPotbottom Desert Overworld Encounter (10% Lv 19-20+ Sand)\n1 Star Max Raid Battle - Den #1 (10% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #124 (40% Lv 15-20 Purple Beam)\n1 Star Max Raid Battle - Den #48, #63, #88 (20% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 560,
+         "how": "Evolve Scraggy at Lv 39"
+        },
+        {
+         "id": 618,
+         "how": "Dynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 339,
+         "how": "Breed Whiscash\nFishing - Motostoke (10% Lv 7-11)\nFishing - South Lake Miloch (9% Lv 11-13)\nFishing - North Lake Miloch (40% Lv 14-16)\nFishing - Soothing Wetlands (40% Lv 13-18)\n1 Star Max Raid Battle - Den #52, #93 (35% Lv 15-20 Purple Beam)\n1 Star Max Raid Battle - Den #75 (10% Lv 15-20 Purple Beam)",
+         "note": "Only found in one fishing spot in Motostoke via stairs near the Budew Drop Inn"
+        },
+        {
+         "id": 340,
+         "how": "Evolve Barboach at Lv 30\nFishing - Soothing Wetlands (10% Lv 13-18)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 422,
+         "how": "Breed Gastrodon"
+        },
+        {
+         "id": 423,
+         "how": "Dynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 767,
+         "how": "Courageous Cavern Overworld Encounter (16% Lv 13-18 All Weather)\n1 Star Max Raid Battle - Den #46, #90, #92 (35% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 768,
+         "how": "Evolve Wimpod at Lv 30"
+        },
+        {
+         "id": 688,
+         "how": "Breed Barbaracle\n1 Star Max Raid Battle - Den #3 (20% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #15 (10% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #138 (40% Lv 15-20 Purple Beam)\n1 Star Max Raid Battle - Den #51, #83 (10% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 689,
+         "how": "Evolve Binacle at Lv 39\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 859,
+         "how": "Breed Grimmsnarl\n1 Star Max Raid Battle - Den #186 (40% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #34 (20% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #36 (10% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #187 (60% Lv 15-20 Purple Beam)\n1 Star Max Raid Battle - Den #62, #82, #87 (20% Lv 15-20 Purple Beam)\n1 Star Max Raid Battle - Den #88 (10% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 860,
+         "how": "Evolve Impidimp at Lv 32"
+        },
+        {
+         "id": 861,
+         "how": "Evolve Morgrem at Lv 42\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 856,
+         "how": "Breed Hatterene\n1 Star Max Raid Battle - Den #13 (10% Lv 15-20 Red Beam)"
+        },
+        {
+         "id": 857,
+         "how": "Evolve Hatenna at Lv 32"
+        },
+        {
+         "id": 858,
+         "how": "Evolve Hattrem at Lv 42\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 757,
+         "how": "Breed Salazzle\nChallenge Road Overworld Encounter (16% Lv 16-20+ All Weather)\n1 Star Max Raid Battle - Den #113 (40% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #19 (35% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #18, #20 (20% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #54, #80 (10% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 758,
+         "how": "Evolve a female Salandit at Lv 33\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 624,
+         "how": "Breed Bisharp\nSoothing Wetlands Random Encounter (15% Lv 13-18 Cloud)\nSoothing Wetlands Overworld Encounter (20% Lv 10-15 Cloud)\nForest of Focus Random Encounter (15% Lv 13-18 Cloud)\nForest of Focus Overworld Encounter (20% Lv 10-15 Cloud)\nChallenge Road Random Encounter (15% Lv 19-20+ Cloud)\nChallenge Road Overworld Encounter (10% Lv 16-20+ Cloud)\nPotbottom Desert Overworld Encounter (10% Lv 19-20+ Cloud)\n1 Star Max Raid Battle - Den #121 (40% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #12 (10% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #45, #49, #84, #85 (20% Lv 15-20 Purple Beam)\n1 Star Max Raid Battle - Den #69 (10% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 625,
+         "how": "Evolve Pawniard at Lv 52\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 109,
+         "how": "Breed Weezing\n1 Star Max Raid Battle - Den #60, #86 (10% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 110,
+         "how": "Evolve Koffing at Lv 35\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 438,
+         "how": "1 Star Max Raid Battle - Den #3 (35% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den # (40% Lv 15-20 Purple Beam)\n1 Star Max Raid Battle - Den #51 (35% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 185,
+         "how": "Evolve Bonsly by level up whilst knowing Mimic\nDynamax Adventures (Lv 65)",
+         "note": "Learns the move at Lv 16"
+        },
+        {
+         "id": 173,
+         "how": "Breed Clefairy/Clefable\n1 Star Max Raid Battle - Den #190 (60% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #33 (35% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #126 (60% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 35,
+         "how": "Evolve Cleffa with high happiness/friendship (160+)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 36,
+         "how": "Evolve Clefairy with a Moon Stone\nDynamax Adventures (Lv 65)",
+         "note": "All evolution stones can be obtained from the digging duo in the Wild Area"
+        },
+        {
+         "id": 175,
+         "how": "Breed Togetic/Togekiss\n1 Star Max Raid Battle - Den #33 (35% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #62, #82, #87 (35% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 176,
+         "how": "Evolve Togepi with high happiness/friendship (160+)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 468,
+         "how": "Evolve Togetic with a Shiny Stone",
+         "note": "All evolution stones can be obtained from the digging duo in the Wild Area"
+        },
+        {
+         "id": 446,
+         "how": "1 Star Max Raid Battle - Den #40 (10% Lv 15-20 Red Beam)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 143,
+         "how": "Evolve Munchlax with high happiness/friendship (160+)"
+        },
+        {
+         "id": 546,
+         "how": "Breed Whimsicott\n1 Star Max Raid Battle - Den #27 (20% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #191 (40% Lv 15-20 Purple Beam)\n1 Star Max Raid Battle - Den #59, #70 (10% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 547,
+         "how": "Evolve Cottonee with a Sun Stone\nDynamax Adventures (Lv 65)",
+         "note": "All evolution stones can be obtained from the digging duo in the Wild Area"
+        },
+        {
+         "id": 111,
+         "how": "Breed Rhydon\nPotbottom Desert Overworld Encounter (32% Lv 19-20+ All Weather)\n1 Star Max Raid Battle - Den #115 (40% Lv 15-20 Red Beam)"
+        },
+        {
+         "id": 112,
+         "how": "Evolve Rhyhorn at Lv 42\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 574,
+         "how": "1 Star Max Raid Battle - Den #2 (10% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #179 (40% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 575,
+         "how": "Evolve Gothita at Lv 32"
+        },
+        {
+         "id": 576,
+         "how": "Evolve Gothorita at Lv 41"
+        },
+        {
+         "id": 588,
+         "how": "Breed Escavalier\nForest of Focus Random Encounter (30% Lv 13-18 All Weather)\n1 Star Max Raid Battle - Den #46, #90, #92 (20% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 589,
+         "how": "Dynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 616,
+         "how": "Breed Accelgor\nSoothing Wetlands Random Encounter (30% Lv 13-18 All Weather)\nForest of Focus Wanderer (Lv 20 Rain, Thunder)"
+        },
+        {
+         "id": 617,
+         "how": "Dynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 605,
+         "how": "Breed Beheeyem\n1 Star Max Raid Battle - Den #2 (5% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #118 (60% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 606,
+         "how": "Evolve Elgyem at Lv 42\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 613,
+         "how": "Breed Beartic\n1 Star Max Raid Battle - Den #22 (35% Lv 15-20 Red Beam)"
+        },
+        {
+         "id": 614,
+         "how": "Evolve Cubchoo at Lv 37\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 627,
+         "how": "Potbottom Desert Overworld Encounter (5% Lv 19-20+ All Weather)\n1 Star Max Raid Battle - Den #31 (10% Lv 15-20 Red Beam)"
+        },
+        {
+         "id": 628,
+         "how": "Evolve Rufflet at Lv 54"
+        },
+        {
+         "id": 451,
+         "how": "Breed Drapion\nSoothing Wetlands Random Encounter (30% Lv 13-18 All Weather)\nSoothing Wetlands Overworld Encounter (56% Lv 10-15 Clear, Sand, Fog)\nSoothing Wetlands Overworld Encounter (36% Lv 10-15 Cloud, Rain, Thunder, Sun)\n1 Star Max Raid Battle - Den #119 (40% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #29, #30 (20% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #60, #86 (20% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 452,
+         "how": "Evolve Skorupi at Lv 40\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 607,
+         "how": "Breed Lampent/Chandelure\n1 Star Max Raid Battle - Den #19 (20% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #18, #20 (10% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #114 (40% Lv 15-20 Purple Beam)\n1 Star Max Raid Battle - Den #53, #54, #71, #80 (20% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 608,
+         "how": "Evolve Litwick at Lv 41\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 609,
+         "how": "Evolve Lampent with a Dusk Stone"
+        },
+        {
+         "id": 686,
+         "how": "Breed Malamar\nFields of Honor Random Encounter (15% Lv 13-18 Cloud)\nFields of Honor Overworld Encounter (20% Lv 10-15 Cloud)\nChallenge Beach Random Encounter (15% Lv 13-18 Cloud)\nChallenge Beach Overworld Encounter (20% Lv 10-15 Cloud)\nLoop Lagoon Random Encounter (15% Lv 19-20+ Cloud)\nLoop Lagoon Overworld Encounter (20% Lv 16-20+ Cloud)\nTraining Lowlands Random Encounter (15% Lv 16-20+ Cloud)\nTraining Lowlands Overworld Encounter (20% Lv 13-18 Cloud)\n1 Star Max Raid Battle - Den #35 (10% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #50, #68 (35% Lv 15-20 Purple Beam)\n1 Star Max Raid Battle - Den #69 (20% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 687,
+         "how": "Evolve Inkay at Lv 30 with the Switch held upside down\nDynamax Adventures (Lv 65)",
+         "note": "Requires the Switch to be in hand held mode. Turn off any pro controllers!"
+        },
+        {
+         "id": 215,
+         "how": "1 Star Max Raid Battle - Den #186 (60% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #35 (20% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #22, #23 (10% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #63 (10% Lv 15-20 Purple Beam)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 461,
+         "how": "Evolve Sneasel by level up at night whilst holding a Razor Claw",
+         "note": "Evolution item obtained from the Cram-o-matic at the Master Dojo"
+        },
+        {
+         "id": 303,
+         "how": "1 Star Max Raid Battle - Den #181 (60% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 556,
+         "how": "Dynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 561,
+         "how": "Dynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 447,
+         "how": "1 Star Max Raid Battle - Den #45, #48, #81, #84 (35% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 448,
+         "how": "Evolve Riolu with high happiness/friendship (160+) during the day"
+        },
+        {
+         "id": 324,
+         "how": "Warm-Up Tunnel Overworld Encounter (5% Lv 16-20+ All Weather)\nPotbottom Desert Overworld Encounter (5% Lv 19-20+ All Weather)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 778,
+         "how": "Dynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 878,
+         "how": "Breed Copperajah"
+        },
+        {
+         "id": 879,
+         "how": "Dynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 211,
+         "how": "1 Star Max Raid Battle - Den #120 (40% Lv 15-20 Purple Beam)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 592,
+         "how": "Breed Jellicent\n1 Star Max Raid Battle - Den #127 (40% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #6 (5% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #128 (40% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 593,
+         "how": "Evolve Frillish at Lv 40\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 747,
+         "how": "Breed Toxapex\nLoop Lagoon Overworld Encounter (16% Lv 16-20+ All Weather)\n1 Star Max Raid Battle - Den #29 (10% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #120 (60% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 748,
+         "how": "Evolve Mareanie at Lv 38\nFields of Honor Wanderer (Lv 20 Clear, Cloud, Fog)"
+        },
+        {
+         "id": 845,
+         "how": "Forest of Focus Wanderer (Lv 20 Clear, Rain, Sun, Fog)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 848,
+         "how": "Breed Toxtricity\n1 Star Max Raid Battle - Den #30 (35% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #25 (20% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #56, #72 (35% Lv 15-20 Purple Beam)\n1 Star Max Raid Battle - Den #57 (20% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 849,
+         "how": "Evolve Toxel at Lv 30\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 843,
+         "how": "Breed Sandaconda\nForest of Focus Random Encounter (15% Lv 13-18 Sand)\nForest of Focus Overworld Encounter (10% Lv 10-15 Sand)\nChallenge Road Random Encounter (15% Lv 19-20+ Sand)\nChallenge Road Overworld Encounter (10% Lv 16-20+ Sand)\nTraining Lowlands Random Encounter (15% Lv 16-20+ Sand)\nTraining Lowlands Overworld Encounter (20% Lv 13-18 Sand)\nPotbottom Desert Overworld Encounter (10% Lv 19-20+ Sand)\n1 Star Max Raid Battle - Den #17 (35% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #150 (60% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 844,
+         "how": "Evolve Silicobra at Lv 36\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 449,
+         "how": "1 Star Max Raid Battle - Den #17 (20% Lv 15-20 Red Beam)"
+        },
+        {
+         "id": 450,
+         "how": "Evolve Hippopotas at Lv 34"
+        },
+        {
+         "id": 632,
+         "how": "1 Star Max Raid Battle - Den #188 (40% Lv 15-20 Red Beam)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 631,
+         "how": "Dynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 694,
+         "how": "Breed Heliolisk\n1 Star Max Raid Battle - Den #25 (35% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #57, #72 (10% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 695,
+         "how": "Evolve Helipotile with a Sun Stone\nDynamax Adventures (Lv 65)",
+         "note": "All evolution stones can be obtained from the digging duo in the Wild Area"
+        },
+        {
+         "id": 701,
+         "how": "Dynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 328,
+         "how": "Breed Flygon\n1 Star Max Raid Battle - Den #37 (35% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #64 (35% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 329,
+         "how": "Evolve Trapinch at Lv 35"
+        },
+        {
+         "id": 330,
+         "how": "Evolve Vibrava at Lv 45\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 610,
+         "how": "Breed Fraxure/Haxorus\n1 Star Max Raid Battle - Den #37 (20% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #64 (20% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 611,
+         "how": "Evolve Axew at Lv 38\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 612,
+         "how": "Evolve Fraxure at Lv 48"
+        },
+        {
+         "id": 562,
+         "how": "Breed Cofagrigus\n1 Star Max Raid Battle - Den #17 (35% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #43, #47 (35% Lv 15-20 Purple Beam)\n1 Star Max Raid Battle - Den #52, #93 (20% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 867,
+         "how": "Evolve Galarian Yamask by travelling under the stone arch in Dusty Bowl while Yamask is in your party and has at least 49 hit points less than it's max HP"
+        },
+        {
+         "id": 563,
+         "how": "Dynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 679,
+         "how": "Breed Doublade/Aegislash\n1 Star Max Raid Battle - Den #47 (35% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 680,
+         "how": "Evolve Honedge at Lv 35\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 681,
+         "how": "Evolve Doublade with a Dusk Stone",
+         "note": "All evolution stones can be obtained from the digging duo in the Wild Area"
+        },
+        {
+         "id": 854,
+         "how": "Breed Polteageist\n1 Star Max Raid Battle - Den #192 (100% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #193 (100% Lv 15-20 Purple Beam)\n1 Star Max Raid Battle - Den #43, #47 (20% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 855,
+         "how": "Dynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 876,
+         "how": "1 Star Max Raid Battle - Den #179 (60% Lv 15-20 Purple Beam)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 708,
+         "how": "1 Star Max Raid Battle - Den #182 (40% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #28 (35% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #6 (10% Lv 15-20 Red Beam)"
+        },
+        {
+         "id": 709,
+         "how": "Dynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 755,
+         "how": "Breed Shiinotic\n1 Star Max Raid Battle - Den #28 (15% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #126 (40% Lv 15-20 Purple Beam)\n1 Star Max Raid Battle - Den #62, #82 (35% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 756,
+         "how": "Evolve Morelull at Lv 24\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 765,
+         "how": "Dynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 766,
+         "how": "Forest of Focus Overworld Encounter (5% Lv 10-15 All Weather)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 877,
+         "how": "Challenge Beach Overworld Encounter (5% Lv 10-15 All Weather)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 870,
+         "how": "1 Star Max Raid Battle - Den #173 (60% Lv 15-20 Purple Beam)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 777,
+         "how": "Dynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 872,
+         "how": "Breed Frosmoth\n1 Star Max Raid Battle - Den #23 (35% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #22 (20% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #73 (35% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 873,
+         "how": "Evolve Snom with high happiness/friendship (160+) during the night\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 852,
+         "how": "Breed Grapploct\nLoop Lagoon Random Encounter (30% Lv 19-20+ All Weather)\nLoop Lagoon Overworld Encounter (56% Lv 16-20+ Clear, Sand)\nLoop Lagoon Overworld Encounter (36% Lv 16-20+ Cloud, Rain, Thunder, Sun, Fog)\n1 Star Max Raid Battle - Den #123 (40% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #10 (20% Lv 15-20 Red Beam)"
+        },
+        {
+         "id": 853,
+         "how": "Evolve Clobbopus by level up whilst knowing Taunt\nDynamax Adventures (Lv 65)",
+         "note": "Learns the move at Lv 35"
+        },
+        {
+         "id": 871,
+         "how": "Courageous Cavern Overworld Encounter (5% Lv 13-18 All Weather)\nLoop Lagoon Overworld Encounter (5% Lv 16-20+ All Weather)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 226,
+         "how": "Dynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 320,
+         "how": "Dynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 321,
+         "how": "Evolve Wailmer at Lv 40"
+        },
+        {
+         "id": 712,
+         "how": "1 Star Max Raid Battle - Den #21 (10% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #55, #73 (10% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 713,
+         "how": "Evolve Bergmite at Lv 37"
+        },
+        {
+         "id": 781,
+         "how": "Fishing - Challenge Beach (10% Lv 13-18)"
+        },
+        {
+         "id": 439,
+         "how": "Breed Mr Mime/Mr Rime whilst holding an Odd Incense\n1 Star Max Raid Battle - Den #178 (60% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #13, #14, #34 (35% Lv 15-20 Red Beam)",
+         "note": "Incense obtained on Slippery Slope"
+        },
+        {
+         "id": 122,
+         "how": "Evolve Mime Jr by level up whilst knowing Mimic\n1 Star Max Raid Battle - Den #50, #55, #68, #73 (20% Lv 15-20 Purple Beam)\nDynamax Adventures (Lv 65)",
+         "note": "Learns the move at Lv 32"
+        },
+        {
+         "id": 866,
+         "how": "Evolve Galarian Mr Mime at Lv 42"
+        },
+        {
+         "id": 554,
+         "how": "1 Star Max Raid Battle - Den #168 (40% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #23 (20% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #169 (40% Lv 15-20 Purple Beam)\n1 Star Max Raid Battle - Den #55 (35% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 555,
+         "how": "Evolve Galarian Darumaka with an Ice Stone",
+         "note": "All evolution stones can be obtained from the digging duo in the Wild Area"
+        },
+        {
+         "id": 874,
+         "how": "1 Star Max Raid Battle - Den #180 (60% Lv 15-20 Red Beam)"
+        },
+        {
+         "id": 884,
+         "how": "1 Star Max Raid Battle - Den #185 (60% Lv 15-20 Purple Beam)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 479,
+         "how": "Dynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 132,
+         "how": "1 Star Max Raid Battle - Den #66 (100% Lv 15-20 Purple Beam)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 4,
+         "how": "Breed Charmeleon/Charizard\n1 Star Max Raid Battle - Den #53 (10% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 5,
+         "how": "Evolve Charmander at Lv 16\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 6,
+         "how": "Evolve Charmeleon at Lv 36"
+        },
+        {
+         "id": 782,
+         "how": "Challenge Road Overworld Encounter (10% Lv 16-20+ Cloud)\nPotbottom Desert Overworld Encounter (10% Lv 19-20+ Cloud)\n1 Star Max Raid Battle - Den #64 (10% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 783,
+         "how": "Evolve Jangmo-o at Lv 35"
+        },
+        {
+         "id": 784,
+         "how": "Evolve Hakamo-o at Lv 45"
+        },
+        {
+         "id": 885,
+         "how": "Breed Drakloak/Dragapult\n1 Star Max Raid Battle - Den #182 (60% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #183 (100% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 886,
+         "how": "Evolve Dreepy at Lv 50\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 887,
+         "how": "Evolve Drakloak at Lv 60"
+        },
+        {
+         "id": 79,
+         "how": "Breed Slowbro/Slowking\nWedgehurst Station (Static Encounter Lv 12)\nFields of Honor Beach (100% Lv 10-15)\n(Kantonian) Gift - Fields of Honor for finding 10 Diglett (Lv 10)"
+        },
+        {
+         "id": 80,
+         "how": "Evolve Kantonian Slowpoke at Lv 37\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 199,
+         "how": "Dynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 427,
+         "how": "Breed Lopunny\nFields of Honor Random Encounter (30% Lv 13-18 All Weather)\nFields of Honor Overworld Encounter (56% Lv 10-15 Clear, Sand)\nFields of Honor Overworld Encounter (36% Lv 10-15 Cloud, Rain, Thunder, Sun, Fog)\nChallenge Beach Random Encounter (30% Lv 13-18 All Weather)"
+        },
+        {
+         "id": 428,
+         "how": "Evolve Buneary with high happiness/friendship (160+)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 440,
+         "how": "Fields of Honor Random Encounter (10% Lv 13-18 All Weather)\nSoothing Wetlands Random Encounter (10% Lv 13-18 All Weather)\nForest of Focus Random Encounter (10% Lv 13-18 All Weather)\nChallenge Beach Random Encounter (10% Lv 13-18 All Weather)\nChallenge Road Random Encounter (10% Lv 19-20+ All Weather)\nLoop Lagoon Random Encounter (10% Lv 19-20+ All Weather)\nTraining Lowlands Random Encounter (10% Lv 16-20+ All Weather)"
+        },
+        {
+         "id": 113,
+         "how": "Evolve Happiny by level up during the day whilst holding an Oval Stone\nOverworld Encounter in ALL Isle of Armor areas (2% Lv 10-20+ All Weather but Fog)\nDynamax Adventures (Lv 65)",
+         "note": "Wild Happiny has a 50% chance of holding an Oval Stone"
+        },
+        {
+         "id": 242,
+         "how": "Evolve Chansey with high happiness/friendship (160+)\nOverworld Encounter in ALL Isle of Armor areas (2% Lv 10-20+ Fog)"
+        },
+        {
+         "id": 174,
+         "how": "Breed Jigglypuff/Wigglytuff\n1 Star Max Raid Battle - Den #99, #125 (60% Lv 15-20 Red Beam)"
+        },
+        {
+         "id": 39,
+         "how": "Evolve Igglybuff with high happiness/friendship (160+)\nFields of Honor Random Encounter (30% Lv 13-18 Sun, Sand)\nFields of Honor Random Encounter (15% Lv 13-18 Cloud, Rain, Thunder, Sun, Fog)\nFields of Honor Overworld Encounter (32% Lv 10-15 All Weather)\nChallenge Beach Random Encounter (30% Lv 13-18 Clear, Sand, Fog)\nChallenge Beach Random Encounter (15% Lv 13-18 Cloud, Rain, Thunder, Sun)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 40,
+         "how": "Evolve Jigglypuff with a Moon Stone\nDynamax Adventures (Lv 65)",
+         "note": "All evolution stones can be obtained from the digging duo in the Wild Area"
+        },
+        {
+         "id": 753,
+         "how": "Breed Lurantis\nFields of Honor Random Encounter (15% Lv 13-18 Sun)\nFields of Honor Overworld Encounter (20% Lv 10-15 Sun)\nSoothing Wetlands Random Encounter (15% Lv 13-18 Sun)\nSoothing Wetlands Overworld Encounter (20% Lv 10-15 Sun)\nForest of Focus Random Encounter (15% Lv 13-18 Sun)\nForest of Focus Overworld Encounter (20% Lv 10-15 Sun)\nChallenge Beach Random Encounter (15% Lv 13-18 Sun)\nChallenge Beach Overworld Encounter (20% Lv 10-15 Sun)\nTraining Lowlands Random Encounter (15% Lv 16-20+ Sun)\nTraining Lowlands Overworld Encounter (20% Lv 13-18 Sun)\n1 Star Max Raid Battle - Den #111 (40% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #112 (40% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 754,
+         "how": "Evolve Fomantis at Lv 34 during the day\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 661,
+         "how": "Breed Fletchinder/Talonflame\nChallenge Road Random Encounter (15% Lv 19-20+ Sun)\nChallenge Road Overworld Encounter (20% Lv 16-20+ Sun)\nLoop Lagoon Random Encounter (15% Lv 19-20+ Sun)\nLoop Lagoon Overworld Encounter (20% Lv 16-20+ Sun)\nPotbottom Desert Overworld Encounter (20% Lv 19-20+ Sun)\n1 Star Max Raid Battle - Den #107, #113 (60% Lv 15-20 Red Beam)"
+        },
+        {
+         "id": 662,
+         "how": "Evolve Fletchling at Lv 17\nFields of Honor Wanderer (Lv 20 Sun)\nSoothing Wetlands Wanderer (Lv 20 Sun)"
+        },
+        {
+         "id": 663,
+         "how": "Evolve Fletchinder at Lv 35\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 403,
+         "how": "Breed Luxio/Luxray\nChallenge Beach Random Encounter (15% Lv 13-18 Rain, Thunder)\nChallenge Beach Overworld Encounter (20% Lv 10-15 Rain, Thunder)\nChallenge Road Random Encounter (15% Lv 19-20+ Rain, Thunder)\nChallenge Road Overworld Encounter (20% Lv 16-20+ Rain, Thunder)\nTraining Lowlands Random Encounter (15% Lv 16-20+ Rain, Thunder)\nTraining Lowlands Overworld Encounter (20% Lv 13-18 Rain, Thunder)\nPotbottom Desert Overworld Encounter (20% Lv 19-20+ Rain)\n1 Star Max Raid Battle - Den #106 (60% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 404,
+         "how": "Evolve Shinx at Lv 15\nFields of Honor Wanderer (Lv 20 Thunder)\nSoothing Wetlands Wanderer (Lv 20 Thunder)"
+        },
+        {
+         "id": 405,
+         "how": "Evolve Luxio at Lv 30\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 707,
+         "how": "Fields of Honor Overworld Encounter (5% Lv 10-15 All Weather)\n1 Star Max Raid Battle - Den #129 (60% Lv 15-20 Red Beam)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 63,
+         "how": "Breed Kadabra\nFields of Honor Overworld Encounter (5% Lv 10-15 All Weather)\n1 Star Max Raid Battle - Den #117 (40% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #118 (40% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 64,
+         "how": "Evolve Abra at Lv 16\nSoothing Wetlands Wanderer (Lv 20 Fog)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 72,
+         "how": "Breed Tentacruel\n1 Star Max Raid Battle - Den #137 (60% Lv 15-20 Red Beam)"
+        },
+        {
+         "id": 73,
+         "how": "Evolve Tentacool at Lv 30\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 206,
+         "how": "Soothing Wetlands Random Encounter (30% Lv 13-18 Clear, Sand, Fog)\nSoothing Wetlands Random Encounter (15% Lv 13-18 Cloud, Rain, Thunder, Sun)\nSoothing Wetlands Overworld Encounter (16% Lv 10-15 All Weather)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 626,
+         "how": "Soothing Wetlands Overworld Encounter (5% Lv 10-15 All Weather)\nSoothing Wetlands Wanderer (Lv 20 Clear, Cloud, Rain, Thunder, Sun)\nSoothing Wetlands Wanderer (Lv 20 Clear)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 108,
+         "how": "Soothing Wetlands Overworld Encounter (2% Lv 10-15 All Weather)\nBrawler's Cave Overworld Encounter (5% Lv 13-18 All Weather)\n1 Star Max Raid Battle - Den #101 (40% Lv 15-20 Red Beam)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 463,
+         "how": "Evolve Lickitung by level up whilst knowing Rollout",
+         "note": "Learns the move at Lv 6"
+        },
+        {
+         "id": 621,
+         "how": "1 Star Max Raid Battle - Den #184 (60% Lv 15-20 Red Beam)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 1,
+         "how": "Breed Ivysaur/Venusaur\nGift - Master Dojo (Lv 5)",
+         "note": "Master Dojo gift is a choice between Bulbasaur or Squirtle. You'll need to catch the evolved form of the other in Dynamax Adventures and breed it"
+        },
+        {
+         "id": 2,
+         "how": "Evolve Bulbasaur at Lv 16\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 3,
+         "how": "Evolve Ivysaur at Lv 32"
+        },
+        {
+         "id": 7,
+         "how": "Breed Wartortle/Blastoise\nGift - Master Dojo (Lv 5)",
+         "note": "Master Dojo gift is a choice between Bulbasaur or Squirtle. You'll need to catch the evolved form of the other in Dynamax Adventures and breed it"
+        },
+        {
+         "id": 8,
+         "how": "Evolve Squirtle at Lv 16\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 9,
+         "how": "Evolve Wartortle at Lv 36"
+        },
+        {
+         "id": 543,
+         "how": "Breed Scolipede\nForest of Focus Random Encounter (30% Lv 13-18 All Weather)\nForest of Focus Overworld Encounter (56% Lv 10-15 Clear)\nForest of Focus Overworld Encounter (46% Lv 10-15 Sand, Fog)\nForest of Focus Overworld Encounter (36% Lv 10-15 Cloud, Rain, Thunder, Sun)\n1 Star Max Raid Battle - Den #119 (60% Lv 15-20 Red Beam)"
+        },
+        {
+         "id": 544,
+         "how": "Evolve Venipede at Lv 22"
+        },
+        {
+         "id": 545,
+         "how": "Evolve Whirlipede at Lv 32\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 590,
+         "how": "Breed Amoonguss\nForest of Focus Random Encounter (30% Lv 13-18 Clear)\nForest of Focus Random Encounter (15% Lv 13-18 Cloud, Rain, Thunder, Sun, Sand, Fog)\nForest of Focus Overworld Encounter (16% Lv 10-15 All Weather)\n1 Star Max Raid Battle - Den #111, #154 (60% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #145 (60% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 591,
+         "how": "Evolve Foongus at Lv 39\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 764,
+         "how": "Fields of Honor Wanderer (Lv 15 Clear)\nSoothing Wetlands Wanderer (Lv 15 Clear, Sun, Fog)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 114,
+         "how": "Forest of Focus Overworld Encounter (16% Lv 10-15 All Weather)\n1 Star Max Raid Battle - Den #112 (60% Lv 15-20 Purple Beam)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 465,
+         "how": "Evolve Tangela by level up whilst knowing Ancient Power",
+         "note": "Learns the move at Lv 24"
+        },
+        {
+         "id": 570,
+         "how": "Fields of Honor Wanderer (Lv 15 Cloud, Fog)\nSoothing Wetlands Wanderer (Lv 15 Cloud, Fog)\nForest of Focus Random Encounter (15% Lv 13-18 Fog)\nForest of Focus Overworld Encounter (10% Lv 10-15 Fog)\n1 Star Max Raid Battle - Den #122 (60% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 571,
+         "how": "Evolve Zorua at Lv 30"
+        },
+        {
+         "id": 120,
+         "how": "Breed Starmie\nChallenge Beach Wanderer (Lv 10-15)\nTraining Lowlands Wanderer (% Lv 13-18 All Weather)"
+        },
+        {
+         "id": 121,
+         "how": "Evolve Staryu with a Water Stone\nFields of Honor Wanderer (Lv 20 Clear, Cloud, Rain, Thunder, Sun, Fog)\nDynamax Adventures (Lv 65)",
+         "note": "All evolution stones can be obtained from the digging duo in the Wild Area"
+        },
+        {
+         "id": 891,
+         "how": "Gift - Master Dojo (Lv 10)",
+         "note": "As part of the DLC story"
+        },
+        {
+         "id": 892,
+         "how": "Evolve Kubfu with the scroll at the top of the Tower of Darkness or Tower of Waters"
+        },
+        {
+         "id": 587,
+         "how": "Berry Tree - Forest of Focus (10% Lv 13-18)\nForest of Focus Flying Wanderer (Lv 20 Clear, Cloud, Rain, Thunder, Sun, Sand)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 702,
+         "how": "Challenge Beach Overworld Encounter (5% Lv 10-15 All Weather)\n1 Star Max Raid Battle - Den #105 (60% Lv 15-20 Red Beam)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 81,
+         "how": "Breed Magneton/Magnezone\nChallenge Beach Overworld Encounter (56% Lv 10-15 Clear, Sand, Fog)\nChallenge Beach Overworld Encounter (36% Lv 10-15 Cloud, Rain, Thunder, Sun)\n1 Star Max Raid Battle - Den #105, #129 (40% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #130 (60% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 82,
+         "how": "Evolve Magnemite at Lv 30\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 462,
+         "how": "Evolve Magneton with a Thunder Stone",
+         "note": "All evolution stones can be obtained from the digging duo in the Wild Area"
+        },
+        {
+         "id": 318,
+         "how": "Breed Sharpedo\nFishing - Training Lowlands (40% Lv 16-20+)\n1 Star Max Raid Battle - Den #121 (60% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #122 (40% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 319,
+         "how": "Evolve Carvanha at Lv 30\nFishing - Training Lowlands (10% Lv 16-20+)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 506,
+         "how": "Breed Stoutland\nTraining Lowlands Random Encounter (60% Lv 16-20+ Clear, Fog)\nTraining Lowlands Random Encounter (45% Lv 16-20+ Cloud, Rain, Thunder, Sun, Sand, Fog)\nTraining Lowlands Overworld Encounter (56% Lv 13-18 Clear, Fog)\nTraining Lowlands Overworld Encounter (36% Lv 13-18 Clear, Rain, Thunder, Sun, Sand)\n1 Star Max Raid Battle - Den #99 (40% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #100 (60% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 507,
+         "how": "Evolve Lillipup at Lv 16"
+        },
+        {
+         "id": 508,
+         "how": "Evolve Herdier at Lv 32\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 128,
+         "how": "Training Lowlands Overworld Encounter (16% Lv 13-18 All Weather)\n1 Star Max Raid Battle - Den #102 (40% Lv 15-20 Purple Beam)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 241,
+         "how": "Training Lowlands Overworld Encounter (16% Lv 13-18 All Weather)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 123,
+         "how": "Training Lowlands Overworld Encounter (5% Lv 13-18 All Weather)\n1 Star Max Raid Battle - Den #110 (60% Lv 15-20 Purple Beam)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 127,
+         "how": "Training Lowlands Overworld Encounter (5% Lv 13-18 All Weather)\n1 Star Max Raid Battle - Den #109 (60% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #110 (40% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 769,
+         "how": "Breed Palossand\nLoop Lagoon Wanderer (Lv 16-20+)\n1 Star Max Raid Battle - Den #127 (60% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #128 (60% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 770,
+         "how": "Evolve Sandygast at Lv 42\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 298,
+         "how": "Brawler's Cave Overworld Encounter (5% Lv 13-18 All Weather)\n1 Star Max Raid Battle - Den #125 (40% Lv 15-20 Red Beam)"
+        },
+        {
+         "id": 183,
+         "how": "Breed Azumarill\nEvolve Azurill with high happiness/friendship (160+)\nFields of Honor Wanderer (Lv 15 Rain)\nSoothing Wetlands Wanderer (Lv 15 Rain)\nChallenge Beach Wanderer (Lv 15 Clear, Sand)"
+        },
+        {
+         "id": 184,
+         "how": "Evolve Marill at Lv 18\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 60,
+         "how": "Breed Poliwhirl/Poliwrath/Politoed\nBrawler's Cave Overworld Encounter (16% Lv 13-18 Clear, Cloud, Rain, Thunder, Sun)\n1 Star Max Raid Battle - Den #133 (60% Lv 15-20 Red Beam)"
+        },
+        {
+         "id": 61,
+         "how": "Evolve Poliwag at Lv 25\nSoothing Wetlands Wanderer (Lv 20 Rain, Thunder, Fog)"
+        },
+        {
+         "id": 62,
+         "how": "Evolve Poliwhirl with a Water Stone\nDynamax Adventures (Lv 65)",
+         "note": "All evolution stones can be obtained from the digging duo in the Wild Area"
+        },
+        {
+         "id": 186,
+         "how": "Dynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 54,
+         "how": "Challenge Beach Overworld Encounter (32% Lv 10-15 All Weather)\nBrawler's Cave Overworld Encounter (16% Lv 13-18 Sand, Fog)\n1 Star Max Raid Battle - Den #135 (60% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #148 (40% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 55,
+         "how": "Evolve Psyduck at Lv 33\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 293,
+         "how": "Breed Exploud\nBrawler's Cave Overworld Encounter (56% Lv 13-18 All Weather)\n1 Star Max Raid Battle - Den #101 (60% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #102 (60% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 294,
+         "how": "Evolve Whismur at Lv 20"
+        },
+        {
+         "id": 295,
+         "how": "Evolve Loudred at Lv 40\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 227,
+         "how": "Challenge Road Overworld Encounter (5% Lv 16-20+ All Weather)\n1 Star Max Raid Battle - Den #130 (40% Lv 15-20 Purple Beam)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 744,
+         "how": "Breed Lycanroc\nFields of Honor Wanderer (Lv 15 Clear, Sun)\nSoothing Wetlands Wanderer (Lv 15 Clear)\nChallenge Road Overworld Encounter (5% Lv 16-20+ All Weather)\n1 Star Max Raid Battle - Den #156 (100% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #157 (100% Lv 15-20 Purple Beam)\n1 Star Max Raid Battle - Den #116 (60% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 745,
+         "how": "Evolve Rockruff at Lv 25\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 619,
+         "how": "Breed Mienshao\nChallenge Road Random Encounter (30% Lv 19-20+ Clear)\nChallenge Road Random Encounter (15% Lv 19-20+ Cloud, Rain, Thunder, Sun, Sand)\nChallenge Road Overworld Encounter (16% Lv 16-20+ All Weather)\n1 Star Max Raid Battle - Den #123 (60% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #124 (60% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 620,
+         "how": "Evolve Mienfoo at Lv 50\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 27,
+         "how": "Breed Sandslash\nWarm-Up Tunnel Overworld Encounter (56% Lv 16-20+ All Weather)\n(Alolan) Gift - Fields of Honor for finding 30 Diglett (Lv 5)\n1 Star Max Raid Battle - Den #103 (60% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #104 (60% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 28,
+         "how": "Evolve Kantonian Sandshrew at Lv 22\nEvolve Alolan Sandshrew with an Ice Stone\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 104,
+         "how": "Forest of Focus Wanderer (Lv 20 Sand)\nWarm-Up Tunnel Overworld Encounter (32% Lv 16-20+ All Weather)\n1 Star Max Raid Battle - Den #104 (40% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 105,
+         "how": "Evolve Cubone at Lv 28\n(Alolan) Gift - Fields of Honor for finding 50 Diglett (Lv 30)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 115,
+         "how": "Warm-Up Tunnel Overworld Encounter (5% Lv 16-20+ All Weather)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 551,
+         "how": "Breed Krookodile\nPotbottom Desert Overworld Encounter (56% Lv 19-20+ Clear, Thunder, Fog)\nPotbottom Desert Overworld Encounter (36% Lv 19-20+ Cloud, Rain, Sun, Sand)\n1 Star Max Raid Battle - Den #103 (40% Lv 15-20 Red Beam)"
+        },
+        {
+         "id": 552,
+         "how": "Evolve Sandile at Lv 29"
+        },
+        {
+         "id": 553,
+         "how": "Evolve Krokorok at Lv 40\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 636,
+         "how": "Forest of Focus Wanderer (Lv 15 Sun)\n1 Star Max Raid Battle - Den #114 (60% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 637,
+         "how": "Evolve Larvesta at Lv 59"
+        },
+        {
+         "id": 116,
+         "how": "Breed Seadra"
+        },
+        {
+         "id": 117,
+         "how": "Dynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 548,
+         "how": "Breed Lilligant"
+        },
+        {
+         "id": 549,
+         "how": "Dynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 102,
+         "how": "Breed Exeggutor\n1 Star Max Raid Battle - Den #117 (60% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #154 (40% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #145 (40% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 103,
+         "how": "Evolve Exeggcute with a Leaf Stone\n(Alolan) Gift - Fields of Honor for finding 75 Diglett (Lv 30)\nDynamax Adventures (Lv 65)",
+         "note": "All evolution stones can be obtained from the digging duo in the Wild Area"
+        },
+        {
+         "id": 137,
+         "how": "Gift - Master Dojo (Lv 25)\nDynamax Adventures (Lv 65)",
+         "note": "Dojo gift is after defeating Mustard at the Battle Court"
+        },
+        {
+         "id": 238,
+         "how": "Breed Jynx\n1 Star Max Raid Battle - Den #168 (60% Lv 15-20 Red Beam)"
+        },
+        {
+         "id": 124,
+         "how": "Evolve Smoochum at Lv 30\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 239,
+         "how": "Breed Electabuzz\n1 Star Max Raid Battle - Den #164 (60% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #165 (100% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 125,
+         "how": "Evolve Elekid at Lv 30\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 240,
+         "how": "Breed Magmar\n1 Star Max Raid Battle - Den #160 (60% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #161 (100% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 126,
+         "how": "Evolve Magby at Lv 30\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 531,
+         "how": "Dynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 615,
+         "how": "Dynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 333,
+         "how": "Breed Altaria\n1 Star Max Raid Battle - Den #158 (60% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #159 (60% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 334,
+         "how": "Evolve Swablu at Lv 35\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 29,
+         "how": "Breed Nidoran M/Nidorino/Nidoking\n1 Star Max Raid Battle - Den #174 (60% Lv 15-20 Red Beam)",
+         "note": "50% chance of egg hatching as Nidoran M or F"
+        },
+        {
+         "id": 30,
+         "how": "Evolve Nidoran F at Lv 16"
+        },
+        {
+         "id": 31,
+         "how": "Evolve Nidorina with a Moon Stone\nDynamax Adventures (Lv 65)",
+         "note": "All evolution stones can be obtained from the digging duo in the Wild Area"
+        },
+        {
+         "id": 32,
+         "how": "Breed Nidoran F",
+         "note": "50% chance of egg hatching as Nidoran M or F"
+        },
+        {
+         "id": 33,
+         "how": "Evolve Nidoran M at Lv 16"
+        },
+        {
+         "id": 34,
+         "how": "Evolve Nidorino with a Moon Stone\nDynamax Adventures (Lv 65)",
+         "note": "All evolution stones can be obtained from the digging duo in the Wild Area"
+        },
+        {
+         "id": 696,
+         "how": "Breed Tyrantrum"
+        },
+        {
+         "id": 697,
+         "how": "Dynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 698,
+         "how": "Breed Aurorus"
+        },
+        {
+         "id": 699,
+         "how": "Dynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 359,
+         "how": "1 Star Max Raid Battle - Den #187 (40% Lv 15-20 Purple Beam)\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 371,
+         "how": "1 Star Max Raid Battle - Den #184 (40% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #185 (40% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 372,
+         "how": "Evolve Bagon at Lv 30"
+        },
+        {
+         "id": 373,
+         "how": "Evolve Shelgon at Lv 50"
+        },
+        {
+         "id": 138,
+         "how": "1 Star Max Raid Battle - Den #162, #196 (60% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #197 (100% Lv 15-20 Purple Beam)\n1 Star Max Raid Battle - Den #163 (40% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 139,
+         "how": "Evolve Omanyte at Lv 40"
+        },
+        {
+         "id": 703,
+         "how": "1 Star Max Raid Battle - Den #190 (40% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #191 (60% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 374,
+         "how": "Breed Metang/Metagross"
+        },
+        {
+         "id": 375,
+         "how": "Dynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 376,
+         "how": "Evolve Metang at Lv 45"
+        },
+        {
+         "id": 41,
+         "how": "1 Star Max Raid Battle - Den #176 (60% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #174 (40% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #175, #177 (60% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 42,
+         "how": "Evolve Zubat at Lv 22"
+        },
+        {
+         "id": 169,
+         "how": "Evolve Golbat with high happiness/friendship (160+)"
+        },
+        {
+         "id": 363,
+         "how": "Breed Sealeo/Walrein"
+        },
+        {
+         "id": 364,
+         "how": "Dynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 365,
+         "how": "Evolve Sealeo at Lv 44"
+        },
+        {
+         "id": 345,
+         "how": "Breed Cradily\n1 Star Max Raid Battle - Den #167 (60% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 346,
+         "how": "Evolve Lileep at Lv 40\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 347,
+         "how": "Breed Armaldo\n1 Star Max Raid Battle - Den #166, #196 (40% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #167 (40% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 348,
+         "how": "Evolve Anorith at Lv 40\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 369,
+         "how": "Dynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 304,
+         "how": "Breed Lairon/Aggron\n1 Star Max Raid Battle - Den #188 (60% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #180 (40% Lv 15-20 Red Beam)\n1 Star Max Raid Battle - Den #189 (60% Lv 15-20 Purple Beam)\n1 Star Max Raid Battle - Den #181 (40% Lv 15-20 Purple Beam)"
+        },
+        {
+         "id": 305,
+         "how": "Evolve Aron at Lv 32\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 306,
+         "how": "Evolve Lairon at Lv 42"
+        },
+        {
+         "id": 147,
+         "how": "Breed Dragonair/Dragonite"
+        },
+        {
+         "id": 148,
+         "how": "Dynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 149,
+         "how": "Evolve Dragonair at Lv 55"
+        },
+        {
+         "id": 144,
+         "how": "Dynamax Adventures Boss (Lv 70)"
+        },
+        {
+         "id": 145,
+         "how": "Dynamax Adventures Boss (Lv 70)"
+        },
+        {
+         "id": 146,
+         "how": "Dynamax Adventures Boss (Lv 70)"
+        }
+       ]
+      },
+      {
+       "kind": "optional",
+       "label": "Optional Pokemon (No Galar Dex entry)",
+       "species": [
+        {
+         "id": 150,
+         "how": "Dynamax Adventures Boss (Lv 70)"
+        },
+        {
+         "id": 243,
+         "how": "Dynamax Adventures Boss (Lv 70)"
+        },
+        {
+         "id": 244,
+         "how": "Dynamax Adventures Boss (Lv 70)"
+        },
+        {
+         "id": 245,
+         "how": "Dynamax Adventures Boss (Lv 70)"
+        },
+        {
+         "id": 250,
+         "how": "Dynamax Adventures Boss (Lv 70)"
+        },
+        {
+         "id": 252,
+         "how": "Breed Grovyle/Sceptile"
+        },
+        {
+         "id": 253,
+         "how": "Evolve Treecko at Lv 16\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 254,
+         "how": "Evolve Grovyle at Lv 36\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 255,
+         "how": "Breed Combusken/Blaziken"
+        },
+        {
+         "id": 256,
+         "how": "Evolve Torchic at Lv 16\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 257,
+         "how": "Evolve Combusken at Lv 16\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 258,
+         "how": "Breed Marshtomp/Swampert"
+        },
+        {
+         "id": 259,
+         "how": "Evole Mudkip at Lv 16\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 260,
+         "how": "Evolve Marshtomp at Lv 36\nDynamax Adventures (Lv 65)"
+        },
+        {
+         "id": 381,
+         "how": "Dynamax Adventures Boss (Lv 70)"
+        },
+        {
+         "id": 383,
+         "how": "Dynamax Adventures Boss (Lv 70)"
+        },
+        {
+         "id": 384,
+         "how": "Dynamax Adventures Boss (Lv 70)"
+        },
+        {
+         "id": 480,
+         "how": "Dynamax Adventures Boss (Lv 70)"
+        },
+        {
+         "id": 481,
+         "how": "Dynamax Adventures Boss (Lv 70)"
+        },
+        {
+         "id": 482,
+         "how": "Dynamax Adventures Boss (Lv 70)"
+        },
+        {
+         "id": 483,
+         "how": "Dynamax Adventures Boss (Lv 70)"
+        },
+        {
+         "id": 485,
+         "how": "Dynamax Adventures Boss (Lv 70)"
+        },
+        {
+         "id": 487,
+         "how": "Dynamax Adventures Boss (Lv 70)"
+        },
+        {
+         "id": 488,
+         "how": "Dynamax Adventures Boss (Lv 70)"
+        },
+        {
+         "id": 641,
+         "how": "Dynamax Adventures Boss (Lv 70)"
+        },
+        {
+         "id": 643,
+         "how": "Dynamax Adventures Boss (Lv 70)"
+        },
+        {
+         "id": 645,
+         "how": "Dynamax Adventures Boss (Lv 70)"
+        },
+        {
+         "id": 646,
+         "how": "Dynamax Adventures Boss (Lv 70)"
+        },
+        {
+         "id": 716,
+         "how": "Dynamax Adventures Boss (Lv 70)"
+        },
+        {
+         "id": 718,
+         "how": "Dynamax Adventures Boss (Lv 70)"
+        },
+        {
+         "id": 785,
+         "how": "Dynamax Adventures Boss (Lv 70)"
+        },
+        {
+         "id": 786,
+         "how": "Dynamax Adventures Boss (Lv 70)"
+        },
+        {
+         "id": 787,
+         "how": "Dynamax Adventures Boss (Lv 70)"
+        },
+        {
+         "id": 788,
+         "how": "Dynamax Adventures Boss (Lv 70)"
+        },
+        {
+         "id": 789,
+         "how": "Gift - Freezington (Lv 5)",
+         "note": "After fending off Glastier/Spectrier from the village"
+        },
+        {
+         "id": 790,
+         "how": "Evolve Cosmog at Lv 43"
+        },
+        {
+         "id": 791,
+         "how": "Dynamax Adventures Boss (Lv 70)"
+        }
+       ]
+      },
+      {
+       "kind": "choice",
+       "label": "one Alolan starter based on your Galar starter",
+       "species": [
+        {
+         "id": 722,
+         "how": "Gift - Fields of Honor for finding 100 Diglett (Lv 5)",
+         "note": "If you chose Grookey"
+        },
+        {
+         "id": 723,
+         "how": "Evolve Rowlet at Lv 17"
+        },
+        {
+         "id": 724,
+         "how": "Evolve Dartrix at Lv 34"
+        },
+        {
+         "id": 725,
+         "how": "Gift - Fields of Honor for finding 100 Diglett (Lv 5)",
+         "note": "If you chose Scorbunny"
+        },
+        {
+         "id": 726,
+         "how": "Evolve Litten at Lv 17"
+        },
+        {
+         "id": 727,
+         "how": "Evolve Torracat at Lv 34"
+        },
+        {
+         "id": 728,
+         "how": "Gift - Fields of Honor for finding 100 Diglett (Lv 5)",
+         "note": "If you chose Sobble"
+        },
+        {
+         "id": 729,
+         "how": "Evolve Popplio at Lv 17"
+        },
+        {
+         "id": 730,
+         "how": "Evolve Brionne at Lv 34"
+        }
+       ],
+       "optional": true,
+       "options": [
+        [
+         722,
+         723,
+         724
+        ],
+        [
+         725,
+         726,
+         727
+        ],
+        [
+         728,
+         729,
+         730
+        ]
+       ],
+       "pick": 1
+      }
+     ],
+     "notes": [
+      "Capture Level Cap: Lv 20\nDynamax Raids Available: 1 star (click here for more raid den info on numbered dens listed below)"
+     ]
+    },
+    {
+     "title": "Pre Badge 2 from Hulbury Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 213,
+         "how": "2 Star Max Raid Battle - Den #110 (25% Lv 25-30 Purple Beam)"
+        },
+        {
+         "id": 539,
+         "how": "2 Star Max Raid Battle - Den #10 (20% Lv 25-30 Red Beam)\n2 Star Max Raid Battle - Den #124 (25% Lv 25-30 Purple Beam)"
+        },
+        {
+         "id": 776,
+         "how": "2 Star Max Raid Battle - Den #185 (20% Lv 25-30 Purple Beam)"
+        },
+        {
+         "id": 458,
+         "how": "Breed Mantine whilst holding a Wave Incense",
+         "note": "Incense purchase at Hulbury"
+        },
+        {
+         "id": 633,
+         "how": "2 Star Max Raid Battle - Den #36 (20% Lv 25-30 Red Beam)"
+        },
+        {
+         "id": 634,
+         "how": "Evolve Deino at Lv 50"
+        },
+        {
+         "id": 635,
+         "how": "Evolve Zweilous at Lv 64"
+        }
+       ]
+      }
+     ],
+     "notes": [
+      "Capture Level Cap: Lv 25\nDynamax Raids Available: 1-2 Stars (click here for den info)"
+     ]
+    },
+    {
+     "title": "Pre Badge 3 from Motostoke Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 58,
+         "how": "Hammerlocke Hills Random Encounter (40% Lv 28-30 Sun)"
+        },
+        {
+         "id": 59,
+         "how": "Evolve Growlithe with a Fire Stone",
+         "note": "All evolution stones can be obtained from the digging duo in the Wild Area"
+        }
+       ]
+      }
+     ],
+     "notes": [
+      "Capture Level Cap: Lv 30\nDynamax Raids Available: 1-2 Stars (click here for den info)"
+     ]
+    },
+    {
+     "title": "Pre Badge 4 from Stow-on-Side Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 208,
+         "how": "3 Star Max Raid Battle - Den #12, #16 (20% Lv 35-40 Red Beam)"
+        },
+        {
+         "id": 685,
+         "how": "3 Star Max Raid Battle - Den #87 (20% Lv 35-40 Purple Beam)"
+        },
+        {
+         "id": 880,
+         "how": "Route 6 - Revive from a Fossilized Bird and Fossilized Drake\n3 Star Max Raid Battle - Den #197 (20% Lv 35-40 Purple Beam)",
+         "note": "You can get some free fossils in Stow-on-Side's Pokemon Center. Some can be obtained as sparkling items in Dusty Bowl. The rest will need to be obtained from the Digging Duo. Bird and Dino fossils can be found by the stamina brother in Sword, Fish and Drake fossils are also found by the stamina brother in Shield, but all four fossils can be obtained from the skill brother"
+        },
+        {
+         "id": 881,
+         "how": "Route 6 - Revive from a Fossilized Bird and Fossilized Dino\n3 Star Max Raid Battle - Den #197 (20% Lv 35-40 Purple Beam)",
+         "note": "You can get some free fossils in Stow-on-Side's Pokemon Center. Some can be obtained as sparkling items in Dusty Bowl. The rest will need to be obtained from the Digging Duo. Bird and Dino fossils can be found by the stamina brother in Sword, Fish and Drake fossils are also found by the stamina brother in Shield, but all four fossils can be obtained from the skill brother"
+        },
+        {
+         "id": 882,
+         "how": "Route 6 - Revive from a Fossilized Fish and Fossilized Drake",
+         "note": "You can get some free fossils in Stow-on-Side's Pokemon Center. Some can be obtained as sparkling items in Dusty Bowl. The rest will need to be obtained from the Digging Duo. Bird and Dino fossils can be found by the stamina brother in Sword, Fish and Drake fossils are also found by the stamina brother in Shield, but all four fossils can be obtained from the skill brother"
+        },
+        {
+         "id": 883,
+         "how": "Route 6 - Revive from a Fossilized Fish and Fossilized Dino",
+         "note": "You can get some free fossils in Stow-on-Side's Pokemon Center. Some can be obtained as sparkling items in Dusty Bowl. The rest will need to be obtained from the Digging Duo. Bird and Dino fossils can be found by the stamina brother in Sword, Fish and Drake fossils are also found by the stamina brother in Shield, but all four fossils can be obtained from the skill brother"
+        },
+        {
+         "id": 142,
+         "how": "3 Star Max Raid Battle - Den #197 (40% Lv 35-40 Purple Beam)"
+        }
+       ]
+      }
+     ],
+     "notes": [
+      "Capture Level Cap: Lv 35\nDynamax Raids Available: 1-3 Stars (click here for den info)"
+     ]
+    },
+    {
+     "title": "Pre Badge 5 from Ballonlea Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 212,
+         "how": "Challenge Road Wanderer (Lv 50 Sand)"
+        }
+       ]
+      }
+     ],
+     "notes": [
+      "Capture Level Cap: Lv 40\nDynamax Raids Available: 1-3 Stars (click here for den info)"
+     ]
+    },
+    {
+     "title": "Pre Badge 6 from Circhester Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 526,
+         "how": "Brawler's Cave Wanderer (Lv 42 All Weather)"
+        },
+        {
+         "id": 538,
+         "how": "Circhester - Trade for Vanillish"
+        },
+        {
+         "id": 338,
+         "how": "Giant's Cap Dirt Encounter (100% Lv 41-44)\nRoute 8 Overworld Encounter (5% Lv 39-41)"
+        }
+       ]
+      }
+     ],
+     "notes": [
+      "Capture Level Cap: Lv 45\nDynamax Raids Available: 1-3 Stars (click here for den info)"
+     ]
+    },
+    {
+     "title": "Pre Badge 7 and 8 from Spikemuth Gym and Hammerlocke Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 68,
+         "how": "4 Star Max Raid Battle - Den #48 (20% Lv 45-50 Purple Beam)"
+        },
+        {
+         "id": 350,
+         "how": "4 Star Max Raid Battle - Den #163 (15% Lv 45-50 Purple Beam)"
+        },
+        {
+         "id": 534,
+         "how": "4 Star Max Raid Battle - Den #1 (25% Lv 45-50 Red Beam)\n4 Star Max Raid Battle - Den #172 (15% Lv 45-50 Red Beam)\n4 Star Max Raid Battle - Den #173 (15% Lv 45-50 Purple Beam)"
+        },
+        {
+         "id": 464,
+         "how": "Potbottom Desert Wanderer (Lv 50 Clear, Sun, Sand, Fog)"
+        },
+        {
+         "id": 131,
+         "how": "Fishing - Circhester Bay (1% Lv 39-43)\n4 Star Max Raid Battle - Den #171 (15% Lv 45-50 Purple Beam)"
+        },
+        {
+         "id": 65,
+         "how": "Loop Lagoon Wanderer (Lv 50 Clear, Rain)\nInsular Sea Wanderer (Lv 50 Fog)"
+        },
+        {
+         "id": 692,
+         "how": "Breed Clawitzer\nSurf - Workout Sea (5% Lv 40-45)\nSurf - Stepping-Stone Sea (5% Lv 40-45)\nSurf - Insular Sea (5% Lv 40-45)\nSurf - Honeycalm Sea (5% Lv 40-45)\nSurf - Honeycalm Island (5% Lv 40-45)\n2 Star Max Raid Battle - Den #139 (25% Lv 25-30 Red Beam)\n2 Star Max Raid Battle - Den #140 (30% Lv 25-30 Purple Beam)"
+        },
+        {
+         "id": 693,
+         "how": "Evolve Clauncher at Lv 37\nSurf - Workout Sea (1% Lv 40-45)\nSurf - Stepping-Stone Sea (1% Lv 40-45)\nSurf - Insular Sea (1% Lv 40-45)\nSurf - Honeycalm Sea (1% Lv 40-45)\nSurf - Honeycalm Island (1% Lv 40-45)\n4 Star Max Raid Battle - Den #140 (15% Lv 45-50 Purple Beam)"
+        },
+        {
+         "id": 466,
+         "how": "4 Star Max Raid Battle - Den #165 (15% Lv 45-50 Purple Beam)"
+        },
+        {
+         "id": 467,
+         "how": "4 Star Max Raid Battle - Den #161 (15% Lv 45-50 Purple Beam)"
+        }
+       ]
+      }
+     ],
+     "notes": [
+      "Capture Level Cap: Lv 50 / Lv 55 (PB8)\nDynamax Raids Available: 2-4 Stars (click here for den info)"
+     ]
+    },
+    {
+     "title": "Pre Champion's Cup",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 477,
+         "how": "Stony Wilderness Wanderer (Lv 60 All Weather)\n5 Star Max Raid Battle - Den #43 (15% Lv 55-60 Purple Beam)"
+        },
+        {
+         "id": 94,
+         "how": "Giant's Cap Wanderer (Lv 60 Clear, Cloud, Thunder, Blizzard, Sun, Sand)\n5 Star Max Raid Battle - Den #43 (4% Lv 55-60 Purple Beam)"
+        },
+        {
+         "id": 230,
+         "how": "Honeycalm Sea Wanderer (Lv 60 Thunder)\n5 Star Max Raid Battle - Den #131 (15% Lv 55-60 Red Beam)\n5 Star Max Raid Battle - Den #132 (20% Lv 55-60 Purple Beam)"
+        },
+        {
+         "id": 564,
+         "how": "Breed Carracosta\nFrigid Sea Overworld Encounter (10% Lv 60-65 All Weather but Sun/Sand)\nSurf - Frigid Sea (10% Lv 60-65 All Weather but Sun/Sand)\nFrigid Sea Wanderer (Lv 63 All Weather)"
+        },
+        {
+         "id": 565,
+         "how": "Evolve Tirtouga at Lv 37\nFrigid Sea Wanderer (Lv 67 Clear, Rain, Thunder, Sun)"
+        },
+        {
+         "id": 566,
+         "how": "Giant's Foot Overworld Encounter (10% All Weather)\nGiant's Foot Wanderer (Lv 63 All Weather)"
+        },
+        {
+         "id": 567,
+         "how": "Evolve Archen at Lv 37"
+        },
+        {
+         "id": 377,
+         "how": "Rock Peak Ruins (Static Encounter Lv 70)",
+         "note": "Have your lead pokemon hold an Everstone to open the ruins"
+        },
+        {
+         "id": 378,
+         "how": "Iceberg Ruins (Static Encounter Lv 70)",
+         "note": "Put a Cryogonal in the lead spot of your party to open the ruins"
+        },
+        {
+         "id": 379,
+         "how": "Iron Ruins (Static Encounter Lv 70)",
+         "note": "Whistle at the door to open the ruins"
+        }
+       ]
+      },
+      {
+       "kind": "choice",
+       "label": "pick one Regi",
+       "species": [
+        {
+         "id": 894,
+         "how": "Split-Decision Ruins (Static Encounter Lv 70)",
+         "note": "Have Regirock, Regice and Registeel in your party to open the ruins"
+        },
+        {
+         "id": 895,
+         "how": "Split-Decision Ruins (Static Encounter Lv 70)",
+         "note": "Have Regirock, Regice and Registeel in your party to open the ruins"
+        }
+       ],
+       "options": [
+        [
+         894
+        ],
+        [
+         895
+        ]
+       ],
+       "pick": 1
+      }
+     ],
+     "notes": [
+      "Capture Level Cap: Lv 100\nDynamax Raids Available: 3-5 Stars (click here for den info)"
+     ]
+    },
+    {
+     "title": "Pre Champion Battle",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 890,
+         "how": "Hammerlocke (Static Encounter (Lv 60)",
+         "note": "Encountered as part of the main story"
+        }
+       ]
+      }
+     ],
+     "notes": [
+      "Capture Level Cap: Lv 100\nDynamax Raids Available: 3-5 Stars (click here for den info)"
+     ]
+    },
+    {
+     "title": "Post Game",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 772,
+         "how": "Gift - Wyndon Battle Tower (Lv 50)"
+        },
+        {
+         "id": 773,
+         "how": "Evolve Type: Null with high happiness/friendship (160+)"
+        },
+        {
+         "id": 888,
+         "how": "Hammerlocke (Static Encounter (Lv 70)",
+         "note": "Encountered as part of the post game story"
+        },
+        {
+         "id": 638,
+         "how": "Frigid Sea (Static Encounter Lv 70)",
+         "note": "After starting the footprints sidequest in Freezington with Sonia and finding 50 footprints of this pokemon"
+        },
+        {
+         "id": 639,
+         "how": "Lakeside Cave (Static Encounter Lv 70)",
+         "note": "After starting the footprints sidequest in Freezington with Sonia and finding 50 footprints of this pokemon"
+        },
+        {
+         "id": 640,
+         "how": "Giant's Bed (Static Encounter Lv 70)",
+         "note": "After starting the footprints sidequest in Freezington with Sonia and finding 50 footprints of this pokemon"
+        },
+        {
+         "id": 898,
+         "how": "Crown Shrine (Static Encounter Lv 80)",
+         "note": "As part of the Calyrex expedition with Peony"
+        }
+       ]
+      },
+      {
+       "kind": "choice",
+       "label": "one Calyrex steed depending on the carrot you picked",
+       "species": [
+        {
+         "id": 896,
+         "how": "Crown Shrine (Lv 70 as part of Calyrex capture)",
+         "note": "If you obtained the Iceroot Carrot"
+        },
+        {
+         "id": 897,
+         "how": "Crown Shrine (Lv 70 as part of Calyrex capture)",
+         "note": "If you obtained the Shaderoot Carrot"
+        }
+       ],
+       "options": [
+        [
+         896
+        ],
+        [
+         897
+        ]
+       ],
+       "pick": 1
+      },
+      {
+       "kind": "optional",
+       "label": "Optional Pokemon (No Galar Dex entry)",
+       "species": [
+        {
+         "id": 647,
+         "how": "Ballimere Lake (Static Encounter Lv 65)",
+         "note": "After catching Cobalion, Terrakion and Virizion and showing them to Sonia. Take the three pokemon in your party and surf to the small island on the lake which has a metal pot by a tree. Cook a curry to make Keldeo appear"
+        },
+        {
+         "id": 793,
+         "how": "Dynamax Adventures Boss (Lv 70)",
+         "note": "Complete all Legendary missions with Peony to find a note on the Freeze Inn doormat. Show it to Peony to unlock this pokemon as a boss pokemon"
+        },
+        {
+         "id": 794,
+         "how": "Dynamax Adventures Boss (Lv 70)",
+         "note": "Complete all Legendary missions with Peony to find a note on the Freeze Inn doormat. Show it to Peony to unlock this pokemon as a boss pokemon"
+        },
+        {
+         "id": 795,
+         "how": "Dynamax Adventures Boss (Lv 70)",
+         "note": "Complete all Legendary missions with Peony to find a note on the Freeze Inn doormat. Show it to Peony to unlock this pokemon as a boss pokemon"
+        },
+        {
+         "id": 796,
+         "how": "Dynamax Adventures Boss (Lv 70)",
+         "note": "Complete all Legendary missions with Peony to find a note on the Freeze Inn doormat. Show it to Peony to unlock this pokemon as a boss pokemon"
+        },
+        {
+         "id": 797,
+         "how": "Dynamax Adventures Boss (Lv 70)",
+         "note": "Complete all Legendary missions with Peony to find a note on the Freeze Inn doormat. Show it to Peony to unlock this pokemon as a boss pokemon"
+        },
+        {
+         "id": 798,
+         "how": "Dynamax Adventures Boss (Lv 70)",
+         "note": "Complete all Legendary missions with Peony to find a note on the Freeze Inn doormat. Show it to Peony to unlock this pokemon as a boss pokemon"
+        },
+        {
+         "id": 799,
+         "how": "Dynamax Adventures Boss (Lv 70)",
+         "note": "Complete all Legendary missions with Peony to find a note on the Freeze Inn doormat. Show it to Peony to unlock this pokemon as a boss pokemon"
+        },
+        {
+         "id": 800,
+         "how": "Dynamax Adventures Boss (Lv 70)",
+         "note": "Complete all Legendary missions with Peony to find a note on the Freeze Inn doormat. Show it to Peony to unlock this pokemon as a boss pokemon"
+        },
+        {
+         "id": 803,
+         "how": "Gift - Max Lair (Lv 20)",
+         "note": "After catching 5 Ultra Beasts"
+        },
+        {
+         "id": 804,
+         "how": "Evolve Poipole by level up whilst knowing Dragon Pulse",
+         "note": "Use the move reminder at a pokemon center"
+        },
+        {
+         "id": 805,
+         "how": "Dynamax Adventures Boss (Lv 70)",
+         "note": "Complete all Legendary missions with Peony to find a note on the Freeze Inn doormat. Show it to Peony to unlock this pokemon as a boss pokemon"
+        },
+        {
+         "id": 806,
+         "how": "Dynamax Adventures Boss (Lv 70)",
+         "note": "Complete all Legendary missions with Peony to find a note on the Freeze Inn doormat. Show it to Peony to unlock this pokemon as a boss pokemon"
+        }
+       ]
+      }
+     ],
+     "notes": [
+      "Capture Level Cap: Lv 100\nDynamax Raids Available: 3-5 Stars (click here for den info)"
+     ]
+    }
+   ]
+  }
+ ]
+}

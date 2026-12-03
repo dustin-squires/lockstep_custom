@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { DEFAULT_GAME_ID, getGameSummaries } from "@/lib/data";
+import { DEFAULT_GAME_ID, getGameSummaries, getOakEditionsByGame } from "@/lib/data";
 import { getLang } from "@/lib/i18n/getLang";
 import { translations } from "@/lib/i18n/dictionary";
 import { listRunsForHeader } from "@/lib/runs";
@@ -30,6 +30,7 @@ export default async function NewRunPage({
     <NewRunView
       lang={lang}
       games={games}
+      oakEditions={getOakEditionsByGame()}
       runs={runs.map((r) => ({ accessKey: r.accessKey, name: r.name }))}
       initialGameId={games.find((g) => g.id === game)?.id ?? from?.gameId ?? (games.some((g) => g.id === DEFAULT_GAME_ID) ? DEFAULT_GAME_ID : games[0]?.id) ?? ""}
       // Without a run on screen, the run played last - what createRun fell

@@ -1,29 +1,28 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useTransition } from "react";
 import type { Player } from "@/generated/prisma/enums";
 import type { Lang } from "@/lib/i18n/dictionary";
 import { translations } from "@/lib/i18n/dictionary";
-import { usePersistentState } from "@/lib/usePersistentState";
+import { setOakCheck } from "@/lib/actions";
+import { formatActionError } from "@/lib/actionErrors";
+import {
+  oakChoiceSettled,
+  oakEditionProgress,
+  oakSectionProgress,
+  type OakEdition,
+  type OakEntry,
+  type OakGroup,
+} from "@/lib/oakChallenge";
 import { usePlayerLabel } from "@/components/PlayerNamesProvider";
 import { PokemonSprite } from "@/components/PokemonSprite";
-import { BadgeIcon } from "@/components/BadgeIcon";
 import { Badge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
-import { EmptyState, PageHeader, Section } from "@/components/ui/Page";
+import { Card } from "@/components/ui/Card";
+import { PageHeader, Section } from "@/components/ui/Page";
+import { Spinner } from "@/components/ui/Spinner";
+import { useToast } from "@/components/ui/ToastProvider";
 import { cn } from "@/components/ui/cn";
-
-export type OakViewSection = {
-  key: string;
-  title: string;
-  badges: { en: string; label: string }[];
-  species: { id: number; name: string; how: string }[];
-};
-
-// The sections follow Mewlax's guides, used with their permission on the
-// condition of this credit (THIRD_PARTY_NOTICES.md): the link is the master
-// post they asked for.
-const MEWLAX_GUIDES = "https://www.reddit.com/r/ProfessorOak/comments/bj6yeh/professor_oak_challenge_guides/";
 
 // A tick drawn like the app's other icons (24 viewBox, 1.75 stroke)
 function Tick() {
@@ -34,51 +33,53 @@ function Tick() {
   );
 }
 
+function ExternalLink({ href, children }: { href: string; children: React.ReactNode }) {
+  return (
+    <a href={href} target="_blank" rel="noopener noreferrer" className="font-semibold text-ink underline underline-offset-2 hover:text-ink-muted">
+      {children}
+    </a>
+  );
+}
+
+// The Professor Oak Challenge list that replaces the Encounter tab in a run
+// with settings.oakEdition. The list and its texts are Mewlax's (English, as
+// in their guide); ticks are per player and live in the database (OakCheck),
+// so every device follows along. A species the player caught in the run
+// counts without a tick.
 export function OakView({
   lang,
   runKey,
   players,
-  sections,
-  owned,
-  available,
+  edition,
+  credit,
+  names,
+  fromRun,
+  ticked,
 }: {
   lang: Lang;
   runKey: string;
   players: Player[];
-  sections: OakViewSection[];
-  // Species each player's catches went through (from the run, read-only here)
-  owned: Record<string, number[]>;
-  available: boolean;
+  edition: OakEdition;
+  credit: string;
+  names: Record<number, string>;
+  fromRun: Record<string, number[]>;
+  ticked: Record<string, number[]>;
 }) {
   const t = translations[lang].oak;
   const playerLabel = usePlayerLabel();
   const [player, setPlayer] = useState<Player>(players[0]);
   const [missingOnly, setMissingOnly] = useState(false);
-  // Prototype: ticks live on this device, per run and player
-  const [ticks, setTicks] = usePersistentState<Record<string, number[]>>(`nuzlocke:oak:${runKey}`, {});
-  const fromRun = new Set(owned[player] ?? []);
-  const ticked = new Set(ticks[player] ?? []);
-  const toggle = (id: number) =>
-    setTicks((prev) => {
-      const list = prev[player] ?? [];
-      return { ...prev, [player]: list.includes(id) ? list.filter((x) => x !== id) : [...list, id] };
-    });
-
-  if (!available) {
-    return (
-      <div>
-        <PageHeader title={t.heading} />
-        <EmptyState title={t.unavailable} />
-      </div>
-    );
-  }
+  const caught = new Set(fromRun[player] ?? []);
+  const checked = new Set(ticked[player] ?? []);
+  const owned = new Set([...caught, ...checked]);
+  const overall = oakEditionProgress(edition, owned);
 
   return (
     <div>
-      <PageHeader title={t.heading} description={t.intro}>
+      <PageHeader title={`${t.heading} · ${edition.name}`} description={t.intro}>
         <div className="flex flex-wrap items-center gap-2">
           {players.length > 1 && (
-            <div className="inline-flex rounded-md border border-line p-0.5">
+            <div role="group" aria-label={t.player} className="inline-flex rounded-md border border-line p-0.5">
               {players.map((p) => (
                 <button
                   key={p}
@@ -98,85 +99,215 @@ export function OakView({
           <Button size="sm" aria-pressed={missingOnly} onClick={() => setMissingOnly((v) => !v)}>
             {t.missingOnly}
           </Button>
+          <Badge tone={overall.have >= overall.total ? "success" : "neutral"}>
+            {t.total} {overall.have} / {overall.total}
+          </Badge>
         </div>
       </PageHeader>
-      <p className="-mt-3 mb-6 max-w-prose text-xs text-ink-subtle">
-        {t.prototype} {t.gaps}
-        <br />
-        {t.creditPrefix}
-        <a href={MEWLAX_GUIDES} target="_blank" rel="noopener noreferrer" className="font-semibold underline underline-offset-2 hover:text-ink">
-          Mewlax
-        </a>
-      </p>
 
-      {sections.map((section) => {
-        const have = section.species.filter((s) => fromRun.has(s.id) || ticked.has(s.id)).length;
-        const total = section.species.length;
-        const shown = missingOnly ? section.species.filter((s) => !fromRun.has(s.id) && !ticked.has(s.id)) : section.species;
+      <Card className="mb-8 max-w-prose">
+        <p className="text-sm font-semibold text-ink">{t.tutorialTitle}</p>
+        <p className="mt-1 text-sm text-ink-muted">{t.tutorialText(edition.name)}</p>
+        <p className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-sm">
+          <ExternalLink href={edition.guide}>{t.guideLink(edition.name)}</ExternalLink>
+          <ExternalLink href={credit}>{t.rulesLink}</ExternalLink>
+        </p>
+        <p className="mt-3 text-xs text-ink-subtle">
+          {t.creditPrefix}
+          {/* The credit Mewlax asked for: their name, linked to the master
+              guides post (THIRD_PARTY_NOTICES.md) */}
+          <ExternalLink href={credit}>Mewlax</ExternalLink>. {t.englishOnly}
+        </p>
+      </Card>
+
+      {edition.sections.map((section, index) => {
+        const { required, optional } = oakSectionProgress(section, owned);
+        const done = required.have >= required.total;
+        const groups = section.groups
+          .map((group) => ({ group, settled: oakChoiceSettled(group, owned) }))
+          .map(({ group, settled }) => ({
+            group,
+            settled,
+            shown: missingOnly
+              ? group.species.filter((e) => !owned.has(e.id) && !settled)
+              : group.species,
+          }))
+          .filter(({ shown }) => shown.length > 0);
+        if (missingOnly && groups.length === 0) return null;
         return (
           <Section
-            key={section.key}
+            key={`${index}-${section.title}`}
             title={section.title}
             actions={
-              <div className="flex items-center gap-2">
-                {section.badges.map((badge) => (
-                  <BadgeIcon key={badge.en} nameEn={badge.en} label={badge.label} earned={have === total} size={28} />
-                ))}
-                <Badge tone={have === total ? "success" : "neutral"}>
-                  {have} / {total}
-                  {have === total && ` · ${t.complete}`}
-                </Badge>
+              <div className="flex flex-wrap items-center gap-2">
+                {section.bonus && <Badge>{t.bonus}</Badge>}
+                {required.total > 0 && (
+                  <Badge tone={done ? "success" : "neutral"}>
+                    {required.have} / {required.total}
+                    {done && ` · ${t.complete}`}
+                  </Badge>
+                )}
+                {optional.total > 0 && (
+                  <Badge>
+                    {t.optional} {optional.have} / {optional.total}
+                  </Badge>
+                )}
               </div>
             }
           >
-            {shown.length > 0 && (
-              <ul className="grid grid-cols-[repeat(auto-fill,minmax(11rem,1fr))] gap-2">
-                {shown.map((species) => {
-                  const auto = fromRun.has(species.id);
-                  const done = auto || ticked.has(species.id);
-                  const body = (
-                    <>
-                      <PokemonSprite pokemonId={species.id} name={species.name} size="md" />
-                      <span className="min-w-0 flex-1">
-                        <span className="flex items-center gap-1 text-sm font-semibold text-ink">
-                          <span className="truncate">{species.name}</span>
-                          {done && (
-                            <span className="text-success">
-                              <Tick />
-                            </span>
-                          )}
-                        </span>
-                        <span className="block text-xs text-ink-muted">{auto ? t.fromRun : species.how}</span>
-                      </span>
-                    </>
-                  );
-                  const tile = cn(
-                    "flex h-full w-full items-center gap-2 rounded-md border p-2 text-left",
-                    done ? "border-success-line bg-success-bg" : "border-line bg-panel",
-                  );
-                  return (
-                    <li key={species.id}>
-                      {auto ? (
-                        <div className={tile}>{body}</div>
-                      ) : (
-                        <button
-                          type="button"
-                          aria-pressed={done}
-                          aria-label={t.mark(species.name)}
-                          onClick={() => toggle(species.id)}
-                          className={cn(tile, "transition-colors hover:bg-hover")}
-                        >
-                          {body}
-                        </button>
-                      )}
-                    </li>
-                  );
-                })}
-              </ul>
-            )}
+            {section.notes?.map((note) => (
+              <p key={note} lang="en" className="mb-3 max-w-prose whitespace-pre-line text-xs text-ink-muted">
+                {note}
+              </p>
+            ))}
+            {groups.map(({ group, settled, shown }, g) => (
+              <OakGroupBlock
+                key={g}
+                group={group}
+                settled={settled}
+                shown={shown}
+                lang={lang}
+                runKey={runKey}
+                player={player}
+                names={names}
+                caught={caught}
+                checked={checked}
+              />
+            ))}
           </Section>
         );
       })}
     </div>
+  );
+}
+
+function OakGroupBlock({
+  group,
+  settled,
+  shown,
+  lang,
+  runKey,
+  player,
+  names,
+  caught,
+  checked,
+}: {
+  group: OakGroup;
+  settled: boolean;
+  shown: OakEntry[];
+  lang: Lang;
+  runKey: string;
+  player: Player;
+  names: Record<number, string>;
+  caught: Set<number>;
+  checked: Set<number>;
+}) {
+  const t = translations[lang].oak;
+  const optional = group.kind === "optional" || group.optional;
+  return (
+    <div className="mb-4">
+      {group.label && (
+        <h3 className="mb-2 flex flex-wrap items-center gap-2 text-sm font-semibold text-ink">
+          <span lang="en">{group.label}</span>
+          {optional && group.kind === "choice" && <Badge>{t.optional}</Badge>}
+        </h3>
+      )}
+      <ul className="grid grid-cols-[repeat(auto-fill,minmax(15rem,1fr))] gap-2">
+        {shown.map((entry) => (
+          <li key={entry.id}>
+            <OakTile
+              entry={entry}
+              name={names[entry.id] ?? `#${entry.id}`}
+              lang={lang}
+              runKey={runKey}
+              player={player}
+              caught={caught.has(entry.id)}
+              checked={checked.has(entry.id)}
+              notNeeded={settled && !caught.has(entry.id) && !checked.has(entry.id)}
+            />
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
+function OakTile({
+  entry,
+  name,
+  lang,
+  runKey,
+  player,
+  caught,
+  checked,
+  notNeeded,
+}: {
+  entry: OakEntry;
+  name: string;
+  lang: Lang;
+  runKey: string;
+  player: Player;
+  caught: boolean;
+  checked: boolean;
+  notNeeded: boolean;
+}) {
+  const t = translations[lang].oak;
+  const toast = useToast();
+  const [pending, startTransition] = useTransition();
+  const done = caught || checked;
+  const how = entry.how.split("\n");
+  const body = (
+    <>
+      <PokemonSprite pokemonId={entry.id} name={name} size="md" />
+      <span className="min-w-0 flex-1">
+        <span className="flex items-center gap-1 text-sm font-semibold text-ink">
+          <span className="truncate">{name}</span>
+          {pending ? (
+            <Spinner className="h-4 w-4" />
+          ) : (
+            done && (
+              <span className="text-success">
+                <Tick />
+              </span>
+            )
+          )}
+        </span>
+        {caught ? (
+          <span className="block text-xs text-ink-muted">{t.fromRun}</span>
+        ) : notNeeded ? (
+          <span className="block text-xs text-ink-subtle">{t.notNeeded}</span>
+        ) : null}
+        <span lang="en" title={entry.how} className="line-clamp-3 block text-xs text-ink-muted">
+          {how.join(" · ")}
+        </span>
+        {entry.note && (
+          <span lang="en" title={entry.note} className="mt-0.5 line-clamp-2 block text-xs italic text-ink-subtle">
+            {entry.note}
+          </span>
+        )}
+      </span>
+    </>
+  );
+  const tile = cn(
+    "flex h-full w-full items-start gap-2 rounded-md border p-2 text-left",
+    done ? "border-success-line bg-success-bg" : "border-line bg-panel",
+  );
+  if (caught) return <div className={tile}>{body}</div>;
+  return (
+    <button
+      type="button"
+      aria-pressed={checked}
+      aria-label={t.mark(name)}
+      disabled={pending}
+      onClick={() =>
+        startTransition(async () => {
+          const result = await setOakCheck(runKey, player, entry.id, !checked);
+          if (!result.success) toast.error(formatActionError(result.error, lang));
+        })
+      }
+      className={cn(tile, "transition-colors hover:bg-hover disabled:cursor-wait")}
+    >
+      {body}
+    </button>
   );
 }

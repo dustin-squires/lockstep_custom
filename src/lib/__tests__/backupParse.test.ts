@@ -181,8 +181,8 @@ describe("rulePresets (v6)", () => {
     expect(withPresets([])?.rulePresets).toBeUndefined();
   });
 
-  it("is version 9", () => {
-    expect(BACKUP_VERSION).toBe(9);
+  it("is version 10", () => {
+    expect(BACKUP_VERSION).toBe(10);
   });
 });
 
@@ -251,6 +251,24 @@ describe("trainer checks (v8)", () => {
   it("defaults to none for older files and drops malformed keys", () => {
     expect(parseBackup(run({}))?.runs[0].trainerChecks).toEqual([]);
     expect(parseBackup(run({ trainerChecks: [{ routeId: 7, trainerKey: "not a key" }] }))?.runs[0].trainerChecks).toEqual([]);
+  });
+});
+
+describe("Oak Challenge ticks (v10)", () => {
+  const run = (extra: Record<string, unknown>) =>
+    envelope([{ name: "Oak", mode: "SOULLINK", gameId: "firered", rulesMarkdown: "", soulLinks: [], encounters: [], ...extra }]);
+
+  it("reads each player's ticks", () => {
+    const parsed = parseBackup(run({ oakChecks: [{ player: "PLAYER2", pokemonId: 25, checkedAt: "2026-12-03T10:00:00.000Z" }] }));
+    expect(parsed?.runs[0].oakChecks).toEqual([{ player: "PLAYER2", pokemonId: 25, checkedAt: "2026-12-03T10:00:00.000Z" }]);
+  });
+
+  it("defaults to none for older files and drops malformed rows", () => {
+    expect(parseBackup(run({}))?.runs[0].oakChecks).toEqual([]);
+    expect(
+      parseBackup(run({ oakChecks: [{ player: "PLAYER9", pokemonId: 25 }, { player: "PLAYER1", pokemonId: -1 }, { player: "PLAYER1", pokemonId: 1.5 }] }))
+        ?.runs[0].oakChecks,
+    ).toEqual([]);
   });
 });
 

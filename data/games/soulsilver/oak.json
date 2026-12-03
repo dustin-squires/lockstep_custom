@@ -1,0 +1,1930 @@
+{
+ "source": "Mewlax's Professor Oak Challenge lists",
+ "credit": "https://www.reddit.com/r/ProfessorOak/comments/bj6yeh/professor_oak_challenge_guides/",
+ "editions": [
+  {
+   "key": "soulsilver",
+   "name": "SoulSilver",
+   "guide": "https://docs.google.com/document/d/1Fd1eqnxnnD3hAKWN63hrxjBiw3JIyCiPevY11OvwmwQ",
+   "sheet": "https://docs.google.com/spreadsheets/d/1IkSnZacXMXKAxvE5ll1MbRh-rkXQEhFLVdMoLQn2_mo",
+   "sections": [
+    {
+     "title": "Pre Badge 1 from Violet Gym",
+     "groups": [
+      {
+       "kind": "choice",
+       "label": "Pick One Starter",
+       "species": [
+        {
+         "id": 152,
+         "how": "Gift from Prof Elm (Lv 5)"
+        },
+        {
+         "id": 153,
+         "how": "Evolve Chikorita at Lv 16"
+        },
+        {
+         "id": 154,
+         "how": "Evolve Bayleef at Lv 32"
+        },
+        {
+         "id": 155,
+         "how": "Gift from Prof Elm (Lv 5)"
+        },
+        {
+         "id": 156,
+         "how": "Evolve Cyndaquil at Lv 14"
+        },
+        {
+         "id": 157,
+         "how": "Evolve Quilava at Lv 36"
+        },
+        {
+         "id": 158,
+         "how": "Gift from Prof Elm (Lv 5)"
+        },
+        {
+         "id": 159,
+         "how": "Evolve Totodile at Lv 18"
+        },
+        {
+         "id": 160,
+         "how": "Evolve Croconaw at Lv 30"
+        }
+       ],
+       "options": [
+        [
+         152,
+         153,
+         154
+        ],
+        [
+         155,
+         156,
+         157
+        ],
+        [
+         158,
+         159,
+         160
+        ]
+       ],
+       "pick": 1
+      },
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 16,
+         "how": "Route 29 (55% Lv 2-4 Morning/Day)\nRoute 30 (10% Lv 4 Morning)\nRoute 30 (50% Lv 3-4 Day)\nRoute 31 (10% Lv 5 Morning)\nRoute 31 (30% Lv 4 Day)"
+        },
+        {
+         "id": 17,
+         "how": "Evolve Pidgey at Lv 18"
+        },
+        {
+         "id": 18,
+         "how": "Evolve Pidgeotto at Lv 36"
+        },
+        {
+         "id": 21,
+         "how": "Route 46 (35% Lv 2-3 Morning/Day)"
+        },
+        {
+         "id": 22,
+         "how": "Evolve Spearow at Lv 20"
+        },
+        {
+         "id": 163,
+         "how": "Route 29 (85% Lv 2-4 Night)\nRoute 30 (60% Lv 3-4 Night)\nRoute 31 (40% Lv 4-5 Night)"
+        },
+        {
+         "id": 164,
+         "how": "Evolve Hoothoot at Lv 20"
+        },
+        {
+         "id": 19,
+         "how": "Route 29 (5% Lv 4 (Morning/Day)\nRoute 29 (15% Lv 2-4 Night)\nRoute 46 (25% Lv 2-4 Morning/Day)\nRoute 46 (55% Lv 2-4 Night)\nRoute 30 (40% Lv 3-4 Night)\nRoute 31 (40% Lv 4-5 Night)\nSprout Tower 2F-3F (100% Lv 3-6 Morning/Day)\nSprout Tower 2F-3F (15% Lv 3-5 Night)\nRoute 32 (5% Lv 6 Morning)\nRoute 32 (10% Lv 4-6 Day)"
+        },
+        {
+         "id": 20,
+         "how": "Evolve Rattata at Lv 20"
+        },
+        {
+         "id": 161,
+         "how": "Route 29 (40% Lv 2-3 Morning/Day)"
+        },
+        {
+         "id": 162,
+         "how": "Evolve Sentret at Lv 15"
+        },
+        {
+         "id": 165,
+         "how": "Route 30 (30% Lv 3 Morning)\nRoute 31 (30% Lv 4 Morning)"
+        },
+        {
+         "id": 166,
+         "how": "Evolve Ledyba at Lv 18"
+        },
+        {
+         "id": 13,
+         "how": "Route 30 (50% Lv 3-4 Morning)\nRoute 30 (35% Lv 3-4 Day)\nRoute 31 (30% Lv 4 Morning)\nRoute 31 (35% Lv 4-5 Day)"
+        },
+        {
+         "id": 14,
+         "how": "Evolve Weedle at Lv 7\nRoute 30 (10% Lv 4 Morning)\nRoute 30 (15% Lv 4 Day)\nRoute 30 (10% Lv 5 Morning)\nRoute 30 (15% Lv 5 Day)"
+        },
+        {
+         "id": 15,
+         "how": "Evolve Kakuna at Lv 10"
+        },
+        {
+         "id": 74,
+         "how": "Route 46 (40% Lv 2-3 Morning/Day)\nRoute 46 (45% Lv 2-3 Night)\nDark Cave (60% Lv 2-4)"
+        },
+        {
+         "id": 75,
+         "how": "Evolve Geodude at Lv 25"
+        },
+        {
+         "id": 41,
+         "how": "Dark Cave (39% Lv 2-4)\nRoute 32 (5% Lv 4 Night/Morning)"
+        },
+        {
+         "id": 42,
+         "how": "Evolve Zubat at Lv 22"
+        },
+        {
+         "id": 169,
+         "how": "Evolve Golbat with high happiness/friendship (220+)"
+        },
+        {
+         "id": 23,
+         "how": "Route 32 (30% Lv 4)"
+        },
+        {
+         "id": 24,
+         "how": "Evolve Ekans at Lv 22"
+        },
+        {
+         "id": 206,
+         "how": "Dark Cave (1% Lv 4)"
+        },
+        {
+         "id": 179,
+         "how": "Violet City - Egg from Primo (Lv 1)\nRoute 32 (20% Lv 6 Morning/Day)\nRoute 32 (10% Lv 6 Night)",
+         "note": "Click here to get codes to unlock from Primo"
+        },
+        {
+         "id": 180,
+         "how": "Evolve Mareep at Lv 15"
+        },
+        {
+         "id": 181,
+         "how": "Evolve Flaaffy at Lv 30"
+        },
+        {
+         "id": 194,
+         "how": "Violet City - Egg from Primo (Lv 1)",
+         "note": "Click here to get codes to unlock from Primo"
+        },
+        {
+         "id": 195,
+         "how": "Evolve Wooper at Lv 20"
+        },
+        {
+         "id": 92,
+         "how": "Sprout Tower 2F-3F (85% Lv 3-6)"
+        },
+        {
+         "id": 93,
+         "how": "Evolve Gastly at Lv 25"
+        },
+        {
+         "id": 201,
+         "how": "Ruins of Alph Interior (100% Lv 5)",
+         "note": "After solving the sliding tile puzzle"
+        },
+        {
+         "id": 95,
+         "how": "Violet City - Trade for Bellsprout (Same level as your pokemon)"
+        },
+        {
+         "id": 69,
+         "how": "Route 30 (20% Lv 3)\nRoute 32 (30% Lv 6 Morning/Day)\nRoute 32 (20% Lv 6 Night)",
+         "note": "Catch a spare for a trade"
+        },
+        {
+         "id": 70,
+         "how": "Evolve Bellsprout at Lv 21"
+        },
+        {
+         "id": 187,
+         "how": "Route 32 (10% Lv 6 Morning/Day)"
+        },
+        {
+         "id": 188,
+         "how": "Evolve Hoppip at Lv 18"
+        },
+        {
+         "id": 189,
+         "how": "Evolve Skiploom at Lv 27"
+        },
+        {
+         "id": 218,
+         "how": "Violet City - Egg from Primo (Lv 1)",
+         "note": "Click here to get codes to unlock from Primo"
+        },
+        {
+         "id": 219,
+         "how": "Evolve Slugma at Lv 38"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 2 from Azalea Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 175,
+         "how": "Violet City - Egg from Prof Elm's Assistant (Lv 1)"
+        },
+        {
+         "id": 176,
+         "how": "Evolve Togepi with high happiness/friendship (220+)"
+        },
+        {
+         "id": 46,
+         "how": "Ilex Forest (15% Lv 5-6 Night/Morning)\nIlex Forest (5% Lv 6 Day)"
+        },
+        {
+         "id": 47,
+         "how": "Evolve Paras at Lv 24"
+        },
+        {
+         "id": 60,
+         "how": "Fish with Old Rod - Route 30, Route 31, Violet City, Ruins of Alph (5% Lv 10)",
+         "note": "Old Route on Route 32"
+        },
+        {
+         "id": 61,
+         "how": "Evolve Poliwag at Lv 25"
+        },
+        {
+         "id": 129,
+         "how": "Fish with Old Rod - All bodies of water (95% Lv 10)",
+         "note": "Old Route on Route 32"
+        },
+        {
+         "id": 130,
+         "how": "Evolve Magikarp at Lv 20"
+        },
+        {
+         "id": 118,
+         "how": "Fish with Old Rod - Dark Cave, Union Cave, Slowpoke Well (5% Lv 10)",
+         "note": "Old Route on Route 32"
+        },
+        {
+         "id": 119,
+         "how": "Evolve Goldeen at Lv 33"
+        },
+        {
+         "id": 79,
+         "how": "Slowpoke Well (15% Lv 6-8)"
+        },
+        {
+         "id": 80,
+         "how": "Evolve Slowpoke at Lv 37"
+        },
+        {
+         "id": 43,
+         "how": "Ilex Forest (60% Lv 5-6 Night)",
+         "note": "Catch a 2nd one for a branched evolution"
+        },
+        {
+         "id": 44,
+         "how": "Evolve Oddish at Lv 21"
+        },
+        {
+         "id": 182,
+         "how": "Evolve Gloom with a Sun Stone",
+         "note": "Requires an Aipom with the Pickup ability which can get the stone from Lv31+"
+        },
+        {
+         "id": 204,
+         "how": "Headbutt - New Bark Town, Cherrygrove City, Violet City, Route 29, Route 30, Route 31, Route 36",
+         "note": "Slowpoke learns Headbutt at Lv 25\nClick here for a more detailed Headbutt encounter rate breakdown"
+        },
+        {
+         "id": 205,
+         "how": "Evolve Pineco at Lv 31"
+        },
+        {
+         "id": 102,
+         "how": "Headbutt - New Bark Town, Cherrygrove City, Violet City, Route 29, Route 30, Route 31, Route 32, Route 36",
+         "note": "Slowpoke learns Headbutt at Lv 25\nClick here for a more detailed Headbutt encounter rate breakdown"
+        },
+        {
+         "id": 214,
+         "how": "Headbutt - Route 33, Route 46, Azalea Town",
+         "note": "Slowpoke learns Headbutt at Lv 25\nClick here for a more detailed Headbutt encounter rate breakdown"
+        },
+        {
+         "id": 190,
+         "how": "Headbutt - Route 33, Route 46, Azalea Town",
+         "note": "Slowpoke learns Headbutt at Lv 25\nClick here for a more detailed Headbutt encounter rate breakdown"
+        },
+        {
+         "id": 424,
+         "how": "Evolve Aipom by level up knowing Double Hit",
+         "note": "Aipom learns the move at Lv 32"
+        },
+        {
+         "id": 72,
+         "how": "Fish with Old Rod - New Bark Town, Route 32 (5% Lv 10)",
+         "note": "Old Route on Route 32"
+        },
+        {
+         "id": 73,
+         "how": "Evolve Tentacool at Lv 30"
+        },
+        {
+         "id": 98,
+         "how": "Fish with Old Rod - Cherrygrove City (5% Lv 10)",
+         "note": "- Old Route on Route 32\n- Catch a spare for a trade"
+        },
+        {
+         "id": 99,
+         "how": "Evolve Krabby at Lv 28"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 3 from Goldenrod Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 10,
+         "how": "Breed Metapod/Butterfree\nBug Catching Contest (20% Lv 7-18)",
+         "note": "Contest held every Tuesday, Thursday and Saturday"
+        },
+        {
+         "id": 11,
+         "how": "Evolve Caterpie at Lv 7\nBug Catching Contest (10% Lv 9-18)",
+         "note": "Contest held every Tuesday, Thursday and Saturday"
+        },
+        {
+         "id": 12,
+         "how": "Evolve Metapod at Lv 10\nBug Catching Contest (5% Lv 12-15)",
+         "note": "Contest held every Tuesday, Thursday and Saturday"
+        },
+        {
+         "id": 27,
+         "how": "Goldenrod Game Corner 700 Coins (Lv 15)",
+         "note": "Coin case found in Goldenrod Underground"
+        },
+        {
+         "id": 28,
+         "how": "Evolve Sandshrew at Lv 22"
+        },
+        {
+         "id": 71,
+         "how": "Evolve Weepinbell with a Leaf Stone",
+         "note": "If you register Picnicker Gina's number on Route 34 she may call you to pick up a Leaf Stone"
+        },
+        {
+         "id": 45,
+         "how": "Evolve Gloom with a Leaf Stone",
+         "note": "If you register Picnicker Gina's number on Route 34 she may call you to pick up a Leaf Stone"
+        },
+        {
+         "id": 96,
+         "how": "Route 34 (50% Lv 10-12)\nRoute 35 (20% Lv 14)",
+         "note": "Catch a spare for a trade"
+        },
+        {
+         "id": 97,
+         "how": "Evolve Drowzee at Lv 26"
+        },
+        {
+         "id": 63,
+         "how": "Route 34, Route 35 (10% Lv 10)\nGoldenrod Game Corner 200 Coins (Lv 15)",
+         "note": "Coin case found in Goldenrod Underground"
+        },
+        {
+         "id": 64,
+         "how": "Evolve Abra at Lv 16"
+        },
+        {
+         "id": 132,
+         "how": "Route 34 (5% Lv 10)\nRoute 35 (4% Lv 10)"
+        },
+        {
+         "id": 29,
+         "how": "Route 35, Route 36 (30% Lv 12)"
+        },
+        {
+         "id": 30,
+         "how": "Evolve Nidoran F at Lv 16"
+        },
+        {
+         "id": 31,
+         "how": "Evolve Nidorina with a Moon Stone",
+         "note": "Stone obtained via Pickup Lv41+"
+        },
+        {
+         "id": 32,
+         "how": "Route 35, Route 36 (30% Lv 12)"
+        },
+        {
+         "id": 33,
+         "how": "Evolve Nidoran M at Lv 16"
+        },
+        {
+         "id": 34,
+         "how": "Evolve Nidorino with a Moon Stone",
+         "note": "Stone obtained via Pickup Lv41+"
+        },
+        {
+         "id": 193,
+         "how": "Route 35, Route 36 (30% Lv 12)"
+        },
+        {
+         "id": 469,
+         "how": "Evolve Yanma by level up whilst knowing Ancient Power",
+         "note": "Yanma learns the move at Lv 33"
+        },
+        {
+         "id": 191,
+         "how": "National Park (25% Lv 12 Day)"
+        },
+        {
+         "id": 192,
+         "how": "Evolve Sunkern with a Sun Stone"
+        },
+        {
+         "id": 103,
+         "how": "Evolve Exeggcute with a Leaf Stone",
+         "note": "If you register Picnicker Gina's number on Route 34 she may call you to pick up a Leaf Stone"
+        },
+        {
+         "id": 48,
+         "how": "Bug Catching Contest (10% Lv 10-16)",
+         "note": "Contest held every Tuesday, Thursday and Saturday"
+        },
+        {
+         "id": 49,
+         "how": "Evolve Venonat at Lv 31"
+        },
+        {
+         "id": 123,
+         "how": "Bug Catching Contest (5% Lv 13-14)",
+         "note": "Contest held every Tuesday, Thursday and Saturday"
+        },
+        {
+         "id": 127,
+         "how": "Bug Catching Contest (5% Lv 13-14)",
+         "note": "Contest held every Tuesday, Thursday and Saturday"
+        },
+        {
+         "id": 37,
+         "how": "Route 36 (10% Lv 13 Night/Morning)\nRoute 36 (15% Lv 13-15 Day)"
+        },
+        {
+         "id": 38,
+         "how": "Evolve Vulpix with a Fire Stone",
+         "note": "If you register Schoolkid Alan's number on Route 36 he may call you to pick up a Fire Stone"
+        },
+        {
+         "id": 234,
+         "how": "Route 36 (5% Lv 13)"
+        },
+        {
+         "id": 66,
+         "how": "Goldenrod Department Store - Trade for Drowzee (Same level as your pokemon)"
+        },
+        {
+         "id": 67,
+         "how": "Evolve Machop at Lv 28"
+        },
+        {
+         "id": 147,
+         "how": "Goldenrod Game Corner 2,100 Coins (Lv 15)",
+         "note": "Coin case found in Goldenrod Underground"
+        },
+        {
+         "id": 148,
+         "how": "Evolve Dratini at Lv 30"
+        },
+        {
+         "id": 149,
+         "how": "Evolve Dragonair at Lv 55"
+        }
+       ]
+      }
+     ],
+     "notes": [
+      "IMPORTANT NOTE - When you register Gina's phone number on Route 34 it is recommended you return to Azalea Town without progressing any further. This will stop Ethan/Lyra from registering their number at the daycare, therefore giving you less spam calls to get Leaf Stones"
+     ]
+    },
+    {
+     "title": "Pre Badge 4 from Ecruteak Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 62,
+         "how": "Evolve Poliwhirl with a Water Stone",
+         "note": "Water Stone obtained by exchanging 2,500 points at the Pokeathlon Dome on Wednesday or from Fisherman Tully's Pokegear calls (Route 42)"
+        },
+        {
+         "id": 185,
+         "how": "Route 36 (Static Encounter Lv 20)",
+         "note": "After using the Squirtbottle from Goldenrod Flower Shop"
+        },
+        {
+         "id": 109,
+         "how": "Burned Tower 1F (35% Lv 14-16)\nBurned Tower B1F (50% Lv 14-16)\nRocket Hideout Trap Tile (Lv 21)"
+        },
+        {
+         "id": 110,
+         "how": "Evolve Koffing at Lv 35"
+        },
+        {
+         "id": 81,
+         "how": "Route 38, Route 39 (20% Lv 16)"
+        },
+        {
+         "id": 82,
+         "how": "Evolve Magnemite at Lv 30"
+        },
+        {
+         "id": 100,
+         "how": "Olivine City - Trade for Krabby (Same level as your pokemon)"
+        },
+        {
+         "id": 101,
+         "how": "Evolve Voltorb at Lv 30"
+        },
+        {
+         "id": 209,
+         "how": "Route 38 (1% Lv 13)"
+        },
+        {
+         "id": 210,
+         "how": "Evolve Snubbull at Lv 23"
+        },
+        {
+         "id": 183,
+         "how": "Mt Mortar Entrance Room (1% Lv 15)"
+        },
+        {
+         "id": 184,
+         "how": "Evolve Marill at Lv 18"
+        },
+        {
+         "id": 52,
+         "how": "Route 38, Route 39 (30% Lv 16 Morning/Day)\nRoute 38, Route 39 (40% Lv 16 Night)"
+        },
+        {
+         "id": 53,
+         "how": "Evolve Meowth at Lv 28"
+        },
+        {
+         "id": 203,
+         "how": "Route 43 (30% Lv 15)"
+        },
+        {
+         "id": 128,
+         "how": "Route 38 (4% Lv 13)\nRoute 39 (5% Lv 13)"
+        },
+        {
+         "id": 241,
+         "how": "Route 38, Route 39 (5% Lv 13)"
+        },
+        {
+         "id": 240,
+         "how": "Breed Magmar"
+        },
+        {
+         "id": 126,
+         "how": "Burned Tower B1F (5% Lv 14 Night/Morning)\nBurned Tower B1F (10% Lv 16 Day)"
+        },
+        {
+         "id": 83,
+         "how": "Route 38, Route 39 (10% Lv 16 Morning/Day)"
+        },
+        {
+         "id": 211,
+         "how": "Fish with Good Rod - Route 32 (2% Lv 20)",
+         "note": "Good Rod obtained in Olivine City"
+        },
+        {
+         "id": 120,
+         "how": "Fish with Good Rod - Cherrygrove City, Route 34, Olivine City, Route 40 (3% Lv 20 Night)",
+         "note": "Good Rod obtained in Olivine City"
+        },
+        {
+         "id": 121,
+         "how": "Evolve Staryu with a Water Stone",
+         "note": "Water Stone obtained by exchanging 2,500 points at the Pokeathlon Dome on Wednesday or from Fisherman Tully's Pokegear calls (Route 42)"
+        },
+        {
+         "id": 90,
+         "how": "Fish with Good Rod - New Bark Town (3% Lv 20)",
+         "note": "Good Rod obtained in Olivine City"
+        },
+        {
+         "id": 91,
+         "how": "Evolve Shellder with a Water Stone",
+         "note": "Water Stone obtained by exchanging 2,500 points at the Pokeathlon Dome on Wednesday or from Fisherman Tully's Pokegear calls (Route 42)"
+        },
+        {
+         "id": 222,
+         "how": "Fish with Good Rod - Cherrygrove City, Route 34, Olivine City, Route 40 (3% Lv 20 Morning/Day)",
+         "note": "Good Rod obtained in Olivine City"
+        },
+        {
+         "id": 170,
+         "how": "Fish with Good Rod - New Bark Town (7% Lv 20)",
+         "note": "Good Rod obtained in Olivine City"
+        },
+        {
+         "id": 171,
+         "how": "Evolve Chinchou at Lv 27"
+        },
+        {
+         "id": 133,
+         "how": "Goldenrod City - Gift from Bill (Lv 5)",
+         "note": "After meeting him in Ecruteak Pokemon Center"
+        },
+        {
+         "id": 134,
+         "how": "Evolve Eevee with a Water Stone",
+         "note": "Water Stone obtained by exchanging 2,500 points at the Pokeathlon Dome on Wednesday or from Fisherman Tully's Pokegear calls (Route 42)"
+        },
+        {
+         "id": 135,
+         "how": "Evolve Eevee with a Thunder Stone",
+         "note": "Thunder Stone obtained by exchanging 2,500 points at the Pokeathlon Dome on Thursday or from Lass Dana's Pokegear calls (Route 38)"
+        },
+        {
+         "id": 136,
+         "how": "Evolve Eeve with a Fire Stone",
+         "note": "Fire Stone obtained by exchanging 2,500 points at the Pokeathlon Dome on Tuesday or from Schoolkid Alan's Pokegear calls"
+        },
+        {
+         "id": 196,
+         "how": "Evolve Eevee with high happiness/friendship (220+) during the day"
+        },
+        {
+         "id": 197,
+         "how": "Evolve Eevee with high happiness/friendship (220+) during the night"
+        },
+        {
+         "id": 243,
+         "how": "Roaming around Johto (Lv 40)",
+         "note": "After awakening it at Burned Tower"
+        },
+        {
+         "id": 244,
+         "how": "Roaming around Johto (Lv 40)",
+         "note": "After awakening it at Burned Tower"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 5 from Mahogany Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 173,
+         "how": "Breed Clefairy/Clefable"
+        },
+        {
+         "id": 35,
+         "how": "Safari Zone Meadow Area (10% Lv 17 Night)"
+        },
+        {
+         "id": 36,
+         "how": "Evolve Clefairy with a Moon Stone"
+        },
+        {
+         "id": 174,
+         "how": "Breed Jigglypuff/Wigglytuff"
+        },
+        {
+         "id": 39,
+         "how": "Safari Zone Meadow Area (50% Lv 15-17 Morning)\nSafari Zone Meadow Area (30% Lv 15-17 Day/Night)\nSafari Zone Swamp Area (30% Lv 15-17 Morning/Day)"
+        },
+        {
+         "id": 40,
+         "how": "Evolve Jigglypuff with a Moon Stone"
+        },
+        {
+         "id": 208,
+         "how": "Cliff Cave (2% Lv 23)"
+        },
+        {
+         "id": 202,
+         "how": "Dark Cave Route 45 Side (15% Lv 20-25)\nSafari Zone Peak Area (20% Lv 16-17 Night)"
+        },
+        {
+         "id": 88,
+         "how": "Safari Zone Marshland Area (10% Lv 17 Morning/Day)\nSurf - Safari Zone Marshland Area (30% Lv 15-17)"
+        },
+        {
+         "id": 89,
+         "how": "Evolve Grimer at Lv 38"
+        },
+        {
+         "id": 50,
+         "how": "Route 48 (4% Lv 20)"
+        },
+        {
+         "id": 51,
+         "how": "Evolve Diglett at Lv 26"
+        },
+        {
+         "id": 54,
+         "how": "Breed Golduck\nSurf - Ilex Forest, Route 35 (90% Lv 5-20)\nSafari Zone Wetland Area (20% Lv 15-16 Night)\nSurf - Safari Zone Wetland Area (20% Lv 16-17)"
+        },
+        {
+         "id": 55,
+         "how": "Evolve Psyduck at Lv 33\nSurf - Ilex Forest, Route 35 (10% Lv 10-20)\nSafari Zone Wetland Area (20% Lv 17 Night)"
+        },
+        {
+         "id": 122,
+         "how": "Safari Zone Forest Area (20% Lv 16-17 Day/Morning)"
+        },
+        {
+         "id": 235,
+         "how": "Safari Zone Plains Area (10% Lv 17 Morning/Day)\nRuins of Alph Exterior (10% Lv 20-22)",
+         "note": "Ruins of Alph area accessed via Union Cave"
+        },
+        {
+         "id": 177,
+         "how": "Ruins of Alph Exterior (90% Lv 18-24)",
+         "note": "Ruins of Alph area accessed via Union Cave"
+        },
+        {
+         "id": 178,
+         "how": "Evolve Natu at Lv 25"
+        },
+        {
+         "id": 213,
+         "how": "Rock Smash - Cianwood City (10% Lv 23-28)\nCianwood City - Gift (Lv 20)"
+        },
+        {
+         "id": 86,
+         "how": "Surf - Route 47 (30% Lv 10-20)"
+        },
+        {
+         "id": 87,
+         "how": "Evolve Seel at Lv 34"
+        },
+        {
+         "id": 108,
+         "how": "Safari Zone Mountain Area (30% Lv 15-17 Morning/Day)"
+        },
+        {
+         "id": 463,
+         "how": "Evolve Lickitung by level up whilst knowing Rollout",
+         "note": "Lickitung learns the move at Lv 33"
+        },
+        {
+         "id": 84,
+         "how": "Safari Zone Rocky Beach Area (30% Lv 15-17 Morning/Day)"
+        },
+        {
+         "id": 85,
+         "how": "Evolve Doduo at Lv 31"
+        },
+        {
+         "id": 104,
+         "how": "Breed Marowak\nSafari Zone Desert Area (20% Lv 16-17 Morning/Day)"
+        },
+        {
+         "id": 105,
+         "how": "Evolve Cubone at Lv 28\nSafari Zone Desert Area (20% Lv 16-17 Morning/Day)"
+        },
+        {
+         "id": 115,
+         "how": "Safari Zone Wasteland Area (20% Lv 15-17 Morning/Day)"
+        },
+        {
+         "id": 111,
+         "how": "Safari Zone Savannah Area (10% Lv 17 Morning/Day)"
+        },
+        {
+         "id": 112,
+         "how": "Evolve Rhyhorn at Lv 42"
+        },
+        {
+         "id": 198,
+         "how": "Safari Zone Swamp Area (10% Lv 17 Morning/Day)\nSafari Zone Swamp Area (30% Lv 15-17 Night)"
+        },
+        {
+         "id": 200,
+         "how": "Cliff Cave (5% Lv 20 Night)\nSafari Zone Forest Area (10% Lv 17 Morning/Day)\nSafari Zone Forest Area (30% Lv 15-17 Night)"
+        },
+        {
+         "id": 131,
+         "how": "Surf - Safari Zone Rocky Beach Area (20% Lv 15-16)\nUnion Cave B2F (Static encounter Lv 20)",
+         "note": "Union Cave encounter appears only on Friday"
+        },
+        {
+         "id": 246,
+         "how": "Safari Zone Mountain Area (10% Lv 17 Morning/Day)"
+        },
+        {
+         "id": 247,
+         "how": "Evolve Larvitar at Lv 30"
+        },
+        {
+         "id": 248,
+         "how": "Evolve Pupitar at Lv 55"
+        }
+       ]
+      }
+     ],
+     "notes": [
+      "IMPORTANT NOTE - To be able to re-arrange Safari Zone areas, complete Baoba's first task of catching a Geodude and then you'll receive a call 3 in-game hours later"
+     ]
+    },
+    {
+     "title": "Pre Badges 6 and 7 from Cianwood and Olivine Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 116,
+         "how": "Surf - Whirl Islands (30% Lv 10-20)\nFish with Good Rod - Whirl Islands (3% Lv 20)"
+        },
+        {
+         "id": 117,
+         "how": "Evolve Horsea at Lv 32"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 8 from Sunyshore Gym and Pre Elite Four",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 238,
+         "how": "Breed Jynx"
+        },
+        {
+         "id": 124,
+         "how": "Ice Path 1F, B1F (5% Lv 22 Night/Morning)\nIce Path 1F, B1F (10% Lv 22 Day)\nIce Path B2F, B3F (5% Lv 23 Night/Morning)\nIce Path B2F, B3F (10% Lv 23 Day)"
+        },
+        {
+         "id": 223,
+         "how": "Fish with Good Rod - Route 44 (2% Lv 20)"
+        },
+        {
+         "id": 224,
+         "how": "Evolve Remoraid at Lv 25"
+        },
+        {
+         "id": 114,
+         "how": "Route 44 (30% Lv 23)"
+        },
+        {
+         "id": 465,
+         "how": "Evolve Tangela by level up whilst knowing Ancient Power",
+         "note": "Tangela learns the move at Lv 33"
+        },
+        {
+         "id": 225,
+         "how": "Ice Path 1F, B1F (20% Lv 22)\nIce Path B2F, B3F (20% Lv 23)"
+        },
+        {
+         "id": 220,
+         "how": "Ice Path 1F, B1F (40% Lv 21-23)\nIce Path B2F, B3F (40% Lv 22-24)"
+        },
+        {
+         "id": 221,
+         "how": "Evolve Swinub at Lv 33"
+        },
+        {
+         "id": 473,
+         "how": "Evolve Piloswine by level up whilst knowing Ancient Power",
+         "note": "Requires the move relearner in Blackthorn City"
+        },
+        {
+         "id": 216,
+         "how": "Route 45 (10% Lv 20)"
+        },
+        {
+         "id": 217,
+         "how": "Evolve Teddiursa at Lv 30"
+        },
+        {
+         "id": 227,
+         "how": "Route 45 (5% Lv 27)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Elite Four",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 236,
+         "how": "Mt Mortar B1F - Gift from Black Belt Kiyo (Lv 10)"
+        },
+        {
+         "id": 106,
+         "how": "Evolve Tyrogue at Lv 20 with Attack higher than Defense"
+        },
+        {
+         "id": 107,
+         "how": "Evolve Tyrogue at Lv 20 with Defense higher than Attack"
+        },
+        {
+         "id": 237,
+         "how": "Evolve Tyrogue at Lv 20 with equal Attack and Defense"
+        },
+        {
+         "id": 77,
+         "how": "Route 27 (5% Lv 32)\nRoute 26 (20% Lv 32)"
+        },
+        {
+         "id": 78,
+         "how": "Evolve Ponyta at Lv 40"
+        },
+        {
+         "id": 249,
+         "how": "Whirl Islands (Static encounter Lv 45)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Kanto Badge 1 from Cerulean Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 25,
+         "how": "Viridian Forest (6% Lv 4-7 Morning/Day)\nViridian Forest (5% Lv 4 Night)"
+        },
+        {
+         "id": 26,
+         "how": "Evolve Pikachu with a Thunder Stone"
+        },
+        {
+         "id": 113,
+         "how": "Route 13, Route 14, Route 15 (1% Lv 25)\nSwarm - Route 13 (40% Lv 23)\nSafari Zone Meadow Area (Lv 42)",
+         "note": "Safari Zone - Requires 12 Plains Objects (0 days)"
+        },
+        {
+         "id": 125,
+         "how": "Route 10 (5% Lv 15 Night/Morning)\nRoute 10 (10% Lv 15-18 Day)\nSafari Zone Forest Area (Lv 41)",
+         "note": "Safari Zone - Requires 4 Peak Objects (0 days)"
+        },
+        {
+         "id": 137,
+         "how": "Celadon Game Corner - 9,999 Coins (Lv 15)"
+        },
+        {
+         "id": 140,
+         "how": "Revive a Dome Fossil at Pewter Museum (Lv 20)",
+         "note": "Found via Rock Smash at Ruins of Alph"
+        },
+        {
+         "id": 141,
+         "how": "Evolve Kabuto at Lv 40"
+        },
+        {
+         "id": 142,
+         "how": "Revive an Old Amber at Pewter Museum (Lv 20)",
+         "note": "Found via Rock Smash at Ruins of Alph"
+        },
+        {
+         "id": 143,
+         "how": "Route 11 (Static Encounter Lv 50)",
+         "note": "After upgrading the Pokegear and playing the Pokeflute radio station"
+        },
+        {
+         "id": 144,
+         "how": "Seafoam Islands B4F (Static Encounter Lv 50)"
+        },
+        {
+         "id": 172,
+         "how": "Breed Pikachu/Raichu"
+        },
+        {
+         "id": 228,
+         "how": "Breed Houndoom\nRoute 7 (5% Lv 15 Night)\nSafari Zone Savannah Area (Lv 42)",
+         "note": "Safari Zone - Requires 4 Forest Objects (0 days)"
+        },
+        {
+         "id": 229,
+         "how": "Evolve Houndour at Lv 24\nSafari Zone Plains Area (Lv 45)",
+         "note": "Safari Zone - Requires 10 Peak Objects (0 days)"
+        },
+        {
+         "id": 239,
+         "how": "Breed Electabuzz"
+        },
+        {
+         "id": 242,
+         "how": "Evolve Chansey with high happiness/friendship (220+)"
+        },
+        {
+         "id": 250,
+         "how": "Bell Tower (Static encounter Lv 70)",
+         "note": "Requires the Rainbow Wing from Pewter City"
+        },
+        {
+         "id": 261,
+         "how": "Swarm - Route 1 (40% Lv 2)"
+        },
+        {
+         "id": 262,
+         "how": "Evolve Poochyena at Lv 18"
+        },
+        {
+         "id": 263,
+         "how": "Breed Linoone\nSafari Zone Plains Area (Lv 44)\nSafari Zone Savannah Area (Lv 38)\nHoenn Sound - Sprout Tower, Burned Tower, Bell Tower (20% Level varies by location)",
+         "note": "- Safari Zone Plains Area - Requires 15 Forest Objects (0 days)\n- Safari Zone Savannah Area - Requires 10 Plains Objects (0 days)\n- Hoenn Sound plays on Wednesdays"
+        },
+        {
+         "id": 264,
+         "how": "Evolve Zigzagoon at Lv 20\nHoenn Sound - Route 4, Route 6, Route 9, Route 10, Route 13, Route 21, Route 22, Route 24, Route 25, Route 27, Route 26, Route 30, Route 31, Route 32, Route 34, Route 35, Route 40, Route 43, Route 44, Route 45, Route 47, Ruins of Alph (20% Level varies by location)\nSafari Zone Peak Area (Lv 46)",
+         "note": "- Hoenn Sound plays on Wednesdays\n- Safari Zone - Requires 5 Plains Objects (0 days)"
+        },
+        {
+         "id": 265,
+         "how": "Breed Silcoon/Beautifly/Cascoon/Dustox\nBug Catching Contest Thursday/Saturday (20% Lv 24-36)\nHeadbutt - Pallet Town, Route 1, Route 2, Route 3, Route 12, Route 13, Route 14, Route 15, Route 18, Route 21, Route 22, Viridian City, Pewter City, Fuchsia City",
+         "note": "Click here for a more detailed Headbutt encounter rate breakdown"
+        },
+        {
+         "id": 266,
+         "how": "Evolve Wurmple at Lv 7\nBug Catching Contest Thursday (10% Lv 25-32)",
+         "note": "Random chance of evolving into either Silcoon or Cascoon"
+        },
+        {
+         "id": 267,
+         "how": "Evolve Silcoon at Lv 10\nBug Catching Contest Saturday (5% Lv 25-32)"
+        },
+        {
+         "id": 268,
+         "how": "Evolve Wurmple at Lv 7\nBug Catching Contest Saturday (10% Lv 25-32)",
+         "note": "Random chance of evolving into either Silcoon or Cascoon"
+        },
+        {
+         "id": 269,
+         "how": "Evolve Cascoon at Lv 10\nBug Catching Contest Thursday (5% Lv 25-32)"
+        },
+        {
+         "id": 270,
+         "how": "Breed Lombre/Ludicolo\nSafari Zone Plains Area (Lv 42)\nSafari Zone Desert Area (Lv 38)",
+         "note": "- Safari Zone Plains Area - Requires 12 Water Objects (0 days)\n- Safari Zone Desert Area - Requires 8 Water Objects (0 days)"
+        },
+        {
+         "id": 271,
+         "how": "Evolve Lotad at Lv 14\nSafari Zone Wetland Area (Lv 47)",
+         "note": "Safari Zone - Requires 14 Plains Objects (0 days)"
+        },
+        {
+         "id": 272,
+         "how": "Evolve Lombre with a Water Stone"
+        },
+        {
+         "id": 273,
+         "how": "Breed Nuzleaf/Shiftry\nHeadbutt - Viridian Forest (Lv 5-7)\nSafari Zone Meadow Area (Lv 45)",
+         "note": "Click here for a more detailed Headbutt encounter rate breakdown\nSafari Zone requires 18 Plains Objects (10 days)"
+        },
+        {
+         "id": 274,
+         "how": "Safari Zone Meadow Area (Lv38-48)",
+         "note": "- Lv 38 Requires 28 Forest Objects (0 days)\n- Lv 48 Requires 18 Forest Objects (20 days)"
+        },
+        {
+         "id": 275,
+         "how": "Evolve Nuzleaf with a Leaf Stone"
+        },
+        {
+         "id": 278,
+         "how": "Swarm - Surf - Vermilion City (60% Lv 35)"
+        },
+        {
+         "id": 279,
+         "how": "Evolve Wingull at Lv 25"
+        },
+        {
+         "id": 280,
+         "how": "Swarm - Route 34 (40% Lv 10-11)"
+        },
+        {
+         "id": 281,
+         "how": "Evolve Ralts at Lv 20"
+        },
+        {
+         "id": 282,
+         "how": "Evolve Kirlia at Lv 30"
+        },
+        {
+         "id": 283,
+         "how": "Breed Masquerain\nSafari Zone Plains Area (Lv 46)\nSafari Zone Wetland Area (Lv 40)\nSafari Zone Rocky Beach Area (Lv 42)",
+         "note": "- Safari Zone Plains Area - Requires 28 Water Objects (0 days)\n- Safari Zone Wetland Area - Requires 6 Plains Objects (0 days)\n- Safari Zone Forest Area - Requires 24 Water Objects (0 days)"
+        },
+        {
+         "id": 284,
+         "how": "Evolve Surskit at Lv 22\nSurf - Safari Zone Meadow Area (Lv 42-46)",
+         "note": "Safari Zone - Requires 10 Water Objects (0 days)"
+        },
+        {
+         "id": 285,
+         "how": "Breed Breloom\nHeadbutt - Viridian Forest (Lv 5-7)\nSafari Zone Savannah Area (Lv 45)",
+         "note": "Click here for a more detailed Headbutt encounter rate breakdown\n- Safari Zone - Requires 6 Plains Objects and 18 Forest Objects (20 days)"
+        },
+        {
+         "id": 286,
+         "how": "Evolve Shroomish at Lv 23\nSafari Zone Wasteland Area (Lv 46)",
+         "note": "Safari Zone - Requires 21 Forest Objects (20 days)"
+        },
+        {
+         "id": 287,
+         "how": "Breed Vigoroth/Slaking\nHeadbutt - Route 25 (35% Lv 10-18)",
+         "note": "Specifically in the four trees at the north west of the route"
+        },
+        {
+         "id": 288,
+         "how": "Evolve Slakoth at Lv 18\nSafari Zone Peak Area (Lv 47)",
+         "note": "Safari Zone - Requires 10 Plains Objects and 19 Forest Objects (60 days)"
+        },
+        {
+         "id": 289,
+         "how": "Evolve Vigoroth at Lv 36"
+        },
+        {
+         "id": 290,
+         "how": "Bug Catching Contest Thursday/Saturday (20% Lv 26-36)"
+        },
+        {
+         "id": 291,
+         "how": "Evolve Nincada at Lv 20"
+        },
+        {
+         "id": 292,
+         "how": "Evolve Nincada at Lv 20 with a spare slot in you party and a pokeball in the bag"
+        },
+        {
+         "id": 293,
+         "how": "Hoenn Sound - Route 4, Route 6, Route 9, Route 10, Route 13, Route 21, Route 22, Route 24, Route 25, Route 27, Route 26, Route 30, Route 31, Route 32, Route 34, Route 35, Route 40, Route 43, Route 44, Route 45, Route 47, Ruins of Alph (20% Level varies by location)",
+         "note": "- Hoenn Sound plays on Wednesdays"
+        },
+        {
+         "id": 294,
+         "how": "Evolve Whismur at Lv 20"
+        },
+        {
+         "id": 295,
+         "how": "Evolve Loudred at Lv 40"
+        },
+        {
+         "id": 296,
+         "how": "Hoenn Sound - Route 27, Route 26, Route 30, Route 31, Route 32, Route 34, Route 35, Route 40, Route 43, Route 44, Route 45, Route 47, Ruins of Alph, Victory Road, Mt Moon, Diglett's Cave, Seafoam Islands (20% Levels vary by location)",
+         "note": "- Hoenn Sound plays on Wednesdays"
+        },
+        {
+         "id": 297,
+         "how": "Evolve Makuhita at Lv 24"
+        },
+        {
+         "id": 298,
+         "how": "Safari Zone Savannah Area (Lv 42)",
+         "note": "Safari Zone - Requires 5 Water Objects (0 days)"
+        },
+        {
+         "id": 299,
+         "how": "Safari Zone Meadow Area (Lv 45)",
+         "note": "Safari Zone - Requires 18 Peak Objects (30 days)"
+        },
+        {
+         "id": 302,
+         "how": "Swarm - Route 9 (40% Lv 13-15)"
+        },
+        {
+         "id": 304,
+         "how": "Breed Lairon/Aggron\nSafari Zone Rocky Beach Area (Lv 44-45)",
+         "note": "Safari Zone - Requires 24 Peak Objects (0 days)"
+        },
+        {
+         "id": 305,
+         "how": "Evolve Aron at Lv 32\nSafari Zone Peak Area (Lv 45)",
+         "note": "Safari Zone - Requires 24 Peak Objects (0 days)"
+        },
+        {
+         "id": 306,
+         "how": "Evolve Lairon at Lv 32"
+        },
+        {
+         "id": 307,
+         "how": "Breed Medicham\nSinnoh Sound - Sprout Tower, Burned Tower, Bell Tower (20% Levels vary by location)\nSafari Zone Mountain Area (Lv 44)",
+         "note": "- Sinnoh Sound plays on Thursdays\n- Safari Zone - Requires 20 Forest Objects (0 days)"
+        },
+        {
+         "id": 308,
+         "how": "Evolve Meditite at Lv 37\nSafari Zone Wasteland Area (Lv 44)",
+         "note": "Safari Zone - Requires 18 Forest Objects (20 days)"
+        },
+        {
+         "id": 309,
+         "how": "Breed Manectric\nSafari Zone Rocky Beach Area (Lv 42)",
+         "note": "Safari Zone - Requires 10 Plains Objects (0 days)"
+        },
+        {
+         "id": 310,
+         "how": "Evolve Electrike at Lv 26\nSafari Zone Plains Area (Lv 45)\nSafari Zone Rocky Beach Area (Lv 37)\nSafari Zone Wasteland Area (Lv 41)",
+         "note": "- Safari Zone Plains Area - Requires 15 Plains Objects (0 days)\n- Safari Zone Rocky Beach Area - Requires 10 Forest Objects (0 days)\n- Safari Zone Wasteland Area - Requires 3 Plains Objects (0 days)"
+        },
+        {
+         "id": 311,
+         "how": "Hoenn Sound - Route 1, Route 2, Route 3, Route 5, Route 7, Route 8, Route 11, Route 14, Route 15, Route 16, Route 17, Route 18, Route 29, Route 33, Route 36, Route 37, Route 38, Route 39, Route 46, Route 48, National Park, (20% Levels vary by location)",
+         "note": "- Hoenn Sound plays on Wednesdays"
+        },
+        {
+         "id": 312,
+         "how": "Hoenn Sound - Route 1, Route 2, Route 3, Route 5, Route 7, Route 8, Route 11, Route 14, Route 15, Route 16, Route 17, Route 18, Route 29, Route 33, Route 36, Route 37, Route 38, Route 39, Route 46, Route 48, National Park, (20% Levels vary by location)",
+         "note": "- Hoenn Sound plays on Wednesdays"
+        },
+        {
+         "id": 313,
+         "how": "Breed Illumise\nBug Catching Contest Thursday (10% Lv 26-36)\nSafari Zone Mountain Area (Lv 46)",
+         "note": "- Breed - 50% chance of egg hatching into either Volbeat or Illumise\n- Safari Zone - Requires 10 Plains Objects (0 days)"
+        },
+        {
+         "id": 314,
+         "how": "Breed Volbeat\nBug Catching Contest Saturday (10% Lv 26-36)\nSafari Zone Wasteland Area (Lv 46)",
+         "note": "- Breed - 50% chance of egg hatching into either Volbeat or Illumise\n- Safari Zone - Requires 10 Plains Objects (0 days)"
+        },
+        {
+         "id": 315,
+         "how": "Evolve Budew with high happiness/friendship (220+) during the day\nSafari Zone Marshland Area (Lv 46)",
+         "note": "Safari Zone - Requires 25 Forest Objects (20 days)"
+        },
+        {
+         "id": 316,
+         "how": "Swarm - Route 3 (40% Lv 5)"
+        },
+        {
+         "id": 317,
+         "how": "Evolve Gulpin at Lv 26"
+        },
+        {
+         "id": 322,
+         "how": "Hoenn Sound - Ilex Forest, Viridian Forest (20% Levels vary by location)",
+         "note": "- Hoenn Sound plays on Wednesdays"
+        },
+        {
+         "id": 323,
+         "how": "Evolve Numel at Lv 33"
+        },
+        {
+         "id": 324,
+         "how": "Safari Zone Savannah Area (Lv 46-47)",
+         "note": "Safari Zone - Requires 18 Peak Objects (30 days)"
+        },
+        {
+         "id": 325,
+         "how": "Hoenn Sound - Ilex Forest, Viridian Forest (20% Levels vary by location)",
+         "note": "- Hoenn Sound plays on Wednesdays"
+        },
+        {
+         "id": 326,
+         "how": "Evolve Spoink at Lv 32"
+        },
+        {
+         "id": 327,
+         "how": "Hoenn Sound - Sprout Tower, Burned Tower, Bell Tower (20% Level varies by location)\nSafari Zone Desert Area (Lv 45)",
+         "note": "- Hoenn Sound plays on Wednesdays\n- Safari Zone - Requires 14 Plains Objects (0 days)"
+        },
+        {
+         "id": 328,
+         "how": "Breed Vibrava/Flygon\nSafari Zone Desert Area (Lv 46-47)",
+         "note": "Safari Zone - Requires 25 Peak Objects (30 days)"
+        },
+        {
+         "id": 329,
+         "how": "Evolve Trapinch at Lv 35\nSafari Zone Desert Area (Lv 44)",
+         "note": "Safari Zone - Requires 25 Forest Objects (20 days)"
+        },
+        {
+         "id": 330,
+         "how": "Evolve Vibrava at Lv 45"
+        },
+        {
+         "id": 331,
+         "how": "Breed Cacturne\nSafari Zone Desert Area (Lv 35)",
+         "note": "Safari Zone - Requires 18 Forest Objects (20 days)"
+        },
+        {
+         "id": 332,
+         "how": "Evolve Cacnea at Lv 32\nSafari Zone Savannah Area (Lv 42)\nSafari Zone Desert Area (Lv 48)",
+         "note": "- Safari Zone Savannah Area - Requires 18 Forest Objects (20 days)\n- Safari Zone Desert Area - Requires 21 Water Objects (40 days)"
+        },
+        {
+         "id": 333,
+         "how": "Swarm - Route 45 (40% Lv 23)"
+        },
+        {
+         "id": 334,
+         "how": "Evolve Swablu at Lv 35"
+        },
+        {
+         "id": 335,
+         "how": "Safari Zone Plains Area (Lv 43)\nSafari Zone Peak Area (Lv 43-45)",
+         "note": "- Safari Zone Plains Area - Requires 15 Peak Objects (0 days)\n- Safari Zone Peak Area - Requires 12 Plains Objects (0 days)"
+        },
+        {
+         "id": 336,
+         "how": "Safari Zone Marshland Area (Lv 48)",
+         "note": "Safari Zone - Requires 18 Plains Objects (0 days)"
+        },
+        {
+         "id": 337,
+         "how": "Safari Zone Mountain Area (Lv 46)",
+         "note": "Safari Zone - Requires 15 Peak Objects (0 days)"
+        },
+        {
+         "id": 338,
+         "how": "Safari Zone Wasteland Area (Lv 45-46)",
+         "note": "Safari Zone - Requires 21 Peak Objects (30 days)"
+        },
+        {
+         "id": 339,
+         "how": "Breed Whiscash\nFish with Super Rod - Safari Zone Marshland Area (Lv 42-45)",
+         "note": "Safari Zone - Requires 4 Water Objects (0 days)"
+        },
+        {
+         "id": 340,
+         "how": "Evolve Barboach at Lv 30\nSwarm - Fish with Old Rod - Violet City (15% Lv 10)\nSwarm - Fish with Good Rod - Violet City (65% Lv 20)\nSwarm - Fish with Super Rod - Violet City (100% Lv 40)"
+        },
+        {
+         "id": 341,
+         "how": "Fish with Super Rod - Safari Zone Rocky Beach Area (Lv 46-48)\nFish with Good Rod - Safari Zone Wetland Area (Lv 26-28)",
+         "note": "- Safari Zone Rocky Beach Area - Requires 15 Water Objects (0 days)\n- Safari Zone Wetland Area - Requires 10 Water Objects (0 days)"
+        },
+        {
+         "id": 342,
+         "how": "Evolve Corphish at Lv 30"
+        },
+        {
+         "id": 345,
+         "how": "Revive a Root Fossil at Pewter Museum (Lv 20)",
+         "note": "Found via Rock Smash at Cliff Cave"
+        },
+        {
+         "id": 346,
+         "how": "Evolve Lileep at Lv 40"
+        },
+        {
+         "id": 353,
+         "how": "Breed Banette\nSafari Zone Forest Area (Lv 46)",
+         "note": "Safari Zone - Requires 18 Forest Objects (20 days)"
+        },
+        {
+         "id": 354,
+         "how": "Evolve Shuppet at Lv 37\nSafari Zone Marshland Area (Lv 44)",
+         "note": "Safari Zone - Requires 25 Peak Objects (30 days)"
+        },
+        {
+         "id": 355,
+         "how": "Breed Dusclops\nSafari Zone Swamp Area (Lv 38)\nSurf - Safari Zone Swamp Area (Lv 48)",
+         "note": "- Safari Zone (Grass) - Requires 28 Peak Objects (0 days)\n- Safari Zone (Surf) - Requires 18 Water Objects (40 days)"
+        },
+        {
+         "id": 356,
+         "how": "Evolve Duskull at Lv 37\nSafari Zone Mountain Area (Lv 45)",
+         "note": "Safari Zone - Requires 18 Forest Objects (20 days)"
+        },
+        {
+         "id": 358,
+         "how": "Evolve Chingling with high happiness/friendship (220+) during the night\nSafari Zone Swamp Area (Lv 47)",
+         "note": "Safari Zone - Requires 15 Forest Objects (0 days)"
+        },
+        {
+         "id": 359,
+         "how": "Hoenn Sound - Route 27, Route 26, Route 30, Route 31, Route 32, Route 34, Route 35, Route 40, Route 43, Route 44, Route 45, Route 47, Ruins of Alph, Victory Road, Mt Moon, Diglett's Cave, Seafoam Islands (20% Levels vary by location)",
+         "note": "- Hoenn Sound plays on Wednesdays"
+        },
+        {
+         "id": 363,
+         "how": "Breed Sealeo/Walrein\nSafari Zone Peak Area (Lv 45)",
+         "note": "Safari Zone - Requires 18 Water Objects (40 days)"
+        },
+        {
+         "id": 364,
+         "how": "Evolve Spheal at Lv 32\nSafari Zone Mountain Area (Lv 45)",
+         "note": "Safari Zone - Requires 7 Peak Objects and 17 Water Objects (80 days)"
+        },
+        {
+         "id": 365,
+         "how": "Evolve Sealeo at Lv 44"
+        },
+        {
+         "id": 366,
+         "how": "Swarm - Surf - Route 19 (60% Lv 35)"
+        },
+        {
+         "id": 369,
+         "how": "Swarm - Fish with Old Rod - Route 12 (15% Lv 10)\nSwarm - Fish with Good Rod - Route 12 (55% Lv 20)\nSwarm - Fish with Super Rod - Route 12 (100% Lv 40)"
+        },
+        {
+         "id": 370,
+         "how": "Swarm - Surf - Route 27 (60% Lv 20)"
+        },
+        {
+         "id": 371,
+         "how": "Breed Shelgon/Salamence\nSafari Zone Swamp Area (Lv 45)",
+         "note": "Safari Zone - Requires 9 Forest Objects and 19 Peak Objects (110 days)"
+        },
+        {
+         "id": 372,
+         "how": "Evolve Bagon at Lv 30\nSafari Zone Wetland Area (Lv 46)",
+         "note": "Safari Zone - Requires 21 Peak Objects (70 days)"
+        },
+        {
+         "id": 373,
+         "how": "Evolve Shelgon at Lv 50"
+        },
+        {
+         "id": 374,
+         "how": "Breed Metang/Metagross\nSafari Zone Forest Area (Lv 44)",
+         "note": "Safari Zone - Requires 21 Peak Objects (70 days)"
+        },
+        {
+         "id": 375,
+         "how": "Evolve Beldum at Lv 20\nSafari Zone Mountain Area (Lv 44)",
+         "note": "Safari Zone - Requires 28 Peak Objects (30 days)"
+        },
+        {
+         "id": 376,
+         "how": "Evolve Metang at Lv 45"
+        },
+        {
+         "id": 381,
+         "how": "Roaming around Kanto (Lv 35)",
+         "note": "After meeting Steven Stone at Vermilion Fan Club"
+        },
+        {
+         "id": 396,
+         "how": "Headbutt - Pewter City (35% Lv 5-12)",
+         "note": "Specific trees accessed behind the fence from Route 2"
+        },
+        {
+         "id": 397,
+         "how": "Evolve Starly at Lv 14"
+        },
+        {
+         "id": 398,
+         "how": "Evolve Staravia at Lv 34"
+        },
+        {
+         "id": 399,
+         "how": "Sinnoh Sound - Route 4, Route 6, Route 9, Route 10, Route 13, Route 21, Route 22, Route 24, Route 25, Route 27, Route 26, Route 30, Route 31, Route 32, Route 34, Route 35, Route 40, Route 43, Route 44, Route 45, Route 47, Ruins of Alph (20% Level varies by location)\nSafari Zone Forest Area (Lv 40)",
+         "note": "- Sinnoh Sound plays on Thursdays\n- Safari Zone - Requires 10 Water Objects (0 days)"
+        },
+        {
+         "id": 400,
+         "how": "Evolve Bidoof at Lv 15"
+        },
+        {
+         "id": 401,
+         "how": "Breed Kricketune\nBug Catching Contest Thursday/Saturday (10% Lv 27-30)\nSwarm - Viridian Forest (40% Lv 3-5)"
+        },
+        {
+         "id": 402,
+         "how": "Evolve Kricketot at Lv 10\nBug Catching Contest Thursday/Saturday (10% Lv 27-30)"
+        },
+        {
+         "id": 403,
+         "how": "Breed Luxio/Luxray\nSafari Zone Plains Area (Lv 43)\nSinnoh Sound - Route 1, Route 2, Route 3, Route 5, Route 7, Route 8, Route 11, Route 14, Route 15, Route 16, Route 17, Route 18, Route 29, Route 33, Route 36, Route 37, Route 38, Route 39, Route 46, Route 48, National Park, (40% Levels vary by location)",
+         "note": "- Safari Zone - Requires 10 Plains Objects (0 days)\n- Sinnoh Sound plays on Thursdays"
+        },
+        {
+         "id": 404,
+         "how": "Evolve Shinx at Lv 15\nSafari Zone Savannah Area (Lv 45-46)",
+         "note": "Safari Zone - Requires 24 Plains Objects (0 days)"
+        },
+        {
+         "id": 405,
+         "how": "Evolve Luxio at Lv 30"
+        },
+        {
+         "id": 406,
+         "how": "Sinnoh Sound - Ilex Forest, Viridian Forest (20% Levels vary by location)\nSafari Zone Rocky Beach Area (Lv 40)\nSafari Zone Forest Area (Lv 47)",
+         "note": "- Sinnoh Sound plays on Thursdays\n- Safari Zone Rocky Beach Area - Requires 18 Forest Objects (0 days)\n- Safari Zone Forest Area - Requires 24 Plains Objects (0 days)"
+        },
+        {
+         "id": 407,
+         "how": "Evolve Roselia with a Shiny Stone",
+         "note": "Shiny Stone available as a Pokegear call gift from Bird Keeper Josh (Route 14), a potential first prize at the Bug Catching Contest or bought with 3,000 points at the Pokeathlon Dome (any day but Tuesday or Friday)"
+        },
+        {
+         "id": 415,
+         "how": "Bug Catching Contest Thursday/Saturday (5% Lv 27-34)\nHeadbutt - Route 5, Route 6, Route 7, Route 8, Route 11, Route 16, Route 25, Cerulean City, Vermilion City, Celadon City",
+         "note": "Click here for a more detailed Headbutt encounter rate breakdown"
+        },
+        {
+         "id": 416,
+         "how": "Evolve a female Combee at Lv 21"
+        },
+        {
+         "id": 417,
+         "how": "Safari Zone Wetland Area (Lv 43)\nSafari Zone Swamp Area (Lv 47)",
+         "note": "- Safari Zone Wetland Area - Requires 8 Forest Objects (0 days)\n- Safari Zone Swamp Area - Requires 10 Plains Objects (0 days)"
+        },
+        {
+         "id": 418,
+         "how": "Breed Floatzel\nSinnoh Sound - Route 4, Route 6, Route 9, Route 10, Route 13, Route 21, Route 22, Route 24, Route 25, Route 27, Route 26, Route 30, Route 31, Route 32, Route 34, Route 35, Route 40, Route 43, Route 44, Route 45, Route 47, Ruins of Alph (20% Level varies by location)\nSafari Zone Wetland Area (Lv 45)",
+         "note": "- Sinnoh Sound plays on Thursdays\n- Safari Zone - Requires 18 Water Objects (40 days)"
+        },
+        {
+         "id": 419,
+         "how": "Evolve Buizel at Lv 26\nSafari Zone Swamp Area (Lv 44)",
+         "note": "Safari Zone - Requires 10 Water Objects (0 days)"
+        },
+        {
+         "id": 427,
+         "how": "Swarm - Route 25 (40% Lv 8-10)"
+        },
+        {
+         "id": 428,
+         "how": "Evolve Buneary with high happiness/friendship (220+)"
+        },
+        {
+         "id": 429,
+         "how": "Evolve Misdreavus with a Dusk Stone",
+         "note": "Dusk Stone available as a Pokegear call gift from Biker Reese (Route 17), a potential first prize at the Bug Catching Contest or bought with 3,000 points at the Pokeathlon Dome (any day but Wednesday or Sunday)"
+        },
+        {
+         "id": 430,
+         "how": "Evolve Murkrow with a Dusk Stone",
+         "note": "Dusk Stone available as a Pokegear call gift from Biker Reese (Route 17), a potential first prize at the Bug Catching Contest or bought with 3,000 points at the Pokeathlon Dome (any day but Wednesday or Sunday)"
+        },
+        {
+         "id": 433,
+         "how": "Sinnoh Sound - Route 27, Route 26, Route 30, Route 31, Route 32, Route 34, Route 35, Route 40, Route 43, Route 44, Route 45, Route 47, Ruins of Alph, Victory Road, Mt Moon, Diglett's Cave, Seafoam Islands (20% Levels vary by location)\nSafari Zone Mountain Area (Lv 38)",
+         "note": "- Sinnoh Sound plays on Thursdays\n- Safari Zone - Requires 10 Forest Objects (0 days)"
+        },
+        {
+         "id": 436,
+         "how": "Breed Bronzong\nSinnoh Sound - Route 27, Route 26, Route 30, Route 31, Route 32, Route 34, Route 35, Route 40, Route 43, Route 44, Route 45, Route 47, Ruins of Alph, Victory Road, Mt Moon, Diglett's Cave, Seafoam Islands (20% Levels vary by location)\nSafari Zone Peak Area (Lv 45)",
+         "note": "- Sinnoh Sound plays on Thursdays\n- Safari Zone - Requires 7 Forest Objects and 18 Peak Objects (40 days)"
+        },
+        {
+         "id": 437,
+         "how": "Evolve Bronzor at Lv 33\nSafari Zone Forest Area (Lv 45)",
+         "note": "Safari Zone - Requires 9 Forest Objects and 19 Peak Objects (110 days)"
+        },
+        {
+         "id": 440,
+         "how": "Breed Chansey/Blissey whilst holding a Luck Incense",
+         "note": "Incense found in Vermilion City"
+        },
+        {
+         "id": 441,
+         "how": "Sinnoh Sound - Sprout Tower, Burned Tower, Bell Tower (20% Levels vary by location)",
+         "note": "- Sinnoh Sound plays on Thursdays"
+        },
+        {
+         "id": 443,
+         "how": "Safari Zone Rocky Beach Area (Lv 44)",
+         "note": "Safari Zone - Requires 13 Plains Objects and 17 Peak Objects (100 days)"
+        },
+        {
+         "id": 444,
+         "how": "Evolve Gible at Lv 24"
+        },
+        {
+         "id": 445,
+         "how": "Evolve Gabite at Lv 48"
+        },
+        {
+         "id": 447,
+         "how": "Safari Zone Meadow Area (Lv 45)",
+         "note": "Safari Zone - Requires 10 Fores Objects and 14 Peak Objects (70 days)"
+        },
+        {
+         "id": 448,
+         "how": "Evolve Riolu with high happiness/friendship (220+) during the day"
+        },
+        {
+         "id": 449,
+         "how": "Safari Zone Desert Area (Lv 43)",
+         "note": "Safari Zone - Requires 28 Peak Objects (0 days)"
+        },
+        {
+         "id": 450,
+         "how": "Evolve Hippopotas at Lv 34"
+        },
+        {
+         "id": 451,
+         "how": "Safari Zone Wasteland Area (Lv 44-45)",
+         "note": "Safari Zone - Requires 28 Peak Objects (0 days)"
+        },
+        {
+         "id": 452,
+         "how": "Evolve Skorupi at Lv 40"
+        },
+        {
+         "id": 453,
+         "how": "Safari Zone Marshland Area (Lv 44)",
+         "note": "Safari Zone - Requires 21 Forest Objects (20 days)"
+        },
+        {
+         "id": 454,
+         "how": "Evolve Croagunk at Lv 37"
+        },
+        {
+         "id": 455,
+         "how": "Sinnoh Sound - Ilex Forest, Viridian Forest (20% Levels vary by location)\nSafari Zone Marshland Area (Lv 41)\nSafari Zone Desert Area (Lv 48)",
+         "note": "- Sinnoh Sound plays on Thursdays\n- Safari Zone Marshland Area - Requires 18 Forest Objects (20 days)\n- Safari Zone Desert Area - Requires 25 Plains Objects (10 days)"
+        },
+        {
+         "id": 468,
+         "how": "Evolve Togetic with a Shiny Stone",
+         "note": "Shiny Stone available as a Pokegear call gift from Bird Keeper Josh (Route 14), a potential first prize at the Bug Catching Contest or bought with 3,000 points at the Pokeathlon Dome (any day but Tuesday or Friday)"
+        },
+        {
+         "id": 475,
+         "how": "Evolve a male Kirlia with a Dawn Stone",
+         "note": "Dawn Stone available as a Pokegear call gift from Biker Aiden (Route 17), a potential first prize at the Bug Catching Contest or bought with 3,000 points at the Pokeathlon Dome (Tuesday, Wednesday, Friday or Saturday)"
+        }
+       ]
+      }
+     ],
+     "notes": [
+      "IMPORTANT NOTE - Refer to my written guide for the optimal Safari Zone loadout"
+     ]
+    },
+    {
+     "title": "Pre Kanto Badges 2-8",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 245,
+         "how": "Route 25 (Static Encounter Lv 40)",
+         "note": "Appears after seeing it in Cianwood City, Route 42, Vermilion Harbor and Route 14"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Red",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 145,
+         "how": "Route 10 (Static Encounter Lv 50)"
+        },
+        {
+         "id": 146,
+         "how": "Mt Silver (Static Encounter Lv 50)"
+        },
+        {
+         "id": 150,
+         "how": "Cerulean Cave (Static Encounter Lv 70)"
+        },
+        {
+         "id": 215,
+         "how": "Mt Silver Exterior (10% Lv 41-43 Night)\nMt Silver 1F-Top (20% Lv 48)\nMt Silver 4F (20% Lv 50)\nMt Silver Top (20% Lv 45)"
+        },
+        {
+         "id": 276,
+         "how": "Headbutt - Cherrygrove City (35% Lv 18-25)",
+         "note": "Specific trees accessed with Rock Climb"
+        },
+        {
+         "id": 277,
+         "how": "Evolve Taillow at Lv 22"
+        },
+        {
+         "id": 360,
+         "how": "Breed Wobbuffet whilst holding a Lax Incense",
+         "note": "Incense found on Route 38 via Rock Climb"
+        },
+        {
+         "id": 412,
+         "how": "Headbutt - Route 38 (35% Lv 18-25)",
+         "note": "Specific trees accessed with Rock Climb"
+        },
+        {
+         "id": 413,
+         "how": "Evolve a female Burmy at Lv 20"
+        },
+        {
+         "id": 414,
+         "how": "Evolve a male Burmy at Lv 20"
+        },
+        {
+         "id": 420,
+         "how": "Headbutt - National Park (35% Lv 18-25)",
+         "note": "Specific trees accessed with Rock Climb"
+        },
+        {
+         "id": 421,
+         "how": "Evolve Cherubi at Lv 25"
+        },
+        {
+         "id": 438,
+         "how": "Breed Sudowoodo whilst holding a Rock Incense",
+         "note": "Incense found in Diglett's Cave via Rock Climb"
+        },
+        {
+         "id": 439,
+         "how": "Breed Mr Mime whilst holding an Odd Incense",
+         "note": "Incense found in Cerulean Cave"
+        },
+        {
+         "id": 446,
+         "how": "Breed Snorlax whilst holding a Full Incense",
+         "note": "Incense found in Mt Mortar via Rock Climb"
+        },
+        {
+         "id": 461,
+         "how": "Evolve Sneasel by level up whilst holding a Razor Claw at night",
+         "note": "Trade 48 BP at the Battle Frontier for the item"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Post Red",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 383,
+         "how": "Embedded Tower (Static Encounter Lv 50)",
+         "note": "Visit Mr Pokemon to get the relevant orb"
+        }
+       ]
+      },
+      {
+       "kind": "choice",
+       "label": "Pick one Kanto Starter",
+       "species": [
+        {
+         "id": 1,
+         "how": "Pallet Town - Gift from Prof Oak (Lv 5)"
+        },
+        {
+         "id": 2,
+         "how": "Evolve Bulbasaur at Lv 16"
+        },
+        {
+         "id": 3,
+         "how": "Evolve Ivysaur at Lv 32"
+        },
+        {
+         "id": 4,
+         "how": "Pallet Town - Gift from Prof Oak (Lv 5)"
+        },
+        {
+         "id": 5,
+         "how": "Evolve Charmander at Lv 16"
+        },
+        {
+         "id": 6,
+         "how": "Evolve Charmeleon at Lv 36"
+        },
+        {
+         "id": 7,
+         "how": "Pallet Town - Gift from Prof Oak (Lv 5)"
+        },
+        {
+         "id": 8,
+         "how": "Evolve Squirtle at Lv 16"
+        },
+        {
+         "id": 9,
+         "how": "Evolve Wartortle at Lv 36"
+        }
+       ],
+       "options": [
+        [
+         1,
+         2,
+         3
+        ],
+        [
+         4,
+         5,
+         6
+        ],
+        [
+         7,
+         8,
+         9
+        ]
+       ],
+       "pick": 1
+      },
+      {
+       "kind": "choice",
+       "label": "Pick one Hoenn Starter",
+       "species": [
+        {
+         "id": 252,
+         "how": "Silph Co - Gift from Steven (Lv 5)",
+         "note": "Select green for Treecko, red for Torchic or blue for Mudkip"
+        },
+        {
+         "id": 253,
+         "how": "Evolve Treecko at Lv 16"
+        },
+        {
+         "id": 254,
+         "how": "Evolve Grovyle at Lv 36"
+        },
+        {
+         "id": 255,
+         "how": "Silph Co - Gift from Steven (Lv 5)",
+         "note": "Select green for Treecko, red for Torchic or blue for Mudkip"
+        },
+        {
+         "id": 256,
+         "how": "Evolve Torchic at Lv 16"
+        },
+        {
+         "id": 257,
+         "how": "Evolve Combusken at Lv 36"
+        },
+        {
+         "id": 258,
+         "how": "Silph Co - Gift from Steven (Lv 5)",
+         "note": "Select green for Treecko, red for Torchic or blue for Mudkip"
+        },
+        {
+         "id": 259,
+         "how": "Evolve Mudkip at Lv 16"
+        },
+        {
+         "id": 260,
+         "how": "Evolve Marshtomp at Lv 36"
+        }
+       ],
+       "options": [
+        [
+         252,
+         253,
+         254
+        ],
+        [
+         255,
+         256,
+         257
+        ],
+        [
+         258,
+         259,
+         260
+        ]
+       ],
+       "pick": 1
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

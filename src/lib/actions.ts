@@ -19,6 +19,7 @@ import type { Step } from "@/lib/sync/reconcile";
 import {
   DEFAULT_GAME_ID,
   getGameById,
+  getOakPlan,
   getPokemonById,
   getEvolutionById,
   getLevelCaps,
@@ -43,12 +44,13 @@ import {
   PRESET_NAME_MAX,
   parsePlayerNames,
   parseRandomized,
-  withRandomized,
+  withRunProperties,
   parseRunSettings,
   serializePresetSettings,
   RUN_SETTING_KEYS,
   type RunSettings,
 } from "@/lib/runSettings";
+import { oakEditionOf, oakSpeciesIds } from "@/lib/oakChallenge";
 import { parseCapTeamOffset } from "@/lib/levelCapRule";
 import { getTrainersForGame } from "@/lib/gameData";
 import { TRAINER_KEY_PATTERN, trainerKey } from "@/lib/battleKnowledge";
@@ -1317,6 +1319,39 @@ export async function setTrainerBeaten(
   return { success: true };
 }
 
+// Ticks a species on the player's Professor Oak Challenge list, or takes the
+// tick back. Only for a species the run's edition lists (oak.json); per
+// player, like every other list in the app.
+export async function setOakCheck(
+  runKey: string,
+  player: Player,
+  pokemonId: number,
+  checked: boolean,
+): Promise<ActionResult> {
+  const run = await findRunByKey(runKey);
+  if (!run) return RUN_NOT_FOUND;
+  if (!runPlayers(run.mode, run.playerCount).includes(player)) {
+    return { success: false, error: { key: "playerNotInRun" } };
+  }
+  const plan = getOakPlan(run.gameId);
+  const edition = plan ? oakEditionOf(plan, parseRunSettings(run.settingsJson).oakEdition) : null;
+  if (!edition || !Number.isInteger(pokemonId) || !oakSpeciesIds(edition).has(pokemonId)) {
+    return { success: false, error: { key: "notOnOakList" } };
+  }
+  if (checked) {
+    await prisma.oakCheck.upsert({
+      where: { runId_player_pokemonId: { runId: run.id, player, pokemonId } },
+      create: { runId: run.id, player, pokemonId },
+      update: {},
+    });
+  } else {
+    await prisma.oakCheck.deleteMany({ where: { runId: run.id, player, pokemonId } });
+  }
+  revalidate("/tracker");
+  await markRunChanged(run.id);
+  return { success: true };
+}
+
 // Assigns a link to one of the run's 6 team slots (position 0-5), or clears
 // the slot when soulLinkId is null. Enforces both invariants - a slot holds at
 // most one link, and a link sits in at most one slot - by vacating the target
@@ -1419,6 +1454,9 @@ export async function createRun(
   // The New Run dialog's "do you play a randomized copy?"; missing = unknown,
   // asked later. Never inherited from the source run.
   randomized?: boolean | null,
+  // The Professor Oak Challenge's edition (an oak.json edition key of the
+  // game); missing or unknown = an ordinary run. Never inherited either.
+  oakEdition?: string | null,
 ): Promise<CreateRunResult> {
   const trimmed = clip(name.trim(), RUN_NAME_MAX);
   if (!trimmed) {
@@ -1451,7 +1489,9 @@ export async function createRun(
   const rulesMarkdown = source?.rulesMarkdown.trim()
     ? source.rulesMarkdown
     : DEFAULT_RULES[lang ?? "de"];
-  const settingsJson = withRandomized(source?.settingsJson ?? NEW_RUN_SETTINGS_JSON, randomized ?? null);
+  const oak = oakEdition ? getOakPlan(game) : null;
+  const edition = oak?.editions.some((e) => e.key === oakEdition) ? oakEdition! : null;
+  const settingsJson = withRunProperties(source?.settingsJson ?? NEW_RUN_SETTINGS_JSON, randomized ?? null, edition);
 
   const run = await prisma.run.create({
     data: {
@@ -1910,6 +1950,7 @@ export async function applyRulePreset(
   const own = parseRunSettings(run.settingsJson);
   next.playerNames = own.playerNames;
   next.randomized = own.randomized;
+  next.oakEdition = own.oakEdition;
 
   await prisma.run.update({
     where: { id: runId },
@@ -2024,7 +2065,7 @@ export async function importBackup(json: string, names?: string[]): Promise<Impo
   // rows it writes (src/lib/runThrottle.ts), not just once
   const rows = parsed.runs.reduce(
     (sum, run) =>
-      sum + run.soulLinks.length + run.encounters.length + run.levelCapProgress.length + run.customRoutes.length + run.routeEntries.length + run.trainerChecks.length,
+      sum + run.soulLinks.length + run.encounters.length + run.levelCapProgress.length + run.customRoutes.length + run.routeEntries.length + run.trainerChecks.length + run.oakChecks.length,
     0,
   );
   if (IS_PUBLIC_INSTANCE && !(await reserveNewRuns(runWeight(parsed.runs.length, rows)))) {

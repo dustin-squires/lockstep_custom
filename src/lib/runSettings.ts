@@ -105,6 +105,11 @@ export type RunSettings = {
   // Not a rule but a property of the run, like the player count: handled
   // separately from the boolean keys below and never part of a preset.
   randomized: boolean | null;
+  // The Professor Oak Challenge (data/games/<pack>/oak.json): the edition key
+  // whose list the run plays, or null for an ordinary run. Chosen when the run
+  // is made; with it the Encounter tab shows the edition's list. A property of
+  // the run like `randomized`: never inherited, never part of a preset.
+  oakEdition: string | null;
 };
 
 // Defaults mirror the app's behavior before settings existed, so old runs
@@ -133,6 +138,7 @@ export const DEFAULT_RUN_SETTINGS: RunSettings = {
   capTeamOffset: CAP_TEAM_OFFSET_DEFAULT,
   playerNames: { PLAYER1: "", PLAYER2: "", PLAYER3: "", PLAYER4: "" },
   randomized: null,
+  oakEdition: null,
 };
 
 // What a run with nothing to inherit from (a fresh install, a public
@@ -180,6 +186,7 @@ export function parseRunSettings(json: string): RunSettings {
   settings.capTeamOffset = parseCapTeamOffset((raw as Record<string, unknown>).capTeamOffset);
   settings.playerNames = parsePlayerNames((raw as Record<string, unknown>).playerNames);
   settings.randomized = parseRandomized((raw as Record<string, unknown>).randomized);
+  settings.oakEdition = parseOakEdition((raw as Record<string, unknown>).oakEdition);
   return settings;
 }
 
@@ -187,9 +194,19 @@ export function parseRandomized(raw: unknown): boolean | null {
   return typeof raw === "boolean" ? raw : null;
 }
 
-// A stored settingsJson with the randomizer answer replaced (null removes it).
-// A new run copies its rules from another run but answers this itself.
-export function withRandomized(settingsJson: string, randomized: boolean | null): string {
+// An edition key as oak.json writes them (lower case, digits, dashes)
+export function parseOakEdition(raw: unknown): string | null {
+  return typeof raw === "string" && /^[a-z0-9-]{1,40}$/.test(raw) ? raw : null;
+}
+
+// A stored settingsJson with the run's own answers replaced (null removes
+// them): the randomizer question and the Oak Challenge edition. A new run
+// copies its rules from another run but answers these itself.
+export function withRunProperties(
+  settingsJson: string,
+  randomized: boolean | null,
+  oakEdition: string | null = null,
+): string {
   let raw: unknown;
   try {
     raw = JSON.parse(settingsJson);
@@ -199,6 +216,8 @@ export function withRandomized(settingsJson: string, randomized: boolean | null)
   const out = typeof raw === "object" && raw !== null && !Array.isArray(raw) ? { ...(raw as Record<string, unknown>) } : {};
   if (randomized === null) delete out.randomized;
   else out.randomized = randomized;
+  if (oakEdition === null) delete out.oakEdition;
+  else out.oakEdition = oakEdition;
   return JSON.stringify(out);
 }
 

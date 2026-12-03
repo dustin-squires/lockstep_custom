@@ -335,6 +335,16 @@ export function getOakPlan(gameId: string): OakPlan | null {
   return fs.existsSync(file) ? (parseFileCached(file) as OakPlan) : null;
 }
 
+// The editions each pack's Oak Challenge list exists for (New Run page)
+export function getOakEditionsByGame(): Record<string, { key: string; name: string }[]> {
+  const out: Record<string, { key: string; name: string }[]> = {};
+  for (const game of getGames()) {
+    const plan = getOakPlan(game.id);
+    if (plan?.editions.length) out[game.id] = plan.editions.map((e) => ({ key: e.key, name: e.name }));
+  }
+  return out;
+}
+
 export function getPackTrainers(gameId: string): TrainerTable | null {
   const file = path.join(gameDir(gameId), "trainers.json");
   return fs.existsSync(file) ? (parseFileCached(file) as TrainerTable) : null;

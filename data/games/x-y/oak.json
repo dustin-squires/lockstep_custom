@@ -1,0 +1,4118 @@
+{
+ "source": "Mewlax's Professor Oak Challenge lists",
+ "credit": "https://www.reddit.com/r/ProfessorOak/comments/bj6yeh/professor_oak_challenge_guides/",
+ "editions": [
+  {
+   "key": "x",
+   "name": "X",
+   "guide": "https://docs.google.com/document/d/14Ime4Qh17AsVsMhmxgUFvZfgsSxbDRA2acwQHM96sTg",
+   "sheet": "https://docs.google.com/spreadsheets/d/1Wu2JQ_IAH0kffegBDU6QgOpANysinFxzX-YhkxamhE8",
+   "sections": [
+    {
+     "title": "Pre Badge 1 from Santalune Gym",
+     "groups": [
+      {
+       "kind": "choice",
+       "label": "pick one starter",
+       "species": [
+        {
+         "id": 650,
+         "how": "Aquacorde Town (Starter Lv 5)"
+        },
+        {
+         "id": 651,
+         "how": "Evolve Chespin at Lv 16"
+        },
+        {
+         "id": 652,
+         "how": "Evolve Quilladin at Lv 36"
+        },
+        {
+         "id": 653,
+         "how": "Aquacorde Town (Starter Lv 5)"
+        },
+        {
+         "id": 654,
+         "how": "Evolve Fennekin at Lv 16"
+        },
+        {
+         "id": 655,
+         "how": "Evolve Braixen at Lv 36"
+        },
+        {
+         "id": 656,
+         "how": "Aquacorde Town (Starter Lv 5)"
+        },
+        {
+         "id": 657,
+         "how": "Evolve Froakie at Lv 16"
+        },
+        {
+         "id": 658,
+         "how": "Evolve Frogadier at Lv 36"
+        }
+       ],
+       "options": [
+        [
+         650,
+         651,
+         652
+        ],
+        [
+         653,
+         654,
+         655
+        ],
+        [
+         656,
+         657,
+         658
+        ]
+       ],
+       "pick": 1
+      },
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 659,
+         "how": "Route 2 (20% Lv 2-3)\nRoute 3 (20% Lv 3-4)\nRoute 22 (20% Lv 5-6)",
+         "note": "Optional - Catch a spare for a trade"
+        },
+        {
+         "id": 660,
+         "how": "Evolve Bunnelby at Lv 20"
+        },
+        {
+         "id": 263,
+         "how": "Route 2 (15% Lv 3-4)"
+        },
+        {
+         "id": 264,
+         "how": "Evolve Zigzagoon at Lv 20"
+        },
+        {
+         "id": 661,
+         "how": "Route 2 (20% Lv 2-3)\nSantalune Forest (10% Lv 4)\nRoute 3 (20% Lv 3-5)"
+        },
+        {
+         "id": 662,
+         "how": "Evolve Fletchling at Lv 17"
+        },
+        {
+         "id": 663,
+         "how": "Evolve Fletchinder at Lv 35"
+        },
+        {
+         "id": 16,
+         "how": "Route 2 (14% Lv 3-4)\nRoute 3 (10% Lv 4)"
+        },
+        {
+         "id": 17,
+         "how": "Evolve Pidgey at Lv 18"
+        },
+        {
+         "id": 18,
+         "how": "Evolve Pidgeotto at Lv 36"
+        },
+        {
+         "id": 664,
+         "how": "Route 2 (20% Lv 2-3)\nSantalune Forest (20% Lv 2-3)"
+        },
+        {
+         "id": 665,
+         "how": "Evolve Scatterbug at Lv 9"
+        },
+        {
+         "id": 666,
+         "how": "Evolve Spewpa at Lv 12"
+        },
+        {
+         "id": 10,
+         "how": "Santalune Forest (10% Lv 2)"
+        },
+        {
+         "id": 11,
+         "how": "Evolve Caterpie at Lv 7"
+        },
+        {
+         "id": 12,
+         "how": "Evolve Metapod at Lv 10"
+        },
+        {
+         "id": 13,
+         "how": "Route 2 (11% Lv 3-4)\nSantalune Forest (20% Lv 2-3)"
+        },
+        {
+         "id": 14,
+         "how": "Evolve Weedle at Lv 7\nSantalune Forest (4% Lv 4)"
+        },
+        {
+         "id": 15,
+         "how": "Evolve Kakuna at Lv 10"
+        },
+        {
+         "id": 511,
+         "how": "Santalune Forest (10% Lv 4)"
+        },
+        {
+         "id": 512,
+         "how": "Evolve Pansage with a Leaf Stone",
+         "note": "Evolution stone available through Secret Super Training course - The Leaf Stone Cup Begins!"
+        },
+        {
+         "id": 513,
+         "how": "Santalune Forest (10% Lv 4)"
+        },
+        {
+         "id": 514,
+         "how": "Evolve Pansear with a Fire Stone",
+         "note": "Evolution stone available through Secret Super Training course - The Fire Stone Cup Begins!"
+        },
+        {
+         "id": 515,
+         "how": "Santalune Forest (10% Lv 4)"
+        },
+        {
+         "id": 516,
+         "how": "Evolve Panpour with a Water Stone",
+         "note": "Evolution stone available through Secret Super Training course - The Water Stone Cup Begins!"
+        },
+        {
+         "id": 25,
+         "how": "Santalune Forest (6% Lv 3-4)\nRoute 3 (5% Lv 4-5)",
+         "note": "Catch a female for breeding"
+        },
+        {
+         "id": 26,
+         "how": "Evolve Pikachu with a Thunder Stone",
+         "note": "Evolution stone available through Secret Super Training course - The Thunder Stone Cup Begins!"
+        },
+        {
+         "id": 399,
+         "how": "Route 3 (20% Lv 3-4)\nRoute 22 (10% Lv 6)"
+        },
+        {
+         "id": 400,
+         "how": "Evolve Bidoof at Lv 15"
+        },
+        {
+         "id": 206,
+         "how": "Route 3 (5% Lv 5)\nRoute 22 (5% Lv 7)"
+        },
+        {
+         "id": 298,
+         "how": "Route 3 (10% Lv 5)\nRoute 22 (20% Lv 7)"
+        },
+        {
+         "id": 183,
+         "how": "Evolve Azurill with high happiness/friendship (220+)"
+        },
+        {
+         "id": 184,
+         "how": "Evolve Marill at Lv 18"
+        },
+        {
+         "id": 412,
+         "how": "Route 3 (10% Lv 5)"
+        },
+        {
+         "id": 413,
+         "how": "Evolve a female Burmy at Lv 20"
+        },
+        {
+         "id": 414,
+         "how": "Evolve a male Burmy at Lv 20"
+        },
+        {
+         "id": 667,
+         "how": "Route 22 (20% Lv 5-6)"
+        },
+        {
+         "id": 668,
+         "how": "Evolve Litleo at Lv 35"
+        },
+        {
+         "id": 54,
+         "how": "Route 22 (10% Lv 6)"
+        },
+        {
+         "id": 55,
+         "how": "Evolve Psyduck at Lv 33"
+        },
+        {
+         "id": 83,
+         "how": "Santalune City - Trade for Bunnelby (Lv 10)\nRoute 22 (10% Lv 6-7)"
+        },
+        {
+         "id": 447,
+         "how": "Route 22 (5% Lv 6-7)"
+        },
+        {
+         "id": 448,
+         "how": "Evolve Riolu with high happiness/friendship (220+) during the day"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 2 from Cyllage Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 172,
+         "how": "Breed Pikachu/Raichu"
+        },
+        {
+         "id": 129,
+         "how": "Fish with Old Rod - Route 3, Route 22, Parfum Palace (100% Lv 15)",
+         "note": "Old Rod obtained in Ambrette Town"
+        },
+        {
+         "id": 130,
+         "how": "Evolve Magikarp at Lv 20"
+        },
+        {
+         "id": 280,
+         "how": "Route 4 (5% Lv 8)",
+         "note": "Catch two, one specifically being male"
+        },
+        {
+         "id": 281,
+         "how": "Evolve Ralts at Lv 20"
+        },
+        {
+         "id": 282,
+         "how": "Evolve Kirlia at Lv 30"
+        },
+        {
+         "id": 475,
+         "how": "Evolve a male Kirlia with a Dawn Stone",
+         "note": "Evolution stone available through Secret Super Training course - Those Long Shots Are No Long Shot!"
+        },
+        {
+         "id": 669,
+         "how": "Route 4 (35% Lv 6-8)"
+        },
+        {
+         "id": 670,
+         "how": "Evolve Flabebe at Lv 19"
+        },
+        {
+         "id": 671,
+         "how": "Evolve Floette with a Shiny Stone",
+         "note": "Evolution stone available through Secret Super Training course - An Opening Of Lightning-Quick Attacks!"
+        },
+        {
+         "id": 406,
+         "how": "Route 4 (10% Lv 8)"
+        },
+        {
+         "id": 315,
+         "how": "Evolve Budew with high happiness/friendship (220+) during the day\nHorde - Route 7 (5% Lv 8)"
+        },
+        {
+         "id": 407,
+         "how": "Evolve Roselia with a Shiny Stone",
+         "note": "Evolution stone available through Secret Super Training course - An Opening Of Lightning-Quick Attacks!"
+        },
+        {
+         "id": 165,
+         "how": "Route 4 Red Flowers (30% Lv 6-8)\nRoute 4 Yellow Flowers (10% Lv 8)\nBerry Fields Encounter - Red (100% Lv 14-15)"
+        },
+        {
+         "id": 166,
+         "how": "Evolve Ledyba at Lv 18"
+        },
+        {
+         "id": 415,
+         "how": "Route 4 Red Flowers (10% Lv 8)\nRoute 4 Yellow Flowers (30% Lv 6-8)\nBerry Fields Encounter - Yellow (100% Lv 14-15)"
+        },
+        {
+         "id": 416,
+         "how": "Evolve a female Combee at Lv 21"
+        },
+        {
+         "id": 300,
+         "how": "Route 4 (10% Lv 8)"
+        },
+        {
+         "id": 301,
+         "how": "Evolve Skitty with a Moon Stone",
+         "note": "Evolution stone available through Secret Super Training course - Drag Down Hydreigon! Also available via Pickup ability (e.g. Zigzagoon) from Lv 41+"
+        },
+        {
+         "id": 672,
+         "how": "Route 5 Grass (10% Lv 10)\nRoute 5 Purple Flowers (30% Lv 8-9)"
+        },
+        {
+         "id": 673,
+         "how": "Evolve Skiddo at Lv 32"
+        },
+        {
+         "id": 674,
+         "how": "Route 5 Grass (10% Lv 10)\nRoute 5 Purple Flowers (20% Lv 8-9)"
+        },
+        {
+         "id": 675,
+         "how": "Evolve Pancham at Lv 32 with a Dark type pokemon in the party"
+        },
+        {
+         "id": 676,
+         "how": "Route 5 Grass (20% Lv 8-9)\nRoute 5 Purple Flowers (10% Lv 10)"
+        },
+        {
+         "id": 84,
+         "how": "Route 5 (10% Lv 10)"
+        },
+        {
+         "id": 85,
+         "how": "Evolve Doduo at Lv 31"
+        },
+        {
+         "id": 311,
+         "how": "Route 5 (5% Lv 9-10)\nHorde - Route 5 (5% Lv 6)"
+        },
+        {
+         "id": 312,
+         "how": "Horde - Route 5 (5% Lv 6)"
+        },
+        {
+         "id": 316,
+         "how": "Route 5 (10% Lv 10)\nHorde - Route 5 (60% Lv 5)"
+        },
+        {
+         "id": 317,
+         "how": "Evolve Gulpin at Lv 26"
+        },
+        {
+         "id": 559,
+         "how": "Horde - Route 5 (35% Lv 5)"
+        },
+        {
+         "id": 560,
+         "how": "Evolve Scraggy at Lv 39"
+        },
+        {
+         "id": 63,
+         "how": "Route 5 (5% Lv 10)"
+        },
+        {
+         "id": 64,
+         "how": "Evolve Abra at Lv 16"
+        },
+        {
+         "id": 43,
+         "how": "Route 6 (30% Lv 10-12)",
+         "note": "Catch two for a branched evolution"
+        },
+        {
+         "id": 44,
+         "how": "Evolve Oddish at Lv 21"
+        },
+        {
+         "id": 45,
+         "how": "Evolve Gloom with a Leaf Stone"
+        },
+        {
+         "id": 182,
+         "how": "Evolve Gloom with a Sun Stone",
+         "note": "Evolution stone available through Secret Super Training course - Drag Down Hydreigon! Also available via Pickup ability (e.g. Zigzagoon) from Lv 31+"
+        },
+        {
+         "id": 161,
+         "how": "Route 6 (20% Lv 10-11)"
+        },
+        {
+         "id": 162,
+         "how": "Evolve Sentret at Lv 15"
+        },
+        {
+         "id": 290,
+         "how": "Route 6 (10% Lv 12)"
+        },
+        {
+         "id": 291,
+         "how": "Evolve Nincada at Lv 20"
+        },
+        {
+         "id": 292,
+         "how": "Evolve Nincada at Lv 20 with a spare slot in the party and a pokeball in the bag"
+        },
+        {
+         "id": 677,
+         "how": "Route 6 (20% Lv 11-12)"
+        },
+        {
+         "id": 678,
+         "how": "Evolve Espurr at Lv 25"
+        },
+        {
+         "id": 352,
+         "how": "Route 6 (5% Lv 11-12)"
+        },
+        {
+         "id": 679,
+         "how": "Route 6 (15% Lv 11-12)"
+        },
+        {
+         "id": 680,
+         "how": "Evolve Honedge at Lv 35"
+        },
+        {
+         "id": 681,
+         "how": "Evolve Doublade with a Dusk Stone",
+         "note": "Evolution stone available through Secret Super Training course - Watch Out! That's One Tricky Second Half!"
+        },
+        {
+         "id": 543,
+         "how": "Route 6 Shaking Bush (80% Lv 10-12)"
+        },
+        {
+         "id": 544,
+         "how": "Evolve Venipede at Lv 22"
+        },
+        {
+         "id": 545,
+         "how": "Evolve Whirlipede at Lv 30"
+        },
+        {
+         "id": 531,
+         "how": "Route 6 Shaking Bush (20% Lv 10-12)"
+        },
+        {
+         "id": 235,
+         "how": "Route 7 (10% Lv 14)"
+        },
+        {
+         "id": 453,
+         "how": "Route 7 Grass (35% Lv 12-14)\nRoute 7 Flowers (5% Lv 14)"
+        },
+        {
+         "id": 454,
+         "how": "Evolve Croagunk at Lv 37"
+        },
+        {
+         "id": 580,
+         "how": "Route 7 (10% Lv 14)"
+        },
+        {
+         "id": 581,
+         "how": "Evolve Ducklett at Lv 35"
+        },
+        {
+         "id": 684,
+         "how": "Route 7 Grass (5% Lv 14)\nRoute 7 Flowers (10% Lv 14)"
+        },
+        {
+         "id": 313,
+         "how": "Breed Illumise\nRoute 7 (10% Lv 13)\nBerry Fields Encounter - Blue (100% Lv 14-15)",
+         "note": "50% chance of egg hatching as either Volbeat or Illumise"
+        },
+        {
+         "id": 314,
+         "how": "Route 7 (10% Lv 13)\nBerry Fields Encounter - Purple (100% Lv 14-15)"
+        },
+        {
+         "id": 187,
+         "how": "Horde - Route 7 (60% Lv 7)"
+        },
+        {
+         "id": 188,
+         "how": "Evolve Hoppip at Lv 18"
+        },
+        {
+         "id": 189,
+         "how": "Evolve Skiploom at Lv 27"
+        },
+        {
+         "id": 143,
+         "how": "Route 7 (Static Encounter Lv 15)",
+         "note": "Save before encountering and make sure it's female!"
+        },
+        {
+         "id": 293,
+         "how": "Connecting Cave (30% Lv 13-15)\nHorde - Connecting Cave (60% Lv 7)"
+        },
+        {
+         "id": 294,
+         "how": "Evolve Whismur at Lv 20"
+        },
+        {
+         "id": 295,
+         "how": "Evolve Loudred at Lv 40"
+        },
+        {
+         "id": 307,
+         "how": "Connecting Cave (30% Lv 13-15)"
+        },
+        {
+         "id": 308,
+         "how": "Evolve Meditite at Lv 37"
+        },
+        {
+         "id": 41,
+         "how": "Connecting Cave (30% Lv 13-15)\nHorde - Connecting Cave (35% Lv 8)"
+        },
+        {
+         "id": 42,
+         "how": "Evolve Zubat at Lv 22"
+        },
+        {
+         "id": 169,
+         "how": "Evolve Golbat with high happiness/friendship (220+)"
+        },
+        {
+         "id": 610,
+         "how": "Connecting Cave (10% Lv 14)\nHorde - Connecting Cave (5% Lv 8)"
+        },
+        {
+         "id": 611,
+         "how": "Evolve Axew at Lv 38"
+        },
+        {
+         "id": 612,
+         "how": "Evolve Fraxure at Lv 48"
+        },
+        {
+         "id": 425,
+         "how": "Route 8 Grass (30% Lv 13-15)\nRoute 8 Flowers (10% Lv 15)"
+        },
+        {
+         "id": 426,
+         "how": "Evolve Drifloon at Lv 28"
+        },
+        {
+         "id": 619,
+         "how": "Route 8 Grass (10% Lv 15)\nRoute 8 Flowers (30% Lv 13-15)"
+        },
+        {
+         "id": 620,
+         "how": "Evolve Mienfoo at Lv 50"
+        },
+        {
+         "id": 335,
+         "how": "Route 8 (10% Lv 14)\nHorde - Route 8 (60% Lv 7)"
+        },
+        {
+         "id": 336,
+         "how": "Horde - Route 8 (60% Lv 7)",
+         "note": "Only available through a Zangoose horde who will attack the Seviper! Lead with a pokemon with the Intimidate ability to buy you some more time. Skiddo is a good candidate for taking out the Zangoose with Razor Leaf which Seviper resists"
+        },
+        {
+         "id": 325,
+         "how": "Route 8 Grass (20% Lv 13-14)\nRoute 8 Flowers (10% Lv 15)"
+        },
+        {
+         "id": 326,
+         "how": "Evolve Spoink at Lv 32"
+        },
+        {
+         "id": 359,
+         "how": "Route 8 Grass (10% Lv 15)\nRoute 8 Flowers (20% Lv 13-14)"
+        },
+        {
+         "id": 686,
+         "how": "Route 8 (15% Lv 14-15)"
+        },
+        {
+         "id": 687,
+         "how": "Evolve Inkay at Lv 30 with the DS upside down"
+        },
+        {
+         "id": 337,
+         "how": "Glittering Cave Tunnels (10% Lv 15-17)"
+        },
+        {
+         "id": 338,
+         "how": "Glittering Cave Tunnels (10% Lv 15-17)"
+        },
+        {
+         "id": 371,
+         "how": "Route 8 (5% Lv 14-15)"
+        },
+        {
+         "id": 372,
+         "how": "Evolve Bagon at Lv 30"
+        },
+        {
+         "id": 373,
+         "how": "Evolve Shelgon at Lv 50"
+        },
+        {
+         "id": 278,
+         "how": "Horde - Route 8 (60% Lv 7)"
+        },
+        {
+         "id": 279,
+         "how": "Evolve Wingull at Lv 25"
+        },
+        {
+         "id": 276,
+         "how": "Horde - Route 8 (5% Lv 7)"
+        },
+        {
+         "id": 277,
+         "how": "Evolve Taillow at Lv 22"
+        },
+        {
+         "id": 688,
+         "how": "Rock Smash - Route 8, Ambrette Town (34% Lv 13-15)"
+        },
+        {
+         "id": 689,
+         "how": "Evolve Binacle at Lv 39"
+        },
+        {
+         "id": 557,
+         "how": "Rock Smash - Route 8, Ambrette Town (66% Lv 13-15)\nRock Smash - Glittering Cave (65% Lv 15-17)\nRock Smash - Cyllage City (65% Lv 13-15)"
+        },
+        {
+         "id": 558,
+         "how": "Evolve Dwebble at Lv 34"
+        },
+        {
+         "id": 370,
+         "how": "Fish with Old Rod - Route 8, Ambrette Town, Cyllage City (100% Lv 15)",
+         "note": "Old Rod obtained in Ambrette Town"
+        },
+        {
+         "id": 551,
+         "how": "Route 9 (40% Lv 15-17)"
+        },
+        {
+         "id": 552,
+         "how": "Evolve Sandile at Lv 29"
+        },
+        {
+         "id": 553,
+         "how": "Evolve Krokorok at Lv 40"
+        },
+        {
+         "id": 694,
+         "how": "Route 9 (20% Lv 15-17)"
+        },
+        {
+         "id": 695,
+         "how": "Evolve Helioptile with a Sun Stone"
+        },
+        {
+         "id": 449,
+         "how": "Route 9 (40% Lv 15-17)"
+        },
+        {
+         "id": 450,
+         "how": "Evolve Hippopotas at Lv 34"
+        },
+        {
+         "id": 111,
+         "how": "Glittering Cave Tunnels (10% Lv 16-17)"
+        },
+        {
+         "id": 112,
+         "how": "Evolve Rhyhorn at Lv 42"
+        },
+        {
+         "id": 95,
+         "how": "Glittering Cave Tunnels (10% Lv 16-17)\nRock Smash - Glittering Cave (35% Lv 15-17)\nRock Smash - Cyllage City (35% Lv 13-15)"
+        },
+        {
+         "id": 208,
+         "how": "Cyllage City - Trade for Luvdisc (Lv 20)"
+        },
+        {
+         "id": 527,
+         "how": "Glittering Cave Ceiling Shadows (85% Lv 15-17)"
+        },
+        {
+         "id": 528,
+         "how": "Evolve Swoobat with high happiness/friendship (220+)"
+        },
+        {
+         "id": 66,
+         "how": "Glittering Cave Tunnels (30% Lv 15-17)"
+        },
+        {
+         "id": 67,
+         "how": "Evolve Machop at Lv 28"
+        },
+        {
+         "id": 104,
+         "how": "Glittering Cave Tunnels (20% Lv 15-16)"
+        },
+        {
+         "id": 105,
+         "how": "Evolve Cubone at Lv 28"
+        },
+        {
+         "id": 115,
+         "how": "Glittering Cave Tunnels (5% Lv 17)"
+        },
+        {
+         "id": 303,
+         "how": "Glittering Cave Tunnels (5% Lv 15-16)"
+        },
+        {
+         "id": 142,
+         "how": "Ambrette Town - Revive from Old Amber (Lv 20)",
+         "note": "Found via Rock Smash in Glittering Cave"
+        },
+        {
+         "id": 597,
+         "how": "Glittering Cave Ceiling Shadows (15% Lv 15-17)"
+        },
+        {
+         "id": 598,
+         "how": "Evolve Ferroseed at Lv 40"
+        },
+        {
+         "id": 209,
+         "how": "Route 10 Grass (10% Lv 21)\nRoute 10 Flowers (30% Lv 19-21)"
+        },
+        {
+         "id": 210,
+         "how": "Evolve Snubbull at Lv 23"
+        },
+        {
+         "id": 228,
+         "how": "Route 10 Grass (10% Lv 21)\nRoute 10 Flowers (20% Lv 19-20)\nHorde - Route 10 (5% Lv 11)"
+        },
+        {
+         "id": 229,
+         "how": "Evolve Houndour at Lv 24"
+        },
+        {
+         "id": 133,
+         "how": "Route 10 Grass (5% Lv 19-21)\nRoute 10 Flowers (20% Lv 19-20)"
+        },
+        {
+         "id": 134,
+         "how": "Evolve Eevee with a Water Stone"
+        },
+        {
+         "id": 135,
+         "how": "Evolve Eevee with a Thunder Stone"
+        },
+        {
+         "id": 136,
+         "how": "Evolve Eevee with a Fire Stone"
+        },
+        {
+         "id": 196,
+         "how": "Evolve Eevee with high happiness/friendship (220+) during the day"
+        },
+        {
+         "id": 197,
+         "how": "Evolve Eevee with high happiness/friendship (220+) during the night"
+        },
+        {
+         "id": 700,
+         "how": "Evolve Eevee via level up with two hearts of affection and knowing a Fairy type move",
+         "note": "Affection hearts are gained from Pokemon Amie"
+        },
+        {
+         "id": 587,
+         "how": "Route 10 (5% Lv 19-20)"
+        },
+        {
+         "id": 193,
+         "how": "Horde - Route 10 (35% Lv 10)"
+        },
+        {
+         "id": 469,
+         "how": "Evolve Yanma via level up whilst knowing Ancient Power",
+         "note": "Learns the move at Lv 33"
+        },
+        {
+         "id": 701,
+         "how": "Route 10 Grass (20% Lv 19-20)\nRoute 10 Flowers (5% Lv 21)"
+        },
+        {
+         "id": 561,
+         "how": "Route 10 Grass (20% Lv 19-21)\nRoute 10 Flowers (10% Lv 21)"
+        },
+        {
+         "id": 622,
+         "how": "Route 10 Grass (30% Lv 19-21)\nRoute 10 Flowers (10% Lv 21)"
+        },
+        {
+         "id": 623,
+         "how": "Evolve Golett at Lv 43"
+        },
+        {
+         "id": 299,
+         "how": "Horde - Route 10 (60% Lv 10)"
+        }
+       ]
+      },
+      {
+       "kind": "choice",
+       "label": "pick one Kanto starter",
+       "species": [
+        {
+         "id": 1,
+         "how": "Lumiose City - Gift from Sycamore (Lv 10)"
+        },
+        {
+         "id": 2,
+         "how": "Evolve Bulbasaur at Lv 16"
+        },
+        {
+         "id": 3,
+         "how": "Evolve Ivysaur at Lv 32"
+        },
+        {
+         "id": 4,
+         "how": "Lumiose City - Gift from Sycamore (Lv 10)"
+        },
+        {
+         "id": 5,
+         "how": "Evolve Charmander at Lv 16"
+        },
+        {
+         "id": 6,
+         "how": "Evolve Charmeleon at Lv 36"
+        },
+        {
+         "id": 7,
+         "how": "Lumiose City - Gift from Sycamore (Lv 10)"
+        },
+        {
+         "id": 8,
+         "how": "Evolve Squirtle at Lv 16"
+        },
+        {
+         "id": 9,
+         "how": "Evolve Wartortle at Lv 36"
+        }
+       ],
+       "options": [
+        [
+         1,
+         2,
+         3
+        ],
+        [
+         4,
+         5,
+         6
+        ],
+        [
+         7,
+         8,
+         9
+        ]
+       ],
+       "pick": 1
+      },
+      {
+       "kind": "choice",
+       "label": "pick one fossil line",
+       "species": [
+        {
+         "id": 696,
+         "how": "Ambrette Town - Revive from Jaw Fossil (Lv 20)",
+         "note": "Choice of fossil from Glittering Cave"
+        },
+        {
+         "id": 697,
+         "how": "Evolve Tyrunt at Lv 39 during the day"
+        },
+        {
+         "id": 698,
+         "how": "Ambrette Town - Revive from Sail Fossil (Lv 20)",
+         "note": "Choice of fossil from Glittering Cave"
+        },
+        {
+         "id": 699,
+         "how": "Evolve Amaura at Lv 39 during the night"
+        }
+       ],
+       "options": [
+        [
+         696,
+         697
+        ],
+        [
+         698,
+         699
+        ]
+       ],
+       "pick": 1
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 3 from Shalour Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 296,
+         "how": "Breed Hariyama"
+        },
+        {
+         "id": 297,
+         "how": "Route 11 (20% Lv 22-23)"
+        },
+        {
+         "id": 539,
+         "how": "Route 11 (20% Lv 22-23)"
+        },
+        {
+         "id": 396,
+         "how": "Breed Staravia/Staraptor\nHorde - Route 11 (5% Lv 12)"
+        },
+        {
+         "id": 397,
+         "how": "Evolve Starly at Lv 14\nRoute 11 (20% Lv 22-23)"
+        },
+        {
+         "id": 398,
+         "how": "Evolve Staravia at Lv 34"
+        },
+        {
+         "id": 434,
+         "how": "Route 11 (10% Lv 21)\nHorde - Route 11 (35% Lv 11)"
+        },
+        {
+         "id": 435,
+         "how": "Evolve Stunky at Lv 34"
+        },
+        {
+         "id": 29,
+         "how": "Breed Nidoran M/Nidorino/Nidoking\nHorde - Route 11 (60% Lv 11)",
+         "note": "50% chance of the egg hatching as either male or female"
+        },
+        {
+         "id": 30,
+         "how": "Evolve Nidoran F at Lv 16\nRoute 11 (5% Lv 21)"
+        },
+        {
+         "id": 31,
+         "how": "Evolve Nidorina with a Moon Stone"
+        },
+        {
+         "id": 32,
+         "how": "Breed Nidoran F\nHorde - Route 11 (60% Lv 11)",
+         "note": "50% chance of the egg hatching as either male or female"
+        },
+        {
+         "id": 33,
+         "how": "Evolve Nidoran M at Lv 16\nRoute 11 (10% Lv 21)"
+        },
+        {
+         "id": 34,
+         "how": "Evolve Nidorino with a Moon Stone"
+        },
+        {
+         "id": 702,
+         "how": "Route 11 (5% Lv 21-22)"
+        },
+        {
+         "id": 433,
+         "how": "Route 11 (10% Lv 21)\nReflection Cave (15% Lv 21-22)"
+        },
+        {
+         "id": 358,
+         "how": "Evolve Chingling with high happiness/friendship (220+) during the night"
+        },
+        {
+         "id": 439,
+         "how": "Horde - Reflection Cave (60% Lv 11)"
+        },
+        {
+         "id": 122,
+         "how": "Evolve Mime Jr via level up whilst knowing Mimic\nReflection Cave (20% Lv 22-23)",
+         "note": "Mime Jr learns Mimic at Lv 15"
+        },
+        {
+         "id": 577,
+         "how": "Reflection Cave (20% Lv 22-23)"
+        },
+        {
+         "id": 578,
+         "how": "Evolve Solosis at Lv 32"
+        },
+        {
+         "id": 579,
+         "how": "Evolve Duosion at Lv 41"
+        },
+        {
+         "id": 202,
+         "how": "Reflection Cave (10% Lv 22)",
+         "note": "Catch a female for breeding"
+        },
+        {
+         "id": 524,
+         "how": "Reflection Cave (20% Lv 21-22)\nHorde - Reflection Cave (40% Lv 11)"
+        },
+        {
+         "id": 525,
+         "how": "Evolve Roggenrola at Lv 25"
+        },
+        {
+         "id": 302,
+         "how": "Reflection Cave (5% Lv 22-23)"
+        },
+        {
+         "id": 703,
+         "how": "Reflection Cave (10% Lv 23)\nHorde - Reflection Cave (5% Lv 11)"
+        },
+        {
+         "id": 128,
+         "how": "Route 12 (10% Lv 25)\nHorde - Route 12 (5% Lv 14)"
+        },
+        {
+         "id": 241,
+         "how": "Route 12 (10% Lv 25)\nHorde - Route 12 (5% Lv 14)"
+        },
+        {
+         "id": 179,
+         "how": "Horde - Route 12 (35% Lv 13)"
+        },
+        {
+         "id": 180,
+         "how": "Evolve Mareep at Lv 15"
+        },
+        {
+         "id": 181,
+         "how": "Evolve Flaaffy at Lv 30"
+        },
+        {
+         "id": 127,
+         "how": "Route 12 (5% Lv 25)"
+        },
+        {
+         "id": 417,
+         "how": "Route 12 (5% Lv 23-24)"
+        },
+        {
+         "id": 79,
+         "how": "Route 12 (30% Lv 23-25)"
+        },
+        {
+         "id": 80,
+         "how": "Evolve Slowpoke at Lv 37"
+        },
+        {
+         "id": 102,
+         "how": "Route 12 (10% Lv 24)"
+        },
+        {
+         "id": 103,
+         "how": "Evolve Exeggcute with a Leaf Stone"
+        },
+        {
+         "id": 441,
+         "how": "Route 12 (30% Lv 23-25)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Badges 4 and 5 from Coumarine Gym and Lumiose Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 283,
+         "how": "Breed Masquerain"
+        },
+        {
+         "id": 284,
+         "how": "Surf - Route 3 (66% Lv 25-27)"
+        },
+        {
+         "id": 341,
+         "how": "Fish with Good Rod - Route 3 (35% Lv 25)\nFish with Good Rod - Parfum Palace (5% Lv 25)",
+         "note": "Good Rod obtained in Coumarine City"
+        },
+        {
+         "id": 342,
+         "how": "Evolve Corphish at Lv 30"
+        },
+        {
+         "id": 118,
+         "how": "Fish with Good Rod - Route 3 (65% Lv 25)\nFish with Good Rod - Route 22 (70% Lv 25)\nFish with Good Rod - Parfum Palace (95% Lv 25)",
+         "note": "Good Rod obtained in Coumarine City"
+        },
+        {
+         "id": 119,
+         "how": "Evolve Goldeen at Lv 33"
+        },
+        {
+         "id": 318,
+         "how": "Fish with Good Rod - Route 22 (30% Lv 25)",
+         "note": "Good Rod obtained in Coumarine City"
+        },
+        {
+         "id": 319,
+         "how": "Evolve Carvanha at Lv 30"
+        },
+        {
+         "id": 446,
+         "how": "Breed Snorlax whilst holding a Full Incense",
+         "note": "Incense purchased in Coumarine City"
+        },
+        {
+         "id": 72,
+         "how": "Surf - Route 8 (69% Lv 25-27)\nSurf - Ambrette Town, Cyllage City (66% Lv 25-27)\nSurf - Shalour City, Route 12, Azure Bay (84% Lv 25-27)"
+        },
+        {
+         "id": 73,
+         "how": "Evolve Tentacool at Lv 30"
+        },
+        {
+         "id": 320,
+         "how": "Surf - Route 8 (31% Lv 25-27)\nSurf - Ambrette Town, Cyllage City (34% Lv 25-27)"
+        },
+        {
+         "id": 321,
+         "how": "Evolve Wailmer at Lv 40"
+        },
+        {
+         "id": 692,
+         "how": "Fish with Good Rod - Route 8, Ambrette Town, Cyllage City (70% Lv 25)",
+         "note": "Good Rod obtained in Coumarine City"
+        },
+        {
+         "id": 693,
+         "how": "Evolve Clauncher at Lv 37"
+        },
+        {
+         "id": 120,
+         "how": "Fish with Good Rod - Route 8 (30% Lv 25)",
+         "note": "Good Rod obtained in Coumarine City"
+        },
+        {
+         "id": 121,
+         "how": "Evolve Staryu with a Water Stone"
+        },
+        {
+         "id": 116,
+         "how": "Fish with Good Rod - Ambrette Town, Cyllage City (30% Lv 25)",
+         "note": "Good Rod obtained in Coumarine City"
+        },
+        {
+         "id": 117,
+         "how": "Evolve Horsea at Lv 31"
+        },
+        {
+         "id": 476,
+         "how": "Evolve Nosepass by levelling up on Route 13"
+        },
+        {
+         "id": 360,
+         "how": "Breed Wobbuffet whilst holding a Lax Incense",
+         "note": "Incense purchased in Coumarine City"
+        },
+        {
+         "id": 458,
+         "how": "Surf - Shalour City (16% Lv 27)\nSurf - Route 12, Azure Bay (15% Lv 27)"
+        },
+        {
+         "id": 226,
+         "how": "Evolve Mantyke by level up with a Remoraid in the party"
+        },
+        {
+         "id": 366,
+         "how": "Fish with Good Rod - Route 12 (35% Lv 25)",
+         "note": "Good Rod obtained in Coumarine City"
+        },
+        {
+         "id": 223,
+         "how": "Fish with Good Rod - Shalour City, Route 12, Azure Bay (65% Lv 25)",
+         "note": "Good Rod obtained in Coumarine City"
+        },
+        {
+         "id": 224,
+         "how": "Evolve Remoraid at Lv 25"
+        },
+        {
+         "id": 170,
+         "how": "Fish with Good Rod - Shalour City, Azure Bay (35% Lv 25)",
+         "note": "Good Rod obtained in Coumarine City"
+        },
+        {
+         "id": 171,
+         "how": "Evolve Chinchou at Lv 27"
+        },
+        {
+         "id": 131,
+         "how": "Route 12 - Gift (Lv 30)\nSurf - Route 12, Azure Bay (1% Lv 27)"
+        },
+        {
+         "id": 50,
+         "how": "Breed Dugtrio"
+        },
+        {
+         "id": 51,
+         "how": "Route 13 Ambush (40% Lv 26-28)",
+         "note": "Catch a female for breeding"
+        },
+        {
+         "id": 328,
+         "how": "Route 13 Ambush (40% Lv 26-28)"
+        },
+        {
+         "id": 329,
+         "how": "Evolve Trapinch at Lv 35"
+        },
+        {
+         "id": 330,
+         "how": "Evolve Vibrava at Lv 45"
+        },
+        {
+         "id": 443,
+         "how": "Route 13 Ambush (20% Lv 26-28)"
+        },
+        {
+         "id": 444,
+         "how": "Evolve Gible at Lv 24"
+        },
+        {
+         "id": 445,
+         "how": "Evolve Gabite at Lv 48"
+        },
+        {
+         "id": 74,
+         "how": "Breed Graveler"
+        },
+        {
+         "id": 75,
+         "how": "Rock Smash - Route 13 (66% Lv 26-28)"
+        },
+        {
+         "id": 218,
+         "how": "Rock Smash - Route 13 (34% Lv 26-28)"
+        },
+        {
+         "id": 219,
+         "how": "Evolve Slugma at Lv 38"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 6 from Laverre Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 451,
+         "how": "Route 14 Grass (20% Lv 30-31)\nHorde - Route 14 (35% Lv 16)"
+        },
+        {
+         "id": 452,
+         "how": "Evolve Skorupi at Lv 40"
+        },
+        {
+         "id": 194,
+         "how": "Breed Quagsire"
+        },
+        {
+         "id": 195,
+         "how": "Route 14 Grass (10% Lv 30)\nRoute 14 Swamp (30% Lv 30-32)\nSurf - Route 14 (50% Lv 30)"
+        },
+        {
+         "id": 704,
+         "how": "Route 14 Grass (10% Lv 30)\nRoute 14 Swamp (20% Lv 31-32)\nSurf - Route 14 (15% Lv 31)"
+        },
+        {
+         "id": 705,
+         "how": "Evolve Goomy at Lv 40"
+        },
+        {
+         "id": 706,
+         "how": "Evolve Sliggoo at Lv 50 when it is raining in the overworld"
+        },
+        {
+         "id": 588,
+         "how": "Route 14 Grass/Swamp (10% Lv 30)"
+        },
+        {
+         "id": 616,
+         "how": "Route 14 Grass/Swamp (10% Lv 30)"
+        },
+        {
+         "id": 69,
+         "how": "Breed Weepinbell/Victreebel\nHorde - Route 14 (60% Lv 16)"
+        },
+        {
+         "id": 70,
+         "how": "Evolve Bellsprout at Lv 21\nRoute 14 Grass (20% Lv 31-32)"
+        },
+        {
+         "id": 71,
+         "how": "Evolve Weepinbell with a Leaf Stone"
+        },
+        {
+         "id": 455,
+         "how": "Route 14 Grass (15% Lv 30-32)\nRoute 14 Swamp (5% Lv 31-32)"
+        },
+        {
+         "id": 92,
+         "how": "Breed Haunter"
+        },
+        {
+         "id": 93,
+         "how": "Route 14 Grass/Swamp (5% Lv 31)"
+        },
+        {
+         "id": 60,
+         "how": "Breed Poliwhirl/Poliwrath\nFish with Old Rod - Route 14, Laverre City (100% Lv 15)"
+        },
+        {
+         "id": 61,
+         "how": "Evolve Poliwag at Lv 25\nFish with Good Rod - Route 14 (35% Lv 35)\nFish with Good Rod - Laverre City (25% Lv 35)"
+        },
+        {
+         "id": 62,
+         "how": "Evolve Poliwhirl with a Water Stone"
+        },
+        {
+         "id": 23,
+         "how": "Horde - Route 14 (5% Lv 17)"
+        },
+        {
+         "id": 24,
+         "how": "Evolve Ekans at Lv 22"
+        },
+        {
+         "id": 618,
+         "how": "Route 14 Swamp (20% Lv 31-32)\nSurf - Route 14 (35% Lv 30-32)"
+        },
+        {
+         "id": 339,
+         "how": "Fish with Good Rod - Route 14 (65% Lv 25-35)"
+        },
+        {
+         "id": 340,
+         "how": "Evolve Barboach at Lv 30"
+        },
+        {
+         "id": 550,
+         "how": "Fish with Good Rod - Laverre City (65% Lv 25)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 7 from Anistar Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 211,
+         "how": "Fish with Super Rod - Route 8 (65% Lv 35)",
+         "note": "Super Rod found on Route 16"
+        },
+        {
+         "id": 369,
+         "how": "Fish with Super Rod - Ambrette Town, Cyllage City (65% Lv 35)",
+         "note": "Super Rod found on Route 16"
+        },
+        {
+         "id": 471,
+         "how": "Evolve Eevee by levelling up in the Icy Rock room of Frost Cavern"
+        },
+        {
+         "id": 367,
+         "how": "Fish with Super Rod - Route 12 (5% Lv 35)",
+         "note": "Super Rod found on Route 16"
+        },
+        {
+         "id": 222,
+         "how": "Fish with Super Rod - Route 12 (60% Lv 35)",
+         "note": "Super Rod found on Route 16"
+        },
+        {
+         "id": 594,
+         "how": "Fish with Super Rod - Shalour City, Azure Bay (60% Lv 35)",
+         "note": "Super Rod found on Route 16"
+        },
+        {
+         "id": 261,
+         "how": "Breed Mightyena"
+        },
+        {
+         "id": 262,
+         "how": "Route 15 Grass (30% Lv 34-36)\nRoute 15 Flowers (10% Lv 36)",
+         "note": "Catch a female for breeding"
+        },
+        {
+         "id": 504,
+         "how": "Breed Watchog"
+        },
+        {
+         "id": 505,
+         "how": "Route 15 Grass (10% Lv 36)\nRoute 15 Flowers (30% Lv 34-36)",
+         "note": "Catch a female for breeding"
+        },
+        {
+         "id": 624,
+         "how": "Route 15 Grass (10% Lv 36)\nRoute 15 Flowers (20% Lv 34-35)\nLost Hotel B1F (20% Lv 36-37)"
+        },
+        {
+         "id": 625,
+         "how": "Evolve Pawniard at Lv 52"
+        },
+        {
+         "id": 707,
+         "how": "Route 15 Grass/Flowers (10% Lv 34-36)\nHorde - Route 15, Route 16 (5% Lv 19)\nLost Hotel B1F (20% Lv 36-38)\nRoute 16 Grass (9% Lv 34-35)\nRoute 16 Flowers (10% Lv 34-36)"
+        },
+        {
+         "id": 198,
+         "how": "Horde - Route 15, Route 16 (60% Lv 18)"
+        },
+        {
+         "id": 430,
+         "how": "Evolve Murkrow with a Dusk Stone"
+        },
+        {
+         "id": 590,
+         "how": "Route 15 Grass/Flowers (20% Lv 34-35)\nHorde - Route 15, Route 16 (35% Lv 18)\nRoute 16 Grass/Flowers (20% Lv 34-36)"
+        },
+        {
+         "id": 591,
+         "how": "Evolve Foongus at Lv 39"
+        },
+        {
+         "id": 270,
+         "how": "Breed Lombre/Ludicolo"
+        },
+        {
+         "id": 271,
+         "how": "Surf - Route 15, Route 16 (66% Lv 34-36)",
+         "note": "Catch a female for breeding"
+        },
+        {
+         "id": 272,
+         "how": "Evolve Lombre with a Water Stone"
+        },
+        {
+         "id": 418,
+         "how": "Breed Floatzel"
+        },
+        {
+         "id": 419,
+         "how": "Surf - Route 15, Route 16 (34% Lv 34-36)\nRoute 16 Flowers (20% Lv 35-36)\nSurf - Frost Cavern (34% Lv 38-40)",
+         "note": "Catch a female for breeding"
+        },
+        {
+         "id": 708,
+         "how": "Route 16 Grass/Flowers (10% Lv 35)"
+        },
+        {
+         "id": 710,
+         "how": "Route 16 Grass (71% Lv 34-36)"
+        },
+        {
+         "id": 607,
+         "how": "Lost Hotel B1F (20% Lv 37-38)"
+        },
+        {
+         "id": 608,
+         "how": "Evolve Litwick at Lv 41"
+        },
+        {
+         "id": 609,
+         "how": "Evolve Lampent with a Dusk Stone"
+        },
+        {
+         "id": 479,
+         "how": "Lost Hotel Shaking Trash Can (100% Lv 38)",
+         "note": "Tuesday only. Recommended to save BEFORE entering the hotel and soft resetting if there are no pokemon encounters"
+        },
+        {
+         "id": 82,
+         "how": "Lost Hotel B1F (20% Lv 37-38)"
+        },
+        {
+         "id": 462,
+         "how": "Evolve Magneton by levelling up on Route 13"
+        },
+        {
+         "id": 101,
+         "how": "Lost Hotel B1F (20% Lv 37-38)"
+        },
+        {
+         "id": 568,
+         "how": "Breed Garbodor\nLost Hotel Shaking Trash Can (80% Lv 35)",
+         "note": "Recommended to save BEFORE entering the hotel and soft resetting if there are no pokemon encounters"
+        },
+        {
+         "id": 569,
+         "how": "Evolve Trubbish at Lv 36\nLost Hotel Shaking Trash Can (20% Lv 36-38)",
+         "note": "Recommended to save BEFORE entering the hotel and soft resetting if there are no pokemon encounters"
+        },
+        {
+         "id": 220,
+         "how": "Breed Piloswine/Mamoswine"
+        },
+        {
+         "id": 221,
+         "how": "Frost Cavern (20% Lv 38-39)"
+        },
+        {
+         "id": 473,
+         "how": "Evolve Piloswine by levelling up knowing Ancient Power",
+         "note": "Requires the move relearner in Dendemille Town"
+        },
+        {
+         "id": 712,
+         "how": "Frost Cavern (20% Lv 39-40)"
+        },
+        {
+         "id": 713,
+         "how": "Evolve Bergmite at Lv 37"
+        },
+        {
+         "id": 613,
+         "how": "Breed Beartic\nHorde - Frost Cavern (35% Lv 20)"
+        },
+        {
+         "id": 614,
+         "how": "Evolve Cubchoo at Lv 37\nFrost Cavern (20% Lv 39-40)"
+        },
+        {
+         "id": 238,
+         "how": "Breed Jynx\nHorde - Frost Cavern (5% Lv 21)"
+        },
+        {
+         "id": 124,
+         "how": "Evolve Smoochum at Lv 30\nFrost Cavern (20% Lv 39-40)"
+        },
+        {
+         "id": 582,
+         "how": "Horde - Frost Cavern (60% Lv 20)"
+        },
+        {
+         "id": 583,
+         "how": "Evolve Vanillite at Lv 35"
+        },
+        {
+         "id": 584,
+         "how": "Evolve Vanillish at Lv 47"
+        },
+        {
+         "id": 459,
+         "how": "Breed Abomasnow\nRoute 17 (30% Lv 38-39)"
+        },
+        {
+         "id": 460,
+         "how": "Evolve Snover at Lv 40\nRoute 17 (1% Lv 40)"
+        },
+        {
+         "id": 225,
+         "how": "Route 17 (40% Lv 38-40)"
+        },
+        {
+         "id": 215,
+         "how": "Route 17 (29% Lv 38-40)"
+        },
+        {
+         "id": 615,
+         "how": "Frost Cavern (4% Lv 40)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 8 from Snowbelle Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 27,
+         "how": "Breed Sandslash"
+        },
+        {
+         "id": 28,
+         "how": "Route 18 Grass (10% Lv 46)\nRoute 18 Flowers (20% Lv 44-45)\nTerminus Cave (20% Lv 45-46)"
+        },
+        {
+         "id": 304,
+         "how": "Breed Lairon/Aggron\nHorde - Terminus Cave (5% Lv 24)"
+        },
+        {
+         "id": 305,
+         "how": "Evolve Aron at Lv 32\nRoute 18 Grass (10% Lv 46)\nRoute 18 Flowers (30% Lv 44-46)\nTerminus Cave (20% Lv 45-46)"
+        },
+        {
+         "id": 306,
+         "how": "Evolve Lairon at Lv 42"
+        },
+        {
+         "id": 324,
+         "how": "Route 18 Grass (20% Lv 44-45)\nRoute 18 Flowers (10% Lv 46)"
+        },
+        {
+         "id": 532,
+         "how": "Breed Gurdurr"
+        },
+        {
+         "id": 533,
+         "how": "Route 18 Grass (30% Lv 44-46)\nRoute 18 Flowers (10% Lv 46)"
+        },
+        {
+         "id": 631,
+         "how": "Route 18 Grass/Flowers (5% Lv 45-46)\nHorde - Route 18 (5% Lv 23-24)\nRoute 18 Shaking Bush (10% Lv 45)"
+        },
+        {
+         "id": 632,
+         "how": "Route 18 Grass/Flowers (10% Lv 44)\nHorde - Route 18 (40% Lv 23-24)\nRoute 18 Shaking Bush (90% Lv 44-46)\nTerminus Cave (40% Lv 44-46)\nHorde - Terminus Cave (60% Lv 23)"
+        },
+        {
+         "id": 213,
+         "how": "Rock Smash - Route 18, Terminus Cave (5% Lv 44-46)"
+        },
+        {
+         "id": 167,
+         "how": "Breed Ariados"
+        },
+        {
+         "id": 168,
+         "how": "Terminus Cave Ceiling Shadows (80% Lv 44-46)"
+        },
+        {
+         "id": 714,
+         "how": "Terminus Cave Ceiling Shadows (20% Lv 44-46)"
+        },
+        {
+         "id": 715,
+         "how": "Evolve Noibat at Lv 48"
+        },
+        {
+         "id": 207,
+         "how": "Horde - Route 19 (35% Lv 24)"
+        },
+        {
+         "id": 186,
+         "how": "Fish with Super Rod - Route 19 (5% Lv 50)"
+        },
+        {
+         "id": 470,
+         "how": "Evolve Eevee by levelling up near the Moss Rock on Route 20"
+        },
+        {
+         "id": 174,
+         "how": "Breed Jigglypuff/Wigglytuff"
+        },
+        {
+         "id": 39,
+         "how": "Route 20 Grass, Pokemon Village Purple Flowers (20% Lv 48-49)\nRoute 20 Flowers, Pokemon Village Yellow Flowers (10% Lv 50)"
+        },
+        {
+         "id": 40,
+         "how": "Evolve Jigglypuff with a Moon Stone"
+        },
+        {
+         "id": 163,
+         "how": "Breed Noctowl"
+        },
+        {
+         "id": 164,
+         "how": "Route 20 Grass, Pokemon Village Purple Flowers (30% Lv 48-50)\nRoute 20 Flowers, Pokemon Village Yellow Flowers (10% Lv 50)"
+        },
+        {
+         "id": 570,
+         "how": "Breed Zoroark"
+        },
+        {
+         "id": 571,
+         "how": "Route 20 Grass/Flowers (5% Lv 48-50)\nPokemon Village Yellow Flowers (10% Lv 50)\nPokemon Village Purple Flowers (10% Lv 48-50)"
+        },
+        {
+         "id": 574,
+         "how": "Breed Gothorita/Gothitelle"
+        },
+        {
+         "id": 575,
+         "how": "Route 20 Grass, Pokemon Village Purple Flowers (10% Lv 50)\nRoute 20 Flowers, Pokemon Village Yellow Flowers (30% Lv 48-50)"
+        },
+        {
+         "id": 576,
+         "how": "Evolve Gothorita at Lv 41"
+        },
+        {
+         "id": 709,
+         "how": "Route 20 Grass (10% Lv 50)\nRoute 20 Flowers (20% Lv 48-49)\nHorde - Route 20 (40% Lv 25)"
+        },
+        {
+         "id": 438,
+         "how": "Breed Sudowoodo whilst holding a Rock Incense",
+         "note": "Incense purchased in Coumarine City"
+        },
+        {
+         "id": 185,
+         "how": "Horde - Route 20 (5% Lv 25)",
+         "note": "Only appears with Trevenant"
+        },
+        {
+         "id": 132,
+         "how": "Pokemon Village Yellow Flowers (20% Lv 48-49)\nPokemon Village Purple Flowers (10% Lv 50)"
+        },
+        {
+         "id": 353,
+         "how": "Breed Banette"
+        },
+        {
+         "id": 354,
+         "how": "Pokemon Village Shaking Trash Can (100% Lv 46-50)",
+         "note": "Thursday only. Recommended to save before entering the village and soft reset if you don't encounter one"
+        },
+        {
+         "id": 100,
+         "how": "Breed Electrode"
+        },
+        {
+         "id": 81,
+         "how": "Breed Magneton/Magnezone"
+        },
+        {
+         "id": 123,
+         "how": "Route 21 Purple/Red Flowers (10% Lv 50-52)\nHorde - Route 21 (5% Lv 27)"
+        },
+        {
+         "id": 216,
+         "how": "Breed Ursaring"
+        },
+        {
+         "id": 217,
+         "how": "Route 21 Purple Flowers (10% Lv 52)\nRoute 21 Red Flowers (40% Lv 50-52)"
+        },
+        {
+         "id": 327,
+         "how": "Route 21 Purple/Red Flowers (20% Lv 50-52)\nHorde - Route 21 (60% Lv 26)"
+        },
+        {
+         "id": 333,
+         "how": "Breed Altaria\nHorde - Route 21 (35% Lv 26)"
+        },
+        {
+         "id": 334,
+         "how": "Evolve Swablu at Lv 35\nRoute 21 Purple/Red Flowers (20% Lv 50-51)"
+        },
+        {
+         "id": 147,
+         "how": "Breed Dragonair/Dragonite\nFish with Good Rod - Route 21 (5% Lv 40)"
+        },
+        {
+         "id": 148,
+         "how": "Evolve Dratini at Lv 30\nFish with Super Rod - Route 21 (5% Lv 50)"
+        },
+        {
+         "id": 149,
+         "how": "Evolve Dragonair at Lv 55"
+        },
+        {
+         "id": 716,
+         "how": "Geosenge Town (Static Encounter Lv 50)",
+         "note": "Encountered as part of the story"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Elite Four",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 108,
+         "how": "Victory Road Cave (15% Lv 58-59)\nHorde - Victory Road Cave (5% Lv 30)"
+        },
+        {
+         "id": 463,
+         "how": "Evolve Lickitung by levelling up knowing Rollout",
+         "note": "Lickitung learns the move at Lv 33"
+        },
+        {
+         "id": 621,
+         "how": "Victory Road Cave (20% Lv 58-59)"
+        },
+        {
+         "id": 633,
+         "how": "Breed Zweilous/Hydreigon"
+        },
+        {
+         "id": 634,
+         "how": "Evolve Deino at Lv 50\nVictory Road Cave (5% Lv 59)"
+        },
+        {
+         "id": 635,
+         "how": "Evolve Zweilous at Lv 64\nVictory Road Outdoor Shadows (5% Lv 59)"
+        },
+        {
+         "id": 21,
+         "how": "Breed Fearow"
+        },
+        {
+         "id": 22,
+         "how": "Victory Road Outdoor Shadows (77% Lv 57-59)"
+        },
+        {
+         "id": 227,
+         "how": "Victory Road Outdoor Shadows (18% Lv 57-59)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Post Game",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 150,
+         "how": "Unknown Dungeon/Pokemon Village (Static Encounter Lv 70)"
+        },
+        {
+         "id": 345,
+         "how": "Ambrette Town - Revive from Root Fossil (Lv 20)",
+         "note": "Found via Rock Smash in Glittering Cave"
+        },
+        {
+         "id": 346,
+         "how": "Evolve Lileep at Lv 40"
+        },
+        {
+         "id": 347,
+         "how": "Ambrette Town - Revive from Claw Fossil (Lv 20)",
+         "note": "Found via Rock Smash in Glittering Cave"
+        },
+        {
+         "id": 348,
+         "how": "Evolve Anorith at Lv 40"
+        },
+        {
+         "id": 408,
+         "how": "Ambrette Town - Revive from Skull Fossil (Lv 20)",
+         "note": "Found via Rock Smash in Glittering Cave"
+        },
+        {
+         "id": 409,
+         "how": "Evolve Cranidos at Lv 30"
+        },
+        {
+         "id": 410,
+         "how": "Ambrette Town - Revive from Armor Fossil (Lv 20)",
+         "note": "Found via Rock Smash in Glittering Cave"
+        },
+        {
+         "id": 411,
+         "how": "Evolve Shieldon at Lv 30"
+        },
+        {
+         "id": 461,
+         "how": "Evolve Sneasel by levelling up at night whilst holding a Razor Claw",
+         "note": "Item can be purchased for 48 BP at the Battle Maison"
+        },
+        {
+         "id": 472,
+         "how": "Evolve Gligar by levelling up at night whilst holding a Razor Fang",
+         "note": "Item can be purchased for 48 BP at the Battle Maison"
+        },
+        {
+         "id": 564,
+         "how": "Ambrette Town - Revive from Cover Fossil (Lv 20)",
+         "note": "Found via Rock Smash in Glittering Cave"
+        },
+        {
+         "id": 565,
+         "how": "Evolve Tirtouga at Lv 37"
+        },
+        {
+         "id": 566,
+         "how": "Ambrette Town - Revive from Plume Fossil (Lv 20)",
+         "note": "Found via Rock Smash in Glittering Cave"
+        },
+        {
+         "id": 567,
+         "how": "Evolve Archen at Lv 37"
+        },
+        {
+         "id": 718,
+         "how": "Terminus Cave (Static Encounter Lv 70)"
+        }
+       ]
+      },
+      {
+       "kind": "choice",
+       "label": "One extra starter",
+       "species": [
+        {
+         "id": 650,
+         "how": "Vaniville Town - Trade with Shauna (Lv 5)",
+         "note": "If you chose Fennekin. Trade any pokemon"
+        },
+        {
+         "id": 651,
+         "how": "Evolve Chespin at Lv 16"
+        },
+        {
+         "id": 652,
+         "how": "Evolve Quilladin at Lv 36"
+        },
+        {
+         "id": 653,
+         "how": "Aquacorde Town (Starter Lv 5)",
+         "note": "If you chose Froakie. Trade any pokemon"
+        },
+        {
+         "id": 654,
+         "how": "Evolve Fennekin at Lv 16"
+        },
+        {
+         "id": 655,
+         "how": "Evolve Braixen at Lv 36"
+        },
+        {
+         "id": 656,
+         "how": "Aquacorde Town (Starter Lv 5)",
+         "note": "If you chose Chespin. Trade any pokemon"
+        },
+        {
+         "id": 657,
+         "how": "Evolve Froakie at Lv 16"
+        },
+        {
+         "id": 658,
+         "how": "Evolve Frogadier at Lv 36"
+        }
+       ],
+       "options": [
+        [
+         650,
+         651,
+         652
+        ],
+        [
+         653,
+         654,
+         655
+        ],
+        [
+         656,
+         657,
+         658
+        ]
+       ],
+       "pick": 1
+      },
+      {
+       "kind": "choice",
+       "label": "One Legendary Bird based on your starter",
+       "species": [
+        {
+         "id": 144,
+         "how": "Sea Spirit's Den (Static Encounter Lv 70)",
+         "note": "If you picked Chespin as your starter. Only appears after encountering them 11 times whilst roaming Kalos"
+        },
+        {
+         "id": 145,
+         "how": "Sea Spirit's Den (Static Encounter Lv 70)",
+         "note": "If you picked Fennekin as your starter. Only appears after encountering them 11 times whilst roaming Kalos"
+        },
+        {
+         "id": 146,
+         "how": "Sea Spirit's Den (Static Encounter Lv 70)",
+         "note": "If you picked Froakie as your starter. Only appears after encountering them 11 times whilst roaming Kalos"
+        }
+       ],
+       "options": [
+        [
+         144
+        ],
+        [
+         145
+        ],
+        [
+         146
+        ]
+       ],
+       "pick": 1
+      }
+     ],
+     "notes": [
+      "Due to the shut down of the online servers, I have not included the Friend Safari as a bonus section as it's technically not possible to fully complete now, unless you already had every third slot unlocked prior to this. Refer to Serebii.net for details on available pokemon"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "y",
+   "name": "Y",
+   "guide": "https://docs.google.com/document/d/14Ime4Qh17AsVsMhmxgUFvZfgsSxbDRA2acwQHM96sTg",
+   "sheet": "https://docs.google.com/spreadsheets/d/1Wu2JQ_IAH0kffegBDU6QgOpANysinFxzX-YhkxamhE8",
+   "sections": [
+    {
+     "title": "Pre Badge 1 from Santalune Gym",
+     "groups": [
+      {
+       "kind": "choice",
+       "label": "pick one starter",
+       "species": [
+        {
+         "id": 650,
+         "how": "Aquacorde Town (Starter Lv 5)"
+        },
+        {
+         "id": 651,
+         "how": "Evolve Chespin at Lv 16"
+        },
+        {
+         "id": 652,
+         "how": "Evolve Quilladin at Lv 36"
+        },
+        {
+         "id": 653,
+         "how": "Aquacorde Town (Starter Lv 5)"
+        },
+        {
+         "id": 654,
+         "how": "Evolve Fennekin at Lv 16"
+        },
+        {
+         "id": 655,
+         "how": "Evolve Braixen at Lv 36"
+        },
+        {
+         "id": 656,
+         "how": "Aquacorde Town (Starter Lv 5)"
+        },
+        {
+         "id": 657,
+         "how": "Evolve Froakie at Lv 16"
+        },
+        {
+         "id": 658,
+         "how": "Evolve Frogadier at Lv 36"
+        }
+       ],
+       "options": [
+        [
+         650,
+         651,
+         652
+        ],
+        [
+         653,
+         654,
+         655
+        ],
+        [
+         656,
+         657,
+         658
+        ]
+       ],
+       "pick": 1
+      },
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 659,
+         "how": "Route 2 (20% Lv 2-3)\nRoute 3 (20% Lv 3-4)\nRoute 22 (20% Lv 5-6)",
+         "note": "Optional - Catch a spare for a trade"
+        },
+        {
+         "id": 660,
+         "how": "Evolve Bunnelby at Lv 20"
+        },
+        {
+         "id": 263,
+         "how": "Route 2 (15% Lv 3-4)"
+        },
+        {
+         "id": 264,
+         "how": "Evolve Zigzagoon at Lv 20"
+        },
+        {
+         "id": 661,
+         "how": "Route 2 (20% Lv 2-3)\nSantalune Forest (10% Lv 4)\nRoute 3 (20% Lv 3-5)"
+        },
+        {
+         "id": 662,
+         "how": "Evolve Fletchling at Lv 17"
+        },
+        {
+         "id": 663,
+         "how": "Evolve Fletchinder at Lv 35"
+        },
+        {
+         "id": 16,
+         "how": "Route 2 (14% Lv 3-4)\nRoute 3 (10% Lv 4)"
+        },
+        {
+         "id": 17,
+         "how": "Evolve Pidgey at Lv 18"
+        },
+        {
+         "id": 18,
+         "how": "Evolve Pidgeotto at Lv 36"
+        },
+        {
+         "id": 664,
+         "how": "Route 2 (20% Lv 2-3)\nSantalune Forest (20% Lv 2-3)"
+        },
+        {
+         "id": 665,
+         "how": "Evolve Scatterbug at Lv 9"
+        },
+        {
+         "id": 666,
+         "how": "Evolve Spewpa at Lv 12"
+        },
+        {
+         "id": 10,
+         "how": "Route 2 (11% Lv 3-4)\nSantalune Forest (20% Lv 2-3)"
+        },
+        {
+         "id": 11,
+         "how": "Evolve Caterpie at Lv 7\nSantalune Forest (4% Lv 4)"
+        },
+        {
+         "id": 12,
+         "how": "Evolve Metapod at Lv 10"
+        },
+        {
+         "id": 13,
+         "how": "Santalune Forest (10% Lv 2)"
+        },
+        {
+         "id": 14,
+         "how": "Evolve Weedle at Lv 7"
+        },
+        {
+         "id": 15,
+         "how": "Evolve Kakuna at Lv 10"
+        },
+        {
+         "id": 511,
+         "how": "Santalune Forest (10% Lv 4)"
+        },
+        {
+         "id": 512,
+         "how": "Evolve Pansage with a Leaf Stone",
+         "note": "Evolution stone available through Secret Super Training course - The Leaf Stone Cup Begins!"
+        },
+        {
+         "id": 513,
+         "how": "Santalune Forest (10% Lv 4)"
+        },
+        {
+         "id": 514,
+         "how": "Evolve Pansear with a Fire Stone",
+         "note": "Evolution stone available through Secret Super Training course - The Fire Stone Cup Begins!"
+        },
+        {
+         "id": 515,
+         "how": "Santalune Forest (10% Lv 4)"
+        },
+        {
+         "id": 516,
+         "how": "Evolve Panpour with a Water Stone",
+         "note": "Evolution stone available through Secret Super Training course - The Water Stone Cup Begins!"
+        },
+        {
+         "id": 25,
+         "how": "Santalune Forest (6% Lv 3-4)\nRoute 3 (5% Lv 4-5)",
+         "note": "Catch a female for breeding"
+        },
+        {
+         "id": 26,
+         "how": "Evolve Pikachu with a Thunder Stone",
+         "note": "Evolution stone available through Secret Super Training course - The Thunder Stone Cup Begins!"
+        },
+        {
+         "id": 399,
+         "how": "Route 3 (20% Lv 3-4)\nRoute 22 (10% Lv 6)"
+        },
+        {
+         "id": 400,
+         "how": "Evolve Bidoof at Lv 15"
+        },
+        {
+         "id": 206,
+         "how": "Route 3 (5% Lv 5)\nRoute 22 (5% Lv 7)"
+        },
+        {
+         "id": 298,
+         "how": "Route 3 (10% Lv 5)\nRoute 22 (20% Lv 7)"
+        },
+        {
+         "id": 183,
+         "how": "Evolve Azurill with high happiness/friendship (220+)"
+        },
+        {
+         "id": 184,
+         "how": "Evolve Marill at Lv 18"
+        },
+        {
+         "id": 412,
+         "how": "Route 3 (10% Lv 5)"
+        },
+        {
+         "id": 413,
+         "how": "Evolve a female Burmy at Lv 20"
+        },
+        {
+         "id": 414,
+         "how": "Evolve a male Burmy at Lv 20"
+        },
+        {
+         "id": 667,
+         "how": "Route 22 (20% Lv 5-6)"
+        },
+        {
+         "id": 668,
+         "how": "Evolve Litleo at Lv 35"
+        },
+        {
+         "id": 54,
+         "how": "Route 22 (10% Lv 6)"
+        },
+        {
+         "id": 55,
+         "how": "Evolve Psyduck at Lv 33"
+        },
+        {
+         "id": 83,
+         "how": "Santalune City - Trade for Bunnelby (Lv 10)\nRoute 22 (10% Lv 6-7)"
+        },
+        {
+         "id": 447,
+         "how": "Route 22 (5% Lv 6-7)"
+        },
+        {
+         "id": 448,
+         "how": "Evolve Riolu with high happiness/friendship (220+) during the day"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 2 from Cyllage Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 172,
+         "how": "Breed Pikachu/Raichu"
+        },
+        {
+         "id": 129,
+         "how": "Fish with Old Rod - Route 3, Route 22, Parfum Palace (100% Lv 15)",
+         "note": "Old Rod obtained in Ambrette Town"
+        },
+        {
+         "id": 130,
+         "how": "Evolve Magikarp at Lv 20"
+        },
+        {
+         "id": 280,
+         "how": "Route 4 (5% Lv 8)",
+         "note": "Catch two, one specifically being male"
+        },
+        {
+         "id": 281,
+         "how": "Evolve Ralts at Lv 20"
+        },
+        {
+         "id": 282,
+         "how": "Evolve Kirlia at Lv 30"
+        },
+        {
+         "id": 475,
+         "how": "Evolve a male Kirlia with a Dawn Stone",
+         "note": "Evolution stone available through Secret Super Training course - Those Long Shots Are No Long Shot!"
+        },
+        {
+         "id": 669,
+         "how": "Route 4 (35% Lv 6-8)"
+        },
+        {
+         "id": 670,
+         "how": "Evolve Flabebe at Lv 19"
+        },
+        {
+         "id": 671,
+         "how": "Evolve Floette with a Shiny Stone",
+         "note": "Evolution stone available through Secret Super Training course - An Opening Of Lightning-Quick Attacks!"
+        },
+        {
+         "id": 406,
+         "how": "Route 4 (10% Lv 8)"
+        },
+        {
+         "id": 315,
+         "how": "Evolve Budew with high happiness/friendship (220+) during the day\nHorde - Route 7 (5% Lv 7)"
+        },
+        {
+         "id": 407,
+         "how": "Evolve Roselia with a Shiny Stone",
+         "note": "Evolution stone available through Secret Super Training course - An Opening Of Lightning-Quick Attacks!"
+        },
+        {
+         "id": 165,
+         "how": "Route 4 Red Flowers (30% Lv 6-8)\nRoute 4 Yellow Flowers (10% Lv 8)\nBerry Fields Encounter - Red (100% Lv 14-15)"
+        },
+        {
+         "id": 166,
+         "how": "Evolve Ledyba at Lv 18"
+        },
+        {
+         "id": 415,
+         "how": "Route 4 Red Flowers (10% Lv 8)\nRoute 4 Yellow Flowers (30% Lv 6-8)\nBerry Fields Encounter - Yellow (100% Lv 14-15)"
+        },
+        {
+         "id": 416,
+         "how": "Evolve a female Combee at Lv 21"
+        },
+        {
+         "id": 300,
+         "how": "Route 4 (10% Lv 8)"
+        },
+        {
+         "id": 301,
+         "how": "Evolve Skitty with a Moon Stone",
+         "note": "Evolution stone available through Secret Super Training course - Drag Down Hydreigon! Also available via Pickup ability (e.g. Zigzagoon) from Lv 41+"
+        },
+        {
+         "id": 672,
+         "how": "Route 5 Grass (10% Lv 10)\nRoute 5 Purple Flowers (30% Lv 8-9)"
+        },
+        {
+         "id": 673,
+         "how": "Evolve Skiddo at Lv 32"
+        },
+        {
+         "id": 674,
+         "how": "Route 5 Grass (10% Lv 10)\nRoute 5 Purple Flowers (20% Lv 8-9)"
+        },
+        {
+         "id": 675,
+         "how": "Evolve Pancham at Lv 32 with a Dark type pokemon in the party"
+        },
+        {
+         "id": 676,
+         "how": "Route 5 Grass (20% Lv 8-9)\nRoute 5 Purple Flowers (10% Lv 10)"
+        },
+        {
+         "id": 84,
+         "how": "Route 5 (10% Lv 10)"
+        },
+        {
+         "id": 85,
+         "how": "Evolve Doduo at Lv 31"
+        },
+        {
+         "id": 311,
+         "how": "Horde - Route 5 (5% Lv 6)"
+        },
+        {
+         "id": 312,
+         "how": "Route 5 (5% Lv 9-10)\nHorde - Route 5 (5% Lv 6)"
+        },
+        {
+         "id": 316,
+         "how": "Route 5 (10% Lv 10)\nHorde - Route 5 (60% Lv 5)"
+        },
+        {
+         "id": 317,
+         "how": "Evolve Gulpin at Lv 26"
+        },
+        {
+         "id": 559,
+         "how": "Horde - Route 5 (35% Lv 5)"
+        },
+        {
+         "id": 560,
+         "how": "Evolve Scraggy at Lv 39"
+        },
+        {
+         "id": 63,
+         "how": "Route 5 (5% Lv 10)"
+        },
+        {
+         "id": 64,
+         "how": "Evolve Abra at Lv 16"
+        },
+        {
+         "id": 43,
+         "how": "Route 6 (30% Lv 10-12)",
+         "note": "Catch two for a branched evolution"
+        },
+        {
+         "id": 44,
+         "how": "Evolve Oddish at Lv 21"
+        },
+        {
+         "id": 45,
+         "how": "Evolve Gloom with a Leaf Stone"
+        },
+        {
+         "id": 182,
+         "how": "Evolve Gloom with a Sun Stone",
+         "note": "Evolution stone available through Secret Super Training course - Drag Down Hydreigon! Also available via Pickup ability (e.g. Zigzagoon) from Lv 31+"
+        },
+        {
+         "id": 161,
+         "how": "Route 6 (20% Lv 10-11)"
+        },
+        {
+         "id": 162,
+         "how": "Evolve Sentret at Lv 15"
+        },
+        {
+         "id": 290,
+         "how": "Route 6 (10% Lv 12)"
+        },
+        {
+         "id": 291,
+         "how": "Evolve Nincada at Lv 20"
+        },
+        {
+         "id": 292,
+         "how": "Evolve Nincada at Lv 20 with a spare slot in the party and a pokeball in the bag"
+        },
+        {
+         "id": 677,
+         "how": "Route 6 (20% Lv 11-12)"
+        },
+        {
+         "id": 678,
+         "how": "Evolve Espurr at Lv 25"
+        },
+        {
+         "id": 352,
+         "how": "Route 6 (5% Lv 11-12)"
+        },
+        {
+         "id": 679,
+         "how": "Route 6 (15% Lv 11-12)"
+        },
+        {
+         "id": 680,
+         "how": "Evolve Honedge at Lv 35"
+        },
+        {
+         "id": 681,
+         "how": "Evolve Doublade with a Dusk Stone",
+         "note": "Evolution stone available through Secret Super Training course - Watch Out! That's One Tricky Second Half!"
+        },
+        {
+         "id": 543,
+         "how": "Route 6 Shaking Bush (80% Lv 10-12)"
+        },
+        {
+         "id": 544,
+         "how": "Evolve Venipede at Lv 22"
+        },
+        {
+         "id": 545,
+         "how": "Evolve Whirlipede at Lv 30"
+        },
+        {
+         "id": 531,
+         "how": "Route 6 Shaking Bush (20% Lv 10-12)"
+        },
+        {
+         "id": 235,
+         "how": "Route 7 (10% Lv 14)"
+        },
+        {
+         "id": 453,
+         "how": "Route 7 Grass (35% Lv 12-14)\nRoute 7 Flowers (5% Lv 14)"
+        },
+        {
+         "id": 454,
+         "how": "Evolve Croagunk at Lv 37"
+        },
+        {
+         "id": 580,
+         "how": "Route 7 (10% Lv 14)"
+        },
+        {
+         "id": 581,
+         "how": "Evolve Ducklett at Lv 35"
+        },
+        {
+         "id": 682,
+         "how": "Route 7 Grass (5% Lv 14)\nRoute 7 Flowers (10% Lv 14)"
+        },
+        {
+         "id": 313,
+         "how": "Breed Illumise\nRoute 7 (10% Lv 13)\nBerry Fields Encounter - Blue (100% Lv 14-15)",
+         "note": "50% chance of egg hatching as either Volbeat or Illumise"
+        },
+        {
+         "id": 314,
+         "how": "Route 7 (10% Lv 13)\nBerry Fields Encounter - Purple (100% Lv 14-15)"
+        },
+        {
+         "id": 187,
+         "how": "Horde - Route 7 (60% Lv 7)"
+        },
+        {
+         "id": 188,
+         "how": "Evolve Hoppip at Lv 18"
+        },
+        {
+         "id": 189,
+         "how": "Evolve Skiploom at Lv 27"
+        },
+        {
+         "id": 143,
+         "how": "Route 7 (Static Encounter Lv 15)",
+         "note": "Save before encountering and make sure it's female!"
+        },
+        {
+         "id": 293,
+         "how": "Connecting Cave (30% Lv 13-15)\nHorde - Connecting Cave (60% Lv 7)"
+        },
+        {
+         "id": 294,
+         "how": "Evolve Whismur at Lv 20"
+        },
+        {
+         "id": 295,
+         "how": "Evolve Loudred at Lv 40"
+        },
+        {
+         "id": 307,
+         "how": "Connecting Cave (30% Lv 13-15)"
+        },
+        {
+         "id": 308,
+         "how": "Evolve Meditite at Lv 37"
+        },
+        {
+         "id": 41,
+         "how": "Connecting Cave (30% Lv 13-15)\nHorde - Connecting Cave (35% Lv 8)"
+        },
+        {
+         "id": 42,
+         "how": "Evolve Zubat at Lv 22"
+        },
+        {
+         "id": 169,
+         "how": "Evolve Golbat with high happiness/friendship (220+)"
+        },
+        {
+         "id": 610,
+         "how": "Connecting Cave (10% Lv 14)\nHorde - Connecting Cave (5% Lv 8)"
+        },
+        {
+         "id": 611,
+         "how": "Evolve Axew at Lv 38"
+        },
+        {
+         "id": 612,
+         "how": "Evolve Fraxure at Lv 48"
+        },
+        {
+         "id": 425,
+         "how": "Route 8 Grass (30% Lv 13-15)\nRoute 8 Flowers (10% Lv 15)"
+        },
+        {
+         "id": 426,
+         "how": "Evolve Drifloon at Lv 28"
+        },
+        {
+         "id": 619,
+         "how": "Route 8 Grass (10% Lv 15)\nRoute 8 Flowers (30% Lv 13-15)"
+        },
+        {
+         "id": 620,
+         "how": "Evolve Mienfoo at Lv 50"
+        },
+        {
+         "id": 335,
+         "how": "Horde - Route 8 (60% Lv 7)",
+         "note": "Only available through a Seviper horde who will attack the Zangoose! Lead with a pokemon with the Intimidate ability to buy you some more time. Skiddo is a good candidate for taking out the Seviper with a super effective Bulldoze"
+        },
+        {
+         "id": 336,
+         "how": "Route 8 (10% Lv 14)\nHorde - Route 8 (60% Lv 7)"
+        },
+        {
+         "id": 325,
+         "how": "Route 8 Grass (20% Lv 13-14)\nRoute 8 Flowers (10% Lv 15)"
+        },
+        {
+         "id": 326,
+         "how": "Evolve Spoink at Lv 32"
+        },
+        {
+         "id": 359,
+         "how": "Route 8 Grass (10% Lv 15)\nRoute 8 Flowers (20% Lv 13-14)"
+        },
+        {
+         "id": 686,
+         "how": "Route 8 (15% Lv 14-15)"
+        },
+        {
+         "id": 687,
+         "how": "Evolve Inkay at Lv 30 with the DS upside down"
+        },
+        {
+         "id": 337,
+         "how": "Glittering Cave Tunnels (10% Lv 15-17)"
+        },
+        {
+         "id": 338,
+         "how": "Glittering Cave Tunnels (10% Lv 15-17)"
+        },
+        {
+         "id": 371,
+         "how": "Route 8 (5% Lv 14-15)"
+        },
+        {
+         "id": 372,
+         "how": "Evolve Bagon at Lv 30"
+        },
+        {
+         "id": 373,
+         "how": "Evolve Shelgon at Lv 50"
+        },
+        {
+         "id": 278,
+         "how": "Horde - Route 8 (60% Lv 7)"
+        },
+        {
+         "id": 279,
+         "how": "Evolve Wingull at Lv 25"
+        },
+        {
+         "id": 276,
+         "how": "Horde - Route 8 (5% Lv 7)"
+        },
+        {
+         "id": 277,
+         "how": "Evolve Taillow at Lv 22"
+        },
+        {
+         "id": 688,
+         "how": "Rock Smash - Route 8, Ambrette Town, Cyllage City (34% Lv 13-15)"
+        },
+        {
+         "id": 689,
+         "how": "Evolve Binacle at Lv 39"
+        },
+        {
+         "id": 557,
+         "how": "Rock Smash - Route 8, Ambrette Town, Cyllage City (66% Lv 13-15)\nRock Smash - Glittering Cave (65% Lv 15-17)"
+        },
+        {
+         "id": 558,
+         "how": "Evolve Dwebble at Lv 34"
+        },
+        {
+         "id": 370,
+         "how": "Fish with Old Rod - Route 8, Ambrette Town, Cyllage City (100% Lv 15)",
+         "note": "Old Rod obtained in Ambrette Town"
+        },
+        {
+         "id": 551,
+         "how": "Route 9 (40% Lv 15-17)"
+        },
+        {
+         "id": 552,
+         "how": "Evolve Sandile at Lv 29"
+        },
+        {
+         "id": 553,
+         "how": "Evolve Krokorok at Lv 40"
+        },
+        {
+         "id": 694,
+         "how": "Route 9 (20% Lv 15-17)"
+        },
+        {
+         "id": 695,
+         "how": "Evolve Helioptile with a Sun Stone"
+        },
+        {
+         "id": 449,
+         "how": "Route 9 (40% Lv 15-17)"
+        },
+        {
+         "id": 450,
+         "how": "Evolve Hippopotas at Lv 34"
+        },
+        {
+         "id": 111,
+         "how": "Glittering Cave Tunnels (10% Lv 16-17)"
+        },
+        {
+         "id": 112,
+         "how": "Evolve Rhyhorn at Lv 42"
+        },
+        {
+         "id": 95,
+         "how": "Glittering Cave Tunnels (10% Lv 16-17)\nRock Smash - Glittering Cave (35% Lv 15-17)"
+        },
+        {
+         "id": 208,
+         "how": "Cyllage City - Trade for Luvdisc (Lv 20)"
+        },
+        {
+         "id": 527,
+         "how": "Glittering Cave Ceiling Shadows (85% Lv 15-17)"
+        },
+        {
+         "id": 528,
+         "how": "Evolve Swoobat with high happiness/friendship (220+)"
+        },
+        {
+         "id": 66,
+         "how": "Glittering Cave Tunnels (30% Lv 15-17)"
+        },
+        {
+         "id": 67,
+         "how": "Evolve Machop at Lv 28"
+        },
+        {
+         "id": 104,
+         "how": "Glittering Cave Tunnels (20% Lv 15-16)"
+        },
+        {
+         "id": 105,
+         "how": "Evolve Cubone at Lv 28"
+        },
+        {
+         "id": 115,
+         "how": "Glittering Cave Tunnels (5% Lv 17)"
+        },
+        {
+         "id": 303,
+         "how": "Glittering Cave Tunnels (5% Lv 15-16)"
+        },
+        {
+         "id": 142,
+         "how": "Ambrette Town - Revive from Old Amber (Lv 20)",
+         "note": "Found via Rock Smash in Glittering Cave"
+        },
+        {
+         "id": 597,
+         "how": "Glittering Cave Ceiling Shadows (15% Lv 15-17)"
+        },
+        {
+         "id": 598,
+         "how": "Evolve Ferroseed at Lv 40"
+        },
+        {
+         "id": 209,
+         "how": "Route 10 Grass (10% Lv 21)\nRoute 10 Flowers (30% Lv 19-21)"
+        },
+        {
+         "id": 210,
+         "how": "Evolve Snubbull at Lv 23"
+        },
+        {
+         "id": 309,
+         "how": "Route 10 Grass (10% Lv 21)\nRoute 10 Flowers (20% Lv 19-20)\nHorde - Route 10 (5% Lv 11)"
+        },
+        {
+         "id": 310,
+         "how": "Evolve Electrike at Lv 26"
+        },
+        {
+         "id": 133,
+         "how": "Route 10 Grass (5% Lv 19-21)\nRoute 10 Flowers (20% Lv 19-20)"
+        },
+        {
+         "id": 134,
+         "how": "Evolve Eevee with a Water Stone"
+        },
+        {
+         "id": 135,
+         "how": "Evolve Eevee with a Thunder Stone"
+        },
+        {
+         "id": 136,
+         "how": "Evolve Eevee with a Fire Stone"
+        },
+        {
+         "id": 196,
+         "how": "Evolve Eevee with high happiness/friendship (220+) during the day"
+        },
+        {
+         "id": 197,
+         "how": "Evolve Eevee with high happiness/friendship (220+) during the night"
+        },
+        {
+         "id": 700,
+         "how": "Evolve Eevee via level up with two hearts of affection and knowing a Fairy type move",
+         "note": "Affection hearts are gained from Pokemon Amie"
+        },
+        {
+         "id": 587,
+         "how": "Route 10 (5% Lv 19-20)"
+        },
+        {
+         "id": 193,
+         "how": "Horde - Route 10 (35% Lv 10)"
+        },
+        {
+         "id": 469,
+         "how": "Evolve Yanma via level up whilst knowing Ancient Power",
+         "note": "Learns the move at Lv 33"
+        },
+        {
+         "id": 701,
+         "how": "Route 10 Grass (20% Lv 19-20)\nRoute 10 Flowers (5% Lv 21)"
+        },
+        {
+         "id": 561,
+         "how": "Route 10 Grass (20% Lv 19-21)\nRoute 10 Flowers (10% Lv 21)"
+        },
+        {
+         "id": 622,
+         "how": "Route 10 Grass (30% Lv 19-21)\nRoute 10 Flowers (10% Lv 21)"
+        },
+        {
+         "id": 623,
+         "how": "Evolve Golett at Lv 43"
+        },
+        {
+         "id": 299,
+         "how": "Horde - Route 10 (60% Lv 10)"
+        }
+       ]
+      },
+      {
+       "kind": "choice",
+       "label": "pick one Kanto starter",
+       "species": [
+        {
+         "id": 1,
+         "how": "Lumiose City - Gift from Sycamore (Lv 10)"
+        },
+        {
+         "id": 2,
+         "how": "Evolve Bulbasaur at Lv 16"
+        },
+        {
+         "id": 3,
+         "how": "Evolve Ivysaur at Lv 32"
+        },
+        {
+         "id": 4,
+         "how": "Lumiose City - Gift from Sycamore (Lv 10)"
+        },
+        {
+         "id": 5,
+         "how": "Evolve Charmander at Lv 16"
+        },
+        {
+         "id": 6,
+         "how": "Evolve Charmeleon at Lv 36"
+        },
+        {
+         "id": 7,
+         "how": "Lumiose City - Gift from Sycamore (Lv 10)"
+        },
+        {
+         "id": 8,
+         "how": "Evolve Squirtle at Lv 16"
+        },
+        {
+         "id": 9,
+         "how": "Evolve Wartortle at Lv 36"
+        }
+       ],
+       "options": [
+        [
+         1,
+         2,
+         3
+        ],
+        [
+         4,
+         5,
+         6
+        ],
+        [
+         7,
+         8,
+         9
+        ]
+       ],
+       "pick": 1
+      },
+      {
+       "kind": "choice",
+       "label": "pick one fossil line",
+       "species": [
+        {
+         "id": 696,
+         "how": "Ambrette Town - Revive from Jaw Fossil (Lv 20)",
+         "note": "Choice of fossil from Glittering Cave"
+        },
+        {
+         "id": 697,
+         "how": "Evolve Tyrunt at Lv 39 during the day"
+        },
+        {
+         "id": 698,
+         "how": "Ambrette Town - Revive from Sail Fossil (Lv 20)",
+         "note": "Choice of fossil from Glittering Cave"
+        },
+        {
+         "id": 699,
+         "how": "Evolve Amaura at Lv 39 during the night"
+        }
+       ],
+       "options": [
+        [
+         696,
+         697
+        ],
+        [
+         698,
+         699
+        ]
+       ],
+       "pick": 1
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 3 from Shalour Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 296,
+         "how": "Breed Hariyama"
+        },
+        {
+         "id": 297,
+         "how": "Route 11 (20% Lv 22-23)"
+        },
+        {
+         "id": 538,
+         "how": "Route 11 (20% Lv 22-23)"
+        },
+        {
+         "id": 396,
+         "how": "Breed Staravia/Staraptor\nHorde - Route 11 (5% Lv 12)"
+        },
+        {
+         "id": 397,
+         "how": "Evolve Starly at Lv 14\nRoute 11 (20% Lv 22-23)"
+        },
+        {
+         "id": 398,
+         "how": "Evolve Staravia at Lv 34"
+        },
+        {
+         "id": 434,
+         "how": "Route 11 (10% Lv 21)\nHorde - Route 11 (35% Lv 11)"
+        },
+        {
+         "id": 435,
+         "how": "Evolve Stunky at Lv 34"
+        },
+        {
+         "id": 29,
+         "how": "Breed Nidoran M/Nidorino/Nidoking\nHorde - Route 11 (60% Lv 11)",
+         "note": "50% chance of the egg hatching as either male or female"
+        },
+        {
+         "id": 30,
+         "how": "Evolve Nidoran F at Lv 16\nRoute 11 (10% Lv 21)"
+        },
+        {
+         "id": 31,
+         "how": "Evolve Nidorina with a Moon Stone"
+        },
+        {
+         "id": 32,
+         "how": "Breed Nidoran F\nHorde - Route 11 (60% Lv 11)",
+         "note": "50% chance of the egg hatching as either male or female"
+        },
+        {
+         "id": 33,
+         "how": "Evolve Nidoran M at Lv 16\nRoute 11 (5% Lv 21)"
+        },
+        {
+         "id": 34,
+         "how": "Evolve Nidorino with a Moon Stone"
+        },
+        {
+         "id": 702,
+         "how": "Route 11 (5% Lv 21-22)"
+        },
+        {
+         "id": 433,
+         "how": "Route 11 (10% Lv 21)\nReflection Cave (15% Lv 21-22)"
+        },
+        {
+         "id": 358,
+         "how": "Evolve Chingling with high happiness/friendship (220+) during the night"
+        },
+        {
+         "id": 439,
+         "how": "Horde - Reflection Cave (60% Lv 11)"
+        },
+        {
+         "id": 122,
+         "how": "Evolve Mime Jr via level up whilst knowing Mimic\nReflection Cave (20% Lv 22-23)",
+         "note": "Mime Jr learns Mimic at Lv 15"
+        },
+        {
+         "id": 577,
+         "how": "Reflection Cave (20% Lv 22-23)"
+        },
+        {
+         "id": 578,
+         "how": "Evolve Solosis at Lv 32"
+        },
+        {
+         "id": 579,
+         "how": "Evolve Duosion at Lv 41"
+        },
+        {
+         "id": 202,
+         "how": "Reflection Cave (10% Lv 22)",
+         "note": "Catch a female for breeding"
+        },
+        {
+         "id": 524,
+         "how": "Reflection Cave (20% Lv 21-22)\nHorde - Reflection Cave (40% Lv 11)"
+        },
+        {
+         "id": 525,
+         "how": "Evolve Roggenrola at Lv 25"
+        },
+        {
+         "id": 302,
+         "how": "Reflection Cave (5% Lv 22-23)"
+        },
+        {
+         "id": 703,
+         "how": "Reflection Cave (10% Lv 23)\nHorde - Reflection Cave (5% Lv 11)"
+        },
+        {
+         "id": 128,
+         "how": "Route 12 (10% Lv 25)\nHorde - Route 12 (5% Lv 14)"
+        },
+        {
+         "id": 241,
+         "how": "Route 12 (10% Lv 25)\nHorde - Route 12 (5% Lv 14)"
+        },
+        {
+         "id": 179,
+         "how": "Horde - Route 12 (35% Lv 13)"
+        },
+        {
+         "id": 180,
+         "how": "Evolve Mareep at Lv 15"
+        },
+        {
+         "id": 181,
+         "how": "Evolve Flaaffy at Lv 30"
+        },
+        {
+         "id": 214,
+         "how": "Route 12 (5% Lv 25)"
+        },
+        {
+         "id": 417,
+         "how": "Route 12 (5% Lv 23-24)"
+        },
+        {
+         "id": 79,
+         "how": "Route 12 (30% Lv 23-25)"
+        },
+        {
+         "id": 80,
+         "how": "Evolve Slowpoke at Lv 37"
+        },
+        {
+         "id": 102,
+         "how": "Route 12 (10% Lv 24)"
+        },
+        {
+         "id": 103,
+         "how": "Evolve Exeggcute with a Leaf Stone"
+        },
+        {
+         "id": 441,
+         "how": "Route 12 (30% Lv 23-25)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Badges 4 and 5 from Coumarine Gym and Lumiose Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 283,
+         "how": "Breed Masquerain"
+        },
+        {
+         "id": 284,
+         "how": "Surf - Route 3 (66% Lv 25-27)"
+        },
+        {
+         "id": 341,
+         "how": "Fish with Good Rod - Route 3 (35% Lv 25)\nFish with Good Rod - Parfum Palace (5% Lv 25)",
+         "note": "Good Rod obtained in Coumarine City"
+        },
+        {
+         "id": 342,
+         "how": "Evolve Corphish at Lv 30"
+        },
+        {
+         "id": 118,
+         "how": "Fish with Good Rod - Route 3 (65% Lv 25)\nFish with Good Rod - Route 22 (70% Lv 25)\nFish with Good Rod - Parfum Palace (95% Lv 25)",
+         "note": "Good Rod obtained in Coumarine City"
+        },
+        {
+         "id": 119,
+         "how": "Evolve Goldeen at Lv 33"
+        },
+        {
+         "id": 318,
+         "how": "Fish with Good Rod - Route 22 (30% Lv 25)",
+         "note": "Good Rod obtained in Coumarine City"
+        },
+        {
+         "id": 319,
+         "how": "Evolve Carvanha at Lv 30"
+        },
+        {
+         "id": 446,
+         "how": "Breed Snorlax whilst holding a Full Incense",
+         "note": "Incense purchased in Coumarine City"
+        },
+        {
+         "id": 72,
+         "how": "Surf - Route 8 (69% Lv 25-27)\nSurf - Ambrette Town, Cyllage City (66% Lv 25-27)\nSurf - Shalour City, Route 12, Azure Bay (84% Lv 25-27)"
+        },
+        {
+         "id": 73,
+         "how": "Evolve Tentacool at Lv 30"
+        },
+        {
+         "id": 320,
+         "how": "Surf - Route 8 (31% Lv 25-27)\nSurf - Ambrette Town, Cyllage City (34% Lv 25-27)"
+        },
+        {
+         "id": 321,
+         "how": "Evolve Wailmer at Lv 40"
+        },
+        {
+         "id": 690,
+         "how": "Fish with Good Rod - Route 8, Ambrette Town, Cyllage City (70% Lv 25)",
+         "note": "Good Rod obtained in Coumarine City"
+        },
+        {
+         "id": 691,
+         "how": "Evolve Skrelp at Lv 48"
+        },
+        {
+         "id": 90,
+         "how": "Fish with Good Rod - Route 8 (30% Lv 25)",
+         "note": "Good Rod obtained in Coumarine City"
+        },
+        {
+         "id": 91,
+         "how": "Evolve Shellder with a Water Stone"
+        },
+        {
+         "id": 116,
+         "how": "Fish with Good Rod - Ambrette Town, Cyllage City (30% Lv 25)",
+         "note": "Good Rod obtained in Coumarine City"
+        },
+        {
+         "id": 117,
+         "how": "Evolve Horsea at Lv 31"
+        },
+        {
+         "id": 476,
+         "how": "Evolve Nosepass by levelling up on Route 13"
+        },
+        {
+         "id": 360,
+         "how": "Breed Wobbuffet whilst holding a Lax Incense",
+         "note": "Incense purchased in Coumarine City"
+        },
+        {
+         "id": 458,
+         "how": "Surf - Shalour City (16% Lv 27)\nSurf - Route 12, Azure Bay (15% Lv 27)"
+        },
+        {
+         "id": 226,
+         "how": "Evolve Mantyke by level up with a Remoraid in the party"
+        },
+        {
+         "id": 366,
+         "how": "Fish with Good Rod - Route 12 (35% Lv 25)",
+         "note": "Good Rod obtained in Coumarine City"
+        },
+        {
+         "id": 223,
+         "how": "Fish with Good Rod - Shalour City, Route 12, Azure Bay (65% Lv 25)",
+         "note": "Good Rod obtained in Coumarine City"
+        },
+        {
+         "id": 224,
+         "how": "Evolve Remoraid at Lv 25"
+        },
+        {
+         "id": 170,
+         "how": "Fish with Good Rod - Shalour City, Azure Bay (35% Lv 25)",
+         "note": "Good Rod obtained in Coumarine City"
+        },
+        {
+         "id": 171,
+         "how": "Evolve Chinchou at Lv 27"
+        },
+        {
+         "id": 131,
+         "how": "Route 12 - Gift (Lv 30)\nSurf - Route 12, Azure Bay (1% Lv 27)"
+        },
+        {
+         "id": 50,
+         "how": "Breed Dugtrio"
+        },
+        {
+         "id": 51,
+         "how": "Route 13 Ambush (40% Lv 26-28)",
+         "note": "Catch a female for breeding"
+        },
+        {
+         "id": 328,
+         "how": "Route 13 Ambush (40% Lv 26-28)"
+        },
+        {
+         "id": 329,
+         "how": "Evolve Trapinch at Lv 35"
+        },
+        {
+         "id": 330,
+         "how": "Evolve Vibrava at Lv 45"
+        },
+        {
+         "id": 443,
+         "how": "Route 13 Ambush (20% Lv 26-28)"
+        },
+        {
+         "id": 444,
+         "how": "Evolve Gible at Lv 24"
+        },
+        {
+         "id": 445,
+         "how": "Evolve Gabite at Lv 48"
+        },
+        {
+         "id": 74,
+         "how": "Breed Graveler"
+        },
+        {
+         "id": 75,
+         "how": "Rock Smash - Route 13 (66% Lv 26-28)"
+        },
+        {
+         "id": 218,
+         "how": "Rock Smash - Route 13 (34% Lv 26-28)"
+        },
+        {
+         "id": 219,
+         "how": "Evolve Slugma at Lv 38"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 6 from Laverre Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 451,
+         "how": "Route 14 Grass (20% Lv 30-31)\nHorde - Route 14 (35% Lv 16)"
+        },
+        {
+         "id": 452,
+         "how": "Evolve Skorupi at Lv 40"
+        },
+        {
+         "id": 194,
+         "how": "Breed Quagsire"
+        },
+        {
+         "id": 195,
+         "how": "Route 14 Grass (10% Lv 30)\nRoute 14 Swamp (30% Lv 30-32)\nSurf - Route 14 (50% Lv 30)"
+        },
+        {
+         "id": 704,
+         "how": "Route 14 Grass (10% Lv 30)\nRoute 14 Swamp (20% Lv 31-32)\nSurf - Route 14 (15% Lv 31)"
+        },
+        {
+         "id": 705,
+         "how": "Evolve Goomy at Lv 40"
+        },
+        {
+         "id": 706,
+         "how": "Evolve Sliggoo at Lv 50 when it is raining in the overworld"
+        },
+        {
+         "id": 588,
+         "how": "Route 14 Grass/Swamp (10% Lv 30)"
+        },
+        {
+         "id": 616,
+         "how": "Route 14 Grass/Swamp (10% Lv 30)"
+        },
+        {
+         "id": 69,
+         "how": "Breed Weepinbell/Victreebel\nHorde - Route 14 (60% Lv 16)"
+        },
+        {
+         "id": 70,
+         "how": "Evolve Bellsprout at Lv 21\nRoute 14 Grass (20% Lv 31-32)"
+        },
+        {
+         "id": 71,
+         "how": "Evolve Weepinbell with a Leaf Stone"
+        },
+        {
+         "id": 455,
+         "how": "Route 14 Grass (15% Lv 30-32)\nRoute 14 Swamp (5% Lv 31-32)"
+        },
+        {
+         "id": 92,
+         "how": "Breed Haunter"
+        },
+        {
+         "id": 93,
+         "how": "Route 14 Grass/Swamp (5% Lv 31)"
+        },
+        {
+         "id": 60,
+         "how": "Breed Poliwhirl/Poliwrath\nFish with Old Rod - Route 14, Laverre City (100% Lv 15)"
+        },
+        {
+         "id": 61,
+         "how": "Evolve Poliwag at Lv 25\nFish with Good Rod - Route 14 (35% Lv 35)\nFish with Good Rod - Laverre City (25% Lv 35)"
+        },
+        {
+         "id": 62,
+         "how": "Evolve Poliwhirl with a Water Stone"
+        },
+        {
+         "id": 23,
+         "how": "Horde - Route 14 (5% Lv 17)"
+        },
+        {
+         "id": 24,
+         "how": "Evolve Ekans at Lv 22"
+        },
+        {
+         "id": 618,
+         "how": "Route 14 Swamp (20% Lv 31-32)\nSurf - Route 14 (35% Lv 30-32)"
+        },
+        {
+         "id": 339,
+         "how": "Fish with Good Rod - Route 14 (65% Lv 25-35)"
+        },
+        {
+         "id": 340,
+         "how": "Evolve Barboach at Lv 30"
+        },
+        {
+         "id": 550,
+         "how": "Fish with Good Rod - Laverre City (65% Lv 25)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 7 from Anistar Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 211,
+         "how": "Fish with Super Rod - Route 8 (65% Lv 35)",
+         "note": "Super Rod found on Route 16"
+        },
+        {
+         "id": 369,
+         "how": "Fish with Super Rod - Ambrette Town, Cyllage City (65% Lv 35)",
+         "note": "Super Rod found on Route 16"
+        },
+        {
+         "id": 471,
+         "how": "Evolve Eevee by levelling up in the Icy Rock room of Frost Cavern"
+        },
+        {
+         "id": 368,
+         "how": "Fish with Super Rod - Route 12 (5% Lv 35)",
+         "note": "Super Rod found on Route 16"
+        },
+        {
+         "id": 222,
+         "how": "Fish with Super Rod - Route 12 (60% Lv 35)",
+         "note": "Super Rod found on Route 16"
+        },
+        {
+         "id": 594,
+         "how": "Fish with Super Rod - Shalour City, Azure Bay (60% Lv 35)",
+         "note": "Super Rod found on Route 16"
+        },
+        {
+         "id": 509,
+         "how": "Breed Liepard"
+        },
+        {
+         "id": 510,
+         "how": "Route 15 Grass (30% Lv 34-36)\nRoute 15 Flowers (10% Lv 36)",
+         "note": "Catch a female for breeding"
+        },
+        {
+         "id": 504,
+         "how": "Breed Watchog"
+        },
+        {
+         "id": 505,
+         "how": "Route 15 Grass (10% Lv 36)\nRoute 15 Flowers (30% Lv 34-36)",
+         "note": "Catch a female for breeding"
+        },
+        {
+         "id": 624,
+         "how": "Route 15 Grass (10% Lv 36)\nRoute 15 Flowers (20% Lv 34-35)\nLost Hotel B1F (20% Lv 36-37)"
+        },
+        {
+         "id": 625,
+         "how": "Evolve Pawniard at Lv 52"
+        },
+        {
+         "id": 707,
+         "how": "Route 15 Grass/Flowers (10% Lv 34-36)\nHorde - Route 15, Route 16 (5% Lv 19)\nLost Hotel B1F (20% Lv 36-38)\nRoute 16 Grass (9% Lv 34-35)\nRoute 16 Flowers (10% Lv 34-36)"
+        },
+        {
+         "id": 198,
+         "how": "Horde - Route 15, Route 16 (60% Lv 18)"
+        },
+        {
+         "id": 430,
+         "how": "Evolve Murkrow with a Dusk Stone"
+        },
+        {
+         "id": 590,
+         "how": "Route 15 Grass/Flowers (20% Lv 34-35)\nHorde - Route 15, Route 16 (35% Lv 18)\nRoute 16 Grass/Flowers (20% Lv 34-36)"
+        },
+        {
+         "id": 591,
+         "how": "Evolve Foongus at Lv 39"
+        },
+        {
+         "id": 270,
+         "how": "Breed Lombre/Ludicolo"
+        },
+        {
+         "id": 271,
+         "how": "Surf - Route 15, Route 16 (66% Lv 34-36)",
+         "note": "Catch a female for breeding"
+        },
+        {
+         "id": 272,
+         "how": "Evolve Lombre with a Water Stone"
+        },
+        {
+         "id": 418,
+         "how": "Breed Floatzel"
+        },
+        {
+         "id": 419,
+         "how": "Surf - Route 15, Route 16 (34% Lv 34-36)\nRoute 16 Flowers (20% Lv 35-36)\nSurf - Frost Cavern (34% Lv 38-40)",
+         "note": "Catch a female for breeding"
+        },
+        {
+         "id": 708,
+         "how": "Route 16 Grass/Flowers (10% Lv 35)"
+        },
+        {
+         "id": 710,
+         "how": "Route 16 Grass (71% Lv 34-36)"
+        },
+        {
+         "id": 607,
+         "how": "Lost Hotel B1F (20% Lv 37-38)"
+        },
+        {
+         "id": 608,
+         "how": "Evolve Litwick at Lv 41"
+        },
+        {
+         "id": 609,
+         "how": "Evolve Lampent with a Dusk Stone"
+        },
+        {
+         "id": 479,
+         "how": "Lost Hotel Shaking Trash Can (100% Lv 38)",
+         "note": "Tuesday only. Recommended to save BEFORE entering the hotel and soft resetting if there are no pokemon encounters"
+        },
+        {
+         "id": 82,
+         "how": "Lost Hotel B1F (20% Lv 37-38)"
+        },
+        {
+         "id": 462,
+         "how": "Evolve Magneton by levelling up on Route 13"
+        },
+        {
+         "id": 101,
+         "how": "Lost Hotel B1F (20% Lv 37-38)"
+        },
+        {
+         "id": 568,
+         "how": "Breed Garbodor\nLost Hotel Shaking Trash Can (80% Lv 35)",
+         "note": "Recommended to save BEFORE entering the hotel and soft resetting if there are no pokemon encounters"
+        },
+        {
+         "id": 569,
+         "how": "Evolve Trubbish at Lv 36\nLost Hotel Shaking Trash Can (20% Lv 36-38)",
+         "note": "Recommended to save BEFORE entering the hotel and soft resetting if there are no pokemon encounters"
+        },
+        {
+         "id": 220,
+         "how": "Breed Piloswine/Mamoswine"
+        },
+        {
+         "id": 221,
+         "how": "Frost Cavern (20% Lv 38-39)"
+        },
+        {
+         "id": 473,
+         "how": "Evolve Piloswine by levelling up knowing Ancient Power",
+         "note": "Requires the move relearner in Dendemille Town"
+        },
+        {
+         "id": 712,
+         "how": "Frost Cavern (20% Lv 39-40)"
+        },
+        {
+         "id": 713,
+         "how": "Evolve Bergmite at Lv 37"
+        },
+        {
+         "id": 613,
+         "how": "Breed Beartic\nHorde - Frost Cavern (35% Lv 20)"
+        },
+        {
+         "id": 614,
+         "how": "Evolve Cubchoo at Lv 37\nFrost Cavern (20% Lv 39-40)"
+        },
+        {
+         "id": 238,
+         "how": "Breed Jynx\nHorde - Frost Cavern (5% Lv 21)"
+        },
+        {
+         "id": 124,
+         "how": "Evolve Smoochum at Lv 30\nFrost Cavern (20% Lv 39-40)"
+        },
+        {
+         "id": 582,
+         "how": "Horde - Frost Cavern (60% Lv 20)"
+        },
+        {
+         "id": 583,
+         "how": "Evolve Vanillite at Lv 35"
+        },
+        {
+         "id": 584,
+         "how": "Evolve Vanillish at Lv 47"
+        },
+        {
+         "id": 459,
+         "how": "Breed Abomasnow\nRoute 17 (30% Lv 38-39)"
+        },
+        {
+         "id": 460,
+         "how": "Evolve Snover at Lv 40\nRoute 17 (1% Lv 40)"
+        },
+        {
+         "id": 225,
+         "how": "Route 17 (40% Lv 38-40)"
+        },
+        {
+         "id": 215,
+         "how": "Route 17 (29% Lv 38-40)"
+        },
+        {
+         "id": 615,
+         "how": "Frost Cavern (4% Lv 40)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 8 from Snowbelle Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 27,
+         "how": "Breed Sandslash"
+        },
+        {
+         "id": 28,
+         "how": "Route 18 Grass (10% Lv 46)\nRoute 18 Flowers (20% Lv 44-45)\nTerminus Cave (20% Lv 45-46)"
+        },
+        {
+         "id": 246,
+         "how": "Breed Pupitar/Tyranitar\nHorde - Terminus Cave (5% Lv 24)"
+        },
+        {
+         "id": 247,
+         "how": "Evolve Larvitar at Lv 30\nRoute 18 Grass (10% Lv 46)\nRoute 18 Flowers (30% Lv 44-46)\nTerminus Cave (20% Lv 45-46)"
+        },
+        {
+         "id": 248,
+         "how": "Evolve Pupitar at Lv 55"
+        },
+        {
+         "id": 324,
+         "how": "Route 18 Grass (20% Lv 44-45)\nRoute 18 Flowers (10% Lv 46)"
+        },
+        {
+         "id": 532,
+         "how": "Breed Gurdurr"
+        },
+        {
+         "id": 533,
+         "how": "Route 18 Grass (30% Lv 44-46)\nRoute 18 Flowers (10% Lv 46)"
+        },
+        {
+         "id": 631,
+         "how": "Route 18 Grass/Flowers (5% Lv 45-46)\nHorde - Route 18 (5% Lv 23-24)\nRoute 18 Shaking Bush (10% Lv 45)"
+        },
+        {
+         "id": 632,
+         "how": "Route 18 Grass/Flowers (10% Lv 44)\nHorde - Route 18 (40% Lv 23-24)\nRoute 18 Shaking Bush (90% Lv 44-46)\nTerminus Cave (40% Lv 44-46)\nHorde - Terminus Cave (60% Lv 23)"
+        },
+        {
+         "id": 213,
+         "how": "Rock Smash - Route 18, Terminus Cave (5% Lv 44-46)"
+        },
+        {
+         "id": 167,
+         "how": "Breed Ariados"
+        },
+        {
+         "id": 168,
+         "how": "Terminus Cave Ceiling Shadows (80% Lv 44-46)"
+        },
+        {
+         "id": 714,
+         "how": "Terminus Cave Ceiling Shadows (20% Lv 44-46)"
+        },
+        {
+         "id": 715,
+         "how": "Evolve Noibat at Lv 48"
+        },
+        {
+         "id": 207,
+         "how": "Horde - Route 19 (35% Lv 24)"
+        },
+        {
+         "id": 186,
+         "how": "Fish with Super Rod - Route 19 (5% Lv 50)"
+        },
+        {
+         "id": 470,
+         "how": "Evolve Eevee by levelling up near the Moss Rock on Route 20"
+        },
+        {
+         "id": 174,
+         "how": "Breed Jigglypuff/Wigglytuff"
+        },
+        {
+         "id": 39,
+         "how": "Route 20 Grass, Pokemon Village Purple Flowers (20% Lv 48-49)\nRoute 20 Flowers, Pokemon Village Yellow Flowers (10% Lv 50)"
+        },
+        {
+         "id": 40,
+         "how": "Evolve Jigglypuff with a Moon Stone"
+        },
+        {
+         "id": 163,
+         "how": "Breed Noctowl"
+        },
+        {
+         "id": 164,
+         "how": "Route 20 Grass, Pokemon Village Purple Flowers (30% Lv 48-50)\nRoute 20 Flowers, Pokemon Village Yellow Flowers (10% Lv 50)"
+        },
+        {
+         "id": 570,
+         "how": "Breed Zoroark"
+        },
+        {
+         "id": 571,
+         "how": "Route 20 Grass/Flowers (5% Lv 48-50)\nPokemon Village Yellow Flowers (10% Lv 50)\nPokemon Village Purple Flowers (10% Lv 48-50)"
+        },
+        {
+         "id": 574,
+         "how": "Breed Gothorita/Gothitelle"
+        },
+        {
+         "id": 575,
+         "how": "Route 20 Grass, Pokemon Village Purple Flowers (10% Lv 50)\nRoute 20 Flowers, Pokemon Village Yellow Flowers (30% Lv 48-50)"
+        },
+        {
+         "id": 576,
+         "how": "Evolve Gothorita at Lv 41"
+        },
+        {
+         "id": 709,
+         "how": "Route 20 Grass (10% Lv 50)\nRoute 20 Flowers (20% Lv 48-49)\nHorde - Route 20 (40% Lv 25)"
+        },
+        {
+         "id": 438,
+         "how": "Breed Sudowoodo whilst holding a Rock Incense",
+         "note": "Incense purchased in Coumarine City"
+        },
+        {
+         "id": 185,
+         "how": "Horde - Route 20 (5% Lv 25)",
+         "note": "Only appears with Trevenant"
+        },
+        {
+         "id": 132,
+         "how": "Pokemon Village Yellow Flowers (20% Lv 48-49)\nPokemon Village Purple Flowers (10% Lv 50)"
+        },
+        {
+         "id": 353,
+         "how": "Breed Banette"
+        },
+        {
+         "id": 354,
+         "how": "Pokemon Village Shaking Trash Can (100% Lv 46-50)",
+         "note": "Thursday only. Recommended to save before entering the village and soft reset if you don't encounter one"
+        },
+        {
+         "id": 100,
+         "how": "Breed Electrode"
+        },
+        {
+         "id": 81,
+         "how": "Breed Magneton/Magnezone"
+        },
+        {
+         "id": 123,
+         "how": "Route 21 Purple/Red Flowers (10% Lv 50-52)\nHorde - Route 21 (5% Lv 27)"
+        },
+        {
+         "id": 216,
+         "how": "Breed Ursaring"
+        },
+        {
+         "id": 217,
+         "how": "Route 21 Purple Flowers (10% Lv 52)\nRoute 21 Red Flowers (40% Lv 50-52)"
+        },
+        {
+         "id": 327,
+         "how": "Route 21 Purple/Red Flowers (20% Lv 50-52)\nHorde - Route 21 (60% Lv 26)"
+        },
+        {
+         "id": 333,
+         "how": "Breed Altaria\nHorde - Route 21 (35% Lv 26)"
+        },
+        {
+         "id": 334,
+         "how": "Evolve Swablu at Lv 35\nRoute 21 Purple/Red Flowers (20% Lv 50-51)"
+        },
+        {
+         "id": 147,
+         "how": "Breed Dragonair/Dragonite\nFish with Good Rod - Route 21 (5% Lv 40)"
+        },
+        {
+         "id": 148,
+         "how": "Evolve Dratini at Lv 30\nFish with Super Rod - Route 21 (5% Lv 50)"
+        },
+        {
+         "id": 149,
+         "how": "Evolve Dragonair at Lv 55"
+        },
+        {
+         "id": 717,
+         "how": "Geosenge Town (Static Encounter Lv 50)",
+         "note": "Encountered as part of the story"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Elite Four",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 108,
+         "how": "Victory Road Cave (15% Lv 58-59)\nHorde - Victory Road Cave (5% Lv 30)"
+        },
+        {
+         "id": 463,
+         "how": "Evolve Lickitung by levelling up knowing Rollout",
+         "note": "Lickitung learns the move at Lv 33"
+        },
+        {
+         "id": 621,
+         "how": "Victory Road Cave (20% Lv 58-59)"
+        },
+        {
+         "id": 633,
+         "how": "Breed Zweilous/Hydreigon"
+        },
+        {
+         "id": 634,
+         "how": "Evolve Deino at Lv 50\nVictory Road Cave (5% Lv 59)"
+        },
+        {
+         "id": 635,
+         "how": "Evolve Zweilous at Lv 64\nVictory Road Outdoor Shadows (5% Lv 59)"
+        },
+        {
+         "id": 21,
+         "how": "Breed Fearow"
+        },
+        {
+         "id": 22,
+         "how": "Victory Road Outdoor Shadows (77% Lv 57-59)"
+        },
+        {
+         "id": 227,
+         "how": "Victory Road Outdoor Shadows (18% Lv 57-59)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Post Game",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 138,
+         "how": "Ambrette Town - Revive from Helix Fossil (Lv 20)",
+         "note": "Found via Rock Smash in Glittering Cave"
+        },
+        {
+         "id": 139,
+         "how": "Evolve Omanyte at Lv 40"
+        },
+        {
+         "id": 140,
+         "how": "Ambrette Town - Revive from Dome Fossil (Lv 20)",
+         "note": "Found via Rock Smash in Glittering Cave"
+        },
+        {
+         "id": 141,
+         "how": "Evolve Kabuto at Lv 40"
+        },
+        {
+         "id": 150,
+         "how": "Unknown Dungeon/Pokemon Village (Static Encounter Lv 70)"
+        },
+        {
+         "id": 408,
+         "how": "Ambrette Town - Revive from Skull Fossil (Lv 20)",
+         "note": "Found via Rock Smash in Glittering Cave"
+        },
+        {
+         "id": 409,
+         "how": "Evolve Cranidos at Lv 30"
+        },
+        {
+         "id": 410,
+         "how": "Ambrette Town - Revive from Armor Fossil (Lv 20)",
+         "note": "Found via Rock Smash in Glittering Cave"
+        },
+        {
+         "id": 411,
+         "how": "Evolve Shieldon at Lv 30"
+        },
+        {
+         "id": 461,
+         "how": "Evolve Sneasel by levelling up at night whilst holding a Razor Claw",
+         "note": "Item can be purchased for 48 BP at the Battle Maison"
+        },
+        {
+         "id": 472,
+         "how": "Evolve Gligar by levelling up at night whilst holding a Razor Fang",
+         "note": "Item can be purchased for 48 BP at the Battle Maison"
+        },
+        {
+         "id": 564,
+         "how": "Ambrette Town - Revive from Cover Fossil (Lv 20)",
+         "note": "Found via Rock Smash in Glittering Cave"
+        },
+        {
+         "id": 565,
+         "how": "Evolve Tirtouga at Lv 37"
+        },
+        {
+         "id": 566,
+         "how": "Ambrette Town - Revive from Plume Fossil (Lv 20)",
+         "note": "Found via Rock Smash in Glittering Cave"
+        },
+        {
+         "id": 567,
+         "how": "Evolve Archen at Lv 37"
+        },
+        {
+         "id": 718,
+         "how": "Terminus Cave (Static Encounter Lv 70)"
+        }
+       ]
+      },
+      {
+       "kind": "choice",
+       "label": "One extra starter",
+       "species": [
+        {
+         "id": 650,
+         "how": "Vaniville Town - Trade with Shauna (Lv 5)",
+         "note": "If you chose Fennekin. Trade any pokemon"
+        },
+        {
+         "id": 651,
+         "how": "Evolve Chespin at Lv 16"
+        },
+        {
+         "id": 652,
+         "how": "Evolve Quilladin at Lv 36"
+        },
+        {
+         "id": 653,
+         "how": "Aquacorde Town (Starter Lv 5)",
+         "note": "If you chose Froakie. Trade any pokemon"
+        },
+        {
+         "id": 654,
+         "how": "Evolve Fennekin at Lv 16"
+        },
+        {
+         "id": 655,
+         "how": "Evolve Braixen at Lv 36"
+        },
+        {
+         "id": 656,
+         "how": "Aquacorde Town (Starter Lv 5)",
+         "note": "If you chose Chespin. Trade any pokemon"
+        },
+        {
+         "id": 657,
+         "how": "Evolve Froakie at Lv 16"
+        },
+        {
+         "id": 658,
+         "how": "Evolve Frogadier at Lv 36"
+        }
+       ],
+       "options": [
+        [
+         650,
+         651,
+         652
+        ],
+        [
+         653,
+         654,
+         655
+        ],
+        [
+         656,
+         657,
+         658
+        ]
+       ],
+       "pick": 1
+      },
+      {
+       "kind": "choice",
+       "label": "One Legendary Bird based on your starter",
+       "species": [
+        {
+         "id": 144,
+         "how": "Sea Spirit's Den (Static Encounter Lv 70)",
+         "note": "If you picked Chespin as your starter. Only appears after encountering them 11 times whilst roaming Kalos"
+        },
+        {
+         "id": 145,
+         "how": "Sea Spirit's Den (Static Encounter Lv 70)",
+         "note": "If you picked Fennekin as your starter. Only appears after encountering them 11 times whilst roaming Kalos"
+        },
+        {
+         "id": 146,
+         "how": "Sea Spirit's Den (Static Encounter Lv 70)",
+         "note": "If you picked Froakie as your starter. Only appears after encountering them 11 times whilst roaming Kalos"
+        }
+       ],
+       "options": [
+        [
+         144
+        ],
+        [
+         145
+        ],
+        [
+         146
+        ]
+       ],
+       "pick": 1
+      }
+     ],
+     "notes": [
+      "Due to the shut down of the online servers, I have not included the Friend Safari as a bonus section as it's technically not possible to fully complete now, unless you already had every third slot unlocked prior to this. Refer to Serebii.net for details on available pokemon"
+     ]
+    }
+   ]
+  }
+ ]
+}

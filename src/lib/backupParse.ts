@@ -41,7 +41,9 @@ export const BACKUP_FORMAT = "nuzlocke-tracker-backup";
 // 9 added `overlayJson`: the stream overlay's own numbers (attempt, best);
 // missing = '{}', nothing set. And `gameKey` on encounters (auto-tracking);
 // missing = null.
-export const BACKUP_VERSION = 9;
+// 10 added `oakChecks`: the species each player ticked on the Professor Oak
+// Challenge list (settings.oakEdition); missing = none ticked.
+export const BACKUP_VERSION = 10;
 
 export type BackupRulePreset = {
   name: string;
@@ -136,6 +138,12 @@ export type BackupTrainerCheck = {
   checkedAt: string;
 };
 
+export type BackupOakCheck = {
+  player: Player;
+  pokemonId: number;
+  checkedAt: string;
+};
+
 export type BackupRun = {
   name: string;
   mode: RunMode;
@@ -164,6 +172,8 @@ export type BackupRun = {
   routeEntries: BackupRouteEntry[];
   // Added in v8; absent in older files.
   trainerChecks: BackupTrainerCheck[];
+  // Added in v10; absent in older files.
+  oakChecks: BackupOakCheck[];
 };
 
 export type BackupFile = {
@@ -334,6 +344,16 @@ export function parseBackup(json: string): BackupFile | null {
               routeId: num(tc.routeId),
               trainerKey: tc.trainerKey as string,
               checkedAt: isoString(tc.checkedAt),
+            }))
+        : [],
+      oakChecks: Array.isArray(rawRun.oakChecks)
+        ? upTo<unknown>(rawRun.oakChecks, BACKUP_LIMITS.oakChecks)
+            .filter(isRecord)
+            .filter((oc) => isEnumValue(Player, oc.player) && Number.isInteger(oc.pokemonId) && (oc.pokemonId as number) > 0)
+            .map((oc) => ({
+              player: oc.player as Player,
+              pokemonId: oc.pokemonId as number,
+              checkedAt: isoString(oc.checkedAt),
             }))
         : [],
     });

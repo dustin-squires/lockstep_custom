@@ -1,0 +1,1643 @@
+{
+ "source": "Mewlax's Professor Oak Challenge lists",
+ "credit": "https://www.reddit.com/r/ProfessorOak/comments/bj6yeh/professor_oak_challenge_guides/",
+ "editions": [
+  {
+   "key": "black",
+   "name": "Black",
+   "guide": "https://docs.google.com/document/d/1V1dGgjCvTF9W3dzTUxV9KO1vUxt3bMSvSc2NO0rG1uo",
+   "sheet": "https://docs.google.com/spreadsheets/d/1CpZp4lAcOdxuE7aAXYGqmWNgHmPMPd7bM2yAe0RAWxk",
+   "sections": [
+    {
+     "title": "Pre Badge 1 from Striaton Gym",
+     "groups": [
+      {
+       "kind": "choice",
+       "label": "pick one starter",
+       "species": [
+        {
+         "id": 495,
+         "how": "Nuvema Town (Starter, Lv 5)"
+        },
+        {
+         "id": 496,
+         "how": "Evolve Snivy at Lv 17"
+        },
+        {
+         "id": 497,
+         "how": "Evolve Servine at Lv 36"
+        },
+        {
+         "id": 498,
+         "how": "Nuvema Town (Starter, Lv 5)"
+        },
+        {
+         "id": 499,
+         "how": "Evolve Tepig at Lv 17"
+        },
+        {
+         "id": 500,
+         "how": "Evolve Pignite at Lv 36"
+        },
+        {
+         "id": 501,
+         "how": "Nuvema Town (Starter, Lv 5)"
+        },
+        {
+         "id": 502,
+         "how": "Evolve Oshawott at Lv 17"
+        },
+        {
+         "id": 503,
+         "how": "Evolve Dewott at Lv 36"
+        }
+       ],
+       "options": [
+        [
+         495,
+         496,
+         497
+        ],
+        [
+         498,
+         499,
+         500
+        ],
+        [
+         501,
+         502,
+         503
+        ]
+       ],
+       "pick": 1
+      },
+      {
+       "kind": "choice",
+       "label": "one elemental monkey based on your choice of starter",
+       "species": [
+        {
+         "id": 511,
+         "how": "Dreamyard - Gift (Lv 10)",
+         "note": "If you picked Tepig"
+        },
+        {
+         "id": 513,
+         "how": "Dreamyard - Gift (Lv 10)",
+         "note": "If you picked Oshawott"
+        },
+        {
+         "id": 515,
+         "how": "Dreamyard - Gift (Lv 10)",
+         "note": "If you picked Snivy"
+        }
+       ],
+       "options": [
+        [
+         511
+        ],
+        [
+         513
+        ],
+        [
+         515
+        ]
+       ],
+       "pick": 1
+      },
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 504,
+         "how": "Route 1 (50% Lv 2-4)\nRoute 2 (40% Lv 4-7)"
+        },
+        {
+         "id": 505,
+         "how": "Evolve Patrat at Lv 20"
+        },
+        {
+         "id": 506,
+         "how": "Route 1 (50% Lv 2-4)\nRoute 2 (40% Lv 4-7)"
+        },
+        {
+         "id": 507,
+         "how": "Evolve Lillipup at Lv 16"
+        },
+        {
+         "id": 508,
+         "how": "Evolve Herdier at Lv 32"
+        },
+        {
+         "id": 509,
+         "how": "Route 2 (20% Lv 4-5)"
+        },
+        {
+         "id": 510,
+         "how": "Evolve Purrloin at Lv 20"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 2 from Nacrene Gym (HMs obtained - Cut)",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 517,
+         "how": "Breed Musharna\nDreamyard (20% Lv 8-10)"
+        },
+        {
+         "id": 518,
+         "how": "Evolve Munna with a Moon Stone\nShaking Grass - Dreamyard (5% Lv 11)",
+         "note": "Moon Stone available via dust clouds in Wellspring Cave or Pickup ability (Lillipup) from Lv 41+"
+        },
+        {
+         "id": 519,
+         "how": "Route 3 (40% Lv 8-11)\nDark Grass - Route 3 (40% Lv 10-13)\nPinwheel Forest Exterior (30% Lv 12-15)\nDark Grass - Pinwheel Forest Exterior (30% Lv 14-17)"
+        },
+        {
+         "id": 520,
+         "how": "Evolve Pidove at Lv 21"
+        },
+        {
+         "id": 521,
+         "how": "Evolve Tranquill at Lv 32"
+        },
+        {
+         "id": 522,
+         "how": "Route 3 (20% Lv 8-11)\nDark Grass - Route 3 (20% Lv 10-13)"
+        },
+        {
+         "id": 523,
+         "how": "Evolve Blitzle at Lv 27"
+        },
+        {
+         "id": 524,
+         "how": "Wellspring Cave (50% Lv 10-13)"
+        },
+        {
+         "id": 525,
+         "how": "Evolve Roggenrola at Lv 25"
+        },
+        {
+         "id": 527,
+         "how": "Wellspring Cave (50% Lv 10-13)"
+        },
+        {
+         "id": 528,
+         "how": "Evolve Woobat with high happiness/friendship (220+)"
+        },
+        {
+         "id": 529,
+         "how": "Dust Cloud - Wellspring Cave (100% Lv 10-13)"
+        },
+        {
+         "id": 530,
+         "how": "Evolve Drilbur at Lv 31"
+        },
+        {
+         "id": 531,
+         "how": "Shaking Grass - Route 1 (100% Lv 2-4)\nShaking Grass - Route 2 (100% Lv 4-7)\nShaking Grass - Dreamyard (95% Lv 8-11)\nShaking Grass - Route 3 (100% Lv 8-11)\nShaking Grass - Pinwheel Forest Exterior (95% Lv 12-15)"
+        },
+        {
+         "id": 532,
+         "how": "Pinwheel Forest Exterior (20% Lv 13-16)\nDark Grass - Pinwheel Forest Exterior (20% Lv 15-18)"
+        },
+        {
+         "id": 533,
+         "how": "Evolve Timburr at Lv 25"
+        },
+        {
+         "id": 535,
+         "how": "Pinwheel Forest Exterior (40% Lv 12-17)\nDark Grass - Pinwheel Forest Exterior (40% Lv 14-19)"
+        },
+        {
+         "id": 536,
+         "how": "Evolve Tympole at Lv 25"
+        },
+        {
+         "id": 537,
+         "how": "Evolve Palpitoad at Lv 36"
+        },
+        {
+         "id": 538,
+         "how": "Shaking Grass - Pinwheel Forest Exterior (5% Lv 15)"
+        },
+        {
+         "id": 539,
+         "how": "Pinwheel Forest Exterior (10% Lv 12-17)\nDark Grass - Pinwheel Forest Exterior (10% Lv 14-19)"
+        }
+       ]
+      },
+      {
+       "kind": "choice",
+       "label": "your elemental monkey evolution",
+       "species": [
+        {
+         "id": 512,
+         "how": "Evolve Pansage with a Leaf Stone",
+         "note": "Evolution stone acquired via dust clouds in Wellspring Cave"
+        },
+        {
+         "id": 514,
+         "how": "Evolve Pansear with a Fire Stone",
+         "note": "Evolution stone acquired via dust clouds in Wellspring Cave"
+        },
+        {
+         "id": 516,
+         "how": "Evolve Panpour with a Water Stone",
+         "note": "Evolution stone acquired via dust clouds in Wellspring Cave"
+        }
+       ],
+       "options": [
+        [
+         512
+        ],
+        [
+         514
+        ],
+        [
+         516
+        ]
+       ],
+       "pick": 1
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 3 from Castelia Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 540,
+         "how": "Breed Swadloon/Leavanny\nPinwheel Forest (35% Lv 14-17)"
+        },
+        {
+         "id": 541,
+         "how": "Evolve Sewaddle at Lv 20\nDark Grass - Pinwheel Forest (35% Lv 22-25)"
+        },
+        {
+         "id": 542,
+         "how": "Evolve Swadloon with high happiness/friendship (220+)"
+        },
+        {
+         "id": 543,
+         "how": "Breed Whirlipede/Scolipede\nPinwheel Forest (15% Lv 15-16)"
+        },
+        {
+         "id": 544,
+         "how": "Evolve Venipede at Lv 22\nDark Grass - Pinwheel Forest (15% Lv 23-24)"
+        },
+        {
+         "id": 545,
+         "how": "Evolve Whirlipede at Lv 30"
+        },
+        {
+         "id": 546,
+         "how": "Breed Whimsicott\nPinwheel Forest (35% Lv 14-17)\nDark Grass - Pinwheel Forest (35% Lv 22-25)"
+        },
+        {
+         "id": 547,
+         "how": "Evolve Cottonee with a Sun Stone\nShaking Grass - Pinwheel Forest (5% Lv 17)",
+         "note": "Evolution stone acquired via dust clouds in Wellspring Cave or via Pickup from Lv31+"
+        },
+        {
+         "id": 548,
+         "how": "Nacrene City - Trade for Cottonee (Lv 15)"
+        },
+        {
+         "id": 549,
+         "how": "Evolve Petilil with a Sun Stone",
+         "note": "Evolution stone acquired via dust clouds in Wellspring Cave or via Pickup from Lv31+"
+        },
+        {
+         "id": 551,
+         "how": "Route 4 (40% Lv 15-18)"
+        },
+        {
+         "id": 552,
+         "how": "Evolve Sandile at Lv 29"
+        },
+        {
+         "id": 553,
+         "how": "Evolve Krokorok at Lv 40"
+        },
+        {
+         "id": 554,
+         "how": "Route 4 (40% Lv 15-18)"
+        },
+        {
+         "id": 555,
+         "how": "Evolve Darumaka at Lv 35"
+        },
+        {
+         "id": 559,
+         "how": "Route 4 (20% Lv 16-17)"
+        },
+        {
+         "id": 560,
+         "how": "Evolve Scraggy at Lv 39"
+        }
+       ]
+      },
+      {
+       "kind": "choice",
+       "label": "remaining elemental monkeys and their evolutions",
+       "species": [
+        {
+         "id": 511,
+         "how": "Shaking Grass - Pinwheel Forest (10% Lv 15)"
+        },
+        {
+         "id": 512,
+         "how": "Evolve Pansage with a Leaf Stone",
+         "note": "Evolution stone acquired via dust clouds in Wellspring Cave or your choice of one evolution stone at the first pier of Castelia City"
+        },
+        {
+         "id": 513,
+         "how": "Shaking Grass - Pinwheel Forest (10% Lv 15)"
+        },
+        {
+         "id": 514,
+         "how": "Evolve Pansear with a Fire Stone",
+         "note": "Evolution stone acquired via dust clouds in Wellspring Cave or your choice of one evolution stone at the first pier of Castelia City"
+        },
+        {
+         "id": 515,
+         "how": "Shaking Grass - Pinwheel Forest (10% Lv 15)"
+        },
+        {
+         "id": 516,
+         "how": "Evolve Panpour with a Water Stone",
+         "note": "Evolution stone acquired via dust clouds in Wellspring Cave or your choice of one evolution stone at the first pier of Castelia City"
+        }
+       ],
+       "options": [
+        [
+         511,
+         512
+        ],
+        [
+         513,
+         514
+        ],
+        [
+         515,
+         516
+        ]
+       ],
+       "pick": 2,
+       "need": 3
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 4 from Nimbasa Gym (HMs Received - Strength)",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 556,
+         "how": "Desert Resort (10% Lv 20)"
+        },
+        {
+         "id": 557,
+         "how": "Desert Resort (10% Lv 20-22)"
+        },
+        {
+         "id": 558,
+         "how": "Evolve Dwebble at Lv 34"
+        },
+        {
+         "id": 561,
+         "how": "Desert Resort Main Area (10% Lv 20)"
+        },
+        {
+         "id": 562,
+         "how": "Relic Castle (50% Lv 19-22)"
+        },
+        {
+         "id": 563,
+         "how": "Evolve Yamask at Lv 34"
+        },
+        {
+         "id": 568,
+         "how": "Route 16, Route 5 (20% Lv 19-21)\nDark Grass - Route 16, Route 5 (20% Lv 22-24)"
+        },
+        {
+         "id": 569,
+         "how": "Evolve Trubbish at Lv 36"
+        },
+        {
+         "id": 572,
+         "how": "Breed Cinccino\nRoute 16, Route 5 (30% Lv 19-22)\nDark Grass - Route 16, Route 5 (30% Lv 22-25)",
+         "note": "Catch a spare for a trade"
+        },
+        {
+         "id": 573,
+         "how": "Evolve Minccino with a Shiny Stone\nShaking Grass - Route 16, Route 5 (5% Lv 22)",
+         "note": "- Evolution stone acquired via dust clouds in Wellspring Cave\n- Catch a spare for a trade later on"
+        },
+        {
+         "id": 574,
+         "how": "Route 16 (40% Lv 19-22)\nDark Grass - Route 16, Route 5 (30% Lv 22-25)\nRoute 5 (30% Lv 19-22)"
+        },
+        {
+         "id": 575,
+         "how": "Evolve Gothita at Lv 32"
+        },
+        {
+         "id": 576,
+         "how": "Evolve Gothorita at Lv 41"
+        },
+        {
+         "id": 587,
+         "how": "Shaking Grass - Route 16, Lostlorn Forest, Route 5 (10% Lv 20)"
+        }
+       ]
+      },
+      {
+       "kind": "choice",
+       "label": "Revive one fossil",
+       "species": [
+        {
+         "id": 564,
+         "how": "Nacrene City - Revive from Cover Fossil (Lv 25)",
+         "note": "Fossil obtained in Relic Castle"
+        },
+        {
+         "id": 565,
+         "how": "Evolve Tirtouga at Lv 37"
+        },
+        {
+         "id": 566,
+         "how": "Nacrene City - Revive from Plume Fossil (Lv 25)",
+         "note": "Fossil obtained in Relic Castle"
+        },
+        {
+         "id": 567,
+         "how": "Evolve Archen at Lv 37"
+        }
+       ],
+       "options": [
+        [
+         564,
+         565
+        ],
+        [
+         566,
+         567
+        ]
+       ],
+       "pick": 1
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 5 from Driftveil Gym (HMs obtained - Fly)",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 550,
+         "how": "Driftveil City - Trade for Minccino (Lv 25)"
+        },
+        {
+         "id": 580,
+         "how": "Driftveil Drawbridge Shadows (100% Lv 22-25)"
+        },
+        {
+         "id": 581,
+         "how": "Evolve Ducklett at Lv 35"
+        },
+        {
+         "id": 582,
+         "how": "Cold Storage (30% Lv 20-23)\nDark Grass - Cold Storage (30% Lv 24-27)\nRoute 6 (15% Lv 23-25 Winter)\nDark Grass - Route 6 (15% Lv 27-29)"
+        },
+        {
+         "id": 583,
+         "how": "Evolve Vanillite at Lv 35"
+        },
+        {
+         "id": 584,
+         "how": "Evolve Vanillish at Lv 47"
+        },
+        {
+         "id": 585,
+         "how": "Route 6 (35% Lv 22-24)\nDark Grass - Route 6 (35% Lv 26-28)"
+        },
+        {
+         "id": 586,
+         "how": "Evolve Deerling at Lv 34"
+        },
+        {
+         "id": 588,
+         "how": "Route 6 (25% Lv 22-24)\nDark Grass - Route 6 (25% Lv 26-28)"
+        },
+        {
+         "id": 590,
+         "how": "Route 6 (15% Lv 23-25)\nDark Grass - Route 6 (15% Lv 27-29)\nRoute 6 Fake Items (Static Encounter Lv 20)"
+        },
+        {
+         "id": 591,
+         "how": "Evolve Foongus at Lv 39"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 6 from Mistralton Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 595,
+         "how": "Chargestone Cave 1F, B1F (39% Lv 24-27)\nChargestone Cave B2F (36% Lv 24-27)"
+        },
+        {
+         "id": 596,
+         "how": "Evolve Joltik at Lv 36"
+        },
+        {
+         "id": 597,
+         "how": "Chargestone Cave 1F (20% Lv 24-25)\nChargestone Cave B1F (20% Lv 25-26)\nChargestone Cave B2F (20% Lv 26-27)"
+        },
+        {
+         "id": 598,
+         "how": "Evolve Ferroseed at Lv 40"
+        },
+        {
+         "id": 599,
+         "how": "Chargestone Cave 1F, B1F (29% Lv 25-27)\nChargestone Cave B2F (26% Lv 25-27)"
+        },
+        {
+         "id": 600,
+         "how": "Evolve Klink at Lv 38"
+        },
+        {
+         "id": 601,
+         "how": "Evolve Klang at Lv 49"
+        },
+        {
+         "id": 602,
+         "how": "Chargestone Cave 1F, B1F (2% Lv 27)\nChargestone Cave B2F (8% Lv 27)"
+        },
+        {
+         "id": 603,
+         "how": "Evolve Tynamo at Lv 39"
+        },
+        {
+         "id": 604,
+         "how": "Evolve Eelektrik with a Thunder Stone",
+         "note": "Thunder Stone found within Chargestone Cave on B1F or via dust clouds"
+        },
+        {
+         "id": 605,
+         "how": "Celestial Tower 3F (15% Lv 26-27)\nCelestial Tower 4F (30% Lv 26-29)\nCelestial Tower 5F (50% Lv 26-29)"
+        },
+        {
+         "id": 606,
+         "how": "Evolve Elgyem at Lv 42"
+        },
+        {
+         "id": 607,
+         "how": "Celestial Tower 2F (100% Lv 26-29)\nCelestial Tower 3F (85% Lv 26-29)\nCelestial Tower 4F (70% Lv 26-29)\nCelestial Tower 5F (50% Lv 26-29)"
+        },
+        {
+         "id": 608,
+         "how": "Evolve Litwick at Lv 41"
+        },
+        {
+         "id": 609,
+         "how": "Evolve Lampent with a Dusk Stone"
+        },
+        {
+         "id": 613,
+         "how": "Route 7 (30% Lv 26-28 Winter)\nDark Grass - Route 7 (30% Lv 30-32)"
+        },
+        {
+         "id": 614,
+         "how": "Evolve Cubchoo at Lv 37"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 7 from Icirrus Gym (HMs obtained - Surf, Waterfall)",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 592,
+         "how": "Breed Jellicent\nSurf - Route 4, Route 17, Route 18, P2 Laboratory (100% Lv 5-15)\nSurf - Driftveil City (100% Lv 10-25)"
+        },
+        {
+         "id": 593,
+         "how": "Evolve Frillish at Lv 40\nSurf Rippling Spots - Route 4, Route 17, Route 18, P2 Laboratory (5% Lv 5-20)\nSurf Rippling Spots - Driftveil City (5% Lv 10-30"
+        },
+        {
+         "id": 594,
+         "how": "Surf Rippling Spots - Route 4, Route 17, Route 18, P2 Laboratory (95% Lv 5-20)\nSurf Rippling Spots - Driftveil City (95% Lv 10-30)"
+        },
+        {
+         "id": 610,
+         "how": "Mistralton Cave (20% Lv 30-31)"
+        },
+        {
+         "id": 611,
+         "how": "Evolve Axew at Lv 38"
+        },
+        {
+         "id": 612,
+         "how": "Evolve Fraxure at Lv 48"
+        },
+        {
+         "id": 615,
+         "how": "Twist Mountain (1% Lv 31 Spring/Autumn)\nTwist Mountain (1% Lv 28 Summer)\nTwist Mountain (5% Lv 31 Winter)"
+        },
+        {
+         "id": 616,
+         "how": "Icirrus City Puddles, Route 8, Moor of Icirrus (40% Lv 30-33 Spring/Summer/Autumn)"
+        },
+        {
+         "id": 618,
+         "how": "Icirrus City Puddles, Route 8, Moor of Icirrus (20% Lv 31-32 Spring/Summer/Autumn)\nSurf - Icirrus City, Route 8, Moor of Icirrus (100% Lv 15-35)\nSurf - Rippling Spots - Icirrus City, Route 8, Moor of Icirrus (95% Lv 15-40)"
+        },
+        {
+         "id": 619,
+         "how": "Dragonspiral Tower Exterior (30% Lv 31-33 Spring/Summer/Autumn)\nDragonsporal Tower Exterior (30% Lv 30-33 Winter)\nDark Grass - Dragonspiral Tower Exterior (30% Lv 34-37 Winter)"
+        },
+        {
+         "id": 620,
+         "how": "Evolve Mienfoo at Lv 50"
+        },
+        {
+         "id": 621,
+         "how": "Dragonspiral Tower Exterior (10% Lv 31-33 Spring/Summer/Autumn)"
+        },
+        {
+         "id": 636,
+         "how": "Route 18 - Hatch from gift egg (Lv 1)"
+        },
+        {
+         "id": 637,
+         "how": "Evolve Larvesta at Lv 59"
+        },
+        {
+         "id": 638,
+         "how": "Mistralton Cave (Static Encounter Lv 42)"
+        },
+        {
+         "id": 640,
+         "how": "Pinwheel Forest (Static Encounter Lv 42)",
+         "note": "After catching Cobalion"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 8 from Opelucid Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 622,
+         "how": "Dragonspiral Tower 1F (50% Lv 30-33)\nDragonspiral Tower 2F (100% Lv 30-33)"
+        },
+        {
+         "id": 623,
+         "how": "Evolve Golett at Lv 43"
+        },
+        {
+         "id": 624,
+         "how": "Route 9 (20% Lv 31-34)\nDark Grass - Route 9 (20% Lv 36-39)"
+        },
+        {
+         "id": 625,
+         "how": "Evolve Pawniard at Lv 52"
+        },
+        {
+         "id": 626,
+         "how": "Route 10 (20% Lv 34-35)\nDark Grass - Route 10 (20% Lv 39-40)"
+        },
+        {
+         "id": 629,
+         "how": "Route 10 (30% Lv 34-36)\nDark Grass - Route 10 (30% Lv 39-41)"
+        },
+        {
+         "id": 630,
+         "how": "Evolve Vullaby at Lv 54"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Elite Four",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 631,
+         "how": "Victory Road Exterior (45% Lv 37-40)"
+        },
+        {
+         "id": 632,
+         "how": "Victory Road 1F, 2F, 3F, 4F (40% Lv 37-40)\nVictory Road 5F, 6F, 7F, Trial Chamber (40% Lv 39-42)"
+        },
+        {
+         "id": 633,
+         "how": "Victory Road 1F, 3F (20% Lv 38-40)"
+        },
+        {
+         "id": 634,
+         "how": "Evolve Deino at Lv 50"
+        },
+        {
+         "id": 635,
+         "how": "Evolve Zweilous at Lv 64"
+        },
+        {
+         "id": 639,
+         "how": "Victory Road Trial Chamber (Static Encounter Lv 42)"
+        },
+        {
+         "id": 641,
+         "how": "Roaming around Unova (Lv 40)",
+         "note": "Enter the gate on Route 10 then visit the rest house on Route 7 for it to start roaming"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Final Showdown",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 643,
+         "how": "N's Castle (Static Encounter Lv 50)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Post Game",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 13,
+         "how": "Breed Kakuna/Beedrill"
+        },
+        {
+         "id": 14,
+         "how": "Evolve Weedle at Lv 7\nRoute 12 (10% Lv 48)\nDark Grass - Route 12 (10% Lv 58)"
+        },
+        {
+         "id": 15,
+         "how": "Evolve Kakuna at Lv 10\nShaking Grass - Route 12 (5% Lv 50)"
+        },
+        {
+         "id": 19,
+         "how": "Breed Raticate"
+        },
+        {
+         "id": 20,
+         "how": "Dark Grass - Dreamyard (10% Lv 48)\nDreamyard Basement (35% Lv 47-50)"
+        },
+        {
+         "id": 21,
+         "how": "Breed Fearow"
+        },
+        {
+         "id": 22,
+         "how": "Route 15 (30% Lv 48-50)\nDark Grass - Route 15 (30% Lv 58-60)"
+        },
+        {
+         "id": 27,
+         "how": "Breed Sandslash"
+        },
+        {
+         "id": 28,
+         "how": "Relic Castle B6F, Maze (30% Lv 47-49)"
+        },
+        {
+         "id": 173,
+         "how": "Breed Clefairy/Clefable"
+        },
+        {
+         "id": 35,
+         "how": "Evolve Cleffa with high happiness/friendship (220+)\nGiant Chasm Plains (30% Lv 52-54)\nDark Grass - Giant Chasm Plains (30% Lv 62-64)"
+        },
+        {
+         "id": 36,
+         "how": "Evolve Clefairy with a Moon Stone\nShaking Grass - Giant Chasm Plains (5% Lv 55)"
+        },
+        {
+         "id": 37,
+         "how": "Breed Ninetales\nAbundant Shrine (20% Lv 47)\nDark Grass - Abundant Shrine (20% Lv 57)"
+        },
+        {
+         "id": 38,
+         "how": "Evolve Vulpix with a Fire Stone\nShaking Grass - Abundant Shrine (5% Lv 50)"
+        },
+        {
+         "id": 174,
+         "how": "Breed Jigglypuff/Wigglytuff"
+        },
+        {
+         "id": 39,
+         "how": "Evolve Igglybuff with high happiness/friendship (220+)\nRoute 14 (20% Lv 48)\nDark Grass - Route 14 (20% Lv 58)"
+        },
+        {
+         "id": 40,
+         "how": "Evolve Jigglypuff with a Moon Stone\nShaking Grass - Route 14 (5% Lv 50)"
+        },
+        {
+         "id": 41,
+         "how": "Breed Golbat/Crobat"
+        },
+        {
+         "id": 42,
+         "how": "Route 13, Giant Chasm Exterior (15% Lv 48-50)\nDark Grass - Route 13, Giant Chasm Exterior (15% Lv 58-60)\nGiant Chasm Cave (20% Lv 47)\nGiant Chasm Inner Cave (20% Lv 57)"
+        },
+        {
+         "id": 169,
+         "how": "Evolve Golbat with high happiness/friendship (220+)\nShaking Grass - Route 13, Giant Chasm Exterior (5% Lv 50)"
+        },
+        {
+         "id": 48,
+         "how": "Breed Venomoth"
+        },
+        {
+         "id": 49,
+         "how": "Dark Grass - Dreamyard (10% Lv 48-50)"
+        },
+        {
+         "id": 54,
+         "how": "Breed Golduck"
+        },
+        {
+         "id": 55,
+         "how": "Route 11, Route 14 (20% Lv 47)\nDark Grass - Route 11, Route 14 (20% Lv 57)\nVillage Bridge (25% Lv 47-49)\nDark Grass - Village Bridge (25% Lv 57-59)"
+        },
+        {
+         "id": 56,
+         "how": "Swarm - Route 15 (40% Lv 15-55)"
+        },
+        {
+         "id": 57,
+         "how": "Evolve Mankey at Lv 28"
+        },
+        {
+         "id": 60,
+         "how": "Breed Poliwhirl/Poliwrath/Politoed\nFish - Wellspring Cave, Route 6, Victory Road, Giant Chasm Cave, Giant Chasm Inner Cave, Challenger's Cave (65% Lv 35-55)"
+        },
+        {
+         "id": 61,
+         "how": "Evolve Poliwag at Lv 25\nFish - Wellspring Cave, Route 6, Victory Road, Giant Chasm Cave, Giant Chasm Inner Cave, Challenger's Cave (5% Lv 35-55)\nFish Rippling Spots - Wellspring Cave, Route 6 (65% Lv 35-60)\nFish Rippling Spots - Giant Chasm Cave, Giant Chasm Inner Cave, Challenger's Cave (65% Lv 35-70)"
+        },
+        {
+         "id": 62,
+         "how": "Evolve Poliwhirl with a Water Stone\nFish Rippling Spots - Wellspring Cave, Victory Road (5% Lv 35-60)\nFish Rippling Spots - Giant Chasm Cave, Giant Chasm Inner Cave, Challenger's Cave (5% Lv 45-70)"
+        },
+        {
+         "id": 186,
+         "how": "Fish Rippling Spots - Route 6 (5% Lv 45-70)"
+        },
+        {
+         "id": 74,
+         "how": "Breed Graveler"
+        },
+        {
+         "id": 75,
+         "how": "Challenger's Cave (20% Lv 47-49)"
+        },
+        {
+         "id": 77,
+         "how": "Breed Rapidash"
+        },
+        {
+         "id": 78,
+         "how": "Route 12 (10% Lv 49)\nDark Grass - Route 12 (10% Lv 59)"
+        },
+        {
+         "id": 79,
+         "how": "Breed Slowbro/Slowking\nSurf - Abundant Shrine (30% Lv 25-55)\nSurf Rippling Spots (60% Lv 25-60)"
+        },
+        {
+         "id": 80,
+         "how": "Evolve Slowpoke at Lv 37\nSurf Rippling Spots (5% Lv 35-70)"
+        },
+        {
+         "id": 199,
+         "how": "Surf Rippling Spots (5% Lv 35-70)"
+        },
+        {
+         "id": 83,
+         "how": "Swarm - Route 1 (40% Lv 15-55)"
+        },
+        {
+         "id": 84,
+         "how": "Swarm - Route 12 (40% Lv 15-55)"
+        },
+        {
+         "id": 85,
+         "how": "Evolve Doduo at Lv 31"
+        },
+        {
+         "id": 86,
+         "how": "Breed Dewgong\nSurf - Giant Chasm Cave, Giant Chasm Inner Cave (30% Lv 25-55)\nSurf Rippling Spots - Giant Chasm Cave, Giant Chasm Inner Cave (60% Lv 25-60)"
+        },
+        {
+         "id": 87,
+         "how": "Evolve Seel at Lv 34\nSurf Rippling Spots - Giant Chasm Cave, Giant Chasm Inner Cave (10% Lv 35-70)"
+        },
+        {
+         "id": 90,
+         "how": "Breed Cloyster\nFish - Route 13, Undella Town, Undella Bay (30% Lv 35-55)\nFish Rippling Spots - Route 13, Undella Town, Undella Bay (60% Lv 35-60)"
+        },
+        {
+         "id": 91,
+         "how": "Evolve Shellder with a Water Stone\nFish Rippling Spots - Route 13, Undella Town, Undella Bay (5% Lv 45-70)"
+        },
+        {
+         "id": 95,
+         "how": "Relic Castle B6F, Maze (15% Lv 48-49)"
+        },
+        {
+         "id": 98,
+         "how": "Breed Kingler\nFish - Route 4, Driftveil City, Route 13 (65% Lv 35-55)"
+        },
+        {
+         "id": 99,
+         "how": "Evolve Krabby at Lv 28\nFish Rippling Spots - Route 4, Driftveil City, Route 13 (5% Lv 35-70)"
+        },
+        {
+         "id": 102,
+         "how": "Swarm - Route 18 (40% Lv 15-55)"
+        },
+        {
+         "id": 103,
+         "how": "Evolve Exeggcute with a Leaf Stone"
+        },
+        {
+         "id": 104,
+         "how": "Breed Marowak"
+        },
+        {
+         "id": 105,
+         "how": "Route 15 (20% Lv 47-49)\nDark Grass - Route 15 (20% Lv 57)"
+        },
+        {
+         "id": 236,
+         "how": "Swarm - Route 10 (40% Lv 15-55)"
+        },
+        {
+         "id": 106,
+         "how": "Evolve Tyrogue at Lv 20 with Attack higher than Defense"
+        },
+        {
+         "id": 107,
+         "how": "Evolve Tyrogue at Lv 20 with Defense higher than Attack"
+        },
+        {
+         "id": 237,
+         "how": "Evolve Tyrogue at Lv 20 with equal Attack and Defense"
+        },
+        {
+         "id": 108,
+         "how": "Challenger's Cave 1F (20% Lv 49-50)\nChallenger's Cave B1F, B2F (15% Lv 49-50)"
+        },
+        {
+         "id": 463,
+         "how": "Evolve Lickitung via level up whilst knowing Rollout",
+         "note": "Learns the move at Lv 33"
+        },
+        {
+         "id": 114,
+         "how": "Route 13, Giant Chasm Exterior (25% Lv 47-49)\nDark Grass - Route 13, Giant Chasm Exterior (25% Lv 57-59)"
+        },
+        {
+         "id": 465,
+         "how": "Evolve Tangela by level up whilst knowing Ancient Power\nShaking Grass - Route 13, Giant Chasm Exterior (5% Lv 50)",
+         "note": "Learns the move at Lv 36"
+        },
+        {
+         "id": 115,
+         "how": "Route 15 (10% Lv 49)\nDark Grass - Route 15 (10% Lv 59)"
+        },
+        {
+         "id": 116,
+         "how": "Breed Seadra/Kingdra\nFish - Route 17, Route 18, P2 Laboratory (35% Lv 35-55)"
+        },
+        {
+         "id": 117,
+         "how": "Evolve Horsea at Lv 32\nFish Rippling Spots - Route 17, Route 18, P2 Laboratory (60% Lv 35-60)"
+        },
+        {
+         "id": 230,
+         "how": "Fish Rippling Spots - Route 17, Route 18, P2 Laboratory (5% Lv 45-70)"
+        },
+        {
+         "id": 118,
+         "how": "Breed Seaking\nFish - Route 3, Striaton City, Pinwheel Forest, Lostlorn Forest, Route 11, Route 14, Abundant Shrine (70% Lv 35-55)\nFish Rippling Spots - Route 3, Striaton City, Pinwheel Forest, Lostlorn Forest, Route 11, Route 14, Abundant Shrine (60% Lv 35-60)"
+        },
+        {
+         "id": 119,
+         "how": "Evolve Goldeen at Lv 33\nFish Rippling Spots - Route 3, Striaton City. Pinwheel Forest, Lostlorn Forest, Route 11, Route 14, Abundant Shrine (10% Lv 35-70)"
+        },
+        {
+         "id": 120,
+         "how": "Breed Starmie\nSurf - Route 13 (30% Lv 25-55)\nSurf Rippling Spots - Route 13 (60% Lv 25-60)"
+        },
+        {
+         "id": 121,
+         "how": "Evolve Staryu with a Water Stone\nSurf Rippling Spots - Route 13 (10% Lv 35-70)"
+        },
+        {
+         "id": 238,
+         "how": "Breed Jynx"
+        },
+        {
+         "id": 124,
+         "how": "Giant Chasm Cave (10% Lv 48-50)\nGiant Chasm Inner Cave (10% Lv 58-60)"
+        },
+        {
+         "id": 127,
+         "how": "Route 12 (5% Lv 50)\nDark Grass - Route 12 (5% Lv 60)"
+        },
+        {
+         "id": 129,
+         "how": "Marvelous Bridge - Purchase for P500"
+        },
+        {
+         "id": 130,
+         "how": "Evolve Magikarp at Lv 20"
+        },
+        {
+         "id": 131,
+         "how": "Surf Rippling Spots - Village Bridge (5% Lv 35-70)"
+        },
+        {
+         "id": 132,
+         "how": "Giant Chasm Plains (15% Lv 53-55)\nDark Grass - Giant Chasm Plains (15% Lv 63-65)",
+         "note": "Catch a spare for a trade"
+        },
+        {
+         "id": 138,
+         "how": "Nacrene City - Revive a Helix Fossil (Lv 25)",
+         "note": "Fosill is a potential daily gift from a man in Twist Mountain"
+        },
+        {
+         "id": 139,
+         "how": "Evolve Omanyte at Lv 40"
+        },
+        {
+         "id": 140,
+         "how": "Nacrene City - Revive a Dome Fossil (Lv 25)",
+         "note": "Fosill is a potential daily gift from a man in Twist Mountain"
+        },
+        {
+         "id": 141,
+         "how": "Evolve Kabuto at Lv 40"
+        },
+        {
+         "id": 142,
+         "how": "Nacrene City - Revive an Old Amber (Lv 25)",
+         "note": "Fosill is a potential daily gift from a man in Twist Mountain"
+        },
+        {
+         "id": 446,
+         "how": "Undella Town - Trade for Cinccino"
+        },
+        {
+         "id": 143,
+         "how": "Evolve Munchlax with high happiness/friendship (220+)"
+        },
+        {
+         "id": 147,
+         "how": "Breed Dragonair/Dragonite\nFish - Dragonspiral Tower (65% Lv 35-55)\nFish Rippling Spots (60% Lv 35-60)"
+        },
+        {
+         "id": 148,
+         "how": "Evolve Dratini at Lv 30\nFish - Dragonspiral Tower (5% Lv 35-55)\nFish Rippling Spots (9% Lv 35-70)"
+        },
+        {
+         "id": 149,
+         "how": "Evolve Dragonair at Lv 55\nFish Rippling Spots (1% Lv 50-70)"
+        },
+        {
+         "id": 161,
+         "how": "Swarm - Route 7 (40% Lv 15-55)"
+        },
+        {
+         "id": 162,
+         "how": "Evolve Sentret at Lv 15"
+        },
+        {
+         "id": 163,
+         "how": "Breed Noctowl"
+        },
+        {
+         "id": 164,
+         "how": "Abundant Shrine (15% Lv 48-50)\nDark Grass - Abundant Shrine (15% Lv 58-60)"
+        },
+        {
+         "id": 165,
+         "how": "Breed Ledian"
+        },
+        {
+         "id": 166,
+         "how": "Dark Grass - Dreamyard (10% Lv 49)\nDreamyard Basement (5% Lv 49)"
+        },
+        {
+         "id": 167,
+         "how": "Breed Ariados"
+        },
+        {
+         "id": 168,
+         "how": "Dark Grass - Dreamyard (10% Lv 49)\nDreamyard Basement (5% Lv 49)"
+        },
+        {
+         "id": 170,
+         "how": "Breed Lanturn\nFish - Driftveil City (30% Lv 35-55)\nFish - Route 18 (1% Lv 35-55)\nFish Rippling Spots - Driftveil City (60% Lv 35-60)"
+        },
+        {
+         "id": 171,
+         "how": "Evolve Chinchou at Lv 27\nFish Rippling Spots - Driftveil City (5% Lv 45-70)"
+        },
+        {
+         "id": 191,
+         "how": "Breed Sunflora\nRoute 12 (20% Lv 47)\nDark Grass - Route 12 (20% Lv 57)"
+        },
+        {
+         "id": 192,
+         "how": "Evolve Sunkern with a Sun Stone\nShaking Grass - Route 12 (5% Lv 50)"
+        },
+        {
+         "id": 193,
+         "how": "Swarm - Route 14 (40% Lv 15-55)"
+        },
+        {
+         "id": 469,
+         "how": "Evolve Yanma by level up whilst knowing Ancient Power",
+         "note": "Learns the move at Lv 33"
+        },
+        {
+         "id": 198,
+         "how": "Breed Honchkrow\nAbundant Shrine (5% Lv 48)\nDark Grass - Abundant Shrine (5% Lv 58)"
+        },
+        {
+         "id": 430,
+         "how": "Evolve Murkrow with a Dusk Stone\nShaking Grass - Abundant Shrine (5% Lv 50)"
+        },
+        {
+         "id": 360,
+         "how": "Swarm - Route 2 (40% Lv 15-55)"
+        },
+        {
+         "id": 202,
+         "how": "Evolve Wynaut at Lv 15"
+        },
+        {
+         "id": 204,
+         "how": "Swarm - Route 16 (40% Lv 15-55)"
+        },
+        {
+         "id": 205,
+         "how": "Evolve Pineco at Lv 31"
+        },
+        {
+         "id": 206,
+         "how": "Route 12 (5% Lv 48)\nDark Grass - Route 12 (5% Lv 58)"
+        },
+        {
+         "id": 207,
+         "how": "Route 11 (15% Lv 47-50)\nDark Grass - Route 11 (15% Lv 57-60)\nRoute 15 (15% Lv 47-49)\nDark Grass - Route 15 (10% Lv 57)"
+        },
+        {
+         "id": 472,
+         "how": "Evolve Gligar by level up at night whilst holding a Razor Fang\nShaking Grass - Route 11, Route 15 (5% Lv 50)",
+         "note": "- Razor Fang obtained with 48BP at the Battle Subway, a potential daily gift from the man on Route 13 or found at Abundant Shrine"
+        },
+        {
+         "id": 211,
+         "how": "Fish Rippling Spots - Route 17, Route 18, P2 Laboratory (30% Lv 35-60)"
+        },
+        {
+         "id": 213,
+         "how": "Route 14 (5% Lv 49)\nDark Grass - Route 14 (5% Lv 59)"
+        },
+        {
+         "id": 214,
+         "how": "Route 12 (5% Lv 50)\nDark Grass - Route 12 (5% Lv 60)"
+        },
+        {
+         "id": 215,
+         "how": "Giant Chasm Cave (10% Lv 48)\nGiant Chasm Inner Cave (10% Lv 58)"
+        },
+        {
+         "id": 461,
+         "how": "Evolve Sneasel by level up at night whilst holding a Razor Claw",
+         "note": "- Razor Claw obtained with 48BP at the Battle Subway, a potential daily gift from the man on Route 13 or found on Route 13"
+        },
+        {
+         "id": 220,
+         "how": "Breed Piloswine/Mamoswine"
+        },
+        {
+         "id": 221,
+         "how": "Giant Chasm Cave (25% Lv 47-49)\nGiant Chasm Plains (25% Lv 52-54)\nDark Grass - Giant Chasm Plains (25% Lv 62-64)\nGiant Chasm Inner Cave (25% Lv 57-59)"
+        },
+        {
+         "id": 473,
+         "how": "Evolve Piloswine by level up whilst knowing Ancient Power\nShaking Grass - Giant Chasm Plains (5% Lv 55)",
+         "note": "Learns the move at Lv 1. Requires the move re-learner in Mistralton City"
+        },
+        {
+         "id": 222,
+         "how": "Surf Rippling Spots - Route 13, Undella Town (30% Lv 25-60)"
+        },
+        {
+         "id": 223,
+         "how": "Breed Octillery\nFish - Undella Town, Undella Bay (65% Lv 35-55)"
+        },
+        {
+         "id": 224,
+         "how": "Evolve Remoraid at Lv 25\nFish Rippling Spots - Undella Town, Undella Bay (5% Lv 35-70)"
+        },
+        {
+         "id": 225,
+         "how": "Giant Chasm Cave (10% Lv 48)\nGiant Chasm Inner Cave (10% Lv 58)"
+        },
+        {
+         "id": 458,
+         "how": "Breed Mantine whilst holding a Wave Incense\nSurf - Undella Town (30% Lv 25-55)\nSurf - Undella Bay (30% Lv 25-55 Spring/Summer/Autumn)",
+         "note": "Incense purchased at Driftveil Market"
+        },
+        {
+         "id": 226,
+         "how": "Evolve Mantyke by level up with Remoraid in the party\nSurf Rippling Spots - Undella Town (10% Lv 35-70)\nSurf Rippling Spots - Undella Bay (5% Lv 35-70 Spring/Summer/Autumn)"
+        },
+        {
+         "id": 228,
+         "how": "Swarm - Route 9 (40% Lv 15-55)"
+        },
+        {
+         "id": 229,
+         "how": "Evolve Houndour at Lv 24"
+        },
+        {
+         "id": 234,
+         "how": "Abundant Shrine (10% Lv 48)\nDark Grass - Abundant Shrine (10% Lv 58)"
+        },
+        {
+         "id": 235,
+         "how": "Swarm - Route 5 (40% Lv 15-55)"
+        },
+        {
+         "id": 246,
+         "how": "Breed Pupitar/Tyranitar"
+        },
+        {
+         "id": 247,
+         "how": "Evolve Larvitar at Lv 30\nRoute 15 (10% Lv 48-50)\nDark Grass - Route 15 (10% Lv 58-60)"
+        },
+        {
+         "id": 248,
+         "how": "Evolve Pupitar at Lv 55\nShaking Grass - Route 15 (5% Lv 50)"
+        },
+        {
+         "id": 276,
+         "how": "Breed Swellow"
+        },
+        {
+         "id": 277,
+         "how": "Route 13, Giant Chasm Exterior (20% Lv 47)\nDark Grass - Route 13, Giant Chasm Exterior (20% Lv 57)"
+        },
+        {
+         "id": 278,
+         "how": "Breed Pelipper\nSurf - Route 13, Undella Town, Undella Bay (60% Lv 25-55)"
+        },
+        {
+         "id": 279,
+         "how": "Evolve Wingull at Lv 25\nSurf - Route 13, Undella Town, Undella Bay (10% Lv 25-55)"
+        },
+        {
+         "id": 285,
+         "how": "Swarm - Route 11 (40% Lv 15-55)"
+        },
+        {
+         "id": 286,
+         "how": "Evolve Shroomish at Lv 23"
+        },
+        {
+         "id": 302,
+         "how": "Challenger's Cave (10% Lv 49)"
+        },
+        {
+         "id": 303,
+         "how": "Challenger's Cave (10% Lv 49)"
+        },
+        {
+         "id": 311,
+         "how": "Swarm - Route 6 (40% Lv 15-55)"
+        },
+        {
+         "id": 313,
+         "how": "Swarm - Route 5 (40% Lv 15-55)"
+        },
+        {
+         "id": 314,
+         "how": "Breed Volbeat",
+         "note": "50% chance of egg hatching into either Volbeat or Illumise"
+        },
+        {
+         "id": 318,
+         "how": "Fish - Village Bridge (70% Lv 40-70)\nFish Rippling Spots - Village Bridge (60% Lv 35-60)"
+        },
+        {
+         "id": 319,
+         "how": "Evolve Carvanha at Lv 30\nFish Rippling Spots - Village Bridge (10% Lv 35-70)"
+        },
+        {
+         "id": 320,
+         "how": "Breed Wailord\nSurf Rippling Spots - Undella Town (60% Lv 25-60)\nSurf - Rippling Spots - Undella Bay (90% Lv 25-60 Spring/Summer/Autumn)"
+        },
+        {
+         "id": 321,
+         "how": "Evolve Wailmer at Lv 40\nSurf Rippling Spots - Undella Bay (5% Lv 35-70)"
+        },
+        {
+         "id": 333,
+         "how": "Breed Altaria"
+        },
+        {
+         "id": 334,
+         "how": "Route 14 (10% Lv 49)\nDark Grass - Route 14 (10% Lv 59)"
+        },
+        {
+         "id": 335,
+         "how": "Route 11 (10% Lv 48)\nDark Grass - Route 11 (10% Lv 58)\nVillage Bridge (15% Lv 48-50)\nDark Grass - Village Bridge (15% Lv 58-60)"
+        },
+        {
+         "id": 336,
+         "how": "Route 11 (10% Lv 48)\nDark Grass - Route 11 (10% Lv 58)\nVillage Bridge (15% Lv 48-50)\nDark Grass - Village Bridge (15% Lv 58-60)"
+        },
+        {
+         "id": 337,
+         "how": "Route 13, Giant Chasm Exterior (10% Lv 48)\nDark Grass - Route 13, Giant Chasm Exterior (10% Lv 58)\nGiant Chasm Cave (10% Lv 50)\nGiant Chasm Plains (10% Lv 55)\nDark Grass - Giant Chasm Plains (10% Lv 65)\nGiant Chasm Inner Cave (10% Lv 60)"
+        },
+        {
+         "id": 338,
+         "how": "Route 13, Giant Chasm Exterior (10% Lv 48)\nDark Grass - Route 13, Giant Chasm Exterior (10% Lv 58)\nGiant Chasm Cave (10% Lv 50)\nGiant Chasm Plains (10% Lv 55)\nDark Grass - Giant Chasm Plains (10% Lv 65)\nGiant Chasm Inner Cave (10% Lv 60)"
+        },
+        {
+         "id": 339,
+         "how": "Breed Whiscash\nFish - Icirrus City, Route 8, Moor of Icirrus (70% Lv 35-55)\nFish Rippling Spots - Icirrus City, Route 8, Moor of Icirrus (60% Lv 35-60)"
+        },
+        {
+         "id": 340,
+         "how": "Evolve Barboach at Lv 30\nFish Rippling Spots - Icirrus City, Route 8, Moor of Icirrus (10% Lv 35-70)"
+        },
+        {
+         "id": 343,
+         "how": "Breed Claydol"
+        },
+        {
+         "id": 344,
+         "how": "Relic Castle Volcarona Room (100% Lv 47-50)"
+        },
+        {
+         "id": 345,
+         "how": "Nacrene City - Revive a Root Fossil (Lv 25)",
+         "note": "Fosill is a potential daily gift from a man in Twist Mountain"
+        },
+        {
+         "id": 346,
+         "how": "Evolve Lileep at Lv 40"
+        },
+        {
+         "id": 347,
+         "how": "Nacrene City - Revive a Claw Fossil (Lv 25)",
+         "note": "Fosill is a potential daily gift from a man in Twist Mountain"
+        },
+        {
+         "id": 348,
+         "how": "Evolve Anorith at Lv 40"
+        },
+        {
+         "id": 349,
+         "how": "Breed Milotic\nFish - Route 1 (5% Lv 35-55)\nFish - Rippling Spots - Route 1 (60% Lv 35-60)"
+        },
+        {
+         "id": 350,
+         "how": "Fish - Rippling Spots - Route 1 (5% Lv 45-70)"
+        },
+        {
+         "id": 353,
+         "how": "Swarm - Route 13 (40% Lv 15-55)"
+        },
+        {
+         "id": 354,
+         "how": "Evolve Shuppet at Lv 37"
+        },
+        {
+         "id": 357,
+         "how": "Route 14 (15% Lv 48-50)\nDark Grass - Route 14 (15% Lv 58-60)"
+        },
+        {
+         "id": 433,
+         "how": "Breed Chimecho whilst holding a Pure Incense",
+         "note": "Incense purchased at Driftveil Market"
+        },
+        {
+         "id": 358,
+         "how": "Abundant Shrine (30% Lv 47-49)\nDark Grass - Abundant Shrine (30% Lv 57-59)"
+        },
+        {
+         "id": 359,
+         "how": "Route 13, Giant Chasm Exterior (10% Lv 48-50)\nDark Grass - Route 13, Giant Chasm Exterior (10% Lv 58-60)"
+        },
+        {
+         "id": 363,
+         "how": "Breed Sealeo/Walrein\nSurf - Undella Bay (30% Lv 25-55 Winter)"
+        },
+        {
+         "id": 364,
+         "how": "Evolve Spheal at Lv 32\nSurf Rippling Spots - Undella Bay (30% Lv 25-60 Winter)"
+        },
+        {
+         "id": 365,
+         "how": "Evolve Sealeo at Lv 44\nSurf Rippling Spots - Undella Bay (5% Lv 35-70 Winter)"
+        },
+        {
+         "id": 366,
+         "how": "Fish - Route 4 (30% Lv 35-55)"
+        },
+        {
+         "id": 367,
+         "how": "Fish Rippling Spots - Route 4 (5% Lv 45-70)"
+        },
+        {
+         "id": 369,
+         "how": "Fish Rippling Spots - Route 4 (60% Lv 35-60)"
+        },
+        {
+         "id": 370,
+         "how": "Fish - Route 4, Driftveil City, Route 13, Undella Town, Undella Bay (5% Lv 35-55)\nFish Rippling Spots - Route 4, Driftveil City, Route 13, Undella Town, Undella Bay (30% Lv 35-60)"
+        },
+        {
+         "id": 374,
+         "how": "Breed Metang/Metagross"
+        },
+        {
+         "id": 375,
+         "how": "Evolve Beldum at Lv 20\nGiant Chasm Plains (10% Lv 53-55)\nDark Grass - Giant Chasm Plains (10% Lv 63-65)"
+        },
+        {
+         "id": 376,
+         "how": "Evolve Metang at Lv 45\nShaking Grass - Giant Chasm Plains (5% Lv 55)"
+        },
+        {
+         "id": 399,
+         "how": "Breed Bibarel"
+        },
+        {
+         "id": 400,
+         "how": "Village Bridge (25% Lv 47-49)\nDark Grass - Village Bridge (25% Lv 57-59)"
+        },
+        {
+         "id": 401,
+         "how": "Breed Kricketune"
+        },
+        {
+         "id": 402,
+         "how": "Dark Grass - Dreamyard (10% Lv 48-50)\nDreamyard Basement (35% Lv 47-50)"
+        },
+        {
+         "id": 408,
+         "how": "Nacrene City - Revive a Skull Fossil (Lv 25)",
+         "note": "Fosill is a potential daily gift from a man in Twist Mountain"
+        },
+        {
+         "id": 409,
+         "how": "Evolve Cranidos at Lv 30"
+        },
+        {
+         "id": 410,
+         "how": "Nacrene City - Revive an Armor Fossil (Lv 25)",
+         "note": "Fosill is a potential daily gift from a man in Twist Mountain"
+        },
+        {
+         "id": 411,
+         "how": "Evolve Shieldon at Lv 30"
+        },
+        {
+         "id": 415,
+         "how": "Breed Vespiquen\nRoute 12 (20% Lv 47)\nDark Grass - Route 12 (20% Lv 57)"
+        },
+        {
+         "id": 416,
+         "how": "Evolve a female Combee at Lv 21\nShaking Grass - Route 12 (5% Lv 50)"
+        },
+        {
+         "id": 418,
+         "how": "Surf - Route 11, Route 14 (30% Lv 25-55)\nSurf Rippling Spots - Route 11, Route 14 (60% Lv 25-60)"
+        },
+        {
+         "id": 419,
+         "how": "Evolve Buizel at Lv 26\nSurf Rippling Spots - Route 11, Route 14 (10% Lv 35-70)"
+        },
+        {
+         "id": 420,
+         "how": "Breed Cherrim"
+        },
+        {
+         "id": 421,
+         "how": "Route 12 (10% Lv 48)\nDark Grass - Route 12 (10% Lv 58)"
+        },
+        {
+         "id": 425,
+         "how": "Breed Drifblim"
+        },
+        {
+         "id": 426,
+         "how": "Route 13, Giant Chasm Exterior, Route 14 (10% Lv 49)\nDark Grass - Route 13, Giant Chasm Exterior, Route 14 (10% Lv 59)"
+        },
+        {
+         "id": 436,
+         "how": "Breed Bronzong"
+        },
+        {
+         "id": 437,
+         "how": "Abundant Shrine (10% Lv 48-50)\nDark Grass - Abundant Shrine (10% Lv 58-60)"
+        },
+        {
+         "id": 447,
+         "how": "Challenger's Cave B1F, B2F (5% Lv 49-50)"
+        },
+        {
+         "id": 448,
+         "how": "Evolve Riolu with high happiness/friendship (220+) during the day"
+        },
+        {
+         "id": 449,
+         "how": "Swarm - Route 4 (40% Lv 15-55)"
+        },
+        {
+         "id": 450,
+         "how": "Evolve Hippopotas at Lv 34"
+        },
+        {
+         "id": 453,
+         "how": "Swarm - Route 8 (40% Lv 15-55)"
+        },
+        {
+         "id": 454,
+         "how": "Evolve Croagunk at Lv 37"
+        },
+        {
+         "id": 456,
+         "how": "Breed Lumineon\nFish - Route 17, P2 Laboratory (65% Lv 35-55)\nFish - Route 18 (64% Lv 35-55)"
+        },
+        {
+         "id": 457,
+         "how": "Evolve Finneon at Lv 31\nFish Rippling Spots - Route 17, Route 18, P2 Laboratory (5% Lv 35-70)"
+        },
+        {
+         "id": 479,
+         "how": "Route 15 - Trade for Ditto (Lv 60)"
+        },
+        {
+         "id": 646,
+         "how": "Giant Chasm Inner Cave (Static Encounter Lv 75)"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

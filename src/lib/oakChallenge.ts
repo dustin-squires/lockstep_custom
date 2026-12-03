@@ -1,157 +1,145 @@
-// The Professor Oak Challenge (prototype): before each badge the game forces
-// on you, catch and evolve every Pokémon you can reach. Pure and client-safe
-// (tested in oakChallenge.test.ts); the sections come from a pack's
-// optional oak.json, the species from its encounters and the evolution table.
-//
-// A section lists the places it opens, the encounter methods it unlocks (a
-// fishing rod, Surf) and the evolution items it makes available. Places
-// accumulate: a route from an earlier section offers its surf encounters once
-// a later section unlocks Surf. In-game trades count once the place is open
-// and the wanted species is already obtainable. Trade evolutions never count
-// (the challenge allows no trades with other games), and nothing beyond the
-// section's dex limit does (FireRed: the Kanto dex until the National Dex).
-import type { EvolutionEntry, EvolutionMethod } from "@/lib/data";
+// The Professor Oak Challenge: before each badge the game forces on you,
+// catch and evolve every Pokémon you can reach. The lists are Mewlax's
+// (r/ProfessorOak), imported verbatim from their spreadsheets into
+// data/games/<pack>/oak.json by scripts/import-oak-sheets.py and used with
+// their permission on the condition of credit (THIRD_PARTY_NOTICES.md).
+// Pure and client-safe; tested in oakChallenge.test.ts.
 
-export type OakTrade = { routeId: number; gives: number; wants: number };
+export type OakEntry = {
+  id: number;
+  // Where and how to get it, one line per way, in Mewlax's English
+  how: string;
+  note?: string;
+};
 
-export type OakSectionDef = {
+export type OakGroup = {
+  // all: every species counts. optional: listed, never required (no regional
+  // dex entry, or required only after the National Dex). choice: the player
+  // picks `pick` of the options (a starter line, an Eevee evolution).
+  kind: "all" | "optional" | "choice";
+  label?: string;
+  species: OakEntry[];
+  // choice only: each option is one species or one evolution line
+  options?: number[][];
+  pick?: number;
+  // choice only: a "Remaining ..." group lists every option again, the ones
+  // picked before included, and is complete only with `need` of them
+  need?: number;
+  // choice only: an optional choice (Sword/Shield's Alolan starters)
+  optional?: boolean;
+};
+
+export type OakSectionData = {
+  title: string;
+  notes?: string[];
+  // A section the sheet does not count (Diamond/Pearl's GBA insertion)
+  bonus?: boolean;
+  groups: OakGroup[];
+};
+
+export type OakEdition = {
   key: string;
-  // The fights that end the section (several when the badges after it can
-  // come in any order without opening anything new)
-  capIds: number[];
-  routes: number[];
-  methods?: string[];
-  items?: string[];
-  dexLimit?: number;
-  breeding?: boolean;
+  name: string;
+  // Mewlax's written guide for the game, and the spreadsheet the list is from
+  guide: string;
+  sheet: string;
+  sections: OakSectionData[];
 };
 
 export type OakPlan = {
-  dexLimit: number;
-  // Whether the game has a clock (no clock: no evolution bound to day or night)
-  clock?: boolean;
-  sections: OakSectionDef[];
-  trades?: OakTrade[];
-  // Encounters the game data lists but a player cannot meet (event-only)
-  exclude?: { routeId: number; pokemonIds: number[] }[];
+  source: string;
+  // The page Mewlax asked to be credited with (their master guides post)
+  credit: string;
+  editions: OakEdition[];
 };
 
-export type OakEncounter = { method: string; pokemonId: number };
+export type OakProgress = { have: number; total: number };
 
-export type OakSource =
-  | { kind: "catch"; routeId: number; method: string }
-  | { kind: "trade"; routeId: number; wants: number }
-  | { kind: "evolve"; from: number; method: EvolutionMethod | null }
-  | { kind: "breed"; from: number };
-
-export type OakSpecies = { id: number; sources: OakSource[] };
-
-export type OakSection = {
-  key: string;
-  capIds: number[];
-  // Species that become obtainable in this section, in dex order
-  added: OakSpecies[];
-  // Everything obtainable by the end of the section
-  total: number;
-};
-
-// Which evolutions a player can perform on their own
-function canEvolve(method: EvolutionMethod | null | undefined, items: Set<string>, clock: boolean): boolean {
-  if (!method) return false;
-  switch (method.kind) {
-    case "level":
-    case "levelParty":
-    case "beauty":
-      return true;
-    case "levelMove":
-    case "happiness":
-      return clock || !method.time;
-    case "item":
-      return items.has(method.item);
-    default:
-      return false;
-  }
+// The run's edition, or the pack's first when the stored key is unknown
+export function oakEditionOf(plan: OakPlan, key: string | null): OakEdition | null {
+  if (!key) return null;
+  return plan.editions.find((e) => e.key === key) ?? plan.editions[0] ?? null;
 }
 
-function chainRoot(id: number, byId: Map<number, EvolutionEntry>): number {
-  let current = id;
-  for (let guard = 0; guard < 5; guard++) {
-    const from = byId.get(current)?.evolvesFrom;
-    if (from === null || from === undefined) break;
-    current = from;
-  }
-  return current;
+export function oakSpeciesIds(edition: OakEdition): Set<number> {
+  const ids = new Set<number>();
+  for (const section of edition.sections) for (const group of section.groups) for (const e of group.species) ids.add(e.id);
+  return ids;
 }
 
-export function computeOakSections(
-  plan: OakPlan,
-  encounters: Record<string, OakEncounter[]>,
-  evolutions: EvolutionEntry[],
-): OakSection[] {
-  const byId = new Map(evolutions.map((entry) => [entry.id, entry]));
-  const excluded = new Set((plan.exclude ?? []).flatMap((x) => x.pokemonIds.map((id) => `${x.routeId}:${id}`)));
-  const clock = plan.clock ?? true;
-  const sources = new Map<number, OakSource[]>();
-  const openRoutes: number[] = [];
-  const methods = new Set<string>();
-  const items = new Set<string>();
-  let dexLimit = plan.dexLimit;
-  let breeding = false;
-  const out: OakSection[] = [];
+function isOptional(group: OakGroup, section: OakSectionData): boolean {
+  return Boolean(section.bonus) || group.kind === "optional" || Boolean(group.optional);
+}
 
-  for (const section of plan.sections) {
-    openRoutes.push(...section.routes);
-    section.methods?.forEach((m) => methods.add(m));
-    section.items?.forEach((i) => items.add(i));
-    if (section.dexLimit) dexLimit = section.dexLimit;
-    if (section.breeding) breeding = true;
-    const before = new Set(sources.keys());
-    const open = new Set(openRoutes);
-    const add = (id: number, source: OakSource): boolean => {
-      if (id > dexLimit) return false;
-      const list = sources.get(id);
-      if (list) {
-        // Keep every place, but only the first way of any other kind
-        if (source.kind === "catch" && !list.some((s) => s.kind === "catch" && s.routeId === source.routeId)) list.push(source);
-        return false;
-      }
-      sources.set(id, [source]);
-      return true;
-    };
+// What a group counts towards its section: every species, or for a choice
+// the `pick` largest options. An owned option of a "Remaining" group is first
+// put down to the picks made before (need - pick of them).
+export function oakGroupProgress(group: OakGroup, owned: ReadonlySet<number>): OakProgress {
+  if (group.kind !== "choice" || !group.options?.length) {
+    return { have: group.species.filter((e) => owned.has(e.id)).length, total: group.species.length };
+  }
+  const pick = group.pick ?? 1;
+  const earlier = Math.max(0, (group.need ?? pick) - pick);
+  const total = [...group.options]
+    .map((o) => o.length)
+    .sort((a, b) => b - a)
+    .slice(0, pick)
+    .reduce((sum, n) => sum + n, 0);
+  const counted = group.options
+    .map((o) => ({ size: o.length, have: o.filter((id) => owned.has(id)).length }))
+    .sort((a, b) => b.have / b.size - a.have / a.size || b.have - a.have)
+    .slice(earlier, earlier + pick)
+    .reduce((sum, o) => sum + o.have, 0);
+  return { have: Math.min(counted, total), total };
+}
 
-    for (const routeId of openRoutes) {
-      for (const e of encounters[String(routeId)] ?? []) {
-        if (methods.has(e.method) && !excluded.has(`${routeId}:${e.pokemonId}`)) add(e.pokemonId, { kind: "catch", routeId, method: e.method });
-      }
-    }
-    // Trades, evolutions and breeding feed each other: repeat until nothing new
-    for (let changed = true; changed; ) {
-      changed = false;
-      for (const trade of plan.trades ?? []) {
-        if (open.has(trade.routeId) && sources.has(trade.wants) && add(trade.gives, { kind: "trade", routeId: trade.routeId, wants: trade.wants })) changed = true;
-      }
-      for (const id of [...sources.keys()]) {
-        for (const to of byId.get(id)?.evolvesTo ?? []) {
-          const method = byId.get(to)?.method ?? null;
-          if (canEvolve(method, items, clock) && add(to, { kind: "evolve", from: id, method })) changed = true;
-        }
-        if (breeding) {
-          const root = chainRoot(id, byId);
-          if (root !== id && add(root, { kind: "breed", from: id })) changed = true;
-        }
-      }
-    }
+// A section's required and optional counts (a bonus section is all optional)
+export function oakSectionProgress(
+  section: OakSectionData,
+  owned: ReadonlySet<number>,
+): { required: OakProgress; optional: OakProgress } {
+  const required = { have: 0, total: 0 };
+  const optional = { have: 0, total: 0 };
+  for (const group of section.groups) {
+    const p = oakGroupProgress(group, owned);
+    const into = isOptional(group, section) ? optional : required;
+    into.have += p.have;
+    into.total += p.total;
+  }
+  return { required, optional };
+}
 
-    const added = [...sources.entries()]
-      .filter(([id]) => !before.has(id))
-      .map(([id, list]) => ({ id, sources: list }))
-      .sort((a, b) => a.id - b.id);
-    out.push({ key: section.key, capIds: section.capIds, added, total: sources.size });
+export function oakEditionProgress(edition: OakEdition, owned: ReadonlySet<number>): OakProgress {
+  const out = { have: 0, total: 0 };
+  for (const section of edition.sections) {
+    const { required } = oakSectionProgress(section, owned);
+    out.have += required.have;
+    out.total += required.total;
   }
   return out;
 }
 
-// Every route of the pack the plan places, for the pack check
-export function oakPlannedRoutes(plan: OakPlan): Set<number> {
-  return new Set(plan.sections.flatMap((section) => section.routes));
+// A choice group with an option complete needs nothing more from the others
+// (they show as "not needed" rather than missing)
+export function oakChoiceSettled(group: OakGroup, owned: ReadonlySet<number>): boolean {
+  if (group.kind !== "choice") return false;
+  const p = oakGroupProgress(group, owned);
+  return p.have >= p.total;
+}
+
+// The species a player has from the run itself: every catch and every form
+// it evolved through on the way to its current one
+export function ownedFromCatches(
+  catches: { pokemonId: number; currentPokemonId: number | null }[],
+  evolutionPath: (from: number, to: number) => number[],
+): Set<number> {
+  const owned = new Set<number>();
+  for (const c of catches) {
+    owned.add(c.pokemonId);
+    if (c.currentPokemonId && c.currentPokemonId !== c.pokemonId) {
+      for (const id of evolutionPath(c.pokemonId, c.currentPokemonId)) owned.add(id);
+      owned.add(c.currentPokemonId);
+    }
+  }
+  return owned;
 }

@@ -1,0 +1,1970 @@
+{
+ "source": "Mewlax's Professor Oak Challenge lists",
+ "credit": "https://www.reddit.com/r/ProfessorOak/comments/bj6yeh/professor_oak_challenge_guides/",
+ "editions": [
+  {
+   "key": "platinum",
+   "name": "Platinum",
+   "guide": "https://docs.google.com/document/d/1rYii00OuCG3Ys0toeu7y7Gugic0EniQzK03zFXzN5fM",
+   "sheet": "https://docs.google.com/spreadsheets/d/1IkSnZacXMXKAxvE5ll1MbRh-rkXQEhFLVdMoLQn2_mo",
+   "sections": [
+    {
+     "title": "Pre Badge 1 from Oreburgh Gym",
+     "groups": [
+      {
+       "kind": "choice",
+       "label": "Pick One Starter",
+       "species": [
+        {
+         "id": 387,
+         "how": "Route 201 (Starter, Lv 5)"
+        },
+        {
+         "id": 388,
+         "how": "Evolve Turtwig at Lv 18"
+        },
+        {
+         "id": 389,
+         "how": "Evolve Grotle at Lv 32"
+        },
+        {
+         "id": 390,
+         "how": "Route 201 (Starter, Lv 5)"
+        },
+        {
+         "id": 391,
+         "how": "Evolve Chimchar at Lv 14"
+        },
+        {
+         "id": 392,
+         "how": "Evolve Monferno at Lv 36"
+        },
+        {
+         "id": 393,
+         "how": "Route 201 (Starter, Lv 5)"
+        },
+        {
+         "id": 394,
+         "how": "Evolve Piplup at Lv 16"
+        },
+        {
+         "id": 395,
+         "how": "Evolve Prinplup at Lv 36"
+        }
+       ],
+       "options": [
+        [
+         387,
+         388,
+         389
+        ],
+        [
+         390,
+         391,
+         392
+        ],
+        [
+         393,
+         394,
+         395
+        ]
+       ],
+       "pick": 1
+      },
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 396,
+         "how": "Route 201 (50% Lv2-3 Morning/Day)\nRoute 201 (40% Lv 2-3 Night)\nLake Verity (50% Lv 2-4 Morning/Day)\nLake Verity (40% Lv 2-4 Night)\nRoute 202 (20% Lv 2-4 Night/Morning)\nRoute 202 (30% Lv 2-4 Day)\nRoute 204 (25% Lv 4-6)\nRoute 203 (35% Lv 4-7 Morning/Day)\nRoute 203 (25% Lv 4-7 Night)"
+        },
+        {
+         "id": 397,
+         "how": "Evolve Starly at Lv 14"
+        },
+        {
+         "id": 398,
+         "how": "Evolve Staravia at Lv 34"
+        },
+        {
+         "id": 399,
+         "how": "Route 201 (40% Lv 2-4 Morning)\nRoute 201 (50% Lv 2-4 Day/Night)\nLake Verity (50% Lv 2-4 Morning/Day)\nLake Verity (60% Lv 2-4 Night)\nRoute 202 (40% Lv 2-3 Morning)\nRoute 202 (50% Lv 2-3 Day/Night)\nRoute 204 (25% LV 4-6)\nRoute 203 (15% Lv 5-7 Night/Morning)\nRoute 203 (25% Lv 4-7)"
+        },
+        {
+         "id": 400,
+         "how": "Evolve Bidoof at Lv 15"
+        },
+        {
+         "id": 401,
+         "how": "Route 201 (10% Lv 3 Night/Morning)\nRoute 202 (10% Lv 3 Morning)\nRoute 202 (10% Lv 4 Night)\nRoute 204 (10% Lv 3 Morning)\nRoute 204 (10% Lv 4 Night)\nRoute 203 (10% Lv 4 Morning)\nRoute 203 (10% Lv 5 Night)\nRoute 207 (10% Lv 5 Morning)\nRoute 207 (10% Lv 6 Night)"
+        },
+        {
+         "id": 402,
+         "how": "Evolve Kricketot at Lv 10"
+        },
+        {
+         "id": 403,
+         "how": "Route 202 (30% Lv 3-4 Morning)\nRoute 202 (20% Lv 3-4 Day/Night)\nRoute 204 (15% Lv 4-5)\nRoute 203 (25% Lv 4-5)"
+        },
+        {
+         "id": 404,
+         "how": "Evolve Shinx at Lv 15"
+        },
+        {
+         "id": 405,
+         "how": "Evolve Luxio at Lv 30"
+        },
+        {
+         "id": 63,
+         "how": "Route 203 (15% Lv 4-5)\nOreburgh City - Trade for Machop (Same level as your pokemon)"
+        },
+        {
+         "id": 64,
+         "how": "Evolve Abra at Lv 16"
+        },
+        {
+         "id": 129,
+         "how": "Fish with Old Rod - Any body of water (100% Lv 3-15)",
+         "note": "Old Rod obtained at the western Jubilife Gate"
+        },
+        {
+         "id": 130,
+         "how": "Evolve Magikarp at Lv 20"
+        },
+        {
+         "id": 406,
+         "how": "Route 204 (15% Lv 4-5 Night/Morning)\nRoute 204 (25% Lv 3-5 Day)"
+        },
+        {
+         "id": 315,
+         "how": "Evolve Budew with high happiness/friendship (220+) during the day"
+        },
+        {
+         "id": 41,
+         "how": "Route 204 (10% Lv 3 Night)\nRavaged Path (65% Lv 3-6)\nRoute 203 (10% Lv 4 Night)\nOreburgh Gate (50% Lv 5-8)\nRoute 207 (10% Lv 5 Night)\nOreburgh Mine 1F (25% Lv 5-7)\nOreburgh Mine B1F (25% Lv 6-8)"
+        },
+        {
+         "id": 42,
+         "how": "Evolve Zubat at Lv 22"
+        },
+        {
+         "id": 169,
+         "how": "Evolve Golbat with high happiness/friendship (220+)"
+        },
+        {
+         "id": 74,
+         "how": "Oreburgh Gate (15% Lv 5-7)\nRoute 207 (30% Lv 5-7 Night/Morning)\nRoute 207 (30% Lv 5-7 Day)\nOreburgh Mine 1F (65% Lv 5-8)\nOreburgh Mine B1F (65% Lv 6-9)"
+        },
+        {
+         "id": 75,
+         "how": "Evolve Geodude at Lv 25"
+        },
+        {
+         "id": 95,
+         "how": "Oreburgh Mine 1F (10% Lv 6-9)\nOreburgh Mine B1F (10% Lv 7-9)"
+        },
+        {
+         "id": 66,
+         "how": "Route 207 (35% Lv 6-8 Night/Morning)\nRoute 207 (45% Lv 5-8 Day)"
+        },
+        {
+         "id": 67,
+         "how": "Evolve Machop at Lv 28"
+        },
+        {
+         "id": 54,
+         "how": "Ravaged Path (35% Lv 4-6)\nOreburgh Gate (35% Lv 5-7)"
+        },
+        {
+         "id": 55,
+         "how": "Evolve Psyduck at Lv 33"
+        },
+        {
+         "id": 265,
+         "how": "Route 204 (10% Lv 4 Morning/Day)"
+        },
+        {
+         "id": 266,
+         "how": "Evolve Wurmple at Lv 7",
+         "note": "Random evolution into either Silcoon or Cascoon"
+        },
+        {
+         "id": 267,
+         "how": "Evolve Silcoon at Lv 10"
+        },
+        {
+         "id": 268,
+         "how": "Evolve Wurmple at Lv 7",
+         "note": "Random evolution into either Silcoon or Cascoon"
+        },
+        {
+         "id": 269,
+         "how": "Evolve Cascoon at Lv 10"
+        },
+        {
+         "id": 77,
+         "how": "Route 207 (25% Lv 5-7 Morning/Day)\nRoute 207 (15% Lv 5-7 Night)"
+        },
+        {
+         "id": 78,
+         "how": "Evolve Ponyta at Lv 40"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 2 from Eterna Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 407,
+         "how": "Evolve Roselia with a Shiny Stone",
+         "note": "Stone available through the Pickup ability (Aipom, Pachirisu, Munchlax) from Lv 41+"
+        },
+        {
+         "id": 412,
+         "how": "Honey Trees (15% Lv 5-15)"
+        },
+        {
+         "id": 413,
+         "how": "Evolve a female Burmy at Lv 20"
+        },
+        {
+         "id": 414,
+         "how": "Evolve a male Burmy at Lv 20"
+        },
+        {
+         "id": 415,
+         "how": "Honey Trees (20% Lv 5-15)"
+        },
+        {
+         "id": 416,
+         "how": "Evolve a female Combee at Lv 21"
+        },
+        {
+         "id": 417,
+         "how": "Route 205 South (10% Lv 9-11)\nValley Windworks (10% Lv 9-11)"
+        },
+        {
+         "id": 418,
+         "how": "Route 205 South (15% Lv 10-11)\nValley Windworks (25% Lv 9-11)",
+         "note": "Catch a spare for a trade"
+        },
+        {
+         "id": 419,
+         "how": "Evolve Buizel at Lv 26"
+        },
+        {
+         "id": 420,
+         "how": "Honey Trees (15% Lv 5-15)"
+        },
+        {
+         "id": 421,
+         "how": "Evolve Cherubi at Lv 25"
+        },
+        {
+         "id": 422,
+         "how": "Route 205 South (65% Lv 9-12)\nValley Windworks (45% Lv 9-12)"
+        },
+        {
+         "id": 423,
+         "how": "Evolve Shellos at Lv 30"
+        },
+        {
+         "id": 214,
+         "how": "Honey Trees (5% Lv 5-15)"
+        },
+        {
+         "id": 190,
+         "how": "Honey Trees (15% Lv 5-15)"
+        },
+        {
+         "id": 424,
+         "how": "Evolve Aipom by level up knowing Double Hit",
+         "note": "Learns the move at Lv 32"
+        },
+        {
+         "id": 425,
+         "how": "Valley Windworks (Static Encounter Lv 15)",
+         "note": "Only on Friday after clearing out Team Galactic"
+        },
+        {
+         "id": 426,
+         "how": "Evolve Drifloon at Lv 28"
+        },
+        {
+         "id": 427,
+         "how": "Eterna Forest (24% Lv 11-13)"
+        },
+        {
+         "id": 428,
+         "how": "Evolve Buneary with high happiness/friendship (220+)"
+        },
+        {
+         "id": 92,
+         "how": "Eterna Forest (4% Lv 13)"
+        },
+        {
+         "id": 93,
+         "how": "Evolve Gastly at Lv 25"
+        },
+        {
+         "id": 433,
+         "how": "Route 211 (15% Lv 14-16)\nMt Coronet (10% Lv 13-15)"
+        },
+        {
+         "id": 358,
+         "how": "Evolve Chingling with high happiness/friendship (220+) at night"
+        },
+        {
+         "id": 307,
+         "how": "Route 211 (40% Lv 13-15 Morning/Day)\nRoute 211 (20% Lv 13 Night)\nMt Coronet (20% Lv 14-16 Morning/Day)\nMt Coronet (10% Lv 16 Night)"
+        },
+        {
+         "id": 308,
+         "how": "Evolve Meditite at Lv 37"
+        },
+        {
+         "id": 436,
+         "how": "Route 211 (10% Lv 16)\nMt Coronet (20% Lv 14)"
+        },
+        {
+         "id": 437,
+         "how": "Evolve Bronzor at Lv 33"
+        },
+        {
+         "id": 173,
+         "how": "Mt Coronet (10% Lv 13 Night/Morning)"
+        },
+        {
+         "id": 35,
+         "how": "Evolve Cleffa with high happiness/friendship (220+)"
+        },
+        {
+         "id": 36,
+         "how": "Evolve Clefairy with a Moon Stone",
+         "note": "Moon Stones are found as a 5% held item by Cleffa or from mining in the Sinnoh Underground"
+        },
+        {
+         "id": 441,
+         "how": "Eterna City - Trade for Buizel (same level as your pokemon)"
+        },
+        {
+         "id": 163,
+         "how": "Route 205 North (10% Lv 12 Night)\nRoute 211 (10% Lv 15 Night)"
+        },
+        {
+         "id": 164,
+         "how": "Evolve Hoothoot at Lv 20"
+        },
+        {
+         "id": 446,
+         "how": "Honey Trees (1% Lv 5-15)",
+         "note": "Only on specific trees. Tree calculator recommended!"
+        },
+        {
+         "id": 143,
+         "how": "Evolve Munchlax with high happiness/friendship (220+)"
+        },
+        {
+         "id": 299,
+         "how": "Mt Coronet (5% Lv 14)"
+        },
+        {
+         "id": 476,
+         "how": "Evolve Nosepass by level up in Mt Coronet"
+        }
+       ]
+      },
+      {
+       "kind": "choice",
+       "label": "One Fossil Line - Based on your Trainer ID",
+       "species": [
+        {
+         "id": 408,
+         "how": "Revive from Skull Fossil (Lv 20)",
+         "note": "Fossil potentially found in Sinnoh Underground via mining (trainer ID is odd)"
+        },
+        {
+         "id": 409,
+         "how": "Evolve Cranidos at Lv 30"
+        },
+        {
+         "id": 410,
+         "how": "Revive from Shield Fossil (Lv 20)",
+         "note": "Fossil potentially found in Sinnoh Underground via mining (trainer ID is even)"
+        },
+        {
+         "id": 411,
+         "how": "Evolve Shieldon at Lv 30"
+        }
+       ],
+       "options": [
+        [
+         408,
+         409
+        ],
+        [
+         410,
+         411
+        ]
+       ],
+       "pick": 1
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 3 from Hearthome Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 443,
+         "how": "Wayward Cave B1F (20% Lv 17-20)",
+         "note": "B1F is accessed through the secret cave entrance hidden under the bridge"
+        },
+        {
+         "id": 444,
+         "how": "Evolve Gible at Lv 24"
+        },
+        {
+         "id": 445,
+         "how": "Evolve Gabite at Lv 48"
+        },
+        {
+         "id": 479,
+         "how": "Old Chateau 2F (Static encounter Lv 20)",
+         "note": "Inspect the TV at night"
+        },
+        {
+         "id": 207,
+         "how": "Route 206 (20% Lv 16-18 Morning/Day)\nRoute 206 (10% Lv 16 Night)"
+        },
+        {
+         "id": 280,
+         "how": "Route 208 (15% Lv 17-18)"
+        },
+        {
+         "id": 281,
+         "how": "Evolve Ralts at Lv 20"
+        },
+        {
+         "id": 282,
+         "how": "Evolve Kirlia at Lv 30"
+        },
+        {
+         "id": 475,
+         "how": "Evolve a male Kirlia with a Dawn Stone",
+         "note": "Dawn Stone available through the Pickup ability Lv 51+"
+        },
+        {
+         "id": 133,
+         "how": "Hearthome City - Gift from Bebe (Lv 20)",
+         "note": "You MUST save before receiving the gift and soft reset until you get a female!"
+        },
+        {
+         "id": 175,
+         "how": "Eterna City - Hatch from egg (Lv 1)",
+         "note": "From Cynthia after the Eterna Galactic Building events"
+        },
+        {
+         "id": 176,
+         "how": "Evolve Togepi with high happiness/friendship (220+)"
+        },
+        {
+         "id": 468,
+         "how": "Evolve Togetic with a Shiny Stone"
+        }
+       ]
+      },
+      {
+       "kind": "choice",
+       "label": "Pick One Eevee Evolution",
+       "species": [
+        {
+         "id": 134,
+         "how": "Evolve Eevee with a Water Stone"
+        },
+        {
+         "id": 135,
+         "how": "Evolve Eevee with a Thunder Stone"
+        },
+        {
+         "id": 136,
+         "how": "Evolve Eevee with a Fire Stone"
+        },
+        {
+         "id": 196,
+         "how": "Evolve Eevee with high happiness/friendship (220+) during the day"
+        },
+        {
+         "id": 197,
+         "how": "Evolve Eevee with high happiness/friendship (220+) during the night"
+        },
+        {
+         "id": 470,
+         "how": "Evolve Eevee by level up in Eterna Forest"
+        }
+       ],
+       "options": [
+        [
+         134
+        ],
+        [
+         135
+        ],
+        [
+         136
+        ],
+        [
+         196
+        ],
+        [
+         197
+        ],
+        [
+         470
+        ]
+       ],
+       "pick": 1
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 4 & 5 from Veilstone Gym and Pastoria Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 118,
+         "how": "Breed Seaking (Lv 1)\nFish with Good Rod - Lake Verity (40% Lv 15-20)\nFish with Good Rod - Route 204, Route 203, Route 208, Route 209, Route 214, Route 209, Route 212 North (35% Lv 10-25)",
+         "note": "Good Rod on Route 209"
+        },
+        {
+         "id": 119,
+         "how": "Evolve Goldeen at Lv 33\nFish with Good Rod - Lake Verity (5% Lv 25-35)",
+         "note": "Good Rod on Route 209"
+        },
+        {
+         "id": 339,
+         "how": "Fish with Good Rod - Oreburgh Gate B1F, Route 205 North, Eterna City, Mt Coronet (35% Lv 10-25)\nFish with Good Rod - Great Marsh (35% Lv 10-25)\nFish with Good Rod - Route 212 South (45% Lv 10-25)",
+         "note": "Good Rod on Route 209"
+        },
+        {
+         "id": 340,
+         "how": "Evolve Barboach at Lv 30"
+        },
+        {
+         "id": 113,
+         "how": "Route 209 (5% Lv 17-19)\nRoute 210 (5% Lv 19-21)"
+        },
+        {
+         "id": 242,
+         "how": "Evolve Chansey with high happiness/friendship (220+)"
+        },
+        {
+         "id": 172,
+         "how": "Breed Pikachu/Raichu\nTrophy Garden (30% Lv 21-22)"
+        },
+        {
+         "id": 25,
+         "how": "Evolve Pichu with high happiness/friendship (220+)\nTrophy Garden (10% Lv 22-24)"
+        },
+        {
+         "id": 26,
+         "how": "Evolve Pikachu with a Thunder Stone",
+         "note": "Evolution stone availabe from mining in the Sinnoh Underground"
+        },
+        {
+         "id": 201,
+         "how": "Solaceon Ruins (100% Lv 20-30)"
+        },
+        {
+         "id": 194,
+         "how": "Breed Quagsire\nGreat Marsh (20-25% Lv 26-30)"
+        },
+        {
+         "id": 195,
+         "how": "Evolve Wooper at Lv 20\nGreat Marsh (10% Lv 28-30)\nRoute 212 South (30% Lv 24-26)"
+        },
+        {
+         "id": 278,
+         "how": "Route 213 (20% Lv 24-26)"
+        },
+        {
+         "id": 279,
+         "how": "Evolve Wingull at Lv 25"
+        },
+        {
+         "id": 203,
+         "how": "Valor Lakefront (25% Lv 26-28)"
+        },
+        {
+         "id": 449,
+         "how": "Ruin Maniac's Cave (5% Lv 22-25)",
+         "note": "Encounter rate increases with more Unown forms caught"
+        },
+        {
+         "id": 450,
+         "how": "Evolve Hippopotas at Lv 34"
+        },
+        {
+         "id": 183,
+         "how": "Route 215 (25% Lv 20-22 Morning/Day)\nRoute 215 (45% Lv 20-22 Night)\nRoute 212 North (25% Lv 21-23 Morning/Day)\nRoute 212 North (45% Lv 21-23)",
+         "note": "Catch a female for breeding"
+        },
+        {
+         "id": 184,
+         "how": "Evolve Marill at Lv 18"
+        },
+        {
+         "id": 451,
+         "how": "Breed Drapion\nGreat Marsh (10% Lv 27-30)",
+         "note": "Only available as a \"binoculars pokemon\" - Each day, each of the 6 areas rolls a 1/8 chance that this pokemon is chosen as the daily binoculars pokemon"
+        },
+        {
+         "id": 452,
+         "how": "Evolve Skorupi at Lv 40\nGreat Marsh (10% Lv 27-30)",
+         "note": "Only available as a \"binoculars pokemon\" - Each day, each of the 6 areas rolls a 1/8 chance that this pokemon is chosen as the daily binoculars pokemon"
+        },
+        {
+         "id": 453,
+         "how": "Breed Toxicroak\nGreat Marsh (10% Lv 27-30)\nRoute 212 South (10% Lv 24-25)",
+         "note": "Only available as a \"binoculars pokemon\" - Each day, each of the 6 areas rolls a 1/8 chance that this pokemon is chosen as the daily binoculars pokemon"
+        },
+        {
+         "id": 454,
+         "how": "Evolve Croagunk at Lv 37\nGreat Marsh (10% Lv 27-30)",
+         "note": "Only available as a \"binoculars pokemon\" - Each day, each of the 6 areas rolls a 1/8 chance that this pokemon is chosen as the daily binoculars pokemon"
+        },
+        {
+         "id": 455,
+         "how": "Great Marsh (10% Lv 27-30)",
+         "note": "Only available as a \"binoculars pokemon\" - Each day, each of the 6 areas rolls a 1/8 chance that this pokemon is chosen as the daily binoculars pokemon"
+        },
+        {
+         "id": 223,
+         "how": "Fish with Good Rod - Route 213, Pastoria City, Route 212 South (35% Lv 10-25)",
+         "note": "Good Rod on Route 209"
+        },
+        {
+         "id": 224,
+         "how": "Evolve Remoraid at Lv 25"
+        },
+        {
+         "id": 456,
+         "how": "Breed Lumineon (Lv1)\nFish with Good Rod - Route 219 (40% Lv 15-20)\nFish with Good Rod - Route 218, Route 205 South, Valley Windworks (35% Lv 10-25)",
+         "note": "Good Rod on Route 209"
+        },
+        {
+         "id": 457,
+         "how": "Evolve Finneon at Lv 31\nFish with Good Rod - Route 219 (5% Lv 25-35)",
+         "note": "Good Rod on Route 209"
+        },
+        {
+         "id": 472,
+         "how": "Evolve Gligar by level up at night whilst holding a Razor Fang",
+         "note": "Item found on Route 214 (invisible item in fenced off square patch of grass)"
+        },
+        {
+         "id": 108,
+         "how": "Route 215 (10% Lv 20)"
+        },
+        {
+         "id": 463,
+         "how": "Evolve Lickitung by level up whilst knowing Rollout",
+         "note": "Learns the move at Lv 33"
+        },
+        {
+         "id": 228,
+         "how": "Route 214 (15% Lv 23-24 Night/Morning)\nRoute 214 (25% Lv 23-24 Day)\nValor Lakefront (10% Lv 28)"
+        },
+        {
+         "id": 229,
+         "how": "Evolve Houndour at Lv 24"
+        },
+        {
+         "id": 114,
+         "how": "Great Marsh (5-25% Lv 27-31)"
+        },
+        {
+         "id": 465,
+         "how": "Evolve Tangela by level up whilst knowing Ancient Power",
+         "note": "Learns the move at Lv 33"
+        },
+        {
+         "id": 193,
+         "how": "Great Marsh (5-25% Lv 26-31)"
+        },
+        {
+         "id": 469,
+         "how": "Evolve Yanma by level up whilst knowing Ancient Power",
+         "note": "Learns the move at Lv 33"
+        },
+        {
+         "id": 357,
+         "how": "Great Marsh Area 1&2 (20% Lv 28-30 Morning/Day)"
+        },
+        {
+         "id": 111,
+         "how": "Route 214 (30% Lv 21-24 Night/Morning)\nRoute 214 (20% Lv 21-24 Day)"
+        },
+        {
+         "id": 112,
+         "how": "Evolve Rhyhorn at Lv 42"
+        },
+        {
+         "id": 355,
+         "how": "Route 209 (10% Lv 17 Night)\nLost Tower (20% Lv 17-21 Night - Level increases each floor)"
+        },
+        {
+         "id": 356,
+         "how": "Evolve Duskull at Lv 37"
+        },
+        {
+         "id": 137,
+         "how": "Veilstone City Gift (Lv 25)",
+         "note": "From house behind the pokemon center"
+        },
+        {
+         "id": 123,
+         "how": "Route 210 (15% Lv 19-21 Morning)\nRoute 210 (5% Lv 19 Day)\nRoute 210 (10% Lv 19 Night)\nRoute 215 (15% Lv 20-22 Morning)\nRoute 215 (5% Lv 20 Day/Night)"
+        }
+       ]
+      },
+      {
+       "kind": "choice",
+       "label": "The Remaining Eevee Evolutions",
+       "species": [
+        {
+         "id": 134,
+         "how": "Evolve Eevee with a Water Stone"
+        },
+        {
+         "id": 135,
+         "how": "Evolve Eevee with a Thunder Stone"
+        },
+        {
+         "id": 136,
+         "how": "Evolve Eevee with a Fire Stone"
+        },
+        {
+         "id": 196,
+         "how": "Evolve Eevee with high happiness/friendship (220+) during the day"
+        },
+        {
+         "id": 197,
+         "how": "Evolve Eevee with high happiness/friendship (220+) during the night"
+        },
+        {
+         "id": 470,
+         "how": "Evolve Eevee by level up in Eterna Forest"
+        }
+       ],
+       "options": [
+        [
+         134
+        ],
+        [
+         135
+        ],
+        [
+         136
+        ],
+        [
+         196
+        ],
+        [
+         197
+        ],
+        [
+         470
+        ]
+       ],
+       "pick": 5,
+       "need": 6
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 6 from Canalave Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 208,
+         "how": "Iron Island B2F (10% Lv 33-35)\nIron Island B3F (30% Lv 32-35)"
+        },
+        {
+         "id": 438,
+         "how": "Breed Sudowoodo whilst holding a Rock Incense",
+         "note": "Incense found at Fuego Ironworks"
+        },
+        {
+         "id": 185,
+         "how": "Route 221 (25% Lv 29-31)",
+         "note": "Catch a female for breeding"
+        },
+        {
+         "id": 439,
+         "how": "Breed Mr Mime whilst holding an Odd Incense",
+         "note": "Incense found in Solaceon Ruins"
+        },
+        {
+         "id": 122,
+         "how": "Route 218 (25% Lv 29-31)",
+         "note": "Catch a female for breeding"
+        },
+        {
+         "id": 440,
+         "how": "Breed Chansey/Blissey whilst holding a Luck Incense",
+         "note": "Incense found in Ravaged Path"
+        },
+        {
+         "id": 447,
+         "how": "Iron Island - Hatch from gift egg (Lv 1)"
+        },
+        {
+         "id": 448,
+         "how": "Evolve Riolu with high happiness/friendship (220+) during the day"
+        },
+        {
+         "id": 298,
+         "how": "Breed Marill/Azumarill whilst holding a Sea Incense",
+         "note": "Incense found on Route 204 South"
+        },
+        {
+         "id": 72,
+         "how": "Breed Tentacruel\nSurf - Almost any sea route (60% Lv 20-30)"
+        },
+        {
+         "id": 73,
+         "how": "Evolve Tentacool at Lv 30\nSurf - Almost any sea route (1-9% Lv 20-40)",
+         "note": "9% encounter rate on e.g. Route 218"
+        },
+        {
+         "id": 333,
+         "how": "Route 210 North (20% Lv 27 Night/Morning)\nRoute 210 North (30% Lv 27 Day)"
+        },
+        {
+         "id": 334,
+         "how": "Evolve Swablu at Lv 35"
+        },
+        {
+         "id": 81,
+         "how": "Fuego Ironworks (30% Lv 28-30)"
+        },
+        {
+         "id": 82,
+         "how": "Evolve Magnemite at Lv 30"
+        },
+        {
+         "id": 462,
+         "how": "Evolve Magneton by level up in Mt Coronet"
+        },
+        {
+         "id": 240,
+         "how": "Breed Magmar"
+        },
+        {
+         "id": 126,
+         "how": "Fuego Ironworks (30% Lv 28-29 Morning/Day)\nFuego Ironworks (20% Lv 29 Night)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 7 from Snowpoint Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 349,
+         "how": "Fish with Old/Good Rod - Mt Coronet B1F (50% Lv 10-20)",
+         "note": "In the foggy room on the way to Snowpoint City. Only four tiles have Feebas in them which reset daily. Fish each tile 2-3 times for each for a higher chance of encountering one. Catching a female is recommended to be able to breed for an easier nature to evolve"
+        },
+        {
+         "id": 350,
+         "how": "Evolve Feebas by level up with a Beauty stat of at least 170",
+         "note": "Feed Feebas 'dry' poffins to increase the Beauty stat"
+        },
+        {
+         "id": 459,
+         "how": "Route 216, Route 217, Acuity Lakefront (40% Lv 32-35 Morning/Day)\nRoute 216, Route 217 Acuity Lakefront (30% Lv 32-35 Night)"
+        },
+        {
+         "id": 460,
+         "how": "Evolve Snover at Lv 40"
+        },
+        {
+         "id": 215,
+         "how": "Route 216 (35% Lv 33-35)\nRoute 217 (25% Lv 33-35 Morning/Day)\nRoute 217 (15% Lv 33-35 Night)"
+        },
+        {
+         "id": 471,
+         "how": "Evolve Eevee by level up on Route 217"
+        },
+        {
+         "id": 220,
+         "how": "Route 217, Acuity Lakefront (35% Lv 32-34)"
+        },
+        {
+         "id": 221,
+         "how": "Evolve Swinub at Lv 33"
+        },
+        {
+         "id": 473,
+         "how": "Evolve Piloswine by level up whilst knowing Ancient Power",
+         "note": "Requires the move relearner in Pastoria City"
+        },
+        {
+         "id": 361,
+         "how": "Route 216 (10% Lv 33 Night)\nRoute 217, Acuity Lakefront (20% Lv 33 Night)"
+        },
+        {
+         "id": 362,
+         "how": "Evolve Snorunt at Lv 42"
+        },
+        {
+         "id": 478,
+         "how": "Evolve a female Snorunt with a Dawn Stone",
+         "note": "Dawn Stone available through the Pickup ability Lv 51+"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 8 from Sunyshore Gym and Pre Elite Four",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 458,
+         "how": "Surf - Route 223 (10% Lv 30-45)"
+        },
+        {
+         "id": 226,
+         "how": "Evolve Mantyke by level up with Remoraid in the party"
+        },
+        {
+         "id": 461,
+         "how": "Evolve Sneasel by level up at night whilst holding the Razor Claw",
+         "note": "Razor Claw obtained on the right hand side of Cyrus's office (use dowsing machine app) after battling him in Galactic Warehouse"
+        },
+        {
+         "id": 480,
+         "how": "Lake Acuity Cave (Static encounter Lv 50)",
+         "note": "- After Team Galactic events are over"
+        },
+        {
+         "id": 481,
+         "how": "Roaming around Sinnoh (Lv 50)",
+         "note": "- After Team Galactic events are over and interacting with it in Lake Verity Cave"
+        },
+        {
+         "id": 482,
+         "how": "Lake Valor Cave (Static encounter Lv 50)",
+         "note": "- After Team Galactic events are over"
+        },
+        {
+         "id": 239,
+         "how": "Breed Electabuzz"
+        },
+        {
+         "id": 125,
+         "how": "Route 222 (30% Lv 39-41 Morning/Day)\nRoute 222 (20% Lv 39 Night)"
+        },
+        {
+         "id": 359,
+         "how": "Mt Coronet Snow Area (5% Lv 38-40)"
+        },
+        {
+         "id": 487,
+         "how": "Distortion World (Static encounter Lv 47)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Post Game",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 16,
+         "how": "Route 229 (5% Lv 47 Night/Morning)\nRoute 229 (25% Lv 47-50 Day)"
+        },
+        {
+         "id": 17,
+         "how": "Evolve Pidgey at Lv 18"
+        },
+        {
+         "id": 18,
+         "how": "Evolve Pidgeotto at Lv 36"
+        },
+        {
+         "id": 19,
+         "how": "Breed Raticate\nRoute 225 (5% Lv 47)\nRoute 226 (5% Lv 47)"
+        },
+        {
+         "id": 20,
+         "how": "Evolve Rattata at Lv 20\nRoute 225 (15% Lv 49-50)\nRoute 226 (15% Lv 49-50)"
+        },
+        {
+         "id": 21,
+         "how": "Breed Fearow\nRoute 225 (5% Lv 47)"
+        },
+        {
+         "id": 22,
+         "how": "Evolve Spearow at Lv 20\nRoute 225 (30% Lv 48-50 Morning/Day)\nRoute 225 (10% Lv 48-49 Night)\nRoute 226 (20% Lv 48-50 Morning/Day)\nRoute 227, Stark Mountain Exterior (20% Lv 51-53 Morning/Day)\nRoute 227, Stark Mountain Exterior (10% Lv 53 Night)"
+        },
+        {
+         "id": 29,
+         "how": "Breed Nidoran M/Nidorino/Nidoking\nPoke Radar - Route 201 (11% Lv 2-3)",
+         "note": "50% chance of egg being male or female"
+        },
+        {
+         "id": 30,
+         "how": "Evolve Nidoran F at Lv 16\nPoke Radar - Valor Lakefront (6% Lv 26-27)"
+        },
+        {
+         "id": 31,
+         "how": "Evolve Nidorina with a Moon Stone"
+        },
+        {
+         "id": 32,
+         "how": "Breed Nidoran F/Nidorino/Nidoking\nPoke Radar - Route 201 (11% Lv 2-3)",
+         "note": "50% chance of egg being male or female"
+        },
+        {
+         "id": 33,
+         "how": "Evolve Nidoran M at Lv 16\nPoke Radar - Valor Lakefront (6% Lv 28)"
+        },
+        {
+         "id": 34,
+         "how": "Evolve Nidorino with a Moon Stone"
+        },
+        {
+         "id": 39,
+         "how": "Evolve Igglybuff with high happiness/friendship (220+)\nTrophy Garden (5% Lv 16-18)",
+         "note": "Potential daily trophy garden pokemon after talking to Mr Backlot"
+        },
+        {
+         "id": 40,
+         "how": "Evolve Jigglypuff with a Moon Stone"
+        },
+        {
+         "id": 43,
+         "how": "Breed Gloom/Vileplume/Bellossom\nRoute 224 (20% Lv 49 Night)\nRoute 230 (20% Lv 47 Night)"
+        },
+        {
+         "id": 44,
+         "how": "Evolve Oddish at Lv 21\nRoute 224 (5% Lv 51)\nRoute 230 (5% Lv 49)"
+        },
+        {
+         "id": 45,
+         "how": "Evolve Gloom with a Leaf Stone"
+        },
+        {
+         "id": 46,
+         "how": "Great Marsh (10% Lv 20-26)",
+         "note": "Added to the pool of daily binoculars pokemon"
+        },
+        {
+         "id": 47,
+         "how": "Evolve Paras at Lv 24"
+        },
+        {
+         "id": 48,
+         "how": "Breed Venomoth\nPoke Radar - Route 229 (2% Lv 48)"
+        },
+        {
+         "id": 49,
+         "how": "Evolve Venonat at Lv 31\nPoke Radar - Route 229 (10% Lv 47-50)"
+        },
+        {
+         "id": 50,
+         "how": "Breed Dugtrio\nRoute 228 (5% Lv 49)"
+        },
+        {
+         "id": 51,
+         "how": "Evolve Diglett at Lv 26\nRoute 228 (30% Lv 50-52)"
+        },
+        {
+         "id": 52,
+         "how": "Trophy Garden (5% Lv 22)",
+         "note": "Potential daily trophy garden pokemon after talking to Mr Backlot"
+        },
+        {
+         "id": 53,
+         "how": "Evolve Meowth at Lv 28"
+        },
+        {
+         "id": 56,
+         "how": "Breed Primeape\nPoke Radar - Route 225 (2% Lv 47)\nPoke Radar - Route 226 (2% Lv 47)"
+        },
+        {
+         "id": 57,
+         "how": "Evolve Mankey at Lv 28\nPoke Radar - Route 225 (10% Lv 49-50)\nPoke Radar - Route 226 (10% Lv 49-50)"
+        },
+        {
+         "id": 60,
+         "how": "Breed Poliwhirl/Poliwrath\nSurf - Route 227, Route 228 (30% Lv 35-45)"
+        },
+        {
+         "id": 61,
+         "how": "Evolve Poliwag at Lv 25\nSurf - Route 227, Route 228 (70% Lv 35-55)"
+        },
+        {
+         "id": 62,
+         "how": "Evolve Poliwhirl with a Water Stone"
+        },
+        {
+         "id": 69,
+         "how": "Breed Weepinbell/Victreebel\nRoute 224 (20% Lv 49 Morning/Day)\nRoute 230 (20% Lv 47 Morning/Day)"
+        },
+        {
+         "id": 70,
+         "how": "Evolve Bellsprout at Lv 21\nRoute 224 (5% Lv 51)\nRoute 230 (5% Lv 49)"
+        },
+        {
+         "id": 71,
+         "how": "Evolve Weepinbell with a Leaf Stone"
+        },
+        {
+         "id": 79,
+         "how": "Poke Radar - Route 205 North (12% Lv 12)"
+        },
+        {
+         "id": 80,
+         "how": "Evolve Slowpoke at Lv 37"
+        },
+        {
+         "id": 83,
+         "how": "Swarm - Route 221 (40% Lv 28-29)"
+        },
+        {
+         "id": 84,
+         "how": "Swarm Route 201 (40% Lv 2)"
+        },
+        {
+         "id": 85,
+         "how": "Evolve Doduo at Lv 31"
+        },
+        {
+         "id": 86,
+         "how": "Breed Dewgong"
+        },
+        {
+         "id": 87,
+         "how": "Victory Road B1F (15% Lv 48-50)\nSurf - Victory Road B1F (30% Lv 35-55)",
+         "note": "New area accessed after National Dex"
+        },
+        {
+         "id": 88,
+         "how": "Poke Radar - Route 212 South (22% Lv 23-26)"
+        },
+        {
+         "id": 89,
+         "how": "Evolve Grimer at Lv 38"
+        },
+        {
+         "id": 90,
+         "how": "Fish with Super Rod - Route 205 South, Valley Windworks, Fuego Ironworks (5% Lv 20-50)"
+        },
+        {
+         "id": 91,
+         "how": "Evolve Shellder with a Water Stone"
+        },
+        {
+         "id": 96,
+         "how": "Swarm - Route 215 (40% Lv 19-20)"
+        },
+        {
+         "id": 97,
+         "how": "Evolve Drowzee at Lv 26"
+        },
+        {
+         "id": 98,
+         "how": "Swarm - Route 226 (40% Lv 48-49)"
+        },
+        {
+         "id": 99,
+         "how": "Evolve Krabby at Lv 28"
+        },
+        {
+         "id": 100,
+         "how": "Swarm - Route 218 (40% Lv 28-29)"
+        },
+        {
+         "id": 101,
+         "how": "Evolve Voltorb at Lv 30"
+        },
+        {
+         "id": 102,
+         "how": "Great Marsh (10% Lv 20-26)",
+         "note": "Added to the pool of daily binoculars pokemon"
+        },
+        {
+         "id": 103,
+         "how": "Evolve Exeggcute with a Leaf Stone"
+        },
+        {
+         "id": 104,
+         "how": "Swarm Route 203 (40% Lv 4)"
+        },
+        {
+         "id": 105,
+         "how": "Evolve Cubone at Lv 28"
+        },
+        {
+         "id": 106,
+         "how": "Evolve Tyrogue at Lv 20 with Attack higher than Defense"
+        },
+        {
+         "id": 107,
+         "how": "Evolve Tyrogue at Lv 20 with Defense higher than Attack"
+        },
+        {
+         "id": 109,
+         "how": "Breed Koffing\nStark Mountain Interior Main (5% Lv 53)"
+        },
+        {
+         "id": 110,
+         "how": "Evolve Koffing at Lv 35\nRoute 227, Stark Mountain Exterior (10% Lv 52)\nStark Mountain Interior Entrance (15% Lv 51-53)\nStark Mountain Interior Main (15% Lv 52-54)"
+        },
+        {
+         "id": 115,
+         "how": "Great Marsh (10% Lv 20-26)",
+         "note": "Added to the pool of daily binoculars pokemon"
+        },
+        {
+         "id": 116,
+         "how": "Breed Seadra\nFish with Good Rod - Route 226 (35% Lv 10-25)"
+        },
+        {
+         "id": 117,
+         "how": "Evolve Horsea at Lv 32\nFish with Super Rod - Route 226 (35% Lv 30-55)"
+        },
+        {
+         "id": 120,
+         "how": "Fish with Super Rod - Canalave City (5% Lv 20-50)"
+        },
+        {
+         "id": 121,
+         "how": "Evolve Staryu with a Water Stone"
+        },
+        {
+         "id": 124,
+         "how": "Evolve Smoochum at Lv 30\nSnowpoint Temple B1F (10% Lv 47-49)\nSnowpoint Temple B2F, B3F (10% Lv 48-50)\nSnowpoint Temple B4F, B5F (10% Lv 49-51)"
+        },
+        {
+         "id": 127,
+         "how": "Swarm - Route 229 (40% Lv 48-49)"
+        },
+        {
+         "id": 128,
+         "how": "Poke Radar - Route 210 (6% Lv 29-30)"
+        },
+        {
+         "id": 131,
+         "how": "Surf - Victory Road B1F (10% Lv 35-55)",
+         "note": "New area accessed after National Dex"
+        },
+        {
+         "id": 132,
+         "how": "Trophy Garden (5% Lv 22)",
+         "note": "Potential daily trophy garden pokemon after talking to Mr Backlot"
+        },
+        {
+         "id": 138,
+         "how": "Revive from Helix Fossil (Lv 20)",
+         "note": "Fossil found in Sinnoh Underground after the National Dex"
+        },
+        {
+         "id": 139,
+         "how": "Evolve Omanyte at Lv 40"
+        },
+        {
+         "id": 140,
+         "how": "Revive from Dome Fossil (Lv 20)",
+         "note": "Fossil found in Sinnoh Underground after the National Dex"
+        },
+        {
+         "id": 141,
+         "how": "Evolve Kabuto at Lv 40"
+        },
+        {
+         "id": 142,
+         "how": "Revive from Old Amber (Lv 20)",
+         "note": "Fossil found in Sinnoh Underground after the National Dex"
+        },
+        {
+         "id": 144,
+         "how": "Roaming around Sinnoh (Lv 60)",
+         "note": "Speak to Prof Oak in Eterna City after visiting Pal Park"
+        },
+        {
+         "id": 145,
+         "how": "Roaming around Sinnoh (Lv 60)",
+         "note": "Speak to Prof Oak in Eterna City after visiting Pal Park"
+        },
+        {
+         "id": 146,
+         "how": "Roaming around Sinnoh (Lv 60)",
+         "note": "Speak to Prof Oak in Eterna City after visiting Pal Park"
+        },
+        {
+         "id": 147,
+         "how": "Breed Dragonair/Dragonite\nFish with Super Rod - Mt Coronet 4F (30% Lv 15-25)"
+        },
+        {
+         "id": 148,
+         "how": "Evolve Dratini at Lv 30\nFish with Super Rod - Mt Coronet 4F (5% Lv 20-55)"
+        },
+        {
+         "id": 149,
+         "how": "Evolve Dragonair at Lv 55"
+        },
+        {
+         "id": 161,
+         "how": "Poke Radar - Route 202 (12% Lv 2-4)"
+        },
+        {
+         "id": 162,
+         "how": "Evolve Sentret at Lv 15"
+        },
+        {
+         "id": 165,
+         "how": "Breed Ledian"
+        },
+        {
+         "id": 166,
+         "how": "Route 229 (20% Lv 50 Morning)"
+        },
+        {
+         "id": 167,
+         "how": "Breed Ariados"
+        },
+        {
+         "id": 168,
+         "how": "Route 229 (20% Lv 50 Night)"
+        },
+        {
+         "id": 170,
+         "how": "Fish with Super Rod - Route 220 (5% Lv 20-50)"
+        },
+        {
+         "id": 171,
+         "how": "Evolve Chinchou at Lv 25"
+        },
+        {
+         "id": 174,
+         "how": "Breed Jigglypuff/Wigglytuff\nTrophy Garden (5% Lv 22)",
+         "note": "Potential daily trophy garden pokemon after talking to Mr Backlot"
+        },
+        {
+         "id": 177,
+         "how": "Swarm - Route 224 (40% Lv 50)"
+        },
+        {
+         "id": 178,
+         "how": "Evolve Natu at Lv 25"
+        },
+        {
+         "id": 179,
+         "how": "Breed Flaaffy/Ampharos\nPoke Radar - Valley Windworks (12% Lv 9-12)"
+        },
+        {
+         "id": 180,
+         "how": "Evolve Mareep at Lv 15\nPoke Radar - Route 222 (12% Lv 38-41)"
+        },
+        {
+         "id": 181,
+         "how": "Evolve Flaaffy at Lv 30"
+        },
+        {
+         "id": 182,
+         "how": "Evolve Gloom with a Sun Stone"
+        },
+        {
+         "id": 187,
+         "how": "Poke Radar - Route 205 South (12% Lv 9-12)"
+        },
+        {
+         "id": 188,
+         "how": "Evolve Hoppip at Lv 18"
+        },
+        {
+         "id": 189,
+         "how": "Evolve Skiploom at Lv 27"
+        },
+        {
+         "id": 191,
+         "how": "Poke Radar - Route 204 North (12% Lv 10-11)"
+        },
+        {
+         "id": 192,
+         "how": "Evolve Sunkern with a Sun Stone"
+        },
+        {
+         "id": 202,
+         "how": "Poke Radar - Lake Verity (22% Lv 3-4)\nPoke Radar - Lake Valor (12% Lv 39-41)"
+        },
+        {
+         "id": 206,
+         "how": "Swarm - Route 208 (40% Lv 18)"
+        },
+        {
+         "id": 209,
+         "how": "Swarm - Route 209 (40% Lv 18-19)"
+        },
+        {
+         "id": 210,
+         "how": "Evolve Snubbull at Lv 23)"
+        },
+        {
+         "id": 211,
+         "how": "Fish with Super Rod - Iron Island (5% Lv 20-55)"
+        },
+        {
+         "id": 218,
+         "how": "Breed Magcargo\nStark Mountain Interior Entrance (5% Lv 52)\nStark Mountain Interior Main (5% Lv 53)"
+        },
+        {
+         "id": 219,
+         "how": "Evolve Slugma at Lv 38\nStark Mountain Interior Entrance (20% Lv 54)\nStark Mountain Interior Main (40% Lv 53-55)"
+        },
+        {
+         "id": 222,
+         "how": "Swarm - Route 230 (40% Lv 48)"
+        },
+        {
+         "id": 225,
+         "how": "Swarm - Route 217 (40% Lv 32-33)"
+        },
+        {
+         "id": 227,
+         "how": "Route 227, Stark Mountain Exterior (5% Lv 53)"
+        },
+        {
+         "id": 231,
+         "how": "Swarm Route 207 (40% Lv 18)"
+        },
+        {
+         "id": 232,
+         "how": "Evolve Phanpy at Lv 25"
+        },
+        {
+         "id": 234,
+         "how": "Poke Radar - Route 207 (12% Lv 6-8)"
+        },
+        {
+         "id": 235,
+         "how": "Poke Radar - Route 208 (12% Lv 18-20)\nPoke Radar - Route 212 North (22% Lv 21-24)"
+        },
+        {
+         "id": 236,
+         "how": "Poke Radar - Route 211 West (12% Lv 14-16)"
+        },
+        {
+         "id": 237,
+         "how": "Evolve Tyrogue at Lv 20 with equal Attack and Defense"
+        },
+        {
+         "id": 238,
+         "how": "Breed Jynx\nSnowpoint Temple 1F (10% Lv 47-49)"
+        },
+        {
+         "id": 241,
+         "how": "Poke Radar - Route 210 (6% Lv 29)"
+        },
+        {
+         "id": 246,
+         "how": "Swarm - Route 206 (40% Lv 16)"
+        },
+        {
+         "id": 247,
+         "how": "Evolve Larvitar at Lv 30"
+        },
+        {
+         "id": 248,
+         "how": "Evolve Pupitar at Lv 55"
+        },
+        {
+         "id": 261,
+         "how": "Poke Radar - Route 214 (12% Lv 20-22)"
+        },
+        {
+         "id": 262,
+         "how": "Evolve Poochyena at Lv 18"
+        },
+        {
+         "id": 263,
+         "how": "Swarm Route 202 (40% Lv 3)"
+        },
+        {
+         "id": 264,
+         "how": "Evolve Zigzagoon at Lv 20"
+        },
+        {
+         "id": 276,
+         "how": "Breed Swellow"
+        },
+        {
+         "id": 277,
+         "how": "Poke Radar - Route 213 (12% Lv 21-24)"
+        },
+        {
+         "id": 283,
+         "how": "Breed Masquerain\nSurf - Route 229 (95% Lv 35-45)"
+        },
+        {
+         "id": 284,
+         "how": "Evolve Surskit at Lv 22\nSurf - Route 229 (5% Lv 35-55)"
+        },
+        {
+         "id": 285,
+         "how": "Great Marsh (10% Lv 20-26)",
+         "note": "Added to the pool of daily binoculars pokemon"
+        },
+        {
+         "id": 286,
+         "how": "Evolve Shroomish at Lv 23"
+        },
+        {
+         "id": 287,
+         "how": "Swarm - Eterna Forest (40% Lv 10-11)"
+        },
+        {
+         "id": 288,
+         "how": "Evolve Slakoth at Lv 18"
+        },
+        {
+         "id": 289,
+         "how": "Evolve Vigoroth at Lv 36"
+        },
+        {
+         "id": 290,
+         "how": "Poke Radar - Eterna Forest (12% Lv 12-14)"
+        },
+        {
+         "id": 291,
+         "how": "Evolve Nincada at Lv 20"
+        },
+        {
+         "id": 292,
+         "how": "Evolve Nincada at Lv 20 with a spare slot in your party and a pokeball in your bag"
+        },
+        {
+         "id": 293,
+         "how": "Breed Loudred/Exploud"
+        },
+        {
+         "id": 294,
+         "how": "Poke Radar - Mt Coronet Snow Area (12% Lv 37-40)"
+        },
+        {
+         "id": 295,
+         "how": "Evolve Loudred at Lv 40"
+        },
+        {
+         "id": 296,
+         "how": "Swarm - Route 225 (40% Lv 48-49)"
+        },
+        {
+         "id": 297,
+         "how": "Evolve Makuhita at Lv 24"
+        },
+        {
+         "id": 300,
+         "how": "Swarm - Route 222 (40% Lv 36-40)"
+        },
+        {
+         "id": 301,
+         "how": "Evolve Skitty with a Moon Stone"
+        },
+        {
+         "id": 304,
+         "how": "Poke Radar - Fuego Ironworks (12% Lv 28-31)"
+        },
+        {
+         "id": 305,
+         "how": "Evolve Aron at Lv 32"
+        },
+        {
+         "id": 306,
+         "how": "Evolve Lairon at Lv 42"
+        },
+        {
+         "id": 309,
+         "how": "Swarm - Valley Windworks (40% Lv 9-10)"
+        },
+        {
+         "id": 310,
+         "how": "Evolve Electrike at Lv 26"
+        },
+        {
+         "id": 311,
+         "how": "Trophy Garden (5% Lv 22)",
+         "note": "Potential daily trophy garden pokemon after talking to Mr Backlot"
+        },
+        {
+         "id": 312,
+         "how": "Trophy Garden (5% Lv 22)",
+         "note": "Potential daily trophy garden pokemon after talking to Mr Backlot"
+        },
+        {
+         "id": 313,
+         "how": "Breed Illumise\nRoute 229 (10% Lv 49)",
+         "note": "50% chance of egg hatching as either Volbeat or Illumise"
+        },
+        {
+         "id": 314,
+         "how": "Breed Volbeat\nRoute 229 (10% Lv 49)",
+         "note": "50% chance of egg hatching as either Volbeat or Illumise"
+        },
+        {
+         "id": 316,
+         "how": "Great Marsh (10% Lv 20-26)",
+         "note": "Added to the pool of daily binoculars pokemon"
+        },
+        {
+         "id": 317,
+         "how": "Evolve Gulpin at Lv 26"
+        },
+        {
+         "id": 318,
+         "how": "Fish with Super Rod - Great Marsh (35% Lv 30-55)"
+        },
+        {
+         "id": 319,
+         "how": "Evolve Carvanha at Lv 30)"
+        },
+        {
+         "id": 320,
+         "how": "Breed Wailord\nFish with Super Rod - Route 230 (30% Lv 30-40)"
+        },
+        {
+         "id": 321,
+         "how": "Evolve Wailmer at Lv 40\nFish with Super Rod - Route 230 (5% Lv 40-55)"
+        },
+        {
+         "id": 322,
+         "how": "Breed Camerupt\nRoute 227, Stark Mountain Exterior (5% Lv 51)"
+        },
+        {
+         "id": 323,
+         "how": "Evolve Numel at Lv 33\nRoute 227, Stark Mountain Exterior (20% Lv 53)"
+        },
+        {
+         "id": 324,
+         "how": "Poke Radar - Route 227, Stark Mountain Exterior (12% Lv 51-53)"
+        },
+        {
+         "id": 325,
+         "how": "Swarm - Route 214 (40% Lv 21-23)"
+        },
+        {
+         "id": 326,
+         "how": "Evolve Spoink at Lv 32"
+        },
+        {
+         "id": 327,
+         "how": "Swarm - Route 227 (40% Lv 53-54)"
+        },
+        {
+         "id": 331,
+         "how": "Breed Cacturne\nRoute 228 (5% Lv 50)"
+        },
+        {
+         "id": 332,
+         "how": "Evolve Cacnea at Lv 32\nRoute 228 (20% Lv 52 Morning/Day)\nRoute 228 (40% Lv 50-52 Night)"
+        },
+        {
+         "id": 341,
+         "how": "Breed Crawdaunt\nFish with Super Rod - Celestic Town (30% Lv 30-55)"
+        },
+        {
+         "id": 342,
+         "how": "Evolve Corphish at Lv 30\nFish with Super Rod - Celestic Town (5% Lv 30-40)"
+        },
+        {
+         "id": 343,
+         "how": "Poke Radar - Route 206 (12% Lv 18-19)"
+        },
+        {
+         "id": 344,
+         "how": "Evolve Baltoy at Lv 36"
+        },
+        {
+         "id": 345,
+         "how": "Revive from Root Fossil (Lv 20)",
+         "note": "Fossil found in Sinnoh Underground after the National Dex"
+        },
+        {
+         "id": 346,
+         "how": "Evolve Lileep at Lv 40"
+        },
+        {
+         "id": 347,
+         "how": "Revive from Claw Fossil (Lv 20)",
+         "note": "Fossil found in Sinnoh Underground after the National Dex"
+        },
+        {
+         "id": 348,
+         "how": "Evolve Anorith at Lv 40"
+        },
+        {
+         "id": 351,
+         "how": "Trophy Garden (5% Lv 22)",
+         "note": "Potential daily trophy garden pokemon after talking to Mr Backlot"
+        },
+        {
+         "id": 352,
+         "how": "Great Marsh (10% Lv 20-26)",
+         "note": "Added to the pool of daily binoculars pokemon"
+        },
+        {
+         "id": 353,
+         "how": "Breed Banette"
+        },
+        {
+         "id": 354,
+         "how": "Route 225 (20% Lv 48-50 Night)\nRoute 226 (20% Lv 48-50 Night)"
+        },
+        {
+         "id": 360,
+         "how": "Breed Wobbuffet holding a Lax Incense",
+         "note": "Incense found on Route 225"
+        },
+        {
+         "id": 363,
+         "how": "Breed Sealeo/Walrein"
+        },
+        {
+         "id": 364,
+         "how": "Surf - Route 230 (60% Lv 35-55)"
+        },
+        {
+         "id": 365,
+         "how": "Evolve Sealeo at Lv 44"
+        },
+        {
+         "id": 369,
+         "how": "Fish with Super Rod - Route 226 (5% Lv 20-50)"
+        },
+        {
+         "id": 370,
+         "how": "Fish with Super Rod - Pokemon League (5% Lv 20-30)\nFish with Super Rod - Route 224 (5% Lv 30-55)"
+        },
+        {
+         "id": 371,
+         "how": "Poke Radar - Route 210 North (12% Lv 28-30)"
+        },
+        {
+         "id": 372,
+         "how": "Evolve Bagon at Lv 30"
+        },
+        {
+         "id": 373,
+         "how": "Evolve Shelgon at Lv 50"
+        },
+        {
+         "id": 374,
+         "how": "Swarm - Route 228 (40% Lv 51-52)"
+        },
+        {
+         "id": 375,
+         "how": "Evolve Beldum at Lv 20"
+        },
+        {
+         "id": 376,
+         "how": "Evolve Metang at Lv 45"
+        },
+        {
+         "id": 483,
+         "how": "Spear Pillar (Static Encounter Lv 70)",
+         "note": "Obtain the Adamant and Lustrous Orbs in Mt Coronet and speak to Cynthia's grandmother in Celestic Town to make Dialga and Palkia appear"
+        },
+        {
+         "id": 484,
+         "how": "Spear Pillar (Static Encounter Lv 70)",
+         "note": "Obtain the Adamant and Lustrous Orbs in Mt Coronet and speak to Cynthia's grandmother in Celestic Town to make Dialga and Palkia appear"
+        },
+        {
+         "id": 485,
+         "how": "Stark Mountain Inner Chamber (Static Encounter Lv 50)"
+        },
+        {
+         "id": 488,
+         "how": "Roaming around Sinnoh (Lv 50)",
+         "note": "Take the ferry from Canalave City to New Moon Island and interact with Cresselia for it to start roaming"
+        }
+       ]
+      }
+     ],
+     "notes": [
+      "Once you have SEEN all 210 pokemon in the Sinnoh Dex, Professor Rowan will grant you the National Dex. Visit Cynthia's grandmother in Celestic Town to get the entry for Dialga and Palkia and check out the diary in Pokemon Mansion for Manaphy. If you are still missing pokemon, check serebii.net to find trainer locations who have these pokemon. Super Rod is then obtained by the gate to Route 225"
+     ]
+    },
+    {
+     "title": "GBA Insertion",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 10,
+         "how": "Breed Metapod/Butterfree\nFireRed - Route 204 South (8% Lv 6)\nFireRed - Route 204 North (8% Lv 10)\nFireRed - Eterna Forest (4% Lv 13)"
+        },
+        {
+         "id": 11,
+         "how": "Evolve Caterpie at Lv 7\nFireRed - Eterna Forest (4% Lv 13)"
+        },
+        {
+         "id": 12,
+         "how": "Evolve Metapod at Lv 10"
+        },
+        {
+         "id": 13,
+         "how": "Breed Kakuna/Beedrill\nLeafGreen - Route 204 South (8% Lv 6)\nLeafGreen - Route 204 North (8% Lv 10)\nLeafGreen - Eterna Forest (4% Lv 13)"
+        },
+        {
+         "id": 14,
+         "how": "Evolve Weedle at Lv 7\nLeafGreen - Eterna Forest (4% Lv 13)"
+        },
+        {
+         "id": 15,
+         "how": "Evolve Kakuna at Lv 10"
+        },
+        {
+         "id": 23,
+         "how": "FireRed - Route 212 South (8% Lv 23-26)"
+        },
+        {
+         "id": 24,
+         "how": "Evolve Arbok at Lv 22\nFireRed - Great Marsh (8% Lv 28-30)"
+        },
+        {
+         "id": 27,
+         "how": "Breed Sandslash\nLeafGreen - Wayward Cave (8% Lv 17-20)"
+        },
+        {
+         "id": 28,
+         "how": "Evolve Sandshrew at Lv 22\nLeafGreen - Route 228 (8% Lv 49-50)"
+        },
+        {
+         "id": 37,
+         "how": "LeafGreen - Route 209 (8% Lv 17-20)\nLeafGreen - Route 214 (8% Lv 24)"
+        },
+        {
+         "id": 38,
+         "how": "Evolve Vulpix with a Fire Stone"
+        },
+        {
+         "id": 58,
+         "how": "FireRed - Route 201, Route 202 (8% Lv 2)"
+        },
+        {
+         "id": 59,
+         "how": "Evolve Growlithe with a Fire Stone"
+        },
+        {
+         "id": 94,
+         "how": "Any Game - Old Chateau 2F (8% Lv 17)",
+         "note": "In the room with the painting on the wall with red eyes"
+        },
+        {
+         "id": 204,
+         "how": "Emerald - Route 203, Route 204 South (8% Lv 5)\nEmerald - Route 204 North (8% Lv 10)\nEmerald - Eterna Forest (8% Lv 13)\nEmerald - Route 210 South (8% Lv 18-20)\nEmerald - Route 229 (8% Lv 48)"
+        },
+        {
+         "id": 205,
+         "how": "Evolve Pineco at Lv 31"
+        },
+        {
+         "id": 213,
+         "how": "Emerald - Route 224 (8% Lv 52)"
+        },
+        {
+         "id": 216,
+         "how": "Breed Ursaring\nEmerald - Route 211 West (8% Lv 15-16)\nEmerald - Lake Acuity (8% Lv 40-41)"
+        },
+        {
+         "id": 217,
+         "how": "Evolve Teddiursa at Lv 30\nEmerald - Route 216, Route 217, Acuity Lakefront (8% Lv 35)"
+        },
+        {
+         "id": 270,
+         "how": "Breed Lombre/Ludicolo\nSapphire - Route 203, Route 204 South (8% Lv 5)\nSapphire - Route 204 North (8% Lv 10)\nSapphire - Route 205 North (8% Lv 13-14)\nSapphire - Route 212 South (4% Lv 26)"
+        },
+        {
+         "id": 271,
+         "how": "Evolve Lotad at Lv 14\nSapphire - Route 212 South (4% Lv 23)\nSapphire - Route 229 (8% Lv 48)"
+        },
+        {
+         "id": 272,
+         "how": "Evolve Lombre with a Water Stone"
+        },
+        {
+         "id": 273,
+         "how": "Breed Nuzleaf/Shiftry\nRuby - Route 203, Route 204 South (8% Lv 5)\nRuby - Route 204 North (8% Lv 10)\nRuby - Eterna Forest (8% Lv 13)\nRuby - Route 210 South (4% Lv 18)"
+        },
+        {
+         "id": 274,
+         "how": "Evolve Seedot at Lv 14\nRuby - Route 210 South (4% Lv 20)\nRuby - Route 229 (8% Lv 48)"
+        },
+        {
+         "id": 275,
+         "how": "Evolve Nuzleaf with a Leaf Stone"
+        },
+        {
+         "id": 302,
+         "how": "Sapphire - Iron Island B1F (8% Lv 30-31)"
+        },
+        {
+         "id": 303,
+         "how": "Ruby - Iron Island B1F (8% Lv 30-31)"
+        },
+        {
+         "id": 335,
+         "how": "Ruby - Route 208 (8% Lv 20)\nRuby - Route 210 North (8% Lv 29-30)"
+        },
+        {
+         "id": 336,
+         "how": "Sapphire - Route 208 (8% Lv 20)\nSapphire - Route 210 North (8% Lv 29-30)"
+        },
+        {
+         "id": 337,
+         "how": "Sapphire - Lake Verity (8% Lv 4)\nSapphire - Lake Valor (8% Lv 40-41)\nSapphire - Lake Acuity (8% Lv 40-41)\nSapphire - Sendoff Spring (8% Lv 39-40)\nSapphire - Turnback Cave (8% Lv 18-38 - Level varies by room)\nSapphire - Mt Coronet 2F+ (8% Lv 38-39 - Level varies by floor)"
+        },
+        {
+         "id": 338,
+         "how": "Ruby - Lake Verity (8% Lv 4)\nRuby - Lake Valor (8% Lv 40-41)\nRuby - Lake Acuity (8% Lv 40-41)\nRuby - Sendoff Spring (8% Lv 39-40)\nRuby - Turnback Cave (8% Lv 18-38 - Level varies by room)\nRuby - Mt Coronet 2F+ (8% Lv 38-39 - Level varies by floor)"
+        }
+       ]
+      }
+     ],
+     "bonus": true,
+     "notes": [
+      "To do this section you will need a Nintendo DS model which has a GameBoy Advance cartridge slot (classic DS or DS Lite)",
+      "End of the Challenge & Bonus Section - Total 182 (Sinnoh Dex) / 406 (National Dex) Pokemon Caught"
+     ]
+    }
+   ]
+  }
+ ]
+}

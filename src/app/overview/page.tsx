@@ -3,7 +3,6 @@ import {
   getGameOrDefault,
   getGameCover,
   getLevelCaps,
-  getOakPlan,
 } from "@/lib/data";
 import {
   getEffectivenessForGame,
@@ -412,7 +411,6 @@ export default async function OverviewPage({
         memorial={memorial}
         evolutionItems={evolutionItems}
         runKey={runKey}
-        hasOakChallenge={getOakPlan(gameId) !== null}
         deathPointOptions={levelCapItems.map((cap) => ({
           id: cap.id,
           label: `${localizeName(cap.names, lang)} · ${localizeName(cap.location, lang)}`,

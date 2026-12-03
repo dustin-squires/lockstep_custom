@@ -70,6 +70,7 @@ const BACKUP_INCLUDE = {
   customRoutes: true,
   routeEntries: true,
   trainerChecks: true,
+  oakChecks: true,
 } as const;
 
 type RunWithRelations = Prisma.RunGetPayload<{ include: typeof BACKUP_INCLUDE }>;
@@ -146,6 +147,11 @@ function runToBackupRun(run: RunWithRelations): BackupRun {
       routeId: tc.routeId,
       trainerKey: tc.trainerKey,
       checkedAt: tc.checkedAt.toISOString(),
+    })),
+    oakChecks: run.oakChecks.map((oc) => ({
+      player: oc.player,
+      pokemonId: oc.pokemonId,
+      checkedAt: oc.checkedAt.toISOString(),
     })),
   };
 }
@@ -358,6 +364,24 @@ export async function applyBackup(backup: BackupFile): Promise<string[]> {
               trainerKey: tc.trainerKey,
               checkedAt: new Date(tc.checkedAt),
             })),
+          });
+        }
+
+        if (run.oakChecks.length > 0) {
+          // A file edited by hand may list a tick twice; the table allows one
+          const seen = new Set<string>();
+          await tx.oakCheck.createMany({
+            data: run.oakChecks
+              .filter((oc) => {
+                const key = `${oc.player}:${oc.pokemonId}`;
+                return !seen.has(key) && Boolean(seen.add(key));
+              })
+              .map((oc) => ({
+                runId: createdRun.id,
+                player: oc.player,
+                pokemonId: oc.pokemonId,
+                checkedAt: new Date(oc.checkedAt),
+              })),
           });
         }
       }

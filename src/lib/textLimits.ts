@@ -19,6 +19,7 @@ export const BACKUP_LIMITS = {
   customRoutes: 300,
   routeEntries: 5_000,
   trainerChecks: 5_000,
+  oakChecks: 8_000,
 };
 
 export function clip(value: string, max: number): string {

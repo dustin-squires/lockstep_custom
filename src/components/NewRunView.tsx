@@ -32,6 +32,7 @@ const DEFAULT_RULES = "";
 export function NewRunView({
   lang,
   games,
+  oakEditions,
   runs,
   initialGameId,
   initialSourceKey,
@@ -39,6 +40,8 @@ export function NewRunView({
 }: {
   lang: Lang;
   games: GameSummary[];
+  // The packs with a Professor Oak Challenge list, and its editions
+  oakEditions: Record<string, { key: string; name: string }[]>;
   // The runs whose rules can be copied, played-last first.
   runs: { accessKey: string; name: string }[];
   initialGameId: string;
@@ -58,11 +61,18 @@ export function NewRunView({
   // Asked here and never copied from another run (RunSettings.randomized).
   const [randomized, setRandomized] = useState<boolean | null>(null);
   const [gameId, setGameId] = useState(initialGameId);
+  // The Professor Oak Challenge: off, or on with one of the game's editions
+  // (a pack like Red / Blue has a list per edition). Asked here, never copied.
+  const [oak, setOak] = useState(false);
+  const [oakEdition, setOakEdition] = useState("");
   const [sourceKey, setSourceKey] = useState(initialSourceKey);
   const [query, setQuery] = useState("");
   const [generation, setGeneration] = useState<number | null>(null);
 
   const picked = games.find((game) => game.id === gameId);
+  const editions = oakEditions[gameId] ?? [];
+  const edition = editions.find((e) => e.key === oakEdition) ?? editions[0];
+  const oakOn = oak && edition !== undefined;
   const generations = [...new Set(games.flatMap((game) => (game.generation ? [game.generation] : [])))].sort((a, b) => a - b);
 
   // A game matches when its name - in the page's language or in English, the
@@ -99,6 +109,7 @@ export function NewRunView({
         playerCount,
         sourceKey === DEFAULT_RULES,
         randomized,
+        oakOn ? edition.key : null,
       );
       if (result.success) {
         // The Rules tab first, so the copied rules can be reviewed.
@@ -131,7 +142,7 @@ export function NewRunView({
           frame in the shell colour and a soft shadow, set off from the
           trays of the games below. */}
       <div className="mb-8 rounded-md border-2 border-accent bg-panel p-4 shadow-md sm:p-5">
-        <div className="grid gap-x-6 gap-y-4 sm:grid-cols-2 xl:grid-cols-[minmax(0,1.1fr)_minmax(0,1.3fr)_minmax(0,1fr)_minmax(0,0.9fr)_minmax(0,0.9fr)_minmax(0,1.2fr)_auto] xl:items-start">
+        <div className="grid gap-x-6 gap-y-4 sm:grid-cols-2 xl:grid-cols-[minmax(0,1.1fr)_minmax(0,1.3fr)_minmax(0,1fr)_minmax(0,0.9fr)_minmax(0,0.9fr)_minmax(0,1fr)_minmax(0,1.2fr)_auto] xl:items-start">
           <div className="flex items-center gap-3 sm:col-span-2 xl:col-span-1">
             <GameCover src={picked?.cover} name={pickedName} size="sm" />
             <div className="min-w-0">
@@ -221,6 +232,52 @@ export function NewRunView({
             <p className="mt-1 text-xs text-ink-subtle">{translations[lang].randomized.hint}</p>
           </div>
 
+          {/* The Professor Oak Challenge replaces the Encounter tab with the
+              edition's list (Mewlax's), so it is chosen with the run. The
+              column stays for a game without a list, so the band does not
+              jump. */}
+          <div>
+            <span className="mb-1 block text-xs font-medium text-ink-muted">{tNew.challengeLabel}</span>
+            <label
+              className={cn(
+                "flex min-h-11 items-center gap-2 rounded-md border px-3 py-1.5 text-sm font-semibold leading-tight",
+                editions.length === 0
+                  ? "cursor-not-allowed border-line text-ink-subtle"
+                  : "cursor-pointer border-line-strong text-ink hover:bg-hover",
+                oakOn && "border-2 border-accent",
+              )}
+            >
+              <input
+                type="checkbox"
+                checked={oakOn}
+                disabled={pending || editions.length === 0}
+                onChange={(e) => setOak(e.target.checked)}
+                className="h-4 w-4 shrink-0 accent-success"
+              />
+              {translations[lang].oak.newRunLabel}
+            </label>
+            {oakOn && editions.length > 1 && (
+              <div className="mt-2">
+                <FieldLabel htmlFor={`${ids}-oak-edition`}>{translations[lang].oak.edition}</FieldLabel>
+                <Select
+                  id={`${ids}-oak-edition`}
+                  value={edition.key}
+                  disabled={pending}
+                  onChange={(e) => setOakEdition(e.target.value)}
+                >
+                  {editions.map((e) => (
+                    <option key={e.key} value={e.key}>
+                      {e.name}
+                    </option>
+                  ))}
+                </Select>
+              </div>
+            )}
+            <p className="mt-1 text-xs text-ink-subtle">
+              {editions.length === 0 ? translations[lang].oak.newRunUnavailable : translations[lang].oak.newRunHint}
+            </p>
+          </div>
+
           {runs.length > 0 && (
             <div>
               <FieldLabel htmlFor={`${ids}-rules`}>{tNew.rulesFrom}</FieldLabel>
@@ -238,7 +295,7 @@ export function NewRunView({
 
           {/* In line with the fields from xl (the margin is a label's
               height), at the band's end below that. */}
-          <div className="flex justify-end sm:col-span-2 xl:col-span-1 xl:col-start-7 xl:mt-5">{createButton}</div>
+          <div className="flex justify-end sm:col-span-2 xl:col-span-1 xl:col-start-8 xl:mt-5">{createButton}</div>
         </div>
         {picked?.kind === "romhack" && <EnglishOnlyNote lang={lang} className="mt-4" />}
       </div>

@@ -141,7 +141,6 @@ function InfoHeading({
 
 export function OverviewView({
   runKey,
-  hasOakChallenge = false,
   lang,
   mode,
   teams,
@@ -162,8 +161,6 @@ export function OverviewView({
   game,
 }: {
   runKey: string;
-  // The pack has Professor Oak Challenge sections (prototype page /oak)
-  hasOakChallenge?: boolean;
   // The run's game, shown with its cover beside the page title.
   game: { name: string; cover: string | null };
   lang: Lang;
@@ -254,11 +251,6 @@ export function OverviewView({
           <ButtonLink size="sm" href={`/stats?run=${runKey}`}>
             {translations[lang].stats.overviewLink}
           </ButtonLink>
-          {hasOakChallenge && (
-            <ButtonLink size="sm" href={`/oak?run=${runKey}`}>
-              {translations[lang].oak.overviewLink}
-            </ButtonLink>
-          )}
           <span className="font-mono text-xs text-ink-muted">{game.name}</span>
           <GameCover src={game.cover} name={game.name} size="sm" />
         </div>

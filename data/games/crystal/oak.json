@@ -1,0 +1,1101 @@
+{
+ "source": "Mewlax's Professor Oak Challenge lists",
+ "credit": "https://www.reddit.com/r/ProfessorOak/comments/bj6yeh/professor_oak_challenge_guides/",
+ "editions": [
+  {
+   "key": "crystal",
+   "name": "Crystal",
+   "guide": "https://docs.google.com/document/d/1Np4qpfwQ_84w2jY5h8KPeIMJzxY-FOuV9SgSPexS70g",
+   "sheet": "https://docs.google.com/spreadsheets/d/105SFEzpzkj54KwsB-CEI5qZgUGG1JW6xtcUMToHI3Cs",
+   "sections": [
+    {
+     "title": "Pre Badge 1 from Violet Gym",
+     "groups": [
+      {
+       "kind": "choice",
+       "label": "Pick One Starter",
+       "species": [
+        {
+         "id": 152,
+         "how": "Gift from Prof. Elm (Lv 5)"
+        },
+        {
+         "id": 153,
+         "how": "Evolve Chikorita at Lv 16"
+        },
+        {
+         "id": 154,
+         "how": "Evolve Bayleef at Lv 32"
+        },
+        {
+         "id": 155,
+         "how": "Gift from Prof. Elm (Lv 5)"
+        },
+        {
+         "id": 156,
+         "how": "Evolve Cyndaquil at Lv 14"
+        },
+        {
+         "id": 157,
+         "how": "Evolve Quilava at Lv 36"
+        },
+        {
+         "id": 158,
+         "how": "Gift from Prof. Elm (Lv 5)"
+        },
+        {
+         "id": 159,
+         "how": "Evolve Totodile at Lv 18"
+        },
+        {
+         "id": 160,
+         "how": "Evolve Croconaw at Lv 30"
+        }
+       ],
+       "options": [
+        [
+         152,
+         153,
+         154
+        ],
+        [
+         155,
+         156,
+         157
+        ],
+        [
+         158,
+         159,
+         160
+        ]
+       ],
+       "pick": 1
+      },
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 16,
+         "how": "Route 29 (50% Lv 2-3 Morning/Day)\nRoute 30 (10% Lv 4 Morning)\nRoute 30 (40% Lv 3-4 Day)\nRoute 31 (10% Lv 5 Morning)\nRoute 31 (40% Lv 4-5 Day)\nRoute 36 (40% Lv 4-6 Morning)\nRoute 36 (70% Lv 4-6 Day)"
+        },
+        {
+         "id": 17,
+         "how": "Evolve Pidgey at Lv 18"
+        },
+        {
+         "id": 18,
+         "how": "Evolve Pidgeotto at Lv 36"
+        },
+        {
+         "id": 21,
+         "how": "Route 46 (30% Lv 2 Morning/Day)"
+        },
+        {
+         "id": 22,
+         "how": "Evolve Spearow at Lv 20"
+        },
+        {
+         "id": 163,
+         "how": "Route 29 (55% Lv 2-3 Night)\nRoute 30 (45% Lv 3-4 Night)\nRoute 31 (10% Lv 5 Night)\nRoute 36 (45% Lv 4-5 Night)"
+        },
+        {
+         "id": 164,
+         "how": "Evolve Hoothoot at Lv 20"
+        },
+        {
+         "id": 19,
+         "how": "Route 29 (5% Lv 2 Morning/Day)\nRoute 29 (15% Lv 2-4 Night)\nRoute 46 (15% Lv 2-3 Morning)\nRoute 46 (20% Lv 2-3 Day)\nRoute 46 (50% Lv 2-3 Night)\nSprout Tower (100% Lv 3-6 Morning/Day)\nSprout Tower (15% Lv 3-5 Night)"
+        },
+        {
+         "id": 20,
+         "how": "Evolve Rattata at Lv 20"
+        },
+        {
+         "id": 161,
+         "how": "Route 29 (40% Lv 2-3 Morning/Day)"
+        },
+        {
+         "id": 162,
+         "how": "Evolve Sentret at Lv 15"
+        },
+        {
+         "id": 10,
+         "how": "Route 30 (50% Lv 3-4 Morning/Day)\nRoute 31 (30% Lv 4 Morning/Day)"
+        },
+        {
+         "id": 11,
+         "how": "Evolve Caterpie at Lv 7"
+        },
+        {
+         "id": 12,
+         "how": "Evolve Metapod at Lv 10"
+        },
+        {
+         "id": 13,
+         "how": "Route 30 (5% Lv 3 Morning/Day)\nRoute 31 (5% Lv 4 Morning/Day)"
+        },
+        {
+         "id": 14,
+         "how": "Evolve Weedle at Lv 7"
+        },
+        {
+         "id": 15,
+         "how": "Evolve Kakuna at Lv 10"
+        },
+        {
+         "id": 165,
+         "how": "Route 30 (30% Lv 3 Morning)\nRoute 31 (30% Lv 4 Morning)\nRoute 36 (30% Lv 4 Morning)"
+        },
+        {
+         "id": 166,
+         "how": "Evolve Ledyba at Lv 18"
+        },
+        {
+         "id": 167,
+         "how": "Route 30 (30% Lv 3 Night)\nRoute 31 (30% Lv 4 Night)\nRoute 36 (30% Lv 4 Night)"
+        },
+        {
+         "id": 168,
+         "how": "Evolve Spinarak at Lv 22"
+        },
+        {
+         "id": 74,
+         "how": "Route 46 (50% Lv 2-3)\nDark Cave (60% Lv 2-4)"
+        },
+        {
+         "id": 75,
+         "how": "Evolve Geodude at Lv 25"
+        },
+        {
+         "id": 41,
+         "how": "Route 30 (5% Lv 3 Night)\nRoute 31 (5% Lv 4 Night)\nDark Cave (34% Lv 2-4 Morning)\nDark Cave (39% Lv 2-4 Day/Night)"
+        },
+        {
+         "id": 42,
+         "how": "Evolve Zubat at Lv 22"
+        },
+        {
+         "id": 169,
+         "how": "Evolve Golbat with high happiness/friendship (220+)"
+        },
+        {
+         "id": 206,
+         "how": "Dark Cave (1% Lv 4)"
+        },
+        {
+         "id": 92,
+         "how": "Route 31 (5% Lv 5 Night)\nSprout Tower (85% Lv 3-6 Night)\nRoute 36 (5% Lv 5 Night)"
+        },
+        {
+         "id": 93,
+         "how": "Evolve Gastly at Lv 25"
+        },
+        {
+         "id": 201,
+         "how": "Ruins of Alph Interior (100% Lv 5)",
+         "note": "After completing sliding tile puzzle"
+        },
+        {
+         "id": 95,
+         "how": "Violet City - Trade for a Bellsprout (Same level as your pokemon)"
+        },
+        {
+         "id": 69,
+         "how": "Route 31 (20% Lv 5)\nRoute 36 (20% Lv 5)",
+         "note": "Catch a spare one for a trade"
+        },
+        {
+         "id": 70,
+         "how": "Evolve Bellsprout at Lv 21"
+        },
+        {
+         "id": 187,
+         "how": "Route 29 (5% Lv 3 Morning/Day)\nRoute 30 (5% Lv 4 Morning/Day)\nRoute 31 (5% Lv 5 Morning/Day)"
+        },
+        {
+         "id": 188,
+         "how": "Evolve Hoppip at Lv 18"
+        },
+        {
+         "id": 189,
+         "how": "Evolve Skiploom at Lv 27"
+        },
+        {
+         "id": 60,
+         "how": "Route 30 (20% Lv 4 Night)\nRoute 31 (30% Lv 4 Night)"
+        },
+        {
+         "id": 61,
+         "how": "Evolve Poliwag at Lv 25"
+        },
+        {
+         "id": 58,
+         "how": "Route 36 (10% Lv 5 Morning/Day)"
+        },
+        {
+         "id": 216,
+         "how": "Dark Cave (5% Lv 2 Morning)",
+         "note": "Warning - Can flee from battle!"
+        },
+        {
+         "id": 217,
+         "how": "Evolve Teddiursa at Lv 30"
+        },
+        {
+         "id": 231,
+         "how": "Route 46 (5% Lv 2 Morning)",
+         "note": "Warning - Can flee from battle!"
+        },
+        {
+         "id": 232,
+         "how": "Evolve Phanpy at Lv 25"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 2 from Azalea Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 175,
+         "how": "Violet City Pokemon Center (Lv 5)",
+         "note": "Gift - Hatch from egg given by Elm's assistant"
+        },
+        {
+         "id": 176,
+         "how": "Evolve Togepi with high happiness/friendship (220+)"
+        },
+        {
+         "id": 27,
+         "how": "Union Cave 1F (30% Lv 6 Morning/Day)"
+        },
+        {
+         "id": 28,
+         "how": "Evolve Sandshrew at Lv 22"
+        },
+        {
+         "id": 23,
+         "how": "Route 32 (30% Lv 4 Morning/Day)\nRoute 33 (5% Lv 7 Morning/Day)\nHeadbutt tree - Route 32, Route 33, Azalea Town (15% Lv 10)",
+         "note": "Headbutt is available by levelling Slowpoke up to Lv 34. Not all trees have the same encounters so you may need to try multiple trees"
+        },
+        {
+         "id": 24,
+         "how": "Evolve Ekans at Lv 22"
+        },
+        {
+         "id": 194,
+         "how": "Route 32 (30% Lv 4 Night)\nUnion Cave 1F (20% Lv 5 Night)\nUnion Cave B1F (20% Lv 8 Night)"
+        },
+        {
+         "id": 195,
+         "how": "Evolve Wooper at Lv 20"
+        },
+        {
+         "id": 46,
+         "how": "Ilex Forest (5% Lv 6)"
+        },
+        {
+         "id": 47,
+         "how": "Evolve Paras at Lv 24"
+        },
+        {
+         "id": 129,
+         "how": "Fish with Old Rod - Any body of water (85% Lv 10)",
+         "note": "Old Rod is available from the Pokemon Center on Route 32"
+        },
+        {
+         "id": 130,
+         "how": "Evolve Magikarp at Lv 20"
+        },
+        {
+         "id": 118,
+         "how": "Fish with Old Rod - Dark Cave, Union Cave, Slowpoke Well (15% Lv 10)",
+         "note": "Old Rod is available from the Pokemon Center on Route 32"
+        },
+        {
+         "id": 119,
+         "how": "Evolve Goldeen at Lv 33"
+        },
+        {
+         "id": 79,
+         "how": "Slowpoke Well B1F (15% Lv 6-8)"
+        },
+        {
+         "id": 80,
+         "how": "Evolve Slowpoke at Lv 37"
+        },
+        {
+         "id": 43,
+         "how": "Ilex Forest (50% Lv 5-7 Night)",
+         "note": "Catch an extra for both of Gloom's evolutions"
+        },
+        {
+         "id": 44,
+         "how": "Evolve Oddish at Lv 21"
+        },
+        {
+         "id": 204,
+         "how": "Headbutt tree - Route 29, Route 30, Route 31, Route 32, Route 36, Ilex Forest (30% Lv 10)",
+         "note": "Headbutt is available by levelling Slowpoke up to Lv 34. Not all trees have the same encounters so you may need to try multiple trees"
+        },
+        {
+         "id": 205,
+         "how": "Evolve Pineco at Lv 31"
+        },
+        {
+         "id": 102,
+         "how": "Headbutt tree - Route 29, Route 30, Route 31, Route 32, Route 36 (20% Lv 10)",
+         "note": "Headbutt is available by levelling Slowpoke up to Lv 34. Not all trees have the same encounters so you may need to try multiple trees"
+        },
+        {
+         "id": 48,
+         "how": "Ilex Forest (30% Lv 5 Night)"
+        },
+        {
+         "id": 49,
+         "how": "Evolve Venonat at Lv 31"
+        },
+        {
+         "id": 214,
+         "how": "Headbutt tree - Route 33, Azalea Town (20% Lv 10)",
+         "note": "Headbutt is available by levelling Slowpoke up to Lv 34. Not all trees have the same encounters so you may need to try multiple trees - Helpful tool here!"
+        },
+        {
+         "id": 190,
+         "how": "Headbutt tree - Route 33, Azalea Town (20% Lv 10)",
+         "note": "Headbutt is available by levelling Slowpoke up to Lv 34. Not all trees have the same encounters so you may need to try multiple trees"
+        },
+        {
+         "id": 54,
+         "how": "Ilex Forest (10% Lv 7 Night)"
+        },
+        {
+         "id": 55,
+         "how": "Evolve Psyduck at Lv 33"
+        },
+        {
+         "id": 211,
+         "how": "Fish with Old Rod - Route 32 during a swarm (15% Lv 5)",
+         "note": "Requires Fisherman Ralph's number (Route 32) and for him to call you regarding a swarm. Change the Daylight Savings setting with your Mother in New Bark Town to force phone calls. Old Rod is available from the Pokemon Center on Route 32"
+        },
+        {
+         "id": 72,
+         "how": "Fish with Old Rod - New Bark Town, Route 32 (15% Lv 10)",
+         "note": "Old Rod is available from the Pokemon Center on Route 32"
+        },
+        {
+         "id": 73,
+         "how": "Evolve Tentacool at Lv 30"
+        },
+        {
+         "id": 98,
+         "how": "Fish with Old Rod - Cherrygrove City (15% Lv 10)",
+         "note": "Catch a spare for a trade later on. \nOld Rod is available from the Pokemon Center on Route 32"
+        },
+        {
+         "id": 99,
+         "how": "Evolve Krabby at Lv 28"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 3 from Goldenrod Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 174,
+         "how": "Breed Jigglypuff/Wigglytuff (Lv 5)"
+        },
+        {
+         "id": 39,
+         "how": "Route 34 (5% Lv 12)\nRoute 35 (5% Lv 12)"
+        },
+        {
+         "id": 71,
+         "how": "Evolve Weepinbell with a Leaf Stone",
+         "note": "Leaf Stone is a potential gift from Picnicker Gina on Route 34 if you register her Pokegear number and she calls you. Use the Daylight Savings Time trick to force the phone call"
+        },
+        {
+         "id": 45,
+         "how": "Evolve Gloom with a Leaf Stone",
+         "note": "Leaf Stone is a potential gift from Picnicker Gina on Route 34 if you register her Pokegear number and she calls you. Use the Daylight Savings Time trick to force the phone call"
+        },
+        {
+         "id": 182,
+         "how": "Evolve Gloom with a Sun Stone",
+         "note": "Sun Stone available by winning the Bug Catching Contest"
+        },
+        {
+         "id": 96,
+         "how": "Route 34 (30% Lv 12 Night)\nRoute 35 (30% Lv 12 Night)"
+        },
+        {
+         "id": 97,
+         "how": "Evolve Drowzee at Lv 26"
+        },
+        {
+         "id": 63,
+         "how": "Goldenrod Game Corner 100 Coins (Lv 5)\nRoute 34 (10% Lv 10)\nRoute 35 (10% Lv 10)",
+         "note": "Catch a spare for a trade"
+        },
+        {
+         "id": 64,
+         "how": "Evolve Abra at Lv 16"
+        },
+        {
+         "id": 132,
+         "how": "Route 34 (5% Lv 10)\nRoute 35 (4% Lv 10)"
+        },
+        {
+         "id": 29,
+         "how": "Route 35 during a Yanma swarm (30% Lv 12)\nNational Park (30% Lv 12 Morning/Day)",
+         "note": "Bug Catcher Arnie (Route 35) can call you to notify you of a swarm"
+        },
+        {
+         "id": 30,
+         "how": "Evolve Nidoran Female at Lv 16"
+        },
+        {
+         "id": 32,
+         "how": "Route 35 during a Yanma swarm (30% Lv 12)\nNational Park (30% Lv 12 Morning/Day)",
+         "note": "Bug Catcher Arnie (Route 35) can call you to notify you of a swarm"
+        },
+        {
+         "id": 33,
+         "how": "Evolve Nidoran Male at Lv 16"
+        },
+        {
+         "id": 193,
+         "how": "Route 35 (1% Lv 12)\nRoute 35 during a swarm (30% Lv 12-14)",
+         "note": "Bug Catcher Arnie (Route 35) can call you to notify you of a swarm"
+        },
+        {
+         "id": 191,
+         "how": "National Park (20% Lv 14 Day)"
+        },
+        {
+         "id": 192,
+         "how": "Evolve Sunkern with a Sun Stone",
+         "note": "Sun Stone available by winning the Bug Catching Contest"
+        },
+        {
+         "id": 103,
+         "how": "Evolve Exeggcute with a Leaf Stone",
+         "note": "Leaf Stone is a potential gift from Picnicker Gina on Route 34 if you register her Pokegear number and she calls you. Use the Daylight Savings Time trick to force the phone call"
+        },
+        {
+         "id": 202,
+         "how": "Goldenrod Game Corner 1,500 Coins (Lv 15)"
+        },
+        {
+         "id": 123,
+         "how": "Bug Catching Contest (5% Lv 13-14)",
+         "note": "Bug Catching Contest is held every Tuesday, Thursday and Saturday"
+        },
+        {
+         "id": 127,
+         "how": "Bug Catching Contest (5% Lv 13-14)",
+         "note": "Bug Catching Contest is held every Tuesday, Thursday and Saturday"
+        },
+        {
+         "id": 209,
+         "how": "Route 34 (30% Lv 10 Morning/Day)\nRoute 35 (30% Lv 12 Morning/Day)"
+        },
+        {
+         "id": 210,
+         "how": "Evolve Snubbull at Lv 23"
+        },
+        {
+         "id": 59,
+         "how": "Evolve Growlithe with a Fire Stone",
+         "note": "Fire Stone is a potential gift from Schoolkid Alan on Route 36 if you register his Pokegear number and he calls you. Use the Daylight Savings Time trick to force the phone call"
+        },
+        {
+         "id": 66,
+         "how": "Goldenrod City Department Store - Trade for Abra (same level as your pokemon)"
+        },
+        {
+         "id": 67,
+         "how": "Evolve Machop at Lv 28"
+        },
+        {
+         "id": 236,
+         "how": "Route 34 - Hatched from Odd Egg (Lv 5)",
+         "note": "Save the game BEFORE receiving the egg so you can soft reset for Tyrogue. Once evolved you can breed to get the other evolutions"
+        },
+        {
+         "id": 106,
+         "how": "Evolve Tyrogue at Lv 20 with its Attack stat higher than its Defense stat"
+        },
+        {
+         "id": 107,
+         "how": "Evolve Tyrogue at Lv 20 with its Defense stat higher than its Attack stat"
+        },
+        {
+         "id": 237,
+         "how": "Evolve Tyrogue at Lv 20 with its Attack and Defense stats equal"
+        },
+        {
+         "id": 104,
+         "how": "Goldenrod Game Corner 800 Coins (Lv 15)"
+        },
+        {
+         "id": 105,
+         "how": "Evolve Cubone at Lv 28"
+        }
+       ]
+      },
+      {
+       "kind": "choice",
+       "label": "Pick One Moon Stone Evolution",
+       "species": [
+        {
+         "id": 31,
+         "how": "Evolve Nidorina with a Moon Stone",
+         "note": "The Moon Stone is purchased by your Mother after her savings reach P15,000"
+        },
+        {
+         "id": 34,
+         "how": "Evolve Nidorino with a Moon Stone",
+         "note": "The Moon Stone is purchased by your Mother after her savings reach P15,000"
+        },
+        {
+         "id": 40,
+         "how": "Evolve Jigglypuff with a Moon Stone",
+         "note": "The Moon Stone is purchased by your Mother after her savings reach P15,000"
+        }
+       ],
+       "options": [
+        [
+         31
+        ],
+        [
+         34
+        ],
+        [
+         40
+        ]
+       ],
+       "pick": 1
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 4 from Ecruteak Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 62,
+         "how": "Evolve Poliwhirl with a Water Stone",
+         "note": "Water Stone is a potential gift from Fisherman Tully on Route 42 if you register his Pokegear number and he calls you. Use the Daylight Savings Time trick to force the phone call"
+        },
+        {
+         "id": 185,
+         "how": "Route 36 - Use Squirt Bottle on the fake tree (Static Encounter Lv 20)",
+         "note": "Squirtbottle obtained from Goldenrod Flower Shop once the Plain Badge has been earned"
+        },
+        {
+         "id": 109,
+         "how": "Breed Weezing (Lv 5)\nBurned Tower 1F (30% Lv 14)\nBurned Tower B1F (59% Lv 12-16)"
+        },
+        {
+         "id": 110,
+         "how": "Evolve Koffing at Lv 35\nBurned Tower B1F (1% Lv 16)"
+        },
+        {
+         "id": 81,
+         "how": "Route 38 (20% Lv 16)\nRoute 39 (20% Lv 16)"
+        },
+        {
+         "id": 82,
+         "how": "Evolve Magnemite at Lv 30"
+        },
+        {
+         "id": 100,
+         "how": "Olivine City - Trade for a Krabby (same level as your pokemon)",
+         "note": "Krabby can be fished with Good Rod right here in Olivine City if you don't have a spare"
+        },
+        {
+         "id": 101,
+         "how": "Evolve Voltorb at Lv 30"
+        },
+        {
+         "id": 234,
+         "how": "Route 37 (40% Lv 14-16 Night)"
+        },
+        {
+         "id": 183,
+         "how": "Route 42 (5% Lv 15 Night)\nMt Mortar 1F/Entrance (20% Lv 14 Night)\nMt Mortar 1F/Rear (5% Lv 15 Night)"
+        },
+        {
+         "id": 184,
+         "how": "Evolve Marill at Lv 18"
+        },
+        {
+         "id": 52,
+         "how": "Route 38 (40% Lv 16 Night)\nRoute 39 (40% Lv 16 Night)"
+        },
+        {
+         "id": 53,
+         "how": "Evolve Meowth at Lv 28"
+        },
+        {
+         "id": 128,
+         "how": "Route 38 (5% Lv 13 Morning/Day)\nRoute 39 (5% Lv 15 Morning/Day)"
+        },
+        {
+         "id": 241,
+         "how": "Route 38 (5% Lv 13 Morning/Day)\nRoute 39 (5% Lv 15 Morning/Day)"
+        },
+        {
+         "id": 83,
+         "how": "Route 43 (20% Lv 16 Morning/Day)"
+        },
+        {
+         "id": 213,
+         "how": "Rock Smash - Dark Cave, Route 40 (10% Lv 15)",
+         "note": "Rock Smash TM available from the man standing east of where Sudowoodo was"
+        },
+        {
+         "id": 120,
+         "how": "Fish with Good Rod - Cherrygrove City, Route 34, Olivine City, Route 40 (10% Lv 20 Night)",
+         "note": "Good Rod obtained in Olivine City"
+        },
+        {
+         "id": 121,
+         "how": "Evolve Staryu with a Water Stone",
+         "note": "Water Stone is a potential gift from Fisherman Tully on Route 42 if you register his Pokegear number and he calls you. Use the Daylight Savings Time trick to force the phone call"
+        },
+        {
+         "id": 90,
+         "how": "Fish with Good Rod - New Bark Town, Olivine City Harbor (10% Lv 20)",
+         "note": "Good Rod obtained in Olivine City"
+        },
+        {
+         "id": 91,
+         "how": "Evolve Shellder with a Water Stone",
+         "note": "Water Stone is a potential gift from Fisherman Tully on Route 42 if you register his Pokegear number and he calls you. Use the Daylight Savings Time trick to force the phone call"
+        },
+        {
+         "id": 222,
+         "how": "Fish with Good Rod - Cherrygrove City, Route 34, Route 40, Olivine City (10% Lv 20 Morning/Day)",
+         "note": "Good Rod obtained in Olivine City"
+        },
+        {
+         "id": 170,
+         "how": "Fish with Good Rod - New Bark Town, Olivine City Harbor (20% Lv 20)",
+         "note": "Good Rod obtained in Olivine City"
+        },
+        {
+         "id": 171,
+         "how": "Evolve Chinchou at Lv 27"
+        },
+        {
+         "id": 133,
+         "how": "Gift from Bill in Goldenrod City (Lv 20)",
+         "note": "Meet Bill in the Pokemon Center in Ecruteak City and then speak to him in Goldenrod City"
+        },
+        {
+         "id": 134,
+         "how": "Evolve Eevee with a Water Stone",
+         "note": "Water Stone is a potential gift from Fisherman Tully on Route 42 if you register his Pokegear number and he calls you. Use the Daylight Savings Time trick to force the phone call"
+        },
+        {
+         "id": 135,
+         "how": "Evolve Eevee with a Thunder Stone",
+         "note": "Thunder Stone is a potential gift from Lass Dana on Route 38 if you register her Pokegear number and she calls you. Use the Daylight Savings Time trick to force the phone call"
+        },
+        {
+         "id": 136,
+         "how": "Evolve Eevee with a Fire Stone",
+         "note": "Fire Stone is a potential gift from Schoolkid Alan on Route 36 if you register his Pokegear number and he calls you. Use the Daylight Savings Time trick to force the phone call"
+        },
+        {
+         "id": 196,
+         "how": "Evolve Eevee with high happiness/friendship (220+) during the morning or day (4am to 5:59pm)"
+        },
+        {
+         "id": 197,
+         "how": "Evolve Eevee with high happiness/friendship (220+) during the night (6pm to 3:59am)"
+        },
+        {
+         "id": 243,
+         "how": "Random grass encounter - roaming through Johto (Lv 40)",
+         "note": "After waking the beasts up in Burned Tower. Can be tracked in the pokedex once met"
+        },
+        {
+         "id": 244,
+         "how": "Random grass encounter - roaming through Johto (Lv 40)",
+         "note": "After waking the beasts up in Burned Tower. Can be tracked in the pokedex once met"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 5 from Mahogany Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 235,
+         "how": "Ruins of Alph Exterior (10% Lv 20-22 Morning/Day)",
+         "note": "Accessed via Union Cave"
+        },
+        {
+         "id": 177,
+         "how": "Ruins of Alph Exterior (90% Lv 18-24)",
+         "note": "Accessed via Union Cave"
+        },
+        {
+         "id": 178,
+         "how": "Evolve Natu at Lv 25"
+        },
+        {
+         "id": 226,
+         "how": "Surf on Route 41 (10% Lv 20-24)"
+        },
+        {
+         "id": 131,
+         "how": "Union Cave B2F (Static Encounter Lv 20)",
+         "note": "Appears once a week only on Friday"
+        }
+       ]
+      },
+      {
+       "kind": "choice",
+       "label": "Remaining Two Moon Stone Evolutions",
+       "species": [
+        {
+         "id": 31,
+         "how": "Evolve Nidorina with a Moon Stone",
+         "note": "One Moon Stone is found in Tohjo Falls and the other via a Ruins of Alph sliding tile puzzle"
+        },
+        {
+         "id": 34,
+         "how": "Evolve Nidorino with a Moon Stone",
+         "note": "One Moon Stone is found in Tohjo Falls and the other via a Ruins of Alph sliding tile puzzle"
+        },
+        {
+         "id": 40,
+         "how": "Evolve Jigglypuff with a Moon Stone",
+         "note": "One Moon Stone is found in Tohjo Falls and the other via a Ruins of Alph sliding tile puzzle"
+        }
+       ],
+       "options": [
+        [
+         31
+        ],
+        [
+         34
+        ],
+        [
+         40
+        ]
+       ],
+       "pick": 2,
+       "need": 3
+      }
+     ]
+    },
+    {
+     "title": "Pre Badges 6 and 7 from Cianwood and Olivine Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 86,
+         "how": "Whirl Islands 1F (25% Lv 22-24 Morning/Day)\nWhirl Islands B1F (25% Lv 23-25 Morning/Day)\nWhirl Islands B2F (25% Lv 24-26 Morning/Day)"
+        },
+        {
+         "id": 87,
+         "how": "Evolve Seel at Lv 34"
+        },
+        {
+         "id": 116,
+         "how": "Surf in Whirl Islands 1F (30% Lv 15-19)\nFish with Good Rod - Whirl Islands 1F (10% Lv 20)\nFish with Good Rod - Whirl Islands B1F (90% Lv 15-24)\nFish with Good Rod - Whirl Islands B2F (10% Lv 20)"
+        },
+        {
+         "id": 117,
+         "how": "Evolve Horsea at Lv 32"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 8 from Blackthorn Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 238,
+         "how": "Breed Jynx (Lv 5)"
+        },
+        {
+         "id": 124,
+         "how": "Ice Path B1F (1% Lv 22 Morning/Day)\nIce Path B2F (5% Lv 22 Morning/Day)\nIce Path B3F (10% Lv 22-26 Morning/Day)"
+        },
+        {
+         "id": 108,
+         "how": "Route 44 (40% Lv 22-26 Morning/Day)"
+        },
+        {
+         "id": 114,
+         "how": "Route 44 (30% Lv 23)"
+        },
+        {
+         "id": 207,
+         "how": "Route 45 (20% Lv 24)"
+        },
+        {
+         "id": 225,
+         "how": "Ice Path 1F (40% Lv 21-23 Night)\nIce Path B1F (40% Lv 22-24 Night)\nIce Path B2F (40% Lv 23-25 Night)\nIce Path B3F (40% Lv 24-26 Night)"
+        },
+        {
+         "id": 220,
+         "how": "Ice Path 1F (40% Lv 21-23 Morning/Day)\nIce Path B1F (40% Lv 22 Morning/Day)\nIce Path B2F (40% Lv 23-25 Morning/Day)\nIce Path B3F (40% Lv 24-26 Morning/Day)"
+        },
+        {
+         "id": 221,
+         "how": "Evolve Swinub at Lv 33"
+        },
+        {
+         "id": 227,
+         "how": "Route 45 (5% Lv 27 Morning/Day)"
+        },
+        {
+         "id": 84,
+         "how": "Breed Dodrio (Lv 5)"
+        },
+        {
+         "id": 85,
+         "how": "Blackthorn City - Trade for female Dragonair (same level as traded pokemon)"
+        },
+        {
+         "id": 215,
+         "how": "Ice Path B1F (1% Lv 22 Night)\nIce Path B2F (5% Lv 22 Night)\nIce Path B3F (10% Lv 22-26 Night)"
+        },
+        {
+         "id": 245,
+         "how": "Bell Tower in Ecruteak City (Static Encounter Lv 40)",
+         "note": "Requires Clear Bell from defeating Team Rocket in Goldenrod City. Save before entering the tower!"
+        },
+        {
+         "id": 147,
+         "how": "Fish with Good Rod - Route 45 (10% Lv 10)"
+        },
+        {
+         "id": 148,
+         "how": "Evolve Dratini at Lv 30"
+        },
+        {
+         "id": 149,
+         "how": "Evolve Dragonair at Lv 55"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Elite Four",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 77,
+         "how": "Route 27 (5% Lv 32 Morning/Day)\nRoute 26 (20% Lv 32 Morning/Day)"
+        },
+        {
+         "id": 78,
+         "how": "Evolve Ponyta at Lv 40"
+        },
+        {
+         "id": 111,
+         "how": "Breed Rhydon (Lv 5)\nVictory Road (30% Lv 32 Morning/Day)"
+        },
+        {
+         "id": 112,
+         "how": "Evolve Rhyhorn at Lv 42\nVictory Road (5% Lv 35 Morning/Day)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Kanto Badges",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 172,
+         "how": "Breed Pikachu/Raichu (Lv 5)"
+        },
+        {
+         "id": 25,
+         "how": "Celadon Game Corner 2,222 Coins (Lv 25)\nRoute 2 (5% Lv 4 Morning/Day)"
+        },
+        {
+         "id": 26,
+         "how": "Evolve Pikachu with a Thunder Stone",
+         "note": "Thunder Stone obtained from Pokegear call from Lass Dana on Route 38 or show Bill's Grandfather on Route 25 a Pichu"
+        },
+        {
+         "id": 173,
+         "how": "Breed Clefairy/Clefable (Lv 5)"
+        },
+        {
+         "id": 35,
+         "how": "Route 3 (5% Lv 6 Night)\nMt Moon (5% Lv 8 Morning/Day)\nMt Moon (25% Lv 8-12 Night)\nRoute 4 (5% Lv 6 Night)"
+        },
+        {
+         "id": 36,
+         "how": "Evolve Clefairy with a Moon Stone",
+         "note": "Moon Stone is found in Mt Moon on Monday nights (requires Rock Smash) or as a held item on Clefairy (2% chance)"
+        },
+        {
+         "id": 88,
+         "how": "Breed Muk (Lv 5)\nSurf in Celadon City (90% Lv 15-24)\nRoute 16 (50% Lv 26-28 Morning/Day)\nRoute 16 (80% Lv 26-28 Night)\nRoute 17 (50% Lv 29-31 Morning)\nRoute 17 (20% Lv 29 Day)\nRoute 17 (95% Lv 29-33 Night)\nRoute 18 (50% Lv 26-29 Morning/Day)\nRoute 18 (95% Lv 26-29 Night)"
+        },
+        {
+         "id": 89,
+         "how": "Evolve Grimer at Lv 38\nSurf in Celadon City (10% Lv 15-19)\nRoute 16 (5% Lv 30-33)\nRoute 17 (5% Lv 33)\nRoute 18 (5% Lv 30)"
+        },
+        {
+         "id": 50,
+         "how": "Breed Dugtrio (Lv 5)\nDiglett's Cave (90% Lv 3-24 Morning)\nDiglett's Cave (90% Lv 2-16 Day)\nDiglett's Cave (90% Lv 4-32 Night)"
+        },
+        {
+         "id": 51,
+         "how": "Evolve Diglett at Lv 26\nDiglett's Cave (10% Lv 24 Morning)\nDiglett's Cave (10% Lv 16 Day)\nDiglett's Cave (10% Lv 32 Night)"
+        },
+        {
+         "id": 239,
+         "how": "Breed Electabuzz (Lv 5)"
+        },
+        {
+         "id": 125,
+         "how": "Route 10 (5% Lv 16 Morning/Night)\nRoute 10 (5% Lv 18 Day)"
+        },
+        {
+         "id": 122,
+         "how": "Route 21 (10% Lv 28-30 Morning/Day)"
+        },
+        {
+         "id": 115,
+         "how": "Rock Tunnel B1F (5% Lv 15)"
+        },
+        {
+         "id": 198,
+         "how": "Route 16 (15% Lv 29 Night)\nRoute 7 (30% Lv 17 Night)"
+        },
+        {
+         "id": 228,
+         "how": "Route 7 (20% Lv 18 Night)"
+        },
+        {
+         "id": 229,
+         "how": "Evolve Houndour at Lv 24"
+        },
+        {
+         "id": 218,
+         "how": "Route 16 (5% Lv 27-32 Day)\nRoute 17 (35% Lv 29-32 Day)\nRoute 18 (5% Lv 29 Day)"
+        },
+        {
+         "id": 219,
+         "how": "Evolve Slugma at Lv 38"
+        },
+        {
+         "id": 137,
+         "how": "Celadon Game Corner 5,555 coins (Lv 15)"
+        },
+        {
+         "id": 113,
+         "how": "Route 13, Route 15 (1% Lv 25)\nRoute 14 (1% Lv 25-28)",
+         "note": "Catch/breed a spare for a trade"
+        },
+        {
+         "id": 242,
+         "how": "Evolve Chansey with high happiness/friendship (220+)"
+        },
+        {
+         "id": 142,
+         "how": "Route 14 - Trade for Chansey (same level as your pokemon)"
+        },
+        {
+         "id": 143,
+         "how": "Vermilion City (Static Encounter Lv 50)",
+         "note": "Requires the Pokegear Radio Expansion tuned in to the Poke Flute station to awaken Snorlax"
+        },
+        {
+         "id": 246,
+         "how": "Celadon Game Corner 8,888 Coins (Lv 40)"
+        },
+        {
+         "id": 247,
+         "how": "Evolve Larvitar at Lv 30"
+        },
+        {
+         "id": 248,
+         "how": "Evolve Pupitar at Lv 55"
+        },
+        {
+         "id": 249,
+         "how": "Whirl Islands B2F (Static Encounter Lv 70)",
+         "note": "Silver Wing required - Obtained from man in Pewter City"
+        },
+        {
+         "id": 250,
+         "how": "Bell Tower 10F (Static Encounter Lv 70)",
+         "note": "Rainbow Wing required - Obtained from man in Tin Tower in Ecruteak City"
+        },
+        {
+         "id": 251,
+         "how": "Ilex Forest (Static Encounter Lv 30)",
+         "note": "(Virtual Console Exclusive)\nRetrieve the GS Ball from the Goldenrod City Pokemon Center and take it to Kurt in Azalea Town. Once retrieved the following day, go to the shrine in Ilex Forest"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Post Kanto Badges",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 240,
+         "how": "Breed Magmar (Lv 5)"
+        },
+        {
+         "id": 126,
+         "how": "Mt Silver 1F (10% Lv 45 Morning/Day)"
+        },
+        {
+         "id": 200,
+         "how": "Mt Silver 2F (5% Lv 45 Night)\nMt Silver 2F Caves (30% Lv 45 Night)"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

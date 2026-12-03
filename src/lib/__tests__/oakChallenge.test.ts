@@ -1,103 +1,160 @@
-import { readFileSync } from "node:fs";
+import fs from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
-import { computeOakSections, oakPlannedRoutes, type OakPlan } from "@/lib/oakChallenge";
-import type { EvolutionEntry } from "@/lib/data";
+import {
+  oakChoiceSettled,
+  oakEditionOf,
+  oakEditionProgress,
+  oakGroupProgress,
+  oakSectionProgress,
+  oakSpeciesIds,
+  ownedFromCatches,
+  type OakGroup,
+  type OakPlan,
+} from "@/lib/oakChallenge";
+import { parseOakEdition, parseRunSettings, withRunProperties } from "@/lib/runSettings";
 
-const read = <T>(file: string): T => JSON.parse(readFileSync(path.join(process.cwd(), file), "utf8")) as T;
-const evolutions = read<EvolutionEntry[]>("data/evolutions.json");
+const GAMES = path.join(process.cwd(), "data", "games");
+const packs = fs.readdirSync(GAMES).filter((id) => fs.existsSync(path.join(GAMES, id, "oak.json")));
+const plan = (id: string) => JSON.parse(fs.readFileSync(path.join(GAMES, id, "oak.json"), "utf8")) as OakPlan;
+const pokemonIds = new Set(
+  (JSON.parse(fs.readFileSync(path.join(process.cwd(), "data", "pokemon.json"), "utf8")) as { id: number }[]).map((p) => p.id),
+);
+const none = new Set<number>();
 
-describe("computeOakSections (rules)", () => {
-  const evo: EvolutionEntry[] = [
-    { id: 1, evolvesFrom: null, evolvesTo: [2] },
-    { id: 2, evolvesFrom: 1, evolvesTo: [3], method: { kind: "level", level: 16 } },
-    { id: 3, evolvesFrom: 2, evolvesTo: [], method: { kind: "item", item: "moon-stone" } },
-    { id: 4, evolvesFrom: null, evolvesTo: [5] },
-    { id: 5, evolvesFrom: 4, evolvesTo: [], method: { kind: "trade" } },
-    { id: 6, evolvesFrom: null, evolvesTo: [7] },
-    { id: 7, evolvesFrom: 6, evolvesTo: [], method: { kind: "happiness", time: "day" } },
-  ];
-  const encounters = {
-    "10": [{ method: "walk", pokemonId: 1 }, { method: "surf", pokemonId: 4 }],
-    "11": [{ method: "walk", pokemonId: 6 }],
-  };
+// Required count per section with nothing owned, added up as the sheets do
+function cumulative(id: string, key: string): number[] {
+  const edition = plan(id).editions.find((e) => e.key === key)!;
+  let sum = 0;
+  return edition.sections.map((s) => (sum += oakSectionProgress(s, none).required.total));
+}
 
-  it("unlocks methods and items by section, never trade evolutions", () => {
-    const plan: OakPlan = {
-      dexLimit: 10,
-      clock: false,
-      sections: [
-        { key: "a", capIds: [1], routes: [10], methods: ["walk"] },
-        { key: "b", capIds: [2], routes: [11], methods: ["surf"], items: ["moon-stone"] },
-      ],
-    };
-    const [a, b] = computeOakSections(plan, encounters, evo);
-    expect(a.added.map((s) => s.id)).toEqual([1, 2]);
-    // Surf opens route 10's water, the stone evolves 2; 5 is a trade
-    // evolution and 7 needs a clock
-    expect(b.added.map((s) => s.id)).toEqual([3, 4, 6]);
-    expect(b.total).toBe(5);
+describe("Oak Challenge lists (data/games/*/oak.json)", () => {
+  it("exist for the official games Mewlax has lists for, never for a ROM hack", () => {
+    expect(packs.length).toBe(27);
+    for (const id of packs) {
+      const game = JSON.parse(fs.readFileSync(path.join(GAMES, id, "game.json"), "utf8")) as { kind?: string };
+      expect(game.kind ?? "official", id).toBe("official");
+    }
   });
 
-  it("counts an in-game trade once the wanted species is obtainable", () => {
-    const plan: OakPlan = {
-      dexLimit: 10,
-      sections: [
-        { key: "a", capIds: [1], routes: [11], methods: ["walk"] },
-        { key: "b", capIds: [2], routes: [10] },
-      ],
-      trades: [{ routeId: 11, gives: 9, wants: 1 }],
-    };
-    const [a, b] = computeOakSections(plan, encounters, evo);
-    expect(a.added.map((s) => s.id)).not.toContain(9);
-    expect(b.added.find((s) => s.id === 9)?.sources[0]).toEqual({ kind: "trade", routeId: 11, wants: 1 });
+  it.each(packs)("%s: every species exists, every choice is split into its options", (id) => {
+    const p = plan(id);
+    expect(p.credit).toBe("https://www.reddit.com/r/ProfessorOak/comments/bj6yeh/professor_oak_challenge_guides/");
+    expect(new Set(p.editions.map((e) => e.key)).size).toBe(p.editions.length);
+    for (const edition of p.editions) {
+      expect(edition.key).toMatch(/^[a-z0-9-]+$/);
+      expect(edition.guide).toMatch(/^https:\/\/docs\.google\.com\/document\/d\//);
+      expect(edition.sections.length).toBeGreaterThan(0);
+      for (const section of edition.sections) {
+        for (const group of section.groups) {
+          expect(group.species.length).toBeGreaterThan(0);
+          for (const e of group.species) {
+            expect(pokemonIds.has(e.id), `${edition.key}: ${e.id}`).toBe(true);
+            expect(e.how.length).toBeGreaterThan(0);
+          }
+          if (group.kind === "choice") {
+            const flat = group.options!.flat().sort((a, b) => a - b);
+            expect(flat).toEqual(group.species.map((e) => e.id).sort((a, b) => a - b));
+            expect(group.pick).toBeGreaterThanOrEqual(1);
+            expect(group.pick).toBeLessThanOrEqual(group.options!.length);
+          }
+        }
+      }
+    }
   });
 
-  it("keeps species beyond the dex limit out until a section raises it", () => {
-    const plan: OakPlan = {
-      dexLimit: 1,
-      sections: [
-        { key: "a", capIds: [1], routes: [10], methods: ["walk"] },
-        { key: "post", capIds: [], routes: [], dexLimit: 10 },
-      ],
-    };
-    const [a, post] = computeOakSections(plan, encounters, evo);
-    expect(a.added.map((s) => s.id)).toEqual([1]);
-    expect(post.added.map((s) => s.id)).toEqual([2]);
+  it("count what the sheets' own totals say", () => {
+    // "End of Part N - Total X Pokemon Caught" in Mewlax's sheets
+    expect(cumulative("red-blue", "red")).toEqual([21, 47, 105, 121, 122, 123, 124]);
+    expect(cumulative("crystal", "crystal").at(-1)).toBe(207);
+    // FireRed: the sheet's final line says 170 but leaves out the remaining
+    // Eevee (2) and Tyrogue (1) evolutions its own post-game lists
+    expect(cumulative("firered", "firered")).toEqual([19, 51, 103, 117, 119, 121, 173]);
+    expect(cumulative("platinum", "platinum").slice(0, 4)).toEqual([36, 76, 90, 139]);
   });
 });
 
-describe("FireRed's plan", () => {
-  const plan = read<OakPlan>("data/games/firered/oak.json");
-  const routes = read<{ id: number }[]>("data/games/firered/routes.json");
-  const caps = read<{ id: number; badge: unknown }[]>("data/games/firered/levelcaps.json");
-  const encounters = read<Record<string, { method: string; pokemonId: number }[]>>("data/games/firered/encounters.json");
-  const sections = computeOakSections(plan, encounters, evolutions);
-  const ids = (key: string) => sections.find((s) => s.key === key)!.added.map((s) => s.id);
+describe("progress", () => {
+  const starter: OakGroup = {
+    kind: "choice",
+    label: "Pick One Starter",
+    species: [1, 2, 3, 4, 5, 6].map((id) => ({ id, how: "x" })),
+    options: [
+      [1, 2, 3],
+      [4, 5, 6],
+    ],
+    pick: 1,
+  };
 
-  it("places every route of the pack exactly once", () => {
-    const placed = plan.sections.flatMap((s) => s.routes);
-    expect(new Set(placed).size).toBe(placed.length);
-    expect([...oakPlannedRoutes(plan)].sort((a, b) => a - b)).toEqual(routes.map((r) => r.id).sort((a, b) => a - b));
+  it("counts a choice as its picked option", () => {
+    expect(oakGroupProgress(starter, none)).toEqual({ have: 0, total: 3 });
+    expect(oakGroupProgress(starter, new Set([4, 5]))).toEqual({ have: 2, total: 3 });
+    expect(oakGroupProgress(starter, new Set([1, 2, 3, 4]))).toEqual({ have: 3, total: 3 });
+    expect(oakChoiceSettled(starter, new Set([4, 5, 6]))).toBe(true);
+    expect(oakChoiceSettled(starter, new Set([4, 5]))).toBe(false);
   });
 
-  it("ends a section at each gym, every gym once", () => {
-    const gymIds = caps.filter((c) => c.badge).map((c) => c.id);
-    const ended = plan.sections.flatMap((s) => s.capIds).filter((id) => gymIds.includes(id));
-    expect(ended.sort()).toEqual([...gymIds].sort());
+  it("puts a 'Remaining' group's first owned option down to the earlier pick", () => {
+    const remaining: OakGroup = {
+      kind: "choice",
+      label: "Remaining Moon Stone Evolution",
+      species: [31, 34].map((id) => ({ id, how: "x" })),
+      options: [[31], [34]],
+      pick: 1,
+      need: 2,
+    };
+    expect(oakGroupProgress(remaining, new Set([34]))).toEqual({ have: 0, total: 1 });
+    expect(oakGroupProgress(remaining, new Set([31, 34]))).toEqual({ have: 1, total: 1 });
   });
 
-  // Cross-checked against the community's FireRed Oak Challenge checklists
-  it("matches the known sections before Brock and Misty", () => {
-    expect(ids("brock")).toHaveLength(25);
-    expect(ids("misty")).toHaveLength(32);
-    expect(ids("misty")).toEqual(expect.arrayContaining([83, 122, 36, 31, 34])); // trades and Moon Stone evolutions
+  it("keeps optional groups out of the required count", () => {
+    const section = {
+      title: "x",
+      groups: [
+        { kind: "all" as const, species: [{ id: 1, how: "x" }] },
+        { kind: "optional" as const, label: "Optional", species: [{ id: 2, how: "x" }] },
+      ],
+    };
+    expect(oakSectionProgress(section, new Set([1, 2]))).toEqual({
+      required: { have: 1, total: 1 },
+      optional: { have: 1, total: 1 },
+    });
+    expect(oakSectionProgress({ ...section, bonus: true }, none).required.total).toBe(0);
   });
 
-  it("leaves out trade evolutions, clock evolutions and event-only Pokémon", () => {
-    const all = sections.flatMap((s) => s.added.map((x) => x.id));
-    for (const id of [65, 68, 76, 94, 196, 197, 179]) expect(all).not.toContain(id); // Alakazam, Machamp, Golem, Gengar, Espeon, Umbreon, Mareep
-    expect(ids("erika")).toEqual([77, 78]);
-    expect(ids("league")).toEqual([144, 146]);
+  it("reads a whole edition and its species", () => {
+    const edition = oakEditionOf(plan("firered"), "leafgreen")!;
+    expect(edition.name).toBe("LeafGreen");
+    expect(oakEditionOf(plan("firered"), "nonsense")!.key).toBe("firered");
+    expect(oakEditionOf(plan("firered"), null)).toBeNull();
+    expect(oakSpeciesIds(edition).has(1)).toBe(true);
+    expect(oakEditionProgress(edition, none).have).toBe(0);
+  });
+
+  it("owns every form a catch passed through", () => {
+    const from = new Map([
+      [5, 4],
+      [6, 5],
+    ]);
+    const path = (a: number, b: number) => {
+      const out: number[] = [];
+      for (let id = from.get(b); id !== undefined && id !== a; id = from.get(id)) out.push(id);
+      return out;
+    };
+    expect([...ownedFromCatches([{ pokemonId: 4, currentPokemonId: 6 }], path)].sort()).toEqual([4, 5, 6]);
+    expect([...ownedFromCatches([{ pokemonId: 4, currentPokemonId: null }], path)]).toEqual([4]);
+  });
+});
+
+describe("the run's edition setting", () => {
+  it("is parsed strictly and never inherited by a new run", () => {
+    expect(parseOakEdition("black-2")).toBe("black-2");
+    expect(parseOakEdition("Black 2")).toBeNull();
+    expect(parseOakEdition(3)).toBeNull();
+    expect(parseRunSettings("{}").oakEdition).toBeNull();
+    const inherited = JSON.stringify({ blindflug: true, oakEdition: "red" });
+    expect(parseRunSettings(withRunProperties(inherited, false)).oakEdition).toBeNull();
+    expect(parseRunSettings(withRunProperties(inherited, false, "blue")).oakEdition).toBe("blue");
   });
 });

@@ -1,0 +1,2093 @@
+{
+ "source": "Mewlax's Professor Oak Challenge lists",
+ "credit": "https://www.reddit.com/r/ProfessorOak/comments/bj6yeh/professor_oak_challenge_guides/",
+ "editions": [
+  {
+   "key": "omega-ruby",
+   "name": "Omega Ruby",
+   "guide": "https://docs.google.com/document/d/1u8_lKw95ldhijUSrMscC8DxLhW3NCwJJNsf3FLjs99E",
+   "sheet": "https://docs.google.com/spreadsheets/d/1Wu2JQ_IAH0kffegBDU6QgOpANysinFxzX-YhkxamhE8",
+   "sections": [
+    {
+     "title": "Pre Badge 1 from Rustboro Gym",
+     "groups": [
+      {
+       "kind": "choice",
+       "label": "pick one starter",
+       "species": [
+        {
+         "id": 252,
+         "how": "Route 101 (Starter Lv 5)"
+        },
+        {
+         "id": 253,
+         "how": "Evolve Treecko at Lv 16"
+        },
+        {
+         "id": 254,
+         "how": "Evolve Grovyle at Lv 36"
+        },
+        {
+         "id": 255,
+         "how": "Route 101 (Starter Lv 5)"
+        },
+        {
+         "id": 256,
+         "how": "Evolve Torchic at Lv 16"
+        },
+        {
+         "id": 257,
+         "how": "Evolve Combusken at Lv 36"
+        },
+        {
+         "id": 258,
+         "how": "Route 101 (Starter Lv 5)"
+        },
+        {
+         "id": 259,
+         "how": "Evolve Mudkip at Lv 16"
+        },
+        {
+         "id": 260,
+         "how": "Evolve Marshtomp at Lv 36"
+        }
+       ],
+       "options": [
+        [
+         252,
+         253,
+         254
+        ],
+        [
+         255,
+         256,
+         257
+        ],
+        [
+         258,
+         259,
+         260
+        ]
+       ],
+       "pick": 1
+      },
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 261,
+         "how": "Route 101 (20% Lv 2)\nHorde - Route 101 (5% Lv 2)\nRoute 103 (40% Lv 2-3)\nHorde - Route 103 (35% Lv 2)\nRoute 102 (20% Lv 2-3)"
+        },
+        {
+         "id": 262,
+         "how": "Evolve Poochyena at Lv 18"
+        },
+        {
+         "id": 263,
+         "how": "Route 101 (40% Lv 2)\nHorde - Route 101 (95% Lv 2)\nRoute 103 (40% Lv 2-3)\nHorde - Route 103, Route 102 (60% Lv 2)\nRoute 102 (30% Lv 2-3)\nRoute 104 South (40% Lv 2-5)\nHorde - Route 104 South (95% Lv 2)\nRoute 104 North (40% Lv 4-7)\nHorde - Route 104 North (95% Lv 3)\nPetalburg Woods (30% Lv 4-6)\nHorde - Petalburg Woods (35% Lv 3)\nRoute 116 (30% Lv 6-8)\nHorde - Route 116 (60% Lv 4)"
+        },
+        {
+         "id": 264,
+         "how": "Evolve Zigzagoon at Lv 20"
+        },
+        {
+         "id": 265,
+         "how": "Route 102 (30% Lv 2-3)\nRoute 104 South (40% Lv 2-5)\nRoute 104 North (40% Lv 4-7)\nPetalburg Woods (30% Lv 4-6)\nHorde - Petalburg Woods (60% Lv 3)"
+        },
+        {
+         "id": 266,
+         "how": "Evolve Wurmple at Lv 7\nPetalburg Woods (10% Lv 6)",
+         "note": "Random chance of evolving Wurmple into either Silcoon or Cascoon"
+        },
+        {
+         "id": 267,
+         "how": "Evolve Silcoon at Lv 10"
+        },
+        {
+         "id": 268,
+         "how": "Evolve Wurmple at Lv 7\nPetalburg Woods (10% Lv 6)",
+         "note": "Random chance of evolving Wurmple into either Silcoon or Cascoon"
+        },
+        {
+         "id": 269,
+         "how": "Evolve Cascoon at Lv 10"
+        },
+        {
+         "id": 273,
+         "how": "Route 102 (15% Lv 2-3)\nHorde - Route 102 (35% Lv 2)"
+        },
+        {
+         "id": 274,
+         "how": "Evolve Seedot at Lv 14"
+        },
+        {
+         "id": 275,
+         "how": "Evolve Nuzleaf with a Leaf Stone",
+         "note": "Evolution stone available through Secret Super Training course - The Leaf Stone Cup Begins!"
+        },
+        {
+         "id": 276,
+         "how": "Route 104 South (5% Lv 3-5)\nRoute 104 North (15% Lv 5-7)\nRoute 104 North (5% Lv 3)\nPetalburg Woods (5% Lv 5)\nRoute 116 (15% Lv 6-8)"
+        },
+        {
+         "id": 277,
+         "how": "Evolve Taillow at Lv 22"
+        },
+        {
+         "id": 278,
+         "how": "Route 103 (20% Lv 2-3)\nHorde - Route 103, Route 104 South (5% Lv 2)\nRoute 104 South (15% Lv 3-5)\nRoute 104 North (5% Lv 5-7)"
+        },
+        {
+         "id": 279,
+         "how": "Evolve Wingull at Lv 25"
+        },
+        {
+         "id": 280,
+         "how": "Route 102 (4% Lv 3)\nHorde - Route 102 (5% Lv 2)",
+         "note": "Catch two for a branched evolution"
+        },
+        {
+         "id": 281,
+         "how": "Evolve Ralts at Lv 20"
+        },
+        {
+         "id": 282,
+         "how": "Evolve Kirlia at Lv 30"
+        },
+        {
+         "id": 475,
+         "how": "Evolve a male Kirlia with a Dawn Stone",
+         "note": "Evolution stone available through Secret Super Training course - Those Long Shots Are No Long Shot!"
+        },
+        {
+         "id": 283,
+         "how": "Route 102 (1% Lv 3)"
+        },
+        {
+         "id": 284,
+         "how": "Evolve Surskit at Lv 22"
+        },
+        {
+         "id": 285,
+         "how": "Petalburg Woods (10% Lv 5)\nHorde - Petalburg Woods (5% Lv 3)"
+        },
+        {
+         "id": 286,
+         "how": "Evolve Shroomish at Lv 23"
+        },
+        {
+         "id": 287,
+         "how": "Petalburg Woods (5% Lv 5)",
+         "note": "Catch a spare for a trade"
+        },
+        {
+         "id": 288,
+         "how": "Evolve Slakoth at Lv 18"
+        },
+        {
+         "id": 289,
+         "how": "Evolve Vigoroth at Lv 36"
+        },
+        {
+         "id": 290,
+         "how": "Route 116 (20% Lv 6-8)\nHorde - Route 116 (35% Lv 4)"
+        },
+        {
+         "id": 291,
+         "how": "Evolve Nincada at Lv 20"
+        },
+        {
+         "id": 292,
+         "how": "Evolve Nincada at Lv 20 with a spare slot in the party and a pokeball in the bag"
+        },
+        {
+         "id": 293,
+         "how": "Route 116 (30% Lv 5-7)\nRusturf Tunnel (100% Lv 7-10)\nHorde - Rusturf Tunnel (100% Lv 5)"
+        },
+        {
+         "id": 294,
+         "how": "Evolve Whismur at Lv 20"
+        },
+        {
+         "id": 295,
+         "how": "Evolve Loudred at Lv 40"
+        },
+        {
+         "id": 296,
+         "how": "Petalburg City - Trade for Slakoth (Lv 9)"
+        },
+        {
+         "id": 297,
+         "how": "Evolve Makuhita at Lv 24"
+        },
+        {
+         "id": 300,
+         "how": "Route 116 (5% Lv 8)\nHorde - Route 116 (5% Lv 4)"
+        },
+        {
+         "id": 301,
+         "how": "Evolve Skitty with a Moon Stone",
+         "note": "Evolution stone available through Secret Super Training course - Drag Down Hydreigon! Also available via Pickup ability (e.g. Zigzagoon) from Lv 41+"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 2 from Dewford Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 63,
+         "how": "Granite Cave 1F (15% Lv 10-12)"
+        },
+        {
+         "id": 64,
+         "how": "Evolve Abra at Lv 16"
+        },
+        {
+         "id": 118,
+         "how": "Fish with Old Rod - Route 102, Petalburg City (35% Lv 5)",
+         "note": "Old Rod obtained in Dewford Town"
+        },
+        {
+         "id": 119,
+         "how": "Evolve Goldeen at Lv 33"
+        },
+        {
+         "id": 129,
+         "how": "Fish with Old Rod - Route 104 (100% Lv 5-15)\nFish with Old Rod - Everywhere else (65% Lv 10-15)",
+         "note": "Old Rod obtained in Dewford Town"
+        },
+        {
+         "id": 130,
+         "how": "Evolve Magikarp at Lv 20"
+        },
+        {
+         "id": 74,
+         "how": "Granite Cave 1F (5% Lv 10-12)\nHorde - Granite Cave 1F (35% Lv 6)"
+        },
+        {
+         "id": 75,
+         "how": "Evolve Geodude at Lv 25"
+        },
+        {
+         "id": 41,
+         "how": "Granite Cave 1F (40% Lv 9-12)\nHorde - Granite Cave 1F (60% Lv 6)"
+        },
+        {
+         "id": 42,
+         "how": "Evolve Zubat at Lv 22"
+        },
+        {
+         "id": 169,
+         "how": "Evolve Golbat with high happiness/friendship (220+)"
+        },
+        {
+         "id": 72,
+         "how": "Fish with Old Rod - Route 103, Route 115, Dewford Town, Route 106, Route 107 (35% Lv 5)",
+         "note": "Old Rod obtained in Dewford Town"
+        },
+        {
+         "id": 73,
+         "how": "Evolve Tentacool at Lv 30"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 3 from Mauville Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 298,
+         "how": "Breed Marill/Azumarill whilst holding a Sea Incense",
+         "note": "Incense purchased at Slateport Market"
+        },
+        {
+         "id": 183,
+         "how": "Route 117 (15% Lv 11-13)\nHorde - Route 117 (5% Lv 7)"
+        },
+        {
+         "id": 184,
+         "how": "Evolve Marill at Lv 18"
+        },
+        {
+         "id": 303,
+         "how": "Granite Cave B2F (20% Lv 10-12)\nHorde - Granite Cave B2F (5% Lv 6)"
+        },
+        {
+         "id": 304,
+         "how": "Granite Cave B1F, B2F (30% Lv 10-12)\nHorde - Granite Cave B1F (40% Lv 6)\nHorde - Granite Cave B2F (35% Lv 6)"
+        },
+        {
+         "id": 305,
+         "how": "Evolve Aron at Lv 32"
+        },
+        {
+         "id": 306,
+         "how": "Evolve Lairon at Lv 42"
+        },
+        {
+         "id": 309,
+         "how": "Route 110 (40% Lv 10-13)"
+        },
+        {
+         "id": 310,
+         "how": "Evolve Electrike at Lv 26"
+        },
+        {
+         "id": 311,
+         "how": "Horde - Route 110 (5% Lv 6)"
+        },
+        {
+         "id": 312,
+         "how": "Route 110 (16% Lv 11-13)\nHorde - Route 110 (40% Lv 6)"
+        },
+        {
+         "id": 81,
+         "how": "Horde - Route 110 (60% Lv 6)"
+        },
+        {
+         "id": 82,
+         "how": "Evolve Magnemite at Lv 30"
+        },
+        {
+         "id": 100,
+         "how": "Route 110 (4% Lv 13)"
+        },
+        {
+         "id": 101,
+         "how": "Evolve Voltorb at Lv 30"
+        },
+        {
+         "id": 313,
+         "how": "Breed Illumise\nRoute 117 (4% Lv 14)",
+         "note": "Egg has a 50% chance of hatching into either Volbeat or Illumise"
+        },
+        {
+         "id": 314,
+         "how": "Route 117 (20% Lv 11-13)"
+        },
+        {
+         "id": 43,
+         "how": "Route 110 (10% Lv 13)\nRoute 117 (10% Lv 14)\nHorde - Route 117 (60% Lv 7)",
+         "note": "Catch two for a branched evolution"
+        },
+        {
+         "id": 44,
+         "how": "Evolve Oddish at Lv 21"
+        },
+        {
+         "id": 45,
+         "how": "Evolve Gloom with a Leaf Stone",
+         "note": "Evolution stone available through Secret Super Training course - The Leaf Stone Cup Begins!"
+        },
+        {
+         "id": 182,
+         "how": "Evolve Gloom with a Sun Stone",
+         "note": "Evolution stone available through Secret Super Training course - Drag Down Hydreigon! Also available via Pickup ability (e.g. Zigzagoon) from Lv 31+"
+        },
+        {
+         "id": 406,
+         "how": "Breed Roselia/Roserade whilst holding a Rose Incense",
+         "note": "Incense purchased at Slateport Market"
+        },
+        {
+         "id": 315,
+         "how": "Route 117 (20% Lv 12-14)\nHorde - Route 117 (35% Lv 7)"
+        },
+        {
+         "id": 407,
+         "how": "Evolve Roselia with a Shiny Stone",
+         "note": "Evolution stone available through Secret Super Training course - An Opening Of Lightning-Quick Attacks!"
+        },
+        {
+         "id": 316,
+         "how": "Route 110 (10% Lv 13)"
+        },
+        {
+         "id": 317,
+         "how": "Evolve Gulpin at Lv 26"
+        },
+        {
+         "id": 25,
+         "how": "Slateport Contest Hall - Gift (Lv 20)",
+         "note": "Compete in any pokemon contest. Cosplay Pikachu cannot breed or evolve"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 4 from Lavaridge Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 299,
+         "how": "Rock Smash - Granite Cave B2F (16% Lv 10-12)"
+        },
+        {
+         "id": 66,
+         "how": "Route 112 South (40% Lv 13-16)\nRoute 112 North (35% Lv 14-17)\nHorde - Route 112 (35% Lv 8)\nFiery Path (5% Lv 15)\nJagged Pass (40% Lv 18-21)\nHorde - Jagged Pass (65% Lv 10)"
+        },
+        {
+         "id": 67,
+         "how": "Evolve Machop at Lv 28"
+        },
+        {
+         "id": 322,
+         "how": "Route 112 South (60% Lv 13-16)\nRoute 112 North (65% Lv 14-17)\nHorde - Route 112 (65% Lv 8)\nHorde - Fiery Path (60% Lv 8)\nJagged Pass - (40% Lv 18-21)"
+        },
+        {
+         "id": 323,
+         "how": "Evolve Numel at Lv 33"
+        },
+        {
+         "id": 218,
+         "how": "Fiery Path (10% Lv 15)\nHorde - Fiery Path (5% Lv 8)"
+        },
+        {
+         "id": 219,
+         "how": "Evolve Slugma at Lv 38"
+        },
+        {
+         "id": 324,
+         "how": "Fiery Path (10% Lv 15)"
+        },
+        {
+         "id": 88,
+         "how": "Fiery Path (5% Lv 15)"
+        },
+        {
+         "id": 89,
+         "how": "Evolve Grimer at Lv 38"
+        },
+        {
+         "id": 109,
+         "how": "Fiery Path (30% Lv 14-16)\nHorde - Fiery Path (35% Lv 8)"
+        },
+        {
+         "id": 110,
+         "how": "Evolve Koffing at Lv 35"
+        },
+        {
+         "id": 325,
+         "how": "Jagged Pass (20% Lv 18-21)\nHorde - Jagged Pass (35% Lv 10)"
+        },
+        {
+         "id": 326,
+         "how": "Evolve Spoink at Lv 32"
+        },
+        {
+         "id": 27,
+         "how": "Route 113 (35% Lv 15-18)"
+        },
+        {
+         "id": 28,
+         "how": "Evolve Sandshrew at Lv 22"
+        },
+        {
+         "id": 327,
+         "how": "Route 113 (60% Lv 15-18)\nHorde - Route 113 (95% Lv 9)"
+        },
+        {
+         "id": 227,
+         "how": "Route 113 (5% Lv 16-18)\nHorde - Route 113 (5% Lv 9)"
+        },
+        {
+         "id": 333,
+         "how": "Route 114 (40% Lv 16-19)\nHorde - Route 114 (65% Lv 9)"
+        },
+        {
+         "id": 334,
+         "how": "Evolve Swablu at Lv 35"
+        },
+        {
+         "id": 335,
+         "how": "Route 114 (19% Lv 17-19)"
+        },
+        {
+         "id": 338,
+         "how": "Meteor Falls (25% Lv 16-19)"
+        },
+        {
+         "id": 360,
+         "how": "Lavaridge Town - Gift Egg (Lv 1)",
+         "note": "Lady in front of hot springs"
+        },
+        {
+         "id": 202,
+         "how": "Evolve Wynaut at Lv 15"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 5 from Petalburg Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 328,
+         "how": "Route 111 Desert (20% Lv 20-22)"
+        },
+        {
+         "id": 329,
+         "how": "Evolve Trapinch at Lv 35"
+        },
+        {
+         "id": 330,
+         "how": "Evolve Vibrava at Lv 45"
+        },
+        {
+         "id": 331,
+         "how": "Route 111 Desert (20% Lv 21-23)"
+        },
+        {
+         "id": 332,
+         "how": "Evolve Cacnea at Lv 32"
+        },
+        {
+         "id": 343,
+         "how": "Route 111 Desert (20% Lv 21-23)"
+        },
+        {
+         "id": 344,
+         "how": "Evolve Baltoy at Lv 36"
+        }
+       ]
+      },
+      {
+       "kind": "choice",
+       "label": "pick one fossil line",
+       "species": [
+        {
+         "id": 345,
+         "how": "Devon Corporation - Revive from a Root Fossil (Lv 20)",
+         "note": "Fossil obtained in Route 111 Desert"
+        },
+        {
+         "id": 346,
+         "how": "Evolve Lileep at Lv 40"
+        },
+        {
+         "id": 347,
+         "how": "Devon Corporation - Revive from a Claw Fossil (Lv 20)",
+         "note": "Fossil obtained in Route 111 Desert"
+        },
+        {
+         "id": 348,
+         "how": "Evolve Anorith at Lv 40"
+        }
+       ],
+       "options": [
+        [
+         345,
+         346
+        ],
+        [
+         347,
+         348
+        ]
+       ],
+       "pick": 1
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 6 from Fortree Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 476,
+         "how": "Evolve Nosepass by levelling up inside New Mauville"
+        },
+        {
+         "id": 462,
+         "how": "Evolve Magneton by levelling up inside New Mauville"
+        },
+        {
+         "id": 318,
+         "how": "Fish with Good Rod - Route 118 (5% Lv 25)",
+         "note": "Good Rod obtained on Route 118"
+        },
+        {
+         "id": 319,
+         "how": "Evolve Carvanha at Lv 30"
+        },
+        {
+         "id": 320,
+         "how": "Fish with Good Rod - Almost all sea routes (5% Lv 25)",
+         "note": "Good Rod obtained on Route 118"
+        },
+        {
+         "id": 321,
+         "how": "Evolve Wailmer at Lv 40"
+        },
+        {
+         "id": 339,
+         "how": "Fish with Good Rod - Route 111, Route 114, Meteor Falls, Route 120 (5% Lv 25)",
+         "note": "Good Rod obtained on Route 118"
+        },
+        {
+         "id": 340,
+         "how": "Evolve Barboach at Lv 30"
+        },
+        {
+         "id": 341,
+         "how": "Fish with Good Rod - Route 102, Petalburg City, Route 117, Route 123 (5% Lv 25)",
+         "note": "Good Rod obtained on Route 118"
+        },
+        {
+         "id": 342,
+         "how": "Evolve Corphish at Lv 30"
+        },
+        {
+         "id": 174,
+         "how": "Breed Jigglypuff/Wigglytuff"
+        },
+        {
+         "id": 39,
+         "how": "Route 115 (10% Lv 18-20)"
+        },
+        {
+         "id": 40,
+         "how": "Evolve Jigglypuff with a Moon Stone"
+        },
+        {
+         "id": 349,
+         "how": "Fish with Old Rod - Route 119 (5% Lv 15)\nFish with Good Rod - Route 119 (5% Lv 25)",
+         "note": "- Good Rod obtained on Route 118\n- Encounter rates increase to 100% if fishing under the bridge near the weather institute during the day or by the rock in the southern part of the lake at night"
+        },
+        {
+         "id": 350,
+         "how": "Evolve Feebas by levelling up with a high Beauty stat (170+)",
+         "note": "Requires feeding blue pokeblocks"
+        },
+        {
+         "id": 351,
+         "how": "Weather Institute - Gift (Lv 30)"
+        },
+        {
+         "id": 352,
+         "how": "Route 118 (5% Lv 24)\nHorde - Route 118 (5% Lv 12)\nRoute 119 (5% Lv 25)\nRoute 120 (5% Lv 27)\nHorde - Route 120 (5% Lv 13)\nDevon Scope - Route 119, Route 120 (Static Encounter Lv 30)"
+        },
+        {
+         "id": 357,
+         "how": "Route 119 (15% Lv 23-25)\nRoute 120 (10% Lv 27)"
+        },
+        {
+         "id": 359,
+         "how": "Route 120 (5% Lv 27)"
+        },
+        {
+         "id": 381,
+         "how": "Southern Island - Gift (Lv 30)",
+         "note": "Obtained as part of the story events"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 7 from Mossdeep Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 307,
+         "how": "Mt Pyre Exterior/Summit (40% Lv 28-31)\nHorde - Mt Pyre Exterior/Summit (35% Lv 15)"
+        },
+        {
+         "id": 308,
+         "how": "Evolve Meditite at Lv 37"
+        },
+        {
+         "id": 84,
+         "how": "Safari Zone All Areas (30% Lv 28-30)\nHorde - Safari Zone All Areas (60% Lv 15)"
+        },
+        {
+         "id": 85,
+         "how": "Evolve Doduo at Lv 31"
+        },
+        {
+         "id": 120,
+         "how": "Fish with Super Rod - Lilycove City (5% Lv 40)",
+         "note": "Super Rod obtained in Mossdeep City"
+        },
+        {
+         "id": 121,
+         "how": "Evolve Staryu with a Water Stone",
+         "note": "Evolution stone available through Secret Super Training course - The Water Stone Cup Begins!"
+        },
+        {
+         "id": 353,
+         "how": "Route 121 (30% Lv 27-29)\nHorde - Route 121 (30% Lv 27-29)\nRoute 123 (30% Lv 28-30)\nHorde - Route 123 (60% Lv 15)\nMt Pyre Interior (65% Lv 28-31)\nHorde - Mt Pyre Interior (100% Lv 15)\nMt Pyre Exterior/Summit (40% Lv 28-31)\nHorde - Mt Pyre Exterior/Summit (60% Lv 15)"
+        },
+        {
+         "id": 354,
+         "how": "Evolve Shuppet at Lv 37"
+        },
+        {
+         "id": 355,
+         "how": "Mt Pyre Interior (35% Lv 28-31)"
+        },
+        {
+         "id": 356,
+         "how": "Evolve Duskull at Lv 37"
+        },
+        {
+         "id": 433,
+         "how": "Breed Chimecho whilst holding a Pure Incense",
+         "note": "Incense purchased at Slateport Market"
+        },
+        {
+         "id": 358,
+         "how": "Mt Pyre Summit (5% Lv 30)"
+        },
+        {
+         "id": 37,
+         "how": "Mt Pyre Exterior/Summit (15% Lv 29-31)\nHorde - Mt Pyre Exterior/Summit (5% Lv 15)"
+        },
+        {
+         "id": 38,
+         "how": "Evolve Vulpix with a Fire Stone",
+         "note": "There's a free one in Fiery Path, otherwise it's obtained through Secret Super Training course - The Fire Stone Cup Begins!"
+        },
+        {
+         "id": 172,
+         "how": "Breed Pikachu/Raichu",
+         "note": "Pikachu is found wild in the south east Safari Zone area"
+        },
+        {
+         "id": 26,
+         "how": "Evolve Pikachu with a Thunder Stone",
+         "note": "- Pikachu is found wild in the south east Safari Zone area\n- Evolution stone available through Secret Super Training course - The Thunder Stone Cup Begins!"
+        },
+        {
+         "id": 54,
+         "how": "Safari Zone All Areas (20% Lv 27-29)\nHorde - Safari Zone All Areas (5% Lv 15)\nSurf - Safari Zone All Areas (100% Lv 20-30)"
+        },
+        {
+         "id": 55,
+         "how": "Evolve Psyduck at Lv 33"
+        },
+        {
+         "id": 177,
+         "how": "Breed Xatu"
+        },
+        {
+         "id": 178,
+         "how": "Safari Zone South West Short Grass (20% Lv 28-30)"
+        },
+        {
+         "id": 203,
+         "how": "Safari Zone South East Long Grass (20% Lv 28-30)"
+        },
+        {
+         "id": 231,
+         "how": "Breed Donphan"
+        },
+        {
+         "id": 232,
+         "how": "Safari Zone North East Short Grass (20% Lv 28-30)"
+        },
+        {
+         "id": 127,
+         "how": "Safari Zone North East Long Grass (20% Lv 28-30)"
+        },
+        {
+         "id": 214,
+         "how": "Safari Zone North West Long Grass (20% Lv 28-30)"
+        },
+        {
+         "id": 111,
+         "how": "Safari Zone North West Short Grass (20% Lv 28-30)"
+        },
+        {
+         "id": 112,
+         "how": "Evolve Rhyhorn at Lv 42"
+        },
+        {
+         "id": 361,
+         "how": "Shoal Cave Low Tide (5% Lv 34)\nShoal Cave Ice Room (40% Lv 31-34)\nHorde - Shoal Cave Ice Room (5% Lv 17)",
+         "note": "Catch two for a branched evolution, one specifically being female"
+        },
+        {
+         "id": 362,
+         "how": "Evolve Snorunt at Lv 42"
+        },
+        {
+         "id": 478,
+         "how": "Evolve a female Snorunt with a Dawn Stone"
+        },
+        {
+         "id": 363,
+         "how": "Breed Sealeo/Walrein\nShoal Cave High Tide/Low Tide (20% Lv 31)\nHorde - Shoal Cave High Tide (60% Lv 17)\nHorde - Shoal Cave Low Tide (40% Lv 17)\nShoal Cave Ice Room (10% Lv 31)\nHorde - Shoal Cave Ice Room (35% Lv 17)"
+        },
+        {
+         "id": 364,
+         "how": "Evolve Spheal at Lv 32\nShoal Cave High Tide (40% Lv 32-34)\nShoal Cave Low Tide (35% Lv 32-34)\nShoal Cave Ice Room (30% Lv 32-34)"
+        },
+        {
+         "id": 365,
+         "how": "Evolve Sealeo at Lv 44"
+        },
+        {
+         "id": 222,
+         "how": "Fish with Super Rod - Route 128, Ever Grande City (5% Lv 40)\nPacifidlog Town - Trade for Bellossom (Lv 50)",
+         "note": "Super Rod obtained in Mossdeep City"
+        },
+        {
+         "id": 370,
+         "how": "Fish with Good Rod - Route 128, Ever Grande City (35% Lv 25)\nFish with Super Rod - Route 128, Ever Grande City (60% Lv 35)",
+         "note": "Super Rod obtained in Mossdeep City"
+        },
+        {
+         "id": 116,
+         "how": "Breed Seadra\nFish with Super Rod - Route 130, Route 131, Route 132, Route 133, Route 134 (35% Lv 30)"
+        },
+        {
+         "id": 117,
+         "how": "Evolve Horsea at Lv 32\nFish with Super Rod - Route 130, Route 131, Route 132, Route 133, Route 134 (5% Lv 40)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 8 from Sootopolis Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 366,
+         "how": "Underwater (30% Lv 30)"
+        },
+        {
+         "id": 369,
+         "how": "Underwater Route 128 (1% Lv 35)\nUnderwater All Other Routes (5% Lv 30-35)"
+        },
+        {
+         "id": 170,
+         "how": "Breed Lanturn\nUnderwater (50% Lv 25)"
+        },
+        {
+         "id": 171,
+         "how": "Evolve Chinchou at Lv 27\nUnderwater (15% Lv 30)"
+        },
+        {
+         "id": 377,
+         "how": "Desert Ruins/Route 111 Desert (Static Encounter Lv 40)",
+         "note": "Refer to guide for details on how to unlock"
+        },
+        {
+         "id": 378,
+         "how": "Island Cave/Route 105 (Static Encounter Lv 40)",
+         "note": "Refer to guide for details on how to unlock"
+        },
+        {
+         "id": 379,
+         "how": "Ancient Tomb/Route 120 (Static Encounter Lv 40)",
+         "note": "Refer to guide for details on how to unlock"
+        },
+        {
+         "id": 383,
+         "how": "Cave of Origin (Static Encounter Lv 45)"
+        },
+        {
+         "id": 13,
+         "how": "Breed Kakuna/Beedrill"
+        },
+        {
+         "id": 14,
+         "how": "DexNav - Safari Zone South East (Lv 30)"
+        },
+        {
+         "id": 15,
+         "how": "Evolve Kakuna at Lv 10"
+        },
+        {
+         "id": 16,
+         "how": "Breed Pidgeotto/Pidgeot"
+        },
+        {
+         "id": 17,
+         "how": "DexNav - Safari Zone South East (Lv 30)"
+        },
+        {
+         "id": 18,
+         "how": "Evolve Pidgeotto at Lv 36"
+        },
+        {
+         "id": 19,
+         "how": "Breed Raticate\nDexNav - Route 117 (Lv 14)"
+        },
+        {
+         "id": 20,
+         "how": "Evolve Rattata at Lv 20\nDexNav - Route 118 (Lv 24)"
+        },
+        {
+         "id": 173,
+         "how": "Breed Clefairy/Clefable"
+        },
+        {
+         "id": 35,
+         "how": "DexNav - Meteor Falls (Lv 19)\nDexNav - Route 115 (Lv 20)"
+        },
+        {
+         "id": 36,
+         "how": "Evolve Clefairy with a Moon Stone"
+        },
+        {
+         "id": 46,
+         "how": "DexNav - Petalburg Woods (Lv 6)"
+        },
+        {
+         "id": 47,
+         "how": "Evolve Paras at Lv 24"
+        },
+        {
+         "id": 48,
+         "how": "Breed Venomoth"
+        },
+        {
+         "id": 49,
+         "how": "Mirage Island - West of Route 104, West of Dewford Town, North of Route 124, South of Route 134 (30% Lv 36-38)",
+         "note": "Potential daily mirage spot access via soaring on Latios/Latias"
+        },
+        {
+         "id": 50,
+         "how": "DexNav - Fiery Path (Lv 15)"
+        },
+        {
+         "id": 51,
+         "how": "Evolve Diglett at Lv 26"
+        },
+        {
+         "id": 52,
+         "how": "Breed Persian"
+        },
+        {
+         "id": 53,
+         "how": "Mirage Island - North of Route 124 (10% Lv 36-38)",
+         "note": "Potential daily mirage spot access via soaring on Latios/Latias"
+        },
+        {
+         "id": 56,
+         "how": "DexNav - Jagged Pass (Lv 21)"
+        },
+        {
+         "id": 57,
+         "how": "Evolve Mankey at Lv 28"
+        },
+        {
+         "id": 58,
+         "how": "DexNav - Mt Pyre Exterior/Summit (Lv 31)"
+        },
+        {
+         "id": 59,
+         "how": "Evolve Growlithe with a Fire Stone"
+        },
+        {
+         "id": 77,
+         "how": "DexNav - Route 112 South (Lv 16)\nDexNav - Route 112 North (Lv 17)\nDexNav - Jagged Pass (Lv 21)"
+        },
+        {
+         "id": 78,
+         "how": "Evolve Ponyta at Lv 40"
+        },
+        {
+         "id": 79,
+         "how": "Mirage Cave - North of Fallarbor Town (40% Lv 36-38)\nMirage Cave - South of Route 131 (10% Lv 36-38)",
+         "note": "Potential daily mirage spot access via soaring on Latios/Latias"
+        },
+        {
+         "id": 80,
+         "how": "Evolve Slowpoke at Lv 37"
+        },
+        {
+         "id": 86,
+         "how": "Breed Dewgong\nDexNav - Route 125 (Lv 30)"
+        },
+        {
+         "id": 87,
+         "how": "Evolve Seel at Lv 34\nDexNav - Shoal Cave (Lv 34)"
+        },
+        {
+         "id": 95,
+         "how": "DexNav - Granite Cave (Lv 12)\nMirage Cave - Southeast of Route 129 (40% Lv 36-38)\nMirage Cave - North of Fortree City (10% Lv 36-38)",
+         "note": "Potential daily mirage spot access via soaring on Latios/Latias"
+        },
+        {
+         "id": 96,
+         "how": "Breed Hypno"
+        },
+        {
+         "id": 97,
+         "how": "DexNav - Route 121 (Lv 30)"
+        },
+        {
+         "id": 98,
+         "how": "DexNav - Route 105, Route 106, Route 107, Route 108, Route 109 (Lv 25)"
+        },
+        {
+         "id": 99,
+         "how": "Evolve Krabby at Lv 28"
+        },
+        {
+         "id": 236,
+         "how": "DexNav - Route 112 South (Lv 16)\nDexNav - Route 112 North (Lv 17)\nDexNav - Fiery Path (Lv 15)\nDexNav - Jagged Pass (Lv 21)"
+        },
+        {
+         "id": 106,
+         "how": "Evolve Tyrogue at Lv 20 with Attack higher than Defense"
+        },
+        {
+         "id": 107,
+         "how": "Evolve Tyrogue at Lv 20 with Defense higher than Attack"
+        },
+        {
+         "id": 237,
+         "how": "Evolve Tyrogue at Lv 20 with equal Attack and Defense"
+        },
+        {
+         "id": 440,
+         "how": "Mirage Forest - West of Route 105 (40% Lv 36-38)\nMirage Mountain - North of Route 125 (30% Lv 36-38)",
+         "note": "Potential daily mirage spot access via soaring on Latios/Latias"
+        },
+        {
+         "id": 113,
+         "how": "Evolve Happiny by levelling up during the day whilst holding an Oval Stone",
+         "note": "Wild Happiny has a 50% chance of holding an Oval Stone"
+        },
+        {
+         "id": 242,
+         "how": "Evolve Chansey with high happiness/friendship (220+)"
+        },
+        {
+         "id": 114,
+         "how": "Mirage Island - West of Dewford Town (10% Lv 36-38)\nMirage Forest - West of Route 114, North of Lilycove City, North of Route 124, East of Mossdeep City (30% Lv 36-38)\nMirage Mountain - North of Route 125 (10% Lv 36-38)",
+         "note": "Potential daily mirage spot access via soaring on Latios/Latias"
+        },
+        {
+         "id": 465,
+         "how": "Evolve Tangela via level up whilst knowing Ancient Power",
+         "note": "Tangela learns the move at Lv 38"
+        },
+        {
+         "id": 239,
+         "how": "Mirage Mountain - South of Route 129 (40% Lv 36-38)",
+         "note": "Potential daily mirage spot access via soaring on Latios/Latias"
+        },
+        {
+         "id": 125,
+         "how": "Evolve Elekid at Lv 30"
+        },
+        {
+         "id": 240,
+         "how": "Mirage Mountain - East of Route 125 (40% Lv 36-38)",
+         "note": "Potential daily mirage spot access via soaring on Latios/Latias"
+        },
+        {
+         "id": 126,
+         "how": "Evolve Magby at Lv 30"
+        },
+        {
+         "id": 132,
+         "how": "Mirage Island - South of Route 132 (40% Lv 36-38)\nMirage Cave - North of Route 132 (40% Lv 36-38)",
+         "note": "Potential daily mirage spot access via soaring on Latios/Latias"
+        },
+        {
+         "id": 133,
+         "how": "DexNav - Route 116 (Lv 8)"
+        },
+        {
+         "id": 134,
+         "how": "Evolve Eevee with a Water Stone"
+        },
+        {
+         "id": 135,
+         "how": "Evolve Eevee with a Thunder Stone"
+        },
+        {
+         "id": 136,
+         "how": "Evolve Eevee with a Fire Stone"
+        },
+        {
+         "id": 196,
+         "how": "Evolve Eevee with high happiness/friendship (220+) during the day"
+        },
+        {
+         "id": 197,
+         "how": "Evolve Eevee with high happiness/friendship (220+) during the night"
+        },
+        {
+         "id": 470,
+         "how": "Evolve Eevee by levelling up in Petalburg Woods"
+        },
+        {
+         "id": 471,
+         "how": "Evolve Eevee by levelling up in the ice room of Shoal Cave"
+        },
+        {
+         "id": 700,
+         "how": "Evolve Eevee via level up with two hearts of affection and knowing a Fairy type move"
+        },
+        {
+         "id": 137,
+         "how": "Mirage Island - North of Route 125 (40% Lv 36-38)\nMirage Mountain - Southeast of Route 129 (10% Lv 36-38)",
+         "note": "Potential daily mirage spot access via soaring on Latios/Latias"
+        },
+        {
+         "id": 140,
+         "how": "Devon Corporation - Revive from a Dome Fossil (Lv 20)",
+         "note": "Fossil obtained via Rock Smash on any mirage spot with rocks"
+        },
+        {
+         "id": 141,
+         "how": "Evolve Kabuto at Lv 40"
+        },
+        {
+         "id": 142,
+         "how": "Devon Corporation - Revive from an Old Amber (Lv 20)",
+         "note": "Fossil obtained via Rock Smash on any mirage spot with rocks"
+        },
+        {
+         "id": 175,
+         "how": "Lavaridge Town - Gift Egg (Lv 1)",
+         "note": "Lady in front of hot springs"
+        },
+        {
+         "id": 176,
+         "how": "Evolve Togepi with high happiness/friendship (220+)"
+        },
+        {
+         "id": 468,
+         "how": "Evolve Togetic with a Shiny Stone"
+        },
+        {
+         "id": 190,
+         "how": "DexNav - Route 118 (Lv 24)\nDexNav - Route 121 (Lv 30)"
+        },
+        {
+         "id": 424,
+         "how": "Evolve Aipom by levelling up knowing Double Hit",
+         "note": "Aipom learns the move at Lv 32"
+        },
+        {
+         "id": 191,
+         "how": "Mirage Firest - South of Route 132 (60% Lv 36-38)\nMirage Forest - West of Route 114, North of Lilycove City, North of Route 124, East of Mossdeep City (30% Lv 36-38)\nMirage Forest - South of Route 109 (10% Lv 36-38)",
+         "note": "Potential daily mirage spot access via soaring on Latios/Latias"
+        },
+        {
+         "id": 192,
+         "how": "Evolve Sunkern with a Sun Stone"
+        },
+        {
+         "id": 198,
+         "how": "Soaring In The Sky (Lv 45)",
+         "note": "Fly into a flock"
+        },
+        {
+         "id": 430,
+         "how": "Evolve Murkrow with a Dusk Stone"
+        },
+        {
+         "id": 200,
+         "how": "DexNav - Route 114 (Lv 19)\nDexNav - Route 115 (Lv 20)"
+        },
+        {
+         "id": 429,
+         "how": "Evolve Misdreavus with a Dusk Stone"
+        },
+        {
+         "id": 201,
+         "how": "Mirage Cave - South of Route 107 (100% Lv 36-38)",
+         "note": "Potential daily mirage spot access via soaring on Latios/Latias"
+        },
+        {
+         "id": 204,
+         "how": "Breed Forretress"
+        },
+        {
+         "id": 205,
+         "how": "Mirage Forest - West of Route 105 (60% Lv 36-38)\nMirage Mountain - West of Route 104, North of Lilycove City, Northeast of Route 125, South of Route 131 (30% Lv 36-38)",
+         "note": "Potential daily mirage spot access via soaring on Latios/Latias"
+        },
+        {
+         "id": 225,
+         "how": "DexNav - Shoal Cave (Lv 34)"
+        },
+        {
+         "id": 234,
+         "how": "Mirage Mountain - West of Route 104 (10% Lv 36-38)",
+         "note": "Potential daily mirage spot access via soaring on Latios/Latias"
+        },
+        {
+         "id": 243,
+         "how": "Trackless Forest (Static Encounter Lv 50)",
+         "note": "Mirage spot that only appears when you have Ho-Oh or Lugia in your party - This pokemon only appears when the time is between 00 and 19 mins past an hour"
+        },
+        {
+         "id": 244,
+         "how": "Trackless Forest (Static Encounter Lv 50)",
+         "note": "Mirage spot that only appears when you have Ho-Oh or Lugia in your party - This pokemon only appears when the time is between 20 and 39 mins past an hour"
+        },
+        {
+         "id": 245,
+         "how": "Trackless Forest (Static Encounter Lv 50)",
+         "note": "Mirage spot that only appears when you have Ho-Oh or Lugia in your party - This pokemon only appears when the time is between 40 and 59 mins past an hour"
+        },
+        {
+         "id": 250,
+         "how": "Sea Mauville (Static Encounter Lv 50)",
+         "note": "Obtain the Scanner from underwater, give it to Captain Stern in Slateport City and return with the Clear Bell"
+        },
+        {
+         "id": 401,
+         "how": "Breed Kricketune"
+        },
+        {
+         "id": 402,
+         "how": "Mirage Forest - North of Route 111 (60% Lv 36-38)\nMirage Mountain - West of Route 104, North of Lilycove City, Northeast of Route 125, South of Route 131 (30% Lv 36-38)",
+         "note": "Potential daily mirage spot access via soaring on Latios/Latias"
+        },
+        {
+         "id": 403,
+         "how": "Breed Luxio/Luxray"
+        },
+        {
+         "id": 404,
+         "how": "DexNav - Route 118 (Lv 24)"
+        },
+        {
+         "id": 405,
+         "how": "Evolve Luxio at Lv 30"
+        },
+        {
+         "id": 410,
+         "how": "Devon Corporation - Revive from an Armor Fossil (Lv 20)",
+         "note": "Fossil obtained via Rock Smash on any mirage spot with rocks"
+        },
+        {
+         "id": 411,
+         "how": "Evolve Shieldon at Lv 30"
+        },
+        {
+         "id": 420,
+         "how": "Breed Cherrim"
+        },
+        {
+         "id": 421,
+         "how": "Mirage Forest - North of Lilycove City (10% Lv 36-38)",
+         "note": "Potential daily mirage spot access via soaring on Latios/Latias"
+        },
+        {
+         "id": 422,
+         "how": "DexNav - Route 103 (Lv 3)\nDexNav - Route 110 (Lv 13)"
+        },
+        {
+         "id": 423,
+         "how": "Evolve Shellos at Lv 30"
+        },
+        {
+         "id": 425,
+         "how": "Soaring In The Sky (Lv 45)",
+         "note": "Fly into a flock"
+        },
+        {
+         "id": 426,
+         "how": "Evolve Drifloon at Lv 28"
+        },
+        {
+         "id": 427,
+         "how": "DexNav - Safari Zone South East (Lv 30)"
+        },
+        {
+         "id": 428,
+         "how": "Evolve Buneary with high happiness/friendship (220+)"
+        },
+        {
+         "id": 431,
+         "how": "Breed Purugly\nMirage Forest - East of Mossdeep City",
+         "note": "Potential daily mirage spot access via soaring on Latios/Latias"
+        },
+        {
+         "id": 432,
+         "how": "Evolve Glameow at Lv 38\nMirage Island - North of Route 125 (60% Lv 36-38)\nMirage Forest - West of Route 114, North of Lilycove City, North of Route 124 (30% Lv 36-38)",
+         "note": "Potential daily mirage spot access via soaring on Latios/Latias"
+        },
+        {
+         "id": 436,
+         "how": "DexNav - Mt Pyre Exterior/Summit (Lv 31)"
+        },
+        {
+         "id": 437,
+         "how": "Evolve Bronzor at Lv 33"
+        },
+        {
+         "id": 441,
+         "how": "DexNav - Route 103 (Lv 3)\nDexNav - Route 104 South (Lv 5)\nDexNav - Route 104 North (Lv 7)\nDexNav - Route 110 (Lv 13)"
+        },
+        {
+         "id": 442,
+         "how": "Sea Mauville (Static Encounter Lv 50)",
+         "note": "Enter a room in the ship which gives the text \"It feels as though you're being watched\" and then SAVE THE GAME! Stand in the very north west of the room and open and close the menu to trigger the battle. Be warned, it knows Memento!"
+        },
+        {
+         "id": 443,
+         "how": "DexNav - Route 111 Desert (Lv 23)"
+        },
+        {
+         "id": 444,
+         "how": "Evolve Gible at Lv 24"
+        },
+        {
+         "id": 445,
+         "how": "Evolve Gabite at Lv 48"
+        },
+        {
+         "id": 451,
+         "how": "DexNav - Route 114 (Lv 19)"
+        },
+        {
+         "id": 452,
+         "how": "Evolve Skorupi at Lv 40"
+        },
+        {
+         "id": 456,
+         "how": "DexNav - Route 122 (Lv 25)\nDexNav - Route 124, Route 125, Route 126, Route 127, Route 128, Route 129, Route 130, Route 131, Route 132, Route 133, Route 134 (Lv 30)"
+        },
+        {
+         "id": 457,
+         "how": "Evolve Finneon at Lv 31"
+        },
+        {
+         "id": 480,
+         "how": "Nameless Cavern (Static Encounter Lv 50)",
+         "note": "Mirage spot that only appears when you have three pokemon in your party with maximum friendship - This pokemon only appears between 8pm-8-59pm"
+        },
+        {
+         "id": 481,
+         "how": "Nameless Cavern (Static Encounter Lv 50)",
+         "note": "Mirage spot that only appears when you have three pokemon in your party with maximum friendship - This pokemon only appears between 4am-7-59pm"
+        },
+        {
+         "id": 482,
+         "how": "Nameless Cavern (Static Encounter Lv 50)",
+         "note": "Mirage spot that only appears when you have three pokemon in your party with maximum friendship - This pokemon only appears between 9pm-3-59am"
+        },
+        {
+         "id": 484,
+         "how": "Hoenn Skies Dimensional Rift (Static Encounter Lv 50)",
+         "note": "Requires Uxie, Mesprit and Azelf in the party"
+        },
+        {
+         "id": 485,
+         "how": "Scorched Slab B3F (Static Encounter Lv 50)"
+        },
+        {
+         "id": 486,
+         "how": "Island Cave/Route 105 (Static Encounter Lv 50)",
+         "note": "After catching Regirock, Regice and Registeel and 24 hours have passed. Bring all 3 with you. The Regice must have a nickname and be holding an ice based held item (e.g. Never-Melt Ice, Icy Rock, Icicle Plate etc)"
+        },
+        {
+         "id": 488,
+         "how": "Crescent Isle (Static Encounter Lv 50)",
+         "note": "Potential daily mirage spot access via soaring on Latios/Latias"
+        },
+        {
+         "id": 506,
+         "how": "DexNav - Route 101 (Lv 2)\nDexNav - Route 102, Route 103 (Lv 3)"
+        },
+        {
+         "id": 507,
+         "how": "Evolve Lillipup at Lv 16"
+        },
+        {
+         "id": 508,
+         "how": "Evolve Herdier at Lv 32"
+        },
+        {
+         "id": 517,
+         "how": "Mirage Island - South of Route 132 (60% Lv 36-38)\nMirage Mountain - Southeast of Route 129 (30% Lv 36-38)",
+         "note": "Potential daily mirage spot access via soaring on Latios/Latias"
+        },
+        {
+         "id": 518,
+         "how": "Evolve Munna with a Moon Stone"
+        },
+        {
+         "id": 519,
+         "how": "DexNav - Route 104 South (Lv 5)\nDexNav - Route 104 North (Lv 7)\nDexNav - Route 116 (Lv 8)\nDexNav - Route 115 (Lv 20)"
+        },
+        {
+         "id": 520,
+         "how": "Evolve Pidove at Lv 21"
+        },
+        {
+         "id": 521,
+         "how": "Evolve Tranquill at Lv 32"
+        },
+        {
+         "id": 522,
+         "how": "Breed Zebstrika"
+        },
+        {
+         "id": 523,
+         "how": "Mirage Island - West of Route 104, West of Dewford Town, North of Route 124, South of Route 134 (30% Lv 36-38)\nMirage Mountain - South of Route 129 (60% Lv 36-38)",
+         "note": "Potential daily mirage spot access via soaring on Latios/Latias"
+        },
+        {
+         "id": 524,
+         "how": "Breed Boldore\nDexNav - Fiery Path (Lv 15)"
+        },
+        {
+         "id": 525,
+         "how": "Evolve Roggenrola at Lv 25\nRock Smash - Mirage Cave (15% Lv 37)",
+         "note": "Potential daily mirage spot access via soaring on Latios/Latias"
+        },
+        {
+         "id": 529,
+         "how": "Breed Excadrill"
+        },
+        {
+         "id": 530,
+         "how": "Mirage Cave - North of Fortree City, North of Route 132 (30% Lv 36-38)",
+         "note": "Potential daily mirage spot access via soaring on Latios/Latias"
+        },
+        {
+         "id": 531,
+         "how": "Mirage Island - South of Pacifidlog Town (90% Lv 36-38)\nMirage Forest - South of Route 109 (90% Lv 36-38)\nMirage Forest - South of Route 132 (10% Lv 36-38)\nMirage Mountain - North of Route 125 (60% Lv 36-38)",
+         "note": "Potential daily mirage spot access via soaring on Latios/Latias"
+        },
+        {
+         "id": 532,
+         "how": "DexNav - Granite Cave (Lv 12)"
+        },
+        {
+         "id": 533,
+         "how": "Evolve Timburr at Lv 25"
+        },
+        {
+         "id": 535,
+         "how": "DexNav - Route 102 (Lv 3)\nDexNav - Route 117 (Lv 14)\nDexNav - Route 114 (Lv 19)"
+        },
+        {
+         "id": 536,
+         "how": "Evolve Tympole at Lv 25"
+        },
+        {
+         "id": 537,
+         "how": "Evolve Palpitoad at Lv 36"
+        },
+        {
+         "id": 538,
+         "how": "DexNav - Route 112 South (Lv 16)\nDexNav - Route 112 North (Lv 17)"
+        },
+        {
+         "id": 540,
+         "how": "DexNav - Route 101 (Lv 2)\nDexNav - Route 104 South (Lv 5)\nDexNav - Route 104 North (Lv 7)"
+        },
+        {
+         "id": 541,
+         "how": "Evolve Sewaddle at Lv 20"
+        },
+        {
+         "id": 542,
+         "how": "Evolve Swadloon with high happiness/friendship (220+)"
+        },
+        {
+         "id": 546,
+         "how": "DexNav - Petalburg Woods (Lv 6)"
+        },
+        {
+         "id": 547,
+         "how": "Evolve Cottonee with a Sun Stone"
+        },
+        {
+         "id": 548,
+         "how": "Mirage Forest - South of Route 132 (30% Lv 36-38)\nMirage Forest - West of Route 114 (10% Lv 36-38)",
+         "note": "Potential daily mirage spot access via soaring on Latios/Latias"
+        },
+        {
+         "id": 549,
+         "how": "Evolve Petilil with a Sun Stone"
+        },
+        {
+         "id": 551,
+         "how": "DexNav - Route 111 Desert (Lv 23)"
+        },
+        {
+         "id": 552,
+         "how": "Evolve Sandile at Lv 29"
+        },
+        {
+         "id": 553,
+         "how": "Evolve Krokorok at Lv 40"
+        },
+        {
+         "id": 554,
+         "how": "Breed Darmanitan"
+        },
+        {
+         "id": 555,
+         "how": "Mirage Island - West of Route 104 (10% Lv 36-38)\nMirage Island - North of Route 113 (60% Lv 36-38)\nMirage Mountain - East of Route 125 (60% Lv 36-38)",
+         "note": "Potential daily mirage spot access via soaring on Latios/Latias"
+        },
+        {
+         "id": 556,
+         "how": "Mirage Island - South of Route 134 (10% Lv 36-38)",
+         "note": "Potential daily mirage spot access via soaring on Latios/Latias"
+        },
+        {
+         "id": 557,
+         "how": "Breed Crustle\nDexNav - Route 111 Desert (Lv 23)"
+        },
+        {
+         "id": 558,
+         "how": "Evolve Dwebble at Lv 34\nRock Smash - Mirage Mountain (15% Lv 37)",
+         "note": "Potential daily mirage spot access via soaring on Latios/Latias"
+        },
+        {
+         "id": 559,
+         "how": "DexNav - Route 113 (Lv 18)"
+        },
+        {
+         "id": 560,
+         "how": "Evolve Scraggy at Lv 39"
+        },
+        {
+         "id": 562,
+         "how": "Breed Cofagrigus"
+        },
+        {
+         "id": 563,
+         "how": "Mirage Cave - North of Route 124 (40% Lv 36-38)\nMirage Cave - South of Route 131 (30% Lv 36-38)",
+         "note": "Potential daily mirage spot access via soaring on Latios/Latias"
+        },
+        {
+         "id": 566,
+         "how": "Devon Corporation - Revive from a Plume Fossil (Lv 20)",
+         "note": "Fossil obtained via Rock Smash on any mirage spot with rocks"
+        },
+        {
+         "id": 567,
+         "how": "Evolve Archen at Lv 37"
+        },
+        {
+         "id": 568,
+         "how": "DexNav - Route 110 (Lv 13)"
+        },
+        {
+         "id": 569,
+         "how": "Evolve Trubbish at Lv 36"
+        },
+        {
+         "id": 570,
+         "how": "DexNav - Route 101 (Lv 2)"
+        },
+        {
+         "id": 571,
+         "how": "Evolve Zorua at Lv 30"
+        },
+        {
+         "id": 572,
+         "how": "Mirage Forest - East of Mossdeep City (10% Lv 36-38)",
+         "note": "Potential daily mirage spot access via soaring on Latios/Latias"
+        },
+        {
+         "id": 573,
+         "how": "Evolve Minccino with a Shiny Stone"
+        },
+        {
+         "id": 574,
+         "how": "DexNav - Route 102 (Lv 3)"
+        },
+        {
+         "id": 575,
+         "how": "Evolve Gothita at Lv 32"
+        },
+        {
+         "id": 576,
+         "how": "Evolve Gothorita at Lv 41"
+        },
+        {
+         "id": 585,
+         "how": "DexNav - Route 117 (Lv 14)"
+        },
+        {
+         "id": 586,
+         "how": "Evolve Deerling at Lv 34"
+        },
+        {
+         "id": 592,
+         "how": "DexNav - Route 105, Route 106, Route 107, Route 108, Route 109, Route 122 (Lv 25)\nDexNav - Route 124, Route 125, Route 126, Route 127, Route 128, Route 129, Route 130, Route 131, Route 132, Route 133, Route 134 (Lv 30)"
+        },
+        {
+         "id": 593,
+         "how": "Evolve Frillish at Lv 40"
+        },
+        {
+         "id": 594,
+         "how": "DexNav - Route 122 (Lv 25)\nDexNav - Route 124, Route 126, Route 127, Route 128, Route 129, Route 130, Route 131, Route 132, Route 133, Route 134 (Lv 30)"
+        },
+        {
+         "id": 595,
+         "how": "DexNav - Route 116 (Lv 8)"
+        },
+        {
+         "id": 596,
+         "how": "Evolve Joltik at Lv 36"
+        },
+        {
+         "id": 599,
+         "how": "Mirage Cave - West of Route 115 (60% Lv 36-38)\nMirage Cave - North of Fortree City (30% Lv 36-38)",
+         "note": "Potential daily mirage spot access via soaring on Latios/Latias"
+        },
+        {
+         "id": 600,
+         "how": "Evolve Klink at Lv 38"
+        },
+        {
+         "id": 601,
+         "how": "Evolve Klang at Lv 49"
+        },
+        {
+         "id": 602,
+         "how": "Mirage Cave - North of Fallarbor Town, Southeast of Route 129, South of Route 131 (60% Lv 36-38)\nMirage Cave - West of Route 115 (40% Lv 36-38)\nMirage Cave - North of Fortree City, North of Route 132 (30% Lv 36-38)",
+         "note": "Potential daily mirage spot access via soaring on Latios/Latias"
+        },
+        {
+         "id": 603,
+         "how": "Evolve Tynamo at Lv 39"
+        },
+        {
+         "id": 604,
+         "how": "Evolve Eelektrik with a Thunder Stone"
+        },
+        {
+         "id": 605,
+         "how": "DexNav - Route 121 (Lv 30)\nDexNav - Mt Pyre Exterior/Summit (Lv 31)"
+        },
+        {
+         "id": 606,
+         "how": "Evolve Elgyem at Lv 42"
+        },
+        {
+         "id": 610,
+         "how": "DexNav - Granite Cave (Lv 12)"
+        },
+        {
+         "id": 611,
+         "how": "Evolve Axew at Lv 38"
+        },
+        {
+         "id": 612,
+         "how": "Evolve Fraxure at Lv 48"
+        },
+        {
+         "id": 613,
+         "how": "DexNav - Shoal Cave (Lv 34)"
+        },
+        {
+         "id": 614,
+         "how": "Evolve Cubchoo at Lv 37"
+        },
+        {
+         "id": 621,
+         "how": "DexNav - Meteor Falls (Lv 19)"
+        },
+        {
+         "id": 626,
+         "how": "DexNav - Route 113 (Lv 18)"
+        },
+        {
+         "id": 627,
+         "how": "Breed Braviary\nMirage Mountain - North of Lilycove City (10% Lv 36-38)",
+         "note": "Potential daily mirage spot access via soaring on Latios/Latias"
+        },
+        {
+         "id": 628,
+         "how": "Evolve Rufflet at Lv 54\nSoaring In The Sky (Lv 45)",
+         "note": "Fly into a flock"
+        },
+        {
+         "id": 629,
+         "how": "Mirage Mountain - Northeast of Route 125 (10% Lv 36-38)",
+         "note": "Potential daily mirage spot access via soaring on Latios/Latias"
+        },
+        {
+         "id": 630,
+         "how": "Evolve Vullaby at Lv 54"
+        },
+        {
+         "id": 633,
+         "how": "DexNav - Meteor Falls (Lv 19)"
+        },
+        {
+         "id": 634,
+         "how": "Evolve Deino at Lv 50"
+        },
+        {
+         "id": 635,
+         "how": "Evolve Zweilous at Lv 64"
+        },
+        {
+         "id": 636,
+         "how": "Mirage Island - North of Route 113 (40% Lv 36-38)",
+         "note": "Potential daily mirage spot access via soaring on Latios/Latias"
+        },
+        {
+         "id": 637,
+         "how": "Evolve Larvesta at Lv 59"
+        },
+        {
+         "id": 638,
+         "how": "Pathless Plain (Static Encounter Lv 50)",
+         "note": "Mirage spot that only appears when you have three pokemon in your party with maximum EVs - This pokemon only appears on Wednesday, Friday and Sunday"
+        },
+        {
+         "id": 639,
+         "how": "Pathless Plain (Static Encounter Lv 50)",
+         "note": "Mirage spot that only appears when you have three pokemon in your party with maximum EVs - This pokemon only appears on Tuesday and Saturday"
+        },
+        {
+         "id": 640,
+         "how": "Pathless Plain (Static Encounter Lv 50)",
+         "note": "Mirage spot that only appears when you have three pokemon in your party with maximum EVs - This pokemon only appears on Monday and Thursday"
+        },
+        {
+         "id": 641,
+         "how": "Hoenn Skies Storm Clouds (Static Encounter Lv 50)",
+         "note": "Requires a Castform in the party"
+        },
+        {
+         "id": 643,
+         "how": "Fabled Cave (Static Encounter Lv 50)",
+         "note": "Mirage spot that only appears when you have a Lv 100 pokemon in your party"
+        },
+        {
+         "id": 688,
+         "how": "Rock Smash - Mirage Island (15% Lv 37)",
+         "note": "Potential daily mirage spot access via soaring on Latios/Latias"
+        },
+        {
+         "id": 689,
+         "how": "Evolve Binacle at Lv 39"
+        },
+        {
+         "id": 690,
+         "how": "DexNav - Route 105, Route 106, Route 107, Route 108, Route 109 (Lv 25)"
+        },
+        {
+         "id": 691,
+         "how": "Evolve Skrelp at Lv 48"
+        },
+        {
+         "id": 707,
+         "how": "DexNav - Route 113 (Lv 18)"
+        },
+        {
+         "id": 708,
+         "how": "DexNav - Petalburg Woods (Lv 6)"
+        }
+       ]
+      }
+     ],
+     "notes": [
+      "The majority of pokemon in this section are after obtaining the National Dex after capturing the box legendary"
+     ]
+    },
+    {
+     "title": "Pre Elite Four",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 371,
+         "how": "Meteor Falls B1F (35% Lv 37-40)\nHorde - Meteor Falls B1F (5% Lv 20)",
+         "note": "Specifically in the small room with the Dragon Claw TM"
+        },
+        {
+         "id": 372,
+         "how": "Evolve Bagon at Lv 30"
+        },
+        {
+         "id": 373,
+         "how": "Evolve Shelgon at Lv 50"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Delta Episode",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 167,
+         "how": "Breed Ariados"
+        },
+        {
+         "id": 168,
+         "how": "Sky Pillar (30% Lv 44-46)\nHorde - Sky Pillar (35% Lv 23)"
+        },
+        {
+         "id": 384,
+         "how": "Sky Pillar (Static Encounter Lv 70)"
+        },
+        {
+         "id": 386,
+         "how": "Edge of Space (Static Encounter Lv 80)",
+         "note": "Master Ball highly recommended!"
+        }
+       ]
+      },
+      {
+       "kind": "choice",
+       "label": "Pick one Johto starter",
+       "species": [
+        {
+         "id": 152,
+         "how": "Route 101 - Gift (Lv 5)"
+        },
+        {
+         "id": 153,
+         "how": "Evolve Chikorita at Lv 16"
+        },
+        {
+         "id": 154,
+         "how": "Evolve Bayleef at Lv 32"
+        },
+        {
+         "id": 155,
+         "how": "Route 101 - Gift (Lv 5)"
+        },
+        {
+         "id": 156,
+         "how": "Evolve Cyndaquil at Lv 14"
+        },
+        {
+         "id": 157,
+         "how": "Evolve Quilava at Lv 36"
+        },
+        {
+         "id": 158,
+         "how": "Route 101 - Gift (Lv 5)"
+        },
+        {
+         "id": 159,
+         "how": "Evolve Totodile at Lv 18"
+        },
+        {
+         "id": 160,
+         "how": "Evolve Croconaw at Lv 36"
+        }
+       ],
+       "options": [
+        [
+         152,
+         153,
+         154
+        ],
+        [
+         155,
+         156,
+         157
+        ],
+        [
+         158,
+         159,
+         160
+        ]
+       ],
+       "pick": 1
+      }
+     ]
+    },
+    {
+     "title": "Post Game",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 223,
+         "how": "Breed Octillery\nFish with Good Rod - Battle Resort (5% Lv 25)\nFish with Super Rod - Battle Resort (95% Lv 30-35)"
+        },
+        {
+         "id": 224,
+         "how": "Evolve Remoraid at Lv 25\nFish with Super Rod - Battle Resort (5% Lv 40)"
+        },
+        {
+         "id": 458,
+         "how": "Breed Mantine whilst holding a Wave Incense\nSurf - Battle Resort (30% Lv 35)",
+         "note": "Incense purchased at Slateport Market"
+        },
+        {
+         "id": 226,
+         "how": "Evolve Mantyke by levelling up with a Remoraid in the party\nSurf - Battle Resort (1% Lv 40)"
+        },
+        {
+         "id": 374,
+         "how": "Mossdeep City - Gift (Lv 1)",
+         "note": "In Steven Stone's house"
+        },
+        {
+         "id": 375,
+         "how": "Evolve Beldum at Lv 20"
+        },
+        {
+         "id": 376,
+         "how": "Evolve Metang at Lv 45"
+        }
+       ]
+      },
+      {
+       "kind": "choice",
+       "label": "Pick one Sinnoh starter",
+       "species": [
+        {
+         "id": 387,
+         "how": "Route 101 - Gift (Lv 5)",
+         "note": "After defeating the Elite Four a second time"
+        },
+        {
+         "id": 388,
+         "how": "Evolve Turtwig at Lv 18"
+        },
+        {
+         "id": 389,
+         "how": "Evolve Grotle at Lv 32"
+        },
+        {
+         "id": 390,
+         "how": "Route 101 - Gift (Lv 5)",
+         "note": "After defeating the Elite Four a second time"
+        },
+        {
+         "id": 391,
+         "how": "Evolve Chimchar at Lv 14"
+        },
+        {
+         "id": 392,
+         "how": "Evolve Monferno at Lv 36"
+        },
+        {
+         "id": 393,
+         "how": "Route 101 - Gift (Lv 5)",
+         "note": "After defeating the Elite Four a second time"
+        },
+        {
+         "id": 394,
+         "how": "Evolve Piplup at Lv 16"
+        },
+        {
+         "id": 395,
+         "how": "Evolve Prinplup at Lv 36"
+        }
+       ],
+       "options": [
+        [
+         387,
+         388,
+         389
+        ],
+        [
+         390,
+         391,
+         392
+        ],
+        [
+         393,
+         394,
+         395
+        ]
+       ],
+       "pick": 1
+      },
+      {
+       "kind": "choice",
+       "label": "Pick one Unova starter",
+       "species": [
+        {
+         "id": 495,
+         "how": "Route 101 - Gift (Lv 5)"
+        },
+        {
+         "id": 496,
+         "how": "Evolve Snivy at Lv 17"
+        },
+        {
+         "id": 497,
+         "how": "Evolve Servine at Lv 36"
+        },
+        {
+         "id": 498,
+         "how": "Route 101 - Gift (Lv 5)"
+        },
+        {
+         "id": 499,
+         "how": "Evolve Tepig at Lv 17"
+        },
+        {
+         "id": 500,
+         "how": "Evolve Pignite at Lv 36"
+        },
+        {
+         "id": 501,
+         "how": "Route 101 - Gift (Lv 5)"
+        },
+        {
+         "id": 502,
+         "how": "Evolve Oshawott at Lv 16"
+        },
+        {
+         "id": 503,
+         "how": "Evolve Dewott at Lv 36"
+        }
+       ],
+       "options": [
+        [
+         495,
+         496,
+         497
+        ],
+        [
+         498,
+         499,
+         500
+        ],
+        [
+         501,
+         502,
+         503
+        ]
+       ],
+       "pick": 1
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

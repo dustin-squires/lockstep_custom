@@ -25,7 +25,7 @@ import { useExternalImagesAllowed } from "@/components/SpriteConsentProvider";
 import type { EvolutionOverrideCategory } from "@/lib/data";
 
 // The boolean rule toggles (playerNames and capTeamOffset are handled separately).
-type BooleanSettingKey = Exclude<keyof RunSettings, "playerNames" | "capTeamOffset" | "randomized">;
+type BooleanSettingKey = Exclude<keyof RunSettings, "playerNames" | "capTeamOffset" | "randomized" | "oakEdition">;
 
 // react-markdown emits bare elements and Tailwind's preflight strips all
 // default styles, so every rendered element gets its look via this mapping.

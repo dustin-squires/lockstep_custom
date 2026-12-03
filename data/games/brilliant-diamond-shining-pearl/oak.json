@@ -1,0 +1,4083 @@
+{
+ "source": "Mewlax's Professor Oak Challenge lists",
+ "credit": "https://www.reddit.com/r/ProfessorOak/comments/bj6yeh/professor_oak_challenge_guides/",
+ "editions": [
+  {
+   "key": "brilliant-diamond",
+   "name": "Brilliant Diamond",
+   "guide": "https://docs.google.com/document/d/13LtW4NzzboT2NqiXkN8kHfAeL8E8sTlo32M6E23nZOY",
+   "sheet": "https://docs.google.com/spreadsheets/d/1VW0RngK-fTej52qUps6qOwvJ4FJhPfox8IB2yTccSUQ",
+   "sections": [
+    {
+     "title": "Pre Badge 1 from Oreburgh Gym",
+     "groups": [
+      {
+       "kind": "choice",
+       "label": "Pick one starter",
+       "species": [
+        {
+         "id": 387,
+         "how": "Lake Verity (Starter Lv 5)"
+        },
+        {
+         "id": 388,
+         "how": "Evolve Turtwig at Lv 18"
+        },
+        {
+         "id": 389,
+         "how": "Evolve Grotle at Lv 32"
+        },
+        {
+         "id": 390,
+         "how": "Lake Verity (Starter Lv 5)"
+        },
+        {
+         "id": 391,
+         "how": "Evolve Chimchar at Lv 14"
+        },
+        {
+         "id": 392,
+         "how": "Evolve Monferno at Lv 36"
+        },
+        {
+         "id": 393,
+         "how": "Lake Verity (Starter Lv 5) Not recommended as this will make getting the National Pokedex impossible without challenging the Elite Four and deliberately fainting after seeing Flint's Infernape"
+        },
+        {
+         "id": 394,
+         "how": "Evolve Piplup at Lv 16"
+        },
+        {
+         "id": 395,
+         "how": "Evolve Prinplup at Lv 36"
+        }
+       ],
+       "options": [
+        [
+         387,
+         388,
+         389
+        ],
+        [
+         390,
+         391,
+         392
+        ],
+        [
+         393,
+         394,
+         395
+        ]
+       ],
+       "pick": 1
+      },
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 396,
+         "how": "Lake Verity (50% Lv 2-4 Morning/Day)\nLake Verity (40% Lv 2-4 Night)\nRoute 201 (50% Lv 2-3 Morning/Day)\nRoute 201 (40% Lv 2-3 Night)\nRoute 202 (40% Lv 2-4 Day)\nRoute 202 (30% Lv 2-4 Night/Morning)\nRoute 204 (35% Lv 4-6 Day)\nRoute 204 (25% Lv 4-6 Night/Morning)\nRoute 203 (45% Lv 4-6 Day)\nRoute 203 (35% Lv 4-6 Morning)\nRoute 203 (25% Lv 4-6 Night)"
+        },
+        {
+         "id": 397,
+         "how": "Evolve Starly at Lv 14"
+        },
+        {
+         "id": 398,
+         "how": "Evolve Staravia at Lv 34"
+        },
+        {
+         "id": 399,
+         "how": "Lake Verity (50% Lv 2-4 Morning/Day)\nLake Verity (60% Lv 2-4 Night)\nRoute 201 (50% Lv 2-3 Morning/Day)\nRoute 201 (60% Lv 2-3 Night)\nRoute 202 (30% Lv 2-4 Any Time)\nRoute 204 (25% Lv 4-6 Any Time)\nRoute 203 (15% Lv 4-6 Any Time)"
+        },
+        {
+         "id": 400,
+         "how": "Evolve Bidoof at Lv 15"
+        },
+        {
+         "id": 401,
+         "how": "Route 202 (10% Lv 3-4 Night/Morning)\nRoute 204 (10% Lv 4 Night/Morning)\nRoute 203 (10% Lv 4 Night/Morning)\nRoute 207 (10% Lv 6 Night/Morning)"
+        },
+        {
+         "id": 402,
+         "how": "Evolve Kricketot at Lv 10"
+        },
+        {
+         "id": 403,
+         "how": "Route 202 (30% Lv 3-4 Any Time)\nRoute 204 (15% Lv 4-5 Any Time)\nRoute 203 (25% Lv 4-5 Any TIme)"
+        },
+        {
+         "id": 404,
+         "how": "Evolve Shinx at Lv 15"
+        },
+        {
+         "id": 405,
+         "how": "Evolve Luxio at Lv 30"
+        },
+        {
+         "id": 63,
+         "how": "Route 204 (15% Lv 4-5 Any Time)\nOreburgh City - Trade for Machop (Lv 9)"
+        },
+        {
+         "id": 64,
+         "how": "Evolve Abra at Lv 16"
+        },
+        {
+         "id": 129,
+         "how": "Fish with Old Rod - Any Waters (100% Lv 3-10)",
+         "note": "Old Rod obtained at the gate house west of Jubilife"
+        },
+        {
+         "id": 130,
+         "how": "Evolve Magikarp at Lv 20"
+        },
+        {
+         "id": 406,
+         "how": "Route 204 (25% Lv 4-5 Morning/Day)\nRoute 204 (15% Lv 4-5 Night)"
+        },
+        {
+         "id": 315,
+         "how": "Evolve Budew with high happiness/friendship (220+) during the day"
+        },
+        {
+         "id": 41,
+         "how": "Route 204 (10% Lv 4 Night)\nRavaged Path (78% Lv 4-6)\nRoute 203 (10% Lv 5 Night)\nOreburgh Gate (20% Lv 6)\nRoute 207 (10% Lv 6 Night)\nOreburgh Mine 1F (20% Lv 7)\nOreburgh Mine B1F (20% Lv 8)"
+        },
+        {
+         "id": 42,
+         "how": "Evolve Zubat at Lv 22"
+        },
+        {
+         "id": 169,
+         "how": "Evolve Golbat with high happiness/friendship (160+)"
+        },
+        {
+         "id": 74,
+         "how": "Oreburgh Gate (80% Lv 4-8)\nRoute 207 (55% Lv 5-7 Any Time)\nOreburgh Mine 1F (70% Lv 5-10)\nOreburgh Mine B1F (70% LV 6-10)"
+        },
+        {
+         "id": 75,
+         "how": "Evolve Geodude at Lv 25"
+        },
+        {
+         "id": 95,
+         "how": "Oreburgh Mine 1F (10% Lv 8-9)\nOreburgh Mine B1F (10% Lv 9)"
+        },
+        {
+         "id": 66,
+         "how": "Route 207 (45% Lv 5-7 Day)\nRoute 207 (35% Lv 5-7 Morning)\nRoute 207 (25% Lv 5-7 Night)"
+        },
+        {
+         "id": 67,
+         "how": "Evolve Machop at Lv 28"
+        },
+        {
+         "id": 54,
+         "how": "Ravaged Path (2% Lv 5)"
+        },
+        {
+         "id": 55,
+         "how": "Evolve Psyduck at Lv 33"
+        }
+       ]
+      }
+     ],
+     "notes": [
+      "Make sure you have at least on guaranteed Munchlax tree before you start!\nOnce you have your starter, check the status screen for your trainer ID and check it against a calculator - It needs to be a tree that you can reach before Eterna City"
+     ]
+    },
+    {
+     "title": "Pre Badge 2 from Eterna Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 407,
+         "how": "Evolve Roselia with a Shiny Stone",
+         "note": "Obtained via Pickup (e.g. Aipom/Pachirisu) from Lv 11+"
+        },
+        {
+         "id": 408,
+         "how": "Revive a Skull Fossil at Oreburgh Museum (Lv 1)",
+         "note": "Found from mining in the Grand Underground"
+        },
+        {
+         "id": 409,
+         "how": "Evolve Cranidos at Lv 30"
+        },
+        {
+         "id": 412,
+         "how": "Honey Tree Encounter (11% Lv 5-15)"
+        },
+        {
+         "id": 413,
+         "how": "Evolve a female Burmy at Lv 20"
+        },
+        {
+         "id": 414,
+         "how": "Evolve a male Burmy at Lv 20"
+        },
+        {
+         "id": 265,
+         "how": "Honey Tree Encounter (29% Lv 5-15)\nEterna Forest (30% Lv 10-11 Morning/Day)\nEterna Forest (20% Lv 10 Night)\nGrand Underground - Grassland Cave, Riverbank Cave, Still-Water Cave, Sunlit Cavern (Lv 16-20)"
+        },
+        {
+         "id": 266,
+         "how": "Evolve Wurmple at Lv 7\nHoney Tree Encounter (14% Lv 5-15)\nEterna Forest (20% Lv 10 Any Time)\nGrand Underground - Grassland Cave, Riverbank Cave, Still-Water Cave, Sunlit Cavern (Lv 16-20)",
+         "note": "Random chance of evolving into either Silcoon or Cascoon"
+        },
+        {
+         "id": 267,
+         "how": "Evolve Silcoon at Lv 10\nEterna Forest (2% Lv 12 Any Time)"
+        },
+        {
+         "id": 268,
+         "how": "Evolve Wurmple at Lv 7",
+         "note": "Random chance of evolving into either Silcoon or Cascoon"
+        },
+        {
+         "id": 269,
+         "how": "Evolve Cascoon at Lv 10"
+        },
+        {
+         "id": 415,
+         "how": "Honey Tree Encounter (22% Lv 5-15)\nGrand Underground - Grassland Cave, Sunlit Cavern (Lv 16-20)"
+        },
+        {
+         "id": 416,
+         "how": "Evolve a female Combee at Lv 21"
+        },
+        {
+         "id": 417,
+         "how": "Valley Windworks (25% Lv 7-8 Any Time)\nRoute 205 South (10% Lv 8-9 Any Time)\nRoute 205 North (10% Lv 11 Any Time)\nGrand Underground - Spacious Cave (Lv 16-20)"
+        },
+        {
+         "id": 418,
+         "how": "Valley Windworks (35% Lv 7-8 Any Time)\nRoute 205 South (35% Lv 8-10 Any Time)\nRoute 205 North (35% Lv 10-12 Any Time)\nGrand Underground - Fountainspring Cave, Riverbank Cave, Still-Water Cave (Lv 16-20)",
+         "note": "Catch a spare for a trade"
+        },
+        {
+         "id": 419,
+         "how": "Evolve Buizel at Lv 26"
+        },
+        {
+         "id": 420,
+         "how": "Honey Tree Encounter (7.5% Lv 5-15)\nGrand Underground - Grassland Cave, Sunlit Cavern (Lv 16-20)"
+        },
+        {
+         "id": 421,
+         "how": "Evolve Cherubi at Lv 25"
+        },
+        {
+         "id": 422,
+         "how": "Valley Windworks (30% Lv 7-9 Any Time)\nRoute 205 South (45% Lv 8-10 Any Time)\nRoute 205 North (10% Lv 11 Any Time)\nGrand Underground - Fountainspring Cave (Lv 16-20)"
+        },
+        {
+         "id": 423,
+         "how": "Evolve Shellos at Lv 30\nGrand Underground - Fountainspring Cave (Lv 16-20)"
+        },
+        {
+         "id": 214,
+         "how": "Honey Tree Encounter (1% Lv 5-15)"
+        },
+        {
+         "id": 190,
+         "how": "Honey Tree Encounter (5.5% Lv 5-15)"
+        },
+        {
+         "id": 424,
+         "how": "Evolve Aipom by level up whilst knowing Double Hit",
+         "note": "Learns the move at Lv 32"
+        },
+        {
+         "id": 425,
+         "how": "Valley Windworks (Static Encounter Lv 22)",
+         "note": "Only appears on Friday after defeating Mars inside the Windworks building. If you defeated her on a Friday you'll have to wait an entire week!"
+        },
+        {
+         "id": 426,
+         "how": "Evolve Drifloon at Lv 28"
+        },
+        {
+         "id": 427,
+         "how": "Eterna Forest (19% Lv 10-12 Any Time)\nGrand Underground - Spacious Cave, Grassland Cave, Riverbank Cave, Still-Water Cave, Sunlit Cavern (Lv 16-20)"
+        },
+        {
+         "id": 428,
+         "how": "Evolve Buneary with high happiness/friendship (160+)"
+        },
+        {
+         "id": 92,
+         "how": "Grand Underground - Dazzling Cave (Lv 16-20)"
+        },
+        {
+         "id": 93,
+         "how": "Evolve Gastly at Lv 25"
+        },
+        {
+         "id": 198,
+         "how": "Eterna Forest (20% Lv 10-11 Night)\nGrand Underground - Spacious Cave, Grassland Cave, Riverbank Cave, Still-Water Cave, Sunlit Cavern (Lv 16-20)"
+        },
+        {
+         "id": 430,
+         "how": "Evolve Murkrow with a Dusk Stone",
+         "note": "Obtained via Pickup (e.g. Aipom/Pachirisu) from Lv 11+"
+        },
+        {
+         "id": 433,
+         "how": "Route 211 (10% Lv 13 Any Time)\nMt Coronet (10% Lv 13)"
+        },
+        {
+         "id": 358,
+         "how": "Evolve Chingling with high happiness/friendship (160+) during the night"
+        },
+        {
+         "id": 307,
+         "how": "Route 211 (35% Lv 12-14 Morning/Day)\nRoute 211 (25% Lv 13-14 Night)\nMt Coronet (25% Lv 13-14 Any Time)"
+        },
+        {
+         "id": 308,
+         "how": "Evolve Meditite at Lv 37"
+        },
+        {
+         "id": 77,
+         "how": "Route 211 (10% Lv 13 Any Time)"
+        },
+        {
+         "id": 78,
+         "how": "Evolve Ponyta at Lv 40"
+        },
+        {
+         "id": 173,
+         "how": "Mt Coronet (25% Lv 12 Morning)\nMt Coronet (5% Lv 12 Day/Night)"
+        },
+        {
+         "id": 35,
+         "how": "Evolve Cleffa with high happiness/friendship (160+)"
+        },
+        {
+         "id": 36,
+         "how": "Evolve Clefairy with a Moon Stone",
+         "note": "Evolution stone found from mining in the Grand Underground"
+        },
+        {
+         "id": 441,
+         "how": "Eterna City Condominiums - Trade for Buizel (Lv 15)"
+        },
+        {
+         "id": 163,
+         "how": "Route 211 (10% Lv 14 Night)"
+        },
+        {
+         "id": 164,
+         "how": "Evolve Hoothoot at Lv 20"
+        },
+        {
+         "id": 446,
+         "how": "Honey Tree Encounter (1% Lv 5-15)",
+         "note": "Only on specific Munchlax trees as defined by your Trainer ID"
+        },
+        {
+         "id": 143,
+         "how": "Evolve Munchlax with high happiness/friendship (160+)"
+        },
+        {
+         "id": 451,
+         "how": "Grand Underground - Rocky Cave, Swampy Cave, Volcanic Cave, Sandsear Cave, Big Bluff Cavern (Lv 16-20)"
+        },
+        {
+         "id": 452,
+         "how": "Evolve Skorupi at Lv 40"
+        },
+        {
+         "id": 453,
+         "how": "Grand Underground - Swampy Cave, Riverbank Cave, Still-Water Cave (Lv 16-20)"
+        },
+        {
+         "id": 454,
+         "how": "Evolve Croagunk at Lv 37"
+        }
+       ]
+      },
+      {
+       "kind": "optional",
+       "label": "National Dex Pokemon (Optional at this point but required later)",
+       "species": [
+        {
+         "id": 81,
+         "how": "Grand Underground - Spacious Cave (Lv 16-20)"
+        },
+        {
+         "id": 82,
+         "how": "Evolve Magnemite at Lv 30"
+        },
+        {
+         "id": 462,
+         "how": "Evolve Magneton by level up in Mt Coronet\nEvolve Magneton with a Thunder Stone",
+         "note": "Evolution stone obtained from mining in the Grand Underground"
+        },
+        {
+         "id": 108,
+         "how": "Grand Underground - Spacious Cave, Fountainspring Cave, Swampy Cave, Riverbank Cave, Still-Water Cave (Lv 16-20)"
+        },
+        {
+         "id": 463,
+         "how": "Evolve Lickitung by level up whilst knowing Rollout",
+         "note": "Learns the move at Lv 6"
+        },
+        {
+         "id": 111,
+         "how": "Grand Underground - Spacious Cave, Rocky Cave, Sandsear Cave, Sunlit Cavern (Lv 16-20)"
+        },
+        {
+         "id": 112,
+         "how": "Evolve Rhyhorn at Lv 42"
+        },
+        {
+         "id": 123,
+         "how": "Grand Underground - Grassland Cave, Riverbank Cave, Still-Water Cave, Big Bluff Cavern (Lv 16-20)"
+        },
+        {
+         "id": 238,
+         "how": "Grand Underground - Dazzling Cave (Lv 16-20)"
+        },
+        {
+         "id": 124,
+         "how": "Evolve Smoochum at Lv 30"
+        },
+        {
+         "id": 239,
+         "how": "Grand Underground - Dazzling Cave (Lv 16-20)"
+        },
+        {
+         "id": 125,
+         "how": "Evolve Elekid at Lv 30"
+        },
+        {
+         "id": 175,
+         "how": "Grand Underground - Fountainspring Cave, Dazzling Cave (Lv 16-20)"
+        },
+        {
+         "id": 176,
+         "how": "Evolve Togepi with high happiness/friendship (160+)"
+        },
+        {
+         "id": 468,
+         "how": "Evolve Togetic with a Shiny Stone",
+         "note": "Obtained via Pickup (e.g. Aipom/Pachirisu) from Lv 11+"
+        },
+        {
+         "id": 207,
+         "how": "Grand Underground - Rocky Cave, Swampy Cave, Sunlit Cavern (Lv 16-20)"
+        },
+        {
+         "id": 220,
+         "how": "Grand Underground - Swampy Cave (Lv 16-20)",
+         "note": "You'll need to catch one that already has Ancient Power as an egg move or Mamoswine will be impossible"
+        },
+        {
+         "id": 221,
+         "how": "Evolve Swinub at Lv 33"
+        },
+        {
+         "id": 473,
+         "how": "Evolve Piloswine by level up whilst knowing Ancient Power"
+        },
+        {
+         "id": 229,
+         "how": "Grand Underground - Spacious Cave, Volcanic Cave, Sandsear Cave, Dazzling Cave (Lv 16-20)"
+        },
+        {
+         "id": 280,
+         "how": "Grand Underground - Fountainspring Cave, Dazzling Cave (Lv 16-20)"
+        },
+        {
+         "id": 281,
+         "how": "Evolve Ralts at Lv 20"
+        },
+        {
+         "id": 282,
+         "how": "Evolve Kirlia at Lv 30"
+        },
+        {
+         "id": 475,
+         "how": "Evolve a male Kirlia with a Dawn Stone",
+         "note": "Obtained via Pickup (e.g. Aipom/Pachirisu) from Lv 11+"
+        },
+        {
+         "id": 333,
+         "how": "Grand Underground - Spacious Cave, Fountainspring Cave (Lv 16-20)"
+        },
+        {
+         "id": 334,
+         "how": "Evolve Swablu at Lv 35"
+        },
+        {
+         "id": 355,
+         "how": "Grand Underground - Dazzling Cave (Lv 16-20)"
+        },
+        {
+         "id": 356,
+         "how": "Evolve Duskull at Lv 37"
+        },
+        {
+         "id": 359,
+         "how": "Grand Underground - Spacious Cave, Grassland Cave, Dazzling Cave, Big Bluff Cavern (Lv 16-20)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 3 and 4 from Veilstone Gym and Pastoria Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 118,
+         "how": "Fish with Good Rod - Twinleaf Town, Lake Verity, Route 203, Route 204, Route 209, 212 North, Route 214 (45% Lv 10-25)",
+         "note": "Good Rod obtained on Route 209"
+        },
+        {
+         "id": 119,
+         "how": "Evolve Goldeen at Lv 33"
+        },
+        {
+         "id": 339,
+         "how": "Fish with Good Rod - Oreburgh Gate B1F, Route 205 North, Route 208, Route 212 South, Eterna City, Mt Coronet (45% Lv 10-25)\nFish with Good Rod - Ravaged Path (40% Lv 10-25)\nFish with Good Rod - Great Marsh (40% Lv 15-20)\nGrand Underground - Fountainspring Cave, Swampy Cave, Riverbank Cave, Still-Water Cavern (Lv 25-29)",
+         "note": "- Good Rod obtained on Route 209\n- Additional Grand Underground encounters are from registering Strength and/or Defog in your Poketch"
+        },
+        {
+         "id": 340,
+         "how": "Evolve Barboach at Lv 30"
+        },
+        {
+         "id": 434,
+         "how": "Breed Skuntank\nRoute 206 (25% Lv 14-16 Any Time)\nRoute 214 (15% Lv 23-24 Any Time)\nGrand Underground - Spacious Cave, Grassland Cave, Riverbank Cave, Still-Water Cavern, Sunlit Cavern (Lv 25-29)",
+         "note": "Additional Grand Underground encounters are from registering Strength and/or Defog in your Poketch"
+        },
+        {
+         "id": 435,
+         "how": "Evolve Stunky at Lv 34\nGrand Underground - Spacious Cave, Grassland Cave, Riverbank Cave, Still-Water Cavern, Sunlit Cavern (Lv 25-29)",
+         "note": "Additional Grand Underground encounters are from registering Strength and/or Defog in your Poketch"
+        },
+        {
+         "id": 436,
+         "how": "Route 206 (10% Lv 15 Any Time)\nWayward Cave (40% Lv 14-16)\nGrand Underground - Rocky Cave, Dazzling Cave, Big Bluff Cavern (Lv 25-29)",
+         "note": "Additional Grand Underground encounters are from registering Strength and/or Defog in your Poketch"
+        },
+        {
+         "id": 437,
+         "how": "Evolve Bronzor at Lv 33"
+        },
+        {
+         "id": 439,
+         "how": "Route 209 (25% Lv 16 Morning)\nRoute 209 (5% Day/Night)\nRoute 210 (25% Lv 18-20 Morning)\nRoute 210 (5% Lv 20 Day/Night)"
+        },
+        {
+         "id": 122,
+         "how": "Evolve Mime Jr by level up whilst knowing Mimic",
+         "note": "Learns the move at Lv 32"
+        },
+        {
+         "id": 440,
+         "how": "Gift Egg - Hearthome City (Lv 1)"
+        },
+        {
+         "id": 113,
+         "how": "Evolve Happiny by level up whilst holding an Oval Stone during the day\nRoute 209 (5% Lv 16 Any Time)\nRoute 210 (5% Lv 18-20 Any Time)",
+         "note": "Oval Stone can be found in Lost Tower"
+        },
+        {
+         "id": 242,
+         "how": "Evolve Chansey with high happiness/friendship (160+)"
+        },
+        {
+         "id": 172,
+         "how": "Breed Pikachu\nTrophy Garden (30% Lv 16 Morning)\nTrophy Garden (10% Lv 16 Day/Night)"
+        },
+        {
+         "id": 25,
+         "how": "Evolve Pichu with high happiness/friendship (160+)\nTrophy Garden (10% Lv 18 Any Time)"
+        },
+        {
+         "id": 26,
+         "how": "Evolve Pikachu with a Thunder Stone",
+         "note": "Evolution stone obtained from mining in the Grand Underground"
+        },
+        {
+         "id": 442,
+         "how": "Route 209 (Static Encounter Lv 25)",
+         "note": "Place an Odd Keystone (e.g. found on Route 208) at the Hallowed Tower on Route 209 and then interact with 32 unique NPCs in the Grand Underground. Return to the Hallowed Tower to trigger the battle"
+        },
+        {
+         "id": 201,
+         "how": "Solaceon Ruins (100% Lv 14-25)"
+        },
+        {
+         "id": 194,
+         "how": "Breed Quagsire\nGreat Marsh - All Areas (20% Lv 20-24 Any Time)\nRoute 212 South (30% Lv 18 Any Time)\nGrand Underground - Fountainspring Cave, Swampy Cave (Lv 25-29)",
+         "note": "Additional Grand Underground encounters are from registering Strength and/or Defog in your Poketch"
+        },
+        {
+         "id": 195,
+         "how": "Evolve Wooper at Lv 20\nGreat Marsh - All Areas (10-15% Lv 21-26 Any Time)\nGrand Underground - Fountainspring Cave, Swampy Cave (Lv 25-29)",
+         "note": "Additional Grand Underground encounters are from registering Strength and/or Defog in your Poketch"
+        },
+        {
+         "id": 278,
+         "how": "Route 213 (20% Lv 20 Morning/Day)\nRoute 213 (10% Lv 20 Night)\nGrand Underground - Spacious Cave, Fountainspring Cave, Riverbank Cave, Still-Water Cavern (Lv 25-29)"
+        },
+        {
+         "id": 279,
+         "how": "Evolve Wingull at Lv 25"
+        },
+        {
+         "id": 203,
+         "how": "Route 214 (10% Lv 24 Any Time)\nValor Lakefront (30% Lv 21-22 Any Time)\nGrand Underground - Dazzling Cave (Lv 25-29)",
+         "note": "Additional Grand Underground encounters are from registering Strength and/or Defog in your Poketch"
+        },
+        {
+         "id": 449,
+         "how": "Maniac Tunnel (5-20% Lv 22-25)\nGrand Underground - Rocky Cave, Sandsear Cave, Big Bluff Cavern (Lv 25-29)",
+         "note": "- Encounter rate and level in Maniac Tunnel increase as you catch more forms of Unown\n- Additional Grand Underground encounters are from registering Strength and/or Defog in your Poketch"
+        },
+        {
+         "id": 450,
+         "how": "Evolve Hippopotas at Lv 34"
+        },
+        {
+         "id": 298,
+         "how": "Great Marsh - Areas 1, 2, 3, 4 and 6 (1% Lv 20-24 Any Time)\nGreat Marsh - Area 5 (5% Lv 20 Any Time)"
+        },
+        {
+         "id": 183,
+         "how": "Great Marsh - All Areas (10-15% Lv 21-26 Any Time)"
+        },
+        {
+         "id": 184,
+         "how": "Evolve Marill at Lv 18"
+        },
+        {
+         "id": 455,
+         "how": "Great Marsh Rare Spawn (10% Lv 22-26)",
+         "note": "Each area has a pool of 6 pokemon it chooses from each day and gives it a 10% encounter rate - Golduck, Roselia, Staravia, Skorupi, Croagunk and Carnivine. If any of the non-Carnivine pokemon appear, check the next area and hope you get lucky that Carnivine was picked to appear on one of the zones"
+        },
+        {
+         "id": 223,
+         "how": "Fish with Good Rod - Route 213, Pastoria City (45% Lv 10-25)",
+         "note": "Good Rod obtained on Route 209"
+        },
+        {
+         "id": 224,
+         "how": "Evolve Remoraid at Lv 25"
+        },
+        {
+         "id": 456,
+         "how": "Fish with Good Rod - Route 218, Route 219, Route 220, Route 221 (45% Lv 10-25)",
+         "note": "Good Rod obtained on Route 209"
+        },
+        {
+         "id": 457,
+         "how": "Evolve Finneon at Lv 31"
+        }
+       ]
+      },
+      {
+       "kind": "optional",
+       "label": "National Dex Pokemon (Optional at this point but required later)",
+       "species": [
+        {
+         "id": 228,
+         "how": "Breed Houndoom"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 5 from Hearthome Gym",
+     "groups": [
+      {
+       "kind": "optional",
+       "label": "National Dex Pokemon (Optional at this point but required later)",
+       "species": [
+        {
+         "id": 361,
+         "how": "Breed Glalie\nGrand Underground - Icy Cave (Lv 33-37)",
+         "note": "Enter the Grand Underground from Celestic Town"
+        },
+        {
+         "id": 362,
+         "how": "Evolve Snorunt at Lv 42\nGrand Underground - Icy Cave (Lv 33-37)",
+         "note": "Enter the Grand Underground from Celestic Town"
+        },
+        {
+         "id": 478,
+         "how": "Evolve a female Snorunt with a Dawn Stone"
+        }
+       ]
+      }
+     ],
+     "notes": [
+      "No Sinnoh Dex pokemon!"
+     ]
+    },
+    {
+     "title": "Pre Badge 6 from Canalave Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 208,
+         "how": "Iron Island B2F Riley Room (10% Lv 33-34)\nIron Island B3F (10% Lv 33-34)"
+        },
+        {
+         "id": 447,
+         "how": "Gift Egg - Iron Island (Lv 1)"
+        },
+        {
+         "id": 448,
+         "how": "Evolve Riolu with high happiness/friendship (160+) during the day"
+        },
+        {
+         "id": 72,
+         "how": "Breed Tentacruel\nSurf - Route 205, Route 213, Route 219, Route 220, Route 221, Valley Windworks, Fuego Ironworks, Pastoria City, Canalave City, Iron Island (60% Lv 20-30)"
+        },
+        {
+         "id": 73,
+         "how": "Evolve Tentacool at Lv 30\nSurf - Route 205, , Route 213, Route 219, Route 220, Route 221, Valley Windworks, Fuego Ironworks, Pastoria City, Canalave City, Iron Island (5% Lv 20-40)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 7 from Snowpoint Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 443,
+         "how": "Wayward Cave B1F (15% Lv 15-17)"
+        },
+        {
+         "id": 444,
+         "how": "Evolve Gible at Lv 24"
+        },
+        {
+         "id": 445,
+         "how": "Evolve Gabite at Lv 48"
+        },
+        {
+         "id": 349,
+         "how": "Fish with any rod - Mt Coronet B1F (50% Lv 10-20)",
+         "note": "4 random tiles are determined daily to have Feebas in them. Fish at least a couple of times per tile. Catch a female if needed. The ideal nature is Modest, Mild, Quiet or Rash for an easier time evolving it"
+        },
+        {
+         "id": 350,
+         "how": "Evolve Feebas by level up with a high Beauty stat (170+)",
+         "note": "Requires feeding blue poffins to enhance the stat"
+        },
+        {
+         "id": 459,
+         "how": "Route 216 (25% Lv 32-33 Any Time)\nRoute 217 (25% Lv 34-35 Any Time)\nAcuity Lakefront (25% Lv 34-35 Any Time)"
+        },
+        {
+         "id": 460,
+         "how": "Evolve Snover at Lv 40"
+        },
+        {
+         "id": 215,
+         "how": "Route 216 (25% Lv 32-33 Any Time)\nRoute 217 (25% Lv 34-35 Any Time)\nAcuity Lakefront (25% Lv 34-35 Any Time)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 8 from Sunyshore Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 458,
+         "how": "Surf - Sunyshore City, Route 223 (10% Lv 30-45)"
+        },
+        {
+         "id": 226,
+         "how": "Evolve Manytke by level up with a Remoraid in the party"
+        },
+        {
+         "id": 480,
+         "how": "Lake Acuity (Static Encounter Lv 50)",
+         "note": "After Spear Pillar"
+        },
+        {
+         "id": 481,
+         "how": "Roaming Encounter (Lv 50)",
+         "note": "After Spear Pillar and interacting with it in Lake Verity. Can be tracked on the Marking Map on the Poketch!"
+        },
+        {
+         "id": 482,
+         "how": "Lake Valor (Static Encounter Lv 50)",
+         "note": "After Spear Pillar"
+        },
+        {
+         "id": 483,
+         "how": "Spear Pillar (Static Encounter Lv 47)"
+        }
+       ]
+      },
+      {
+       "kind": "optional",
+       "label": "National Dex Pokemon (Optional at this point but required later)",
+       "species": [
+        {
+         "id": 138,
+         "how": "Revive a Helix Fossil at Oreburgh Museum (Lv 1)",
+         "note": "Found from mining in the Grand Underground after catching Dialga/Palkia"
+        },
+        {
+         "id": 139,
+         "how": "Evolve Omanyte at Lv 40"
+        },
+        {
+         "id": 140,
+         "how": "Revive a Dome Fossil at Oreburgh Museum (Lv 1)",
+         "note": "Found from mining in the Grand Underground after catching Dialga/Palkia"
+        },
+        {
+         "id": 141,
+         "how": "Evolve Kabuto at Lv 40"
+        },
+        {
+         "id": 142,
+         "how": "Revive an Old Amber at Oreburgh Museum (Lv 1)",
+         "note": "Found from mining in the Grand Underground after catching Dialga/Palkia"
+        },
+        {
+         "id": 345,
+         "how": "Revive a Root Fossil at Oreburgh Museum (Lv 1)",
+         "note": "Found from mining in the Grand Underground after catching Dialga/Palkia"
+        },
+        {
+         "id": 346,
+         "how": "Evolve Lileep at Lv 40"
+        },
+        {
+         "id": 347,
+         "how": "Revive a Claw Fossil at Oreburgh Museum (Lv 1)",
+         "note": "Found from mining in the Grand Underground after catching Dialga/Palkia"
+        },
+        {
+         "id": 348,
+         "how": "Evolve Anorith at Lv 40"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Elite Four",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 1,
+         "how": "Grand Underground - Grassland Cave, Riverbank Cave, Swampy Cave, Bogsunk Cavern, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 2,
+         "how": "Evolve Bulbasaur at Lv 16"
+        },
+        {
+         "id": 3,
+         "how": "Evolve Ivysaur at Lv 32"
+        },
+        {
+         "id": 4,
+         "how": "Grand Underground - Sandsear Cave, Volcanic Cave (Lv 50-55)"
+        },
+        {
+         "id": 5,
+         "how": "Evolve Charmander at Lv 16"
+        },
+        {
+         "id": 6,
+         "how": "Evolve Charmeleon at Lv 36"
+        },
+        {
+         "id": 7,
+         "how": "Grand Underground - Fountainspring Cave, Riverbank Cave, Still-Water Cavern (Lv 50-55)"
+        },
+        {
+         "id": 8,
+         "how": "Evolve Squirtle at Lv 16"
+        },
+        {
+         "id": 9,
+         "how": "Evolve Wartortle at Lv 36"
+        },
+        {
+         "id": 10,
+         "how": "Grand Underground - Grassland Cave, Riverbank Cave, Spacious Cave, Swampy Cave, Bogsunk Cavern, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 11,
+         "how": "Evolve Caterpie at Lv 7"
+        },
+        {
+         "id": 12,
+         "how": "Evolve Metapod at Lv 10"
+        },
+        {
+         "id": 19,
+         "how": "Breed Raticate\nGrand Underground - Grassland Cave, Riverbank Cave, Spacious Cave, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 20,
+         "how": "Evolve Rattata at Lv 20\nGrand Underground - Grassland Cave, Spacious Cave, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 23,
+         "how": "Grand Underground - Grassland Cave, Riverbank Cave, Swampy Cave, Bogsunk Cavern, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 24,
+         "how": "Evolve Ekans at Lv 22"
+        },
+        {
+         "id": 29,
+         "how": "Breed Nidoran M/Nidorino/Nidoking\nPoke Radar - Route 201 (20% Lv 3)\nGrand Underground - Dazzling Cave, Grassland Cave, Riverbank Cave, Swampy Cave, Bogsunk Cavern, Stargleam Cavern, Still-Water Cavern, Sunlit Cavern (Lv 50-55)",
+         "note": "50% chance of egg hatching as Nidoran M or F"
+        },
+        {
+         "id": 30,
+         "how": "Evolve Nidoran F at Lv 16\nPoke Radar - Route 221 (20% Lv 29)\nPoke Radar - Valor Lakefront (20% Lv 21-22)\nGrand Underground - Dazzling Cave, Grassland Cave, Riverbank Cave, Swampy Cave, Bogsunk Cavern, Stargleam Cavern, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 31,
+         "how": "Evolve Nidorina with a Moon Stone"
+        },
+        {
+         "id": 32,
+         "how": "Breed Nidoran F\nPoke Radar - Route 201 (2% Lv 2)\nGrand Underground - Dazzling Cave, Grassland Cave, Riverbank Cave, Bogsunk Cavern, Stargleam Cavern, Still-Water Cavern, Sunlit Cavern (Lv 50-55)",
+         "note": "50% chance of egg hatching as Nidoran M or F"
+        },
+        {
+         "id": 33,
+         "how": "Evolve Nidoran M at Lv 16\nPoke Radar - Route 221 (2% Lv 30)\nPoke Radar - Valor Lakefront (2% Lv 22)\nGrand Underground - Dazzling Cave, Grassland Cave, Riverbank Cave, Bogsunk Cavern, Stargleam Cavern, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 34,
+         "how": "Evolve Nidorino with a Moon Stone"
+        },
+        {
+         "id": 39,
+         "how": "Evolve Igglybuff with high happiness/friendship (160+)\nTrophy Garden - Daily Backlot Pokemon (5% Lv 16-18)",
+         "note": "Backlot pokemon is a pokemon that is only available in the garden after talking to Mr Backlot in the Mansion\nThe pokemon are in a set order"
+        },
+        {
+         "id": 40,
+         "how": "Evolve Jigglypuff with a Moon Stone"
+        },
+        {
+         "id": 43,
+         "how": "Breed Gloom/Vileplume/Bellossom\nGrand Underground - Grassland Cave, Riverbank Cave, Spacious Cave, Swampy Cave, Bogsunk Cavern, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 44,
+         "how": "Evolve Oddish at Lv 21\nGrand Underground - Grassland Cave, Riverbank Cave, Spacious Cave, Swampy Cave, Bogsunk Cavern, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 45,
+         "how": "Evolve Gloom with a Leaf Stone"
+        },
+        {
+         "id": 46,
+         "how": "Great Marsh Rare Spawn (10% Lv 22-26)\nGrand Underground - Grassland Cave, Swampy Cave, Bogsunk Cavern, Sunlit Cavern (Lv 50-55)",
+         "note": "The pool of rotating pokemon is now - Golduck, Roselia, Staravia, Skorupi, Croagunk, Carnivine, Paras, Exeggcute, Kangaskhan, Yanma, Shroomish, Gulpin, Drapion and Toxicroak"
+        },
+        {
+         "id": 47,
+         "how": "Evolve Paras at Lv 24"
+        },
+        {
+         "id": 48,
+         "how": "Breed Venomoth\nGrand Underground - Grassland Cave, Riverbank Cave, Spacious Cave, Swampy Cave, Bogsunk Cavern, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 49,
+         "how": "Evolve Venonat at Lv 31\nGrand Underground - Grassland Cave, Riverbank Cave, Spacious Cave, Swampy Cave, Bogsunk Cavern, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 52,
+         "how": "Trophy Garden - Daily Backlot Pokemon (5% Lv 16-18)",
+         "note": "Backlot pokemon is a pokemon that is only available in the garden after talking to Mr Backlot in the Mansion\nThe pokemon are in a set order"
+        },
+        {
+         "id": 53,
+         "how": "Evolve Meowth at Lv 28"
+        },
+        {
+         "id": 56,
+         "how": "Breed Primeape\nGrand Underground - Grassland Cave, Spacious Cave, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 57,
+         "how": "Evolve Mankey at Lv 28\nGrand Underground - Grassland Cave, Spacious Cave, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 58,
+         "how": "Grand Underground - Sandsear Cave, Spacious Cave, Volcanic Cave (Lv 50-55)"
+        },
+        {
+         "id": 59,
+         "how": "Evolve Growlithe with a Fire Stone"
+        },
+        {
+         "id": 60,
+         "how": "Breed Poliwhirl/Poliwrath\nGrand Underground - Fountainspring Cave, Grassland Cave, Riverbank Cave, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 61,
+         "how": "Evolve Poliwag at Lv 25\nGrand Underground - Fountainspring Cave, Grassland Cave, Riverbank Cave, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 62,
+         "how": "Evolve Poliwhirl with a Water Stone"
+        },
+        {
+         "id": 69,
+         "how": "Breed Weepinbell/Victreebel\nGrand Underground - Grassland Cave, Riverbank Cave, Swampy Cave, Bogsunk Cavern, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 70,
+         "how": "Evolve Bellsprout at Lv 21\nGrand Underground - Grassland Cave, Riverbank Cave, Swampy Cave, Bogsunk Cavern, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 71,
+         "how": "Evolve Weepinbell with a Leaf Stone"
+        },
+        {
+         "id": 83,
+         "how": "Grand Underground - Fountainspring Cave, Grassland Cave, Spacious Cave, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 84,
+         "how": "Grand Underground - Grassland Cave, Spacious Cave, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 85,
+         "how": "Evolve Doduo at Lv 31"
+        },
+        {
+         "id": 86,
+         "how": "Breed Dewgong\nGrand Underground - Fountainspring Cave, Icy Cave, Whiteout Cave, Glacial Cavern (Lv 50-55)"
+        },
+        {
+         "id": 87,
+         "how": "Evolve Seel at Lv 34\nGrand Underground - Fountainspring Cave, Icy Cave, Whiteout Cave, Glacial Cavern (Lv 50-55)"
+        },
+        {
+         "id": 88,
+         "how": "Poke Radar - Route 212 South (22% Lv 18-20)\nGrand Underground - Dazzling Cave, Swampy Cave, Bogsunk Cavern, Stargleam Cavern (Lv 50-55)"
+        },
+        {
+         "id": 89,
+         "how": "Evolve Grimer at Lv 38"
+        },
+        {
+         "id": 90,
+         "how": "Grand Underground - Fountainspring Cave, Riverbank Cave, Still-Water Cavern (Lv 50-55)"
+        },
+        {
+         "id": 91,
+         "how": "Evolve Shellder with a Water Stone"
+        },
+        {
+         "id": 96,
+         "how": "Grand Underground - Dazzling Cave, Stargleam Cavern (Lv 50-55)"
+        },
+        {
+         "id": 97,
+         "how": "Evolve Drowzee at Lv 26"
+        },
+        {
+         "id": 98,
+         "how": "Grand Underground - Dazzling Cave, Spacious Cave, Stargleam Cavern (Lv 50-55)"
+        },
+        {
+         "id": 99,
+         "how": "Evolve Krabby at Lv 28"
+        },
+        {
+         "id": 100,
+         "how": "Grand Underground - Dazzling Cave, Spacious Cave, Stargleam Cavern (Lv 50-55)"
+        },
+        {
+         "id": 101,
+         "how": "Evolve Voltorb at Lv 30"
+        },
+        {
+         "id": 102,
+         "how": "Great Marsh Rare Spawn (10% Lv 22-26)",
+         "note": "The pool of rotating pokemon is now - Golduck, Roselia, Staravia, Skorupi, Croagunk, Carnivine, Paras, Exeggcute, Kangaskhan, Yanma, Shroomish, Gulpin, Drapion and Toxicroak"
+        },
+        {
+         "id": 103,
+         "how": "Evolve Exeggcute with a Leaf Stone"
+        },
+        {
+         "id": 104,
+         "how": "Grand Underground - Dazzling Cave, Riverbank Cave, Rocky Cave, Big Bluff Cavern, Stargleam Cavern, Still-Water Cavern (Lv 50-55)"
+        },
+        {
+         "id": 105,
+         "how": "Evolve Cubone at Lv 28"
+        },
+        {
+         "id": 106,
+         "how": "Evolve Tyrogue at Lv 20 with Attack higher than Defense"
+        },
+        {
+         "id": 107,
+         "how": "Evolve Tyrogue at Lv 20 with Defense higher than Attack"
+        },
+        {
+         "id": 109,
+         "how": "Breed Weezing"
+        },
+        {
+         "id": 110,
+         "how": "Grand Underground - Swampy Cave, Bogsunk Cavern (Lv 50-55)"
+        },
+        {
+         "id": 114,
+         "how": "Breed Tangrowth\nGrand Underground - Swampy Cave, Bogsunk Cavern (Lv 50-55)"
+        },
+        {
+         "id": 115,
+         "how": "Great Marsh Rare Spawn (10% Lv 22-26)",
+         "note": "The pool of rotating pokemon is now - Golduck, Roselia, Staravia, Skorupi, Croagunk, Carnivine, Paras, Exeggcute, Kangaskhan, Yanma, Shroomish, Gulpin, Drapion and Toxicroak"
+        },
+        {
+         "id": 116,
+         "how": "Grand Underground - Fountainspring Cave, Riverbank Cave, Still-Water Cavern (Lv 50-55)"
+        },
+        {
+         "id": 117,
+         "how": "Evolve Horsea at Lv 32"
+        },
+        {
+         "id": 120,
+         "how": "Grand Underground - Fountainspring Cave, Icy Cave, Riverbank Cave, Glacial Cavern, Still-Water Cavern (Lv 50-55)"
+        },
+        {
+         "id": 121,
+         "how": "Evolve Staryu with a Water Stone"
+        },
+        {
+         "id": 128,
+         "how": "Poke Radar - Route 209 (20% Lv 17)\nPoke Radar - Route 210 (20% Lv 19)\nGrand Underground - Fountainspring Cave, Grassland Cave, Icy Cave, Riverbank Cave, Rocky Cave, Spacious Cave, Whiteout Cave, Big Bluff Cavern, Glacial Cavern, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 132,
+         "how": "Poke Radar - Route 218 (22% Lv 29-30)\nGrand Underground - Dazzling Cave, Stargleam Cavern (Lv 50-55)"
+        },
+        {
+         "id": 133,
+         "how": "Gift - Hearthome City (Lv 5)\nTrophy Garden - Daily Backlot Pokemon (5% Lv 16-18)",
+         "note": "- Gift from Bebe after getting the National Dex\n- Backlot pokemon is a pokemon that is only available in the garden after talking to Mr Backlot in the Mansion\nThe pokemon are in a set order"
+        },
+        {
+         "id": 134,
+         "how": "Evolve Eevee with a Water Stone"
+        },
+        {
+         "id": 135,
+         "how": "Evolve Eevee with a Thunder Stone"
+        },
+        {
+         "id": 136,
+         "how": "Evolve Eevee with a Fire Stone"
+        },
+        {
+         "id": 137,
+         "how": "Trophy Garden - Daily Backlot Pokemon (5% Lv 16-18)",
+         "note": "Backlot pokemon is a pokemon that is only available in the garden after talking to Mr Backlot in the Mansion\nThe pokemon are in a set order"
+        },
+        {
+         "id": 147,
+         "how": "Grand Underground - Fountainspring Cave (Lv 50-55)"
+        },
+        {
+         "id": 148,
+         "how": "Evolve Dratini at Lv 30"
+        },
+        {
+         "id": 149,
+         "how": "Evolve Dragonair at Lv 55"
+        },
+        {
+         "id": 152,
+         "how": "Grand Underground - Grassland Cave, Riverbank Cave, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 153,
+         "how": "Evolve Chikorita at Lv 16"
+        },
+        {
+         "id": 154,
+         "how": "Evolve Bayleef at Lv 32"
+        },
+        {
+         "id": 155,
+         "how": "Grand Underground - Sandsear Cave, Volcanic Cave (Lv 50-55)"
+        },
+        {
+         "id": 156,
+         "how": "Evolve Cyndaquil at Lv 14"
+        },
+        {
+         "id": 157,
+         "how": "Evolve Quilava at Lv 36"
+        },
+        {
+         "id": 158,
+         "how": "Grand Underground - Fountainspring Cave, Riverbank Cave, Still-Water Cavern (Lv 50-55)"
+        },
+        {
+         "id": 159,
+         "how": "Evolve Totodile at Lv 18"
+        },
+        {
+         "id": 160,
+         "how": "Evolve Croconaw at Lv 30"
+        },
+        {
+         "id": 161,
+         "how": "Breed Furret\nPoke Radar - Route 202 (22% Lv 2-4)\nGrand Underground - Rocky Cave, Spacious Cave, Volcanic Cave, Whiteout Cave, Big Bluff Cavern (Lv 50-55)"
+        },
+        {
+         "id": 162,
+         "how": "Evolve Sentret at Lv 15\nGrand Underground - Rocky Cave, Spacious Cave, Volcanic Cave, Whiteout Cave, Big Bluff Cavern (Lv 50-55)"
+        },
+        {
+         "id": 165,
+         "how": "Breed Ledian"
+        },
+        {
+         "id": 166,
+         "how": "Grand Underground - Fountainspring Cave, Grassland Cave, Riverbank Cave, Swampy Cave, Bogsunk Cavern, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 167,
+         "how": "Breed Ariados"
+        },
+        {
+         "id": 168,
+         "how": "Grand Underground - Grassland Cave, Swampy Cave, Bogsunk Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 170,
+         "how": "Breed Lanturn\nGrand Underground - Fountainspring Cave, Icy Cave, Glacial Cavern (Lv 50-55)"
+        },
+        {
+         "id": 171,
+         "how": "Evolve Chinchou at Lv 27\nGrand Underground - Fountainspring Cave, Icy Cave, Glacial Cavern (Lv 50-55)"
+        },
+        {
+         "id": 174,
+         "how": "Breed Jigglypuff/Wigglytuff\nTrophy Garden - Daily Backlot Pokemon (5% Lv 16-18)",
+         "note": "Backlot pokemon is a pokemon that is only available in the garden after talking to Mr Backlot in the Mansion\nThe pokemon are in a set order"
+        },
+        {
+         "id": 177,
+         "how": "Grand Underground - Dazzling Cave, Spacious Cave, Stargleam Cavern (Lv 50-55)"
+        },
+        {
+         "id": 178,
+         "how": "Evolve Natu at Lv 25"
+        },
+        {
+         "id": 179,
+         "how": "Breed Flaaffy/Ampharos\nPoke Radar - Valley Windworks (22% Lv 7-9)\nGrand Underground - Grassland Cave, Whiteout Cave, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 180,
+         "how": "Evolve Mareep at Lv 15\nPoke Radar - Route 222 (22% Lv 41-42)\nGrand Underground - Grassland Cave, Whiteout Cave, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 181,
+         "how": "Evolve Flaaffy at Lv 30"
+        },
+        {
+         "id": 182,
+         "how": "Evolve Gloom with a Sun Stone"
+        },
+        {
+         "id": 185,
+         "how": "Evolve Bonsly by level up whilst knowing Mimic",
+         "note": "Learns the move at Lv 16"
+        },
+        {
+         "id": 187,
+         "how": "Breed Skiploom/Jumpluff\nPoke Radar - Route 205 South (22% Lv 9-10)\nPoke Radar - Route 205 North (20% Lv 11)\nGrand Underground - Grassland Cave, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 188,
+         "how": "Evolve Hoppip at Lv 18\nPoke Radar - Route 205 North (2% Lv 12)\nGrand Underground - Grassland Cave, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 189,
+         "how": "Evolve Skiploom at Lv 27"
+        },
+        {
+         "id": 191,
+         "how": "Poke Radar - Route 204 North (22% Lv 6-8)\nGrand Underground - Grassland Cave, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 192,
+         "how": "Evolve Sunkern with a Sun Stone"
+        },
+        {
+         "id": 193,
+         "how": "Great Marsh Rare Spawn (10% Lv 22-26)",
+         "note": "The pool of rotating pokemon is now - Golduck, Roselia, Staravia, Skorupi, Croagunk, Carnivine, Paras, Exeggcute, Kangaskhan, Yanma, Shroomish, Gulpin, Drapion and Toxicroak"
+        },
+        {
+         "id": 196,
+         "how": "Evolve Eevee with high happiness/friendship (160+) during the day",
+         "note": "Remove any Fairy type moves before evolving!"
+        },
+        {
+         "id": 197,
+         "how": "Evolve Eevee with high happiness/friendship (160+) during the night",
+         "note": "Remove any Fairy type moves before evolving!"
+        },
+        {
+         "id": 202,
+         "how": "Poke Radar - Lake Verity (22% Lv 3-4)\nPoke Radar - Lake Acuity (22% Lv 34-36)\nPoke Radar - Lake Valor (22% Lv 35-36)\nGrand Underground - Dazzling Cave, Stargleam Cavern (Lv 50-55)"
+        },
+        {
+         "id": 204,
+         "how": "Grand Underground - Grassland Cave, Swampy Cave, Bogsunk Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 205,
+         "how": "Evolve Pineco at Lv 31"
+        },
+        {
+         "id": 209,
+         "how": "Grand Underground - Dazzling Cave, Stargleam Cavern (Lv 50-55)"
+        },
+        {
+         "id": 210,
+         "how": "Evolve Snubbull at Lv 23"
+        },
+        {
+         "id": 213,
+         "how": "Grand Underground - Grassland Cave, Riverbank Cave, Rocky Cave, Big Bluff Cavern, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 211,
+         "how": "Grand Underground - Fountainspring Cave, Riverbank Cave, Swampy Cave, Bogsunk Cavern, Still-Water Cavern (Lv 50-55)"
+        },
+        {
+         "id": 218,
+         "how": "Breed Magcargo\nGrand Underground - Sandsear Cave, Volcanic Cave (Lv 50-55)"
+        },
+        {
+         "id": 219,
+         "how": "Evolve Slugma at Lv 38\nGrand Underground - Volcanic Cave (Lv 50-55)"
+        },
+        {
+         "id": 222,
+         "how": "Grand Underground - Fountainspring Cave, Riverbank Cave, Still-Water Cavern (Lv 50-55)"
+        },
+        {
+         "id": 225,
+         "how": "Grand Underground - Icy Cave, Whiteout Cave, Glacial Cavern (Lv 50-55)"
+        },
+        {
+         "id": 231,
+         "how": "Grand Underground - Rocky Cave, Big Bluff Cavern (Lv 50-55)"
+        },
+        {
+         "id": 232,
+         "how": "Evolve Phanpy at Lv 25"
+        },
+        {
+         "id": 235,
+         "how": "Poke Radar - Route 212 North (22% Lv 16-18)"
+        },
+        {
+         "id": 236,
+         "how": "Poke Radar - Route 211 West (22% Lv 12-14)\nPoke Radar - Route 208 (22% Lv 17-18)\nGrand Underground - Grassland Cave, Riverbank Cave, Spacious Cave, Whiteout Cave, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 237,
+         "how": "Evolve Tyrogue at Lv 20 with equal Attack and Defense"
+        },
+        {
+         "id": 241,
+         "how": "Poke Radar - Route 209 (2% Lv 16)\nPoke Radar - Route 210 (2% Lv 20)\nGrand Underground - Grassland Cave, Spacious Cave, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 246,
+         "how": "Breed Pupitar/Tyranitar\nPoke Radar - Route 207 (22% Lv 6-7)\nGrand Underground - Rocky Cave, Big Bluff Cavern (Lv 50-55)"
+        },
+        {
+         "id": 247,
+         "how": "Evolve Larvitar at Lv 30\nGrand Underground - Rocky Cave, Big Bluff Cavern (Lv 50-55)"
+        },
+        {
+         "id": 248,
+         "how": "Evolve Pupitar at Lv 55"
+        },
+        {
+         "id": 252,
+         "how": "Grand Underground - Grassland Cave, Riverbank Cave, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 253,
+         "how": "Evolve Treecko at Lv 16"
+        },
+        {
+         "id": 254,
+         "how": "Evolve Grovyle at Lv 36"
+        },
+        {
+         "id": 255,
+         "how": "Grand Underground - Sandsear Cave, Volcanic Cave (Lv 50-55)"
+        },
+        {
+         "id": 256,
+         "how": "Evolve Torchic at Lv 16"
+        },
+        {
+         "id": 257,
+         "how": "Evolve Combusken at Lv 36"
+        },
+        {
+         "id": 258,
+         "how": "Grand Underground - Fountainspring Cave, Riverbank Cave, Still-Water Cavern (Lv 50-55)"
+        },
+        {
+         "id": 259,
+         "how": "Evolve Mudkip at Lv 16"
+        },
+        {
+         "id": 260,
+         "how": "Evolve Marshtomp at Lv 36"
+        },
+        {
+         "id": 261,
+         "how": "Breed Mightyena\nGrand Underground - Dazzling Cave, Icy Cave, Spacious Cave, Glacial Cavern, Stargleam Cavern (Lv 50-55)"
+        },
+        {
+         "id": 262,
+         "how": "Poke Radar - Route 215 (22% Lv 20-22)\nPoke Radar - Route 214 (22% Lv 23-24)\nGrand Underground - Dazzling Cave, Spacious Cave, Glacial Cavern, Stargleam Cavern (Lv 50-55)"
+        },
+        {
+         "id": 263,
+         "how": "Grand Underground - Rocky Cave, Spacious Cave, Big Bluff Cavern (Lv 50-55)"
+        },
+        {
+         "id": 264,
+         "how": "Evolve Zigzagoon at Lv 20"
+        },
+        {
+         "id": 273,
+         "how": "Breed Nuzleaf/Shiftry\nGrand Underground - Grassland Cave, Riverbank Cave, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 274,
+         "how": "Evolve Seedot at Lv 14\nGrand Underground - Grassland Cave, Riverbank Cave, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 275,
+         "how": "Evolve Nuzleaf with a Leaf Stone"
+        },
+        {
+         "id": 276,
+         "how": "Breed Swellow"
+        },
+        {
+         "id": 277,
+         "how": "Poke Radar - Route 213 (22% Lv 20-22)"
+        },
+        {
+         "id": 283,
+         "how": "Grand Underground - Fountainspring Cave, Riverbank Cave, Still-Water Cavern (Lv 50-55)"
+        },
+        {
+         "id": 284,
+         "how": "Evolve Surskit at Lv 22"
+        },
+        {
+         "id": 285,
+         "how": "Great Marsh Rare Spawn (10% Lv 22-26)",
+         "note": "The pool of rotating pokemon is now - Golduck, Roselia, Staravia, Skorupi, Croagunk, Carnivine, Paras, Exeggcute, Kangaskhan, Yanma, Shroomish, Gulpin, Drapion and Toxicroak"
+        },
+        {
+         "id": 286,
+         "how": "Evolve Shroomish at Lv 23"
+        },
+        {
+         "id": 290,
+         "how": "Poke Radar - Eterna Forest (22% Lv 10-12)\nGrand Underground - Grassland Cave, Riverbank Cave, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 291,
+         "how": "Evolve Nincada at Lv 20"
+        },
+        {
+         "id": 292,
+         "how": "Evolve Nincada at Lv 20 with a spare slot in the party and a pokeball in the bag"
+        },
+        {
+         "id": 293,
+         "how": "Breed Loudred/Exploud"
+        },
+        {
+         "id": 294,
+         "how": "Poke Radar - Mt Coronet Mountainside (22% Lv 39-40)",
+         "note": "The external area with snow at the top of the mountain"
+        },
+        {
+         "id": 295,
+         "how": "Evolve Loudred at Lv 40"
+        },
+        {
+         "id": 300,
+         "how": "Grand Underground - Spacious Cave (Lv 50-55)"
+        },
+        {
+         "id": 301,
+         "how": "Evolve Skitty with a Moon Stone"
+        },
+        {
+         "id": 303,
+         "how": "Grand Underground - Dazzling Cave, Stargleam Cavern (Lv 50-55)"
+        },
+        {
+         "id": 304,
+         "how": "Breed Lairon/Aggron\nPoke Radar - Fuego Ironworks (22% Lv 29-30)\nGrand Underground - Icy Cave, Rocky Cave, Whiteout Cave, Big Bluff Cavern, Glacial Cavern (Lv 50-55)"
+        },
+        {
+         "id": 305,
+         "how": "Evolve Aron at Lv 32\nGrand Underground - Rocky Cave, Whiteout Cave, Big Bluff Cavern, Glacial Cavern (Lv 50-55)"
+        },
+        {
+         "id": 306,
+         "how": "Evolve Lairon at Lv 42"
+        },
+        {
+         "id": 311,
+         "how": "Trophy Garden - Daily Backlot Pokemon (5% Lv 16-18)",
+         "note": "Backlot pokemon is a pokemon that is only available in the garden after talking to Mr Backlot in the Mansion\nThe pokemon are in a set order"
+        },
+        {
+         "id": 312,
+         "how": "Trophy Garden - Daily Backlot Pokemon (5% Lv 16-18)",
+         "note": "Backlot pokemon is a pokemon that is only available in the garden after talking to Mr Backlot in the Mansion\nThe pokemon are in a set order"
+        },
+        {
+         "id": 313,
+         "how": "Breed Illumise\nGrand Underground - Dazzling Cave, Grassland Cave, Stargleam Cavern, Sunlit Cavern (Lv 50-55)",
+         "note": "50% chance of egg hatching as either Volbeat or Illumise"
+        },
+        {
+         "id": 314,
+         "how": "Breed Volbeat\nGrand Underground - Dazzling Cave, Grassland Cave, Stargleam Cavern, Sunlit Cavern (Lv 50-55)",
+         "note": "50% chance of egg hatching as either Volbeat or Illumise"
+        },
+        {
+         "id": 316,
+         "how": "Great Marsh Rare Spawn (10% Lv 22-26)",
+         "note": "The pool of rotating pokemon is now - Golduck, Roselia, Staravia, Skorupi, Croagunk, Carnivine, Paras, Exeggcute, Kangaskhan, Yanma, Shroomish, Gulpin, Drapion and Toxicroak"
+        },
+        {
+         "id": 317,
+         "how": "Evolve Gulpin at Lv 26"
+        },
+        {
+         "id": 318,
+         "how": "Grand Underground - Fountainspring Cave, Riverbank Cave, Still-Water Cavern (Lv 50-55)"
+        },
+        {
+         "id": 319,
+         "how": "Evolve Carvanha at Lv 30"
+        },
+        {
+         "id": 322,
+         "how": "Breed Camerupt\nGrand Underground - Rocky Cave, Sandsear Cave, Volcanic Cave, Big Bluff Cavern (Lv 50-55)"
+        },
+        {
+         "id": 323,
+         "how": "Evolve Numel at Lv 33\nGrand Underground - Rocky Cave, Sandsear Cave, Volcanic Cave, Big Bluff Cavern (Lv 50-55)"
+        },
+        {
+         "id": 324,
+         "how": "Grand Underground - Sandsear Cave, Volcanic Cave (Lv 50-55)"
+        },
+        {
+         "id": 328,
+         "how": "Breed Vibrava/Flygon\nGrand Underground - Rocky Cave, Sandsear Cave, Big Bluff Cavern (Lv 50-55)"
+        },
+        {
+         "id": 329,
+         "how": "Evolve Trapinch at Lv 35\nGrand Underground - Grassland Cave, Rocky Cave, Big Bluff Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 330,
+         "how": "Evolve Vibrava at Lv 45"
+        },
+        {
+         "id": 331,
+         "how": "Breed Cacturne\nGrand Underground - Grassland Cave, Rocky Cave, Swampy Cave, Big Bluff Cavern, Bogsunk Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 332,
+         "how": "Evolve Cacnea at Lv 32\nGrand Underground - Grassland Cave, Rocky Cave, Swampy Cave, Big Bluff Cavern, Bogsunk Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 335,
+         "how": "Grand Underground - Dazzling Cave, Grassland Cave, Swampy Cave, Bogsunk Cavern, Stargleam Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 338,
+         "how": "Grand Underground - Dazzling Cave, Riverbank Cave, Stargleam Cavern, Still-Water Cavern (Lv 50-55)"
+        },
+        {
+         "id": 341,
+         "how": "Breed Crawdaunt\nGrand Underground - Fountainspring Cave, Riverbank Cave, Spacious Cave, Still-Water Cavern (Lv 50-55)"
+        },
+        {
+         "id": 342,
+         "how": "Evolve Crawdaunt at Lv 30\nGrand Underground - Fountainspring Cave, Riverbank Cave, Spacious Cave, Still-Water Cavern (Lv 50-55)"
+        },
+        {
+         "id": 343,
+         "how": "Poke Radar - Route 206 (22% Lv 14-16)\nGrand Underground - Dazzling Cave, Big Bluff Cavern, Stargleam Cavern (Lv 50-55)"
+        },
+        {
+         "id": 344,
+         "how": "Evolve Baltoy at Lv 36"
+        },
+        {
+         "id": 351,
+         "how": "Trophy Garden - Daily Backlot Pokemon (5% Lv 16-18)",
+         "note": "Backlot pokemon is a pokemon that is only available in the garden after talking to Mr Backlot in the Mansion\nThe pokemon are in a set order"
+        },
+        {
+         "id": 352,
+         "how": "Grand Underground - Grassland Cave, Riverbank Cave, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 353,
+         "how": "Breed Banette"
+        },
+        {
+         "id": 354,
+         "how": "Grand Underground - Dazzling Cave, Stargleam Cavern (Lv 50-55)"
+        },
+        {
+         "id": 357,
+         "how": "Grand Underground - Grassland Cave, Swampy Cave, Bogsunk Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 363,
+         "how": "Breed Sealeo/Walrein"
+        },
+        {
+         "id": 364,
+         "how": "Evolve Spheal at Lv 32"
+        },
+        {
+         "id": 365,
+         "how": "Evolve Sealeo at Lv 44\nGrand Underground - Icy Cave, Whiteout Cave, Glacial Cavern (Lv 50-55)"
+        },
+        {
+         "id": 366,
+         "how": "Grand Underground - Fountainspring Cave, Still-Water Cavern (Lv 50-55)"
+        },
+        {
+         "id": 374,
+         "how": "Grand Underground - Icy Cave, Rocky Cave, Big Bluff Cavern, Glacial Cavern (Lv 50-55)"
+        },
+        {
+         "id": 375,
+         "how": "Evolve Beldum at Lv 20"
+        },
+        {
+         "id": 376,
+         "how": "Evolve Metang at Lv 45"
+        },
+        {
+         "id": 438,
+         "how": "Trophy Garden - Daily Backlot Pokemon (5% Lv 16-18)",
+         "note": "Backlot pokemon is a pokemon that is only available in the garden after talking to Mr Backlot in the Mansion\nThe pokemon are in a set order"
+        },
+        {
+         "id": 461,
+         "how": "Evolve Sneasel by level up at night whilst holding a Razor Claw",
+         "note": "Evolution obtained in Victory Road 1F"
+        },
+        {
+         "id": 465,
+         "how": "Evolve Tangela by level up whilst knowing Ancient Power\nGrand Underground - Swampy Cave, Bogsunk Cavern (Lv 50-55)",
+         "note": "Learns the move at Lv 24"
+        },
+        {
+         "id": 469,
+         "how": "Evolve Yanma by level up whilst knowing Ancient Power",
+         "note": "Learns the move at Lv 33"
+        },
+        {
+         "id": 470,
+         "how": "Evolve Eevee by level up in Eterna Forest\nEvolve Eevee with a Leaf Stone"
+        },
+        {
+         "id": 471,
+         "how": "Evolve Eevee by level up on Route 217"
+        },
+        {
+         "id": 479,
+         "how": "Old Chateau (Static Encounter Lv 20)",
+         "note": "Interact with the TV on 2F at night"
+        }
+       ]
+      },
+      {
+       "kind": "choice",
+       "label": "Remaining two starter lines",
+       "species": [
+        {
+         "id": 387,
+         "how": "Grand Underground - Grassland Cave, Riverbank Cave, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 388,
+         "how": "Evolve Turtwig at Lv 18"
+        },
+        {
+         "id": 389,
+         "how": "Evolve Grotle at Lv 32"
+        },
+        {
+         "id": 390,
+         "how": "Grand Underground - Sandsear Cave, Volcanic Cave (Lv 50-55)"
+        },
+        {
+         "id": 391,
+         "how": "Evolve Chimchar at Lv 14"
+        },
+        {
+         "id": 392,
+         "how": "Evolve Monferno at Lv 36"
+        },
+        {
+         "id": 393,
+         "how": "Grand Underground - Fountainspring Cave, Riverbank Cave, Still-Water Cavern (Lv 50-55)"
+        },
+        {
+         "id": 394,
+         "how": "Evolve Piplup at Lv 16"
+        },
+        {
+         "id": 395,
+         "how": "Evolve Prinplup at Lv 36"
+        }
+       ],
+       "options": [
+        [
+         387,
+         388,
+         389
+        ],
+        [
+         390,
+         391,
+         392
+        ],
+        [
+         393,
+         394,
+         395
+        ]
+       ],
+       "pick": 2,
+       "need": 3
+      }
+     ],
+     "notes": [
+      "Almost all pokemon in this section rely on having the National Pokedex unlocked and any previous optional pokemon are now required! Once you have seen all 150 pokemon in the Sinnoh Dex you can get this from Prof Rowan. Don't forget to visit Cynthia's grandmother in Celestic Town for the remaining box legendary. All other pokemon can be seen in trainer battles. Refer to this link if you haven't seen a particular pokemon yet"
+     ]
+    },
+    {
+     "title": "Post Game",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 16,
+         "how": "Swarm - Route 229 (40% Lv 51)"
+        },
+        {
+         "id": 17,
+         "how": "Evolve Pidgey at Lv 18"
+        },
+        {
+         "id": 18,
+         "how": "Evolve Pidgeotto at Lv 36"
+        },
+        {
+         "id": 21,
+         "how": "Breed Fearow\nRoute 225 (5% Lv 20-22 Any Time)\nRoute 226 (5% Lv 20-22 Any Time)"
+        },
+        {
+         "id": 22,
+         "how": "Evolve Spearow at Lv 20\nRoute 225 (40% Lv 50-51 Morning/Day)\nRoute 225 (20% Lv 51 Night)\nRoute 226 (40% Lv 51-52 Morning/Day)\nRoute 226 (20% Lv 52 Night)\nRoute 227 (20% Lv 54-55 Morning/Day)\nRoute 227 (10% Lv 55 Night)\nStark Mountain Exterior (20% Lv 54-55 Morning/Day)\nStark Mountain Exterior (10% Lv 55 Night)"
+        },
+        {
+         "id": 50,
+         "how": "Breed Dugtrio\nRoute 228 (5% Lv 23-25 Any Time)"
+        },
+        {
+         "id": 51,
+         "how": "Evolve Diglett at Lv 26\nRoute 228 (30% Lv 52-54 Any Time)"
+        },
+        {
+         "id": 131,
+         "how": "Surf - Victory Road 1F Back Room (10% Lv 40-60)"
+        },
+        {
+         "id": 150,
+         "how": "Ramanas Park (Static Encounter Lv 70)",
+         "note": "After exchanging 3 small Mysterious Shards or 1 large Mysterious Shard (now available from mining in the Grand Underground) and exchanging at the Ramanas Park shop for a Genome Slate and using it in the Genome room. After catching all 3 Kanto birds or Johto beasts"
+        },
+        {
+         "id": 206,
+         "how": "Swarm - Route 208 (40% Lv 16)"
+        },
+        {
+         "id": 227,
+         "how": "Route 227 (5% Lv 56 Any Time)\nStark Mountain Exterior (5% Lv 56 Any Time)"
+        },
+        {
+         "id": 243,
+         "how": "Ramanas Park (Static Encounter Lv 70)",
+         "note": "After exchanging 3 small Mysterious Shards or 1 large Mysterious Shard (now available from mining in the Grand Underground) and exchanging at the Ramanas Park shop for a Johto Slate and using it in the Johto room"
+        },
+        {
+         "id": 244,
+         "how": "Ramanas Park (Static Encounter Lv 70)",
+         "note": "After exchanging 3 small Mysterious Shards or 1 large Mysterious Shard (now available from mining in the Grand Underground) and exchanging at the Ramanas Park shop for a Johto Slate and using it in the Johto room"
+        },
+        {
+         "id": 245,
+         "how": "Ramanas Park (Static Encounter Lv 70)",
+         "note": "After exchanging 3 small Mysterious Shards or 1 large Mysterious Shard (now available from mining in the Grand Underground) and exchanging at the Ramanas Park shop for a Johto Slate and using it in the Johto room"
+        },
+        {
+         "id": 250,
+         "how": "Ramanas Park (Static Encounter Lv 70)",
+         "note": "After exchanging 3 small Mysterious Shards or 1 large Mysterious Shard (now available from mining in the Grand Underground) and exchanging at the Ramanas Park shop for a Rainbow Slate and using it in the Rainbow room. After catching all 3 Johto beasts"
+        },
+        {
+         "id": 287,
+         "how": "Swarm - Eterna Forest (40% Lv 10)"
+        },
+        {
+         "id": 288,
+         "how": "Evolve Slakoth at Lv 18"
+        },
+        {
+         "id": 289,
+         "how": "Evolve Vigoroth at Lv 36"
+        },
+        {
+         "id": 296,
+         "how": "Swarm - Route 225 (40% Lv 50-51)"
+        },
+        {
+         "id": 297,
+         "how": "Evolve Makuhita at Lv 24"
+        },
+        {
+         "id": 299,
+         "how": "Swarm - Route 206 (40% Lv 14)"
+        },
+        {
+         "id": 309,
+         "how": "Swarm - Valley Windworks (40% Lv 7)"
+        },
+        {
+         "id": 310,
+         "how": "Evolve Electrike at Lv 26"
+        },
+        {
+         "id": 320,
+         "how": "Breed Wailord\nFish with Super Rod - Route 223, Route 230 (40% Lv 30-40)",
+         "note": "Super Rod obtained in Fight Area"
+        },
+        {
+         "id": 321,
+         "how": "Evolve Wailmer at Lv 40\nFish with Super Rod - Route 223, Route 230 (5% Lv 35-55)",
+         "note": "Super Rod obtained in Fight Area"
+        },
+        {
+         "id": 325,
+         "how": "Swarm - Route 214 (40% Lv 22-23)"
+        },
+        {
+         "id": 326,
+         "how": "Evolve Spoink at Lv 32"
+        },
+        {
+         "id": 327,
+         "how": "Swarm - Route 227 (40% Lv 55)"
+        },
+        {
+         "id": 360,
+         "how": "Breed Wobbuffet whilst holding a Lax Incense",
+         "note": "Incense is found on Route 225"
+        },
+        {
+         "id": 369,
+         "how": "Fish with Super Rod - Route 226 (15% Lv 40-50)",
+         "note": "Super Rod obtained in Fight Area"
+        },
+        {
+         "id": 370,
+         "how": "Fish with Super Rod - Pokemon League, Route 224 (15% Lv 20-30)",
+         "note": "Super Rod obtained in Fight Area"
+        },
+        {
+         "id": 377,
+         "how": "Ramanas Park (Static Encounter Lv 70)",
+         "note": "After exchanging 3 small Mysterious Shards or 1 large Mysterious Shard (now available from mining in the Grand Underground) and exchanging at the Ramanas Park shop for a Discovery Slate and using it in the Discovery room. All three Regis must be caught before any other legendaries are unlocked"
+        },
+        {
+         "id": 378,
+         "how": "Ramanas Park (Static Encounter Lv 70)",
+         "note": "After exchanging 3 small Mysterious Shards or 1 large Mysterious Shard (now available from mining in the Grand Underground) and exchanging at the Ramanas Park shop for a Discovery Slate and using it in the Discovery room. All three Regis must be caught before any other legendaries are unlocked"
+        },
+        {
+         "id": 379,
+         "how": "Ramanas Park (Static Encounter Lv 70)",
+         "note": "After exchanging 3 small Mysterious Shards or 1 large Mysterious Shard (now available from mining in the Grand Underground) and exchanging at the Ramanas Park shop for a Discovery Slate and using it in the Discovery room. All three Regis must be caught before any other legendaries are unlocked"
+        },
+        {
+         "id": 380,
+         "how": "Ramanas Park (Static Encounter Lv 70)",
+         "note": "After exchanging 3 small Mysterious Shards or 1 large Mysterious Shard (now available from mining in the Grand Underground) and exchanging at the Ramanas Park shop for a Soul Slate and using it in the Soul room"
+        },
+        {
+         "id": 381,
+         "how": "Ramanas Park (Static Encounter Lv 70)",
+         "note": "After exchanging 3 small Mysterious Shards or 1 large Mysterious Shard (now available from mining in the Grand Underground) and exchanging at the Ramanas Park shop for a Soul Slate and using it in the Soul room"
+        },
+        {
+         "id": 382,
+         "how": "Ramanas Park (Static Encounter Lv 70)",
+         "note": "After exchanging 3 small Mysterious Shards or 1 large Mysterious Shard (now available from mining in the Grand Underground) and exchanging at the Ramanas Park shop for an Oceanic Slate Slate and using it in the Oceanic room. After catching all 3 Kanto birds or Johto beasts"
+        },
+        {
+         "id": 383,
+         "how": "Ramanas Park (Static Encounter Lv 70)",
+         "note": "After exchanging 3 small Mysterious Shards or 1 large Mysterious Shard (now available from mining in the Grand Underground) and exchanging at the Ramanas Park shop for a Tectonic Slate and using it in the Tectonic room. After catching all 3 Kanto birds or Johto beasts"
+        },
+        {
+         "id": 384,
+         "how": "Ramanas Park (Static Encounter Lv 70)",
+         "note": "After exchanging 3 small Mysterious Shards or 1 large Mysterious Shard (now available from mining in the Grand Underground) and exchanging at the Ramanas Park shop for a Stratospheric Slate and using it in the Stratospheric room. After catching all 3 Kanto birds or Johto beasts"
+        },
+        {
+         "id": 472,
+         "how": "Evolve Gligar by level up at night whilst holding a Razor Fang",
+         "note": "Evolution item is found outside the Battle Park entrance"
+        },
+        {
+         "id": 476,
+         "how": "Evolve Nosepass by level up in Mt Coronet"
+        },
+        {
+         "id": 485,
+         "how": "Stark Mountain (Static Encounter Lv 70)",
+         "note": "After reaching the Magma Stone in Stark Mountain then speaking to Buck's grandfather in the Survival Area"
+        },
+        {
+         "id": 486,
+         "how": "Snowpoint Temple B5F (Static Encounter Lv 70)",
+         "note": "Requires Regirock, Regice and Registeel in the party"
+        },
+        {
+         "id": 487,
+         "how": "Turnback Cave (Static Encounter Lv 70)",
+         "note": "Accessed via Sendoff Spring off of Route 214"
+        },
+        {
+         "id": 488,
+         "how": "Roaming Encounter (Lv 50)",
+         "note": "After awakening Cresselia on Fullmoon Island accessed from Canalave City"
+        }
+       ]
+      }
+     ],
+     "notes": [
+      "End of the challenge - Total 433 Pokemon Caught"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "shining-pearl",
+   "name": "Shining Pearl",
+   "guide": "https://docs.google.com/document/d/13LtW4NzzboT2NqiXkN8kHfAeL8E8sTlo32M6E23nZOY",
+   "sheet": "https://docs.google.com/spreadsheets/d/1VW0RngK-fTej52qUps6qOwvJ4FJhPfox8IB2yTccSUQ",
+   "sections": [
+    {
+     "title": "Pre Badge 1 from Oreburgh Gym",
+     "groups": [
+      {
+       "kind": "choice",
+       "label": "Pick one starter",
+       "species": [
+        {
+         "id": 387,
+         "how": "Lake Verity (Starter Lv 5)"
+        },
+        {
+         "id": 388,
+         "how": "Evolve Turtwig at Lv 18"
+        },
+        {
+         "id": 389,
+         "how": "Evolve Grotle at Lv 32"
+        },
+        {
+         "id": 390,
+         "how": "Lake Verity (Starter Lv 5)"
+        },
+        {
+         "id": 391,
+         "how": "Evolve Chimchar at Lv 14"
+        },
+        {
+         "id": 392,
+         "how": "Evolve Monferno at Lv 36"
+        },
+        {
+         "id": 393,
+         "how": "Lake Verity (Starter Lv 5) Not recommended as this will make getting the National Pokedex impossible without challenging the Elite Four and deliberately fainting after seeing Flint's Infernape"
+        },
+        {
+         "id": 394,
+         "how": "Evolve Piplup at Lv 16"
+        },
+        {
+         "id": 395,
+         "how": "Evolve Prinplup at Lv 36"
+        }
+       ],
+       "options": [
+        [
+         387,
+         388,
+         389
+        ],
+        [
+         390,
+         391,
+         392
+        ],
+        [
+         393,
+         394,
+         395
+        ]
+       ],
+       "pick": 1
+      },
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 396,
+         "how": "Lake Verity (50% Lv 2-4 Morning/Day)\nLake Verity (40% Lv 2-4 Night)\nRoute 201 (50% Lv 2-3 Morning/Day)\nRoute 201 (40% Lv 2-3 Night)\nRoute 202 (40% Lv 2-4 Day)\nRoute 202 (30% Lv 2-4 Night/Morning)\nRoute 204 (35% Lv 4-6 Day)\nRoute 204 (25% Lv 4-6 Night/Morning)\nRoute 203 (45% Lv 4-6 Day)\nRoute 203 (35% Lv 4-6 Morning)\nRoute 203 (25% Lv 4-6 Night)"
+        },
+        {
+         "id": 397,
+         "how": "Evolve Starly at Lv 14"
+        },
+        {
+         "id": 398,
+         "how": "Evolve Staravia at Lv 34"
+        },
+        {
+         "id": 399,
+         "how": "Lake Verity (50% Lv 2-4 Morning/Day)\nLake Verity (60% Lv 2-4 Night)\nRoute 201 (50% Lv 2-3 Morning/Day)\nRoute 201 (60% Lv 2-3 Night)\nRoute 202 (30% Lv 2-4 Any Time)\nRoute 204 (25% Lv 4-6 Any Time)\nRoute 203 (15% Lv 4-6 Any Time)"
+        },
+        {
+         "id": 400,
+         "how": "Evolve Bidoof at Lv 15"
+        },
+        {
+         "id": 401,
+         "how": "Route 202 (10% Lv 3-4 Night/Morning)\nRoute 204 (10% Lv 4 Night/Morning)\nRoute 203 (10% Lv 4 Night/Morning)\nRoute 207 (10% Lv 6 Night/Morning)"
+        },
+        {
+         "id": 402,
+         "how": "Evolve Kricketot at Lv 10"
+        },
+        {
+         "id": 403,
+         "how": "Route 202 (30% Lv 3-4 Any Time)\nRoute 204 (15% Lv 4-5 Any Time)\nRoute 203 (25% Lv 4-5 Any TIme)"
+        },
+        {
+         "id": 404,
+         "how": "Evolve Shinx at Lv 15"
+        },
+        {
+         "id": 405,
+         "how": "Evolve Luxio at Lv 30"
+        },
+        {
+         "id": 63,
+         "how": "Route 204 (15% Lv 4-5 Any Time)\nOreburgh City - Trade for Machop (Lv 9)"
+        },
+        {
+         "id": 64,
+         "how": "Evolve Abra at Lv 16"
+        },
+        {
+         "id": 129,
+         "how": "Fish with Old Rod - Any Waters (100% Lv 3-10)",
+         "note": "Old Rod obtained at the gate house west of Jubilife"
+        },
+        {
+         "id": 130,
+         "how": "Evolve Magikarp at Lv 20"
+        },
+        {
+         "id": 406,
+         "how": "Route 204 (25% Lv 4-5 Morning/Day)\nRoute 204 (15% Lv 4-5 Night)"
+        },
+        {
+         "id": 315,
+         "how": "Evolve Budew with high happiness/friendship (220+) during the day"
+        },
+        {
+         "id": 41,
+         "how": "Route 204 (10% Lv 4 Night)\nRavaged Path (78% Lv 4-6)\nRoute 203 (10% Lv 5 Night)\nOreburgh Gate (20% Lv 6)\nRoute 207 (10% Lv 6 Night)\nOreburgh Mine 1F (20% Lv 7)\nOreburgh Mine B1F (20% Lv 8)"
+        },
+        {
+         "id": 42,
+         "how": "Evolve Zubat at Lv 22"
+        },
+        {
+         "id": 169,
+         "how": "Evolve Golbat with high happiness/friendship (160+)"
+        },
+        {
+         "id": 74,
+         "how": "Oreburgh Gate (80% Lv 4-8)\nRoute 207 (55% Lv 5-7 Any Time)\nOreburgh Mine 1F (70% Lv 5-10)\nOreburgh Mine B1F (70% LV 6-10)"
+        },
+        {
+         "id": 75,
+         "how": "Evolve Geodude at Lv 25"
+        },
+        {
+         "id": 95,
+         "how": "Oreburgh Mine 1F (10% Lv 8-9)\nOreburgh Mine B1F (10% Lv 9)"
+        },
+        {
+         "id": 66,
+         "how": "Route 207 (45% Lv 5-7 Day)\nRoute 207 (35% Lv 5-7 Morning)\nRoute 207 (25% Lv 5-7 Night)"
+        },
+        {
+         "id": 67,
+         "how": "Evolve Machop at Lv 28"
+        },
+        {
+         "id": 54,
+         "how": "Ravaged Path (2% Lv 5)"
+        },
+        {
+         "id": 55,
+         "how": "Evolve Psyduck at Lv 33"
+        }
+       ]
+      }
+     ],
+     "notes": [
+      "Make sure you have at least on guaranteed Munchlax tree before you start!\nOnce you have your starter, check the status screen for your trainer ID and check it against a calculator - It needs to be a tree that you can reach before Eterna City"
+     ]
+    },
+    {
+     "title": "Pre Badge 2 from Eterna Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 407,
+         "how": "Evolve Roselia with a Shiny Stone",
+         "note": "Obtained via Pickup (e.g. Aipom/Pachirisu) from Lv 11+"
+        },
+        {
+         "id": 410,
+         "how": "Revive an Armor Fossil at Oreburgh Museum (Lv 1)",
+         "note": "Found from mining in the Grand Underground"
+        },
+        {
+         "id": 411,
+         "how": "Evolve Shieldon at Lv 30"
+        },
+        {
+         "id": 412,
+         "how": "Honey Tree Encounter (11% Lv 5-15)"
+        },
+        {
+         "id": 413,
+         "how": "Evolve a female Burmy at Lv 20"
+        },
+        {
+         "id": 414,
+         "how": "Evolve a male Burmy at Lv 20"
+        },
+        {
+         "id": 265,
+         "how": "Honey Tree Encounter (29% Lv 5-15)\nEterna Forest (30% Lv 10-11 Morning/Day)\nEterna Forest (20% Lv 10 Night)\nGrand Underground - Grassland Cave, Riverbank Cave, Still-Water Cave, Sunlit Cavern (Lv 16-20)"
+        },
+        {
+         "id": 266,
+         "how": "Evolve Wurmple at Lv 7",
+         "note": "Random chance of evolving into either Silcoon or Cascoon"
+        },
+        {
+         "id": 267,
+         "how": "Evolve Silcoon at Lv 10"
+        },
+        {
+         "id": 268,
+         "how": "Evolve Wurmple at Lv 7\nHoney Tree Encounter (14% Lv 5-15)\nEterna Forest (20% Lv 10 Any Time)\nGrand Underground - Grassland Cave, Riverbank Cave, Still-Water Cave, Sunlit Cavern (Lv 16-20)",
+         "note": "Random chance of evolving into either Silcoon or Cascoon"
+        },
+        {
+         "id": 269,
+         "how": "Evolve Cascoon at Lv 10\nEterna Forest (2% Lv 12 Any Time)"
+        },
+        {
+         "id": 415,
+         "how": "Honey Tree Encounter (22% Lv 5-15)\nGrand Underground - Grassland Cave, Sunlit Cavern (Lv 16-20)"
+        },
+        {
+         "id": 416,
+         "how": "Evolve a female Combee at Lv 21"
+        },
+        {
+         "id": 417,
+         "how": "Valley Windworks (25% Lv 7-8 Any Time)\nRoute 205 South (10% Lv 8-9 Any Time)\nRoute 205 North (10% Lv 11 Any Time)\nGrand Underground - Spacious Cave (Lv 16-20)"
+        },
+        {
+         "id": 418,
+         "how": "Valley Windworks (35% Lv 7-8 Any Time)\nRoute 205 South (35% Lv 8-10 Any Time)\nRoute 205 North (35% Lv 10-12 Any Time)\nGrand Underground - Fountainspring Cave, Riverbank Cave, Still-Water Cave (Lv 16-20)",
+         "note": "Catch a spare for a trade"
+        },
+        {
+         "id": 419,
+         "how": "Evolve Buizel at Lv 26"
+        },
+        {
+         "id": 420,
+         "how": "Honey Tree Encounter (7.5% Lv 5-15)\nGrand Underground - Grassland Cave, Sunlit Cavern (Lv 16-20)"
+        },
+        {
+         "id": 421,
+         "how": "Evolve Cherubi at Lv 25"
+        },
+        {
+         "id": 422,
+         "how": "Valley Windworks (30% Lv 7-9 Any Time)\nRoute 205 South (45% Lv 8-10 Any Time)\nRoute 205 North (10% Lv 11 Any Time)\nGrand Underground - Fountainspring Cave (Lv 16-20)"
+        },
+        {
+         "id": 423,
+         "how": "Evolve Shellos at Lv 30\nGrand Underground - Fountainspring Cave (Lv 16-20)"
+        },
+        {
+         "id": 214,
+         "how": "Honey Tree Encounter (1% Lv 5-15)"
+        },
+        {
+         "id": 190,
+         "how": "Honey Tree Encounter (5.5% Lv 5-15)"
+        },
+        {
+         "id": 424,
+         "how": "Evolve Aipom by level up whilst knowing Double Hit",
+         "note": "Learns the move at Lv 32"
+        },
+        {
+         "id": 425,
+         "how": "Valley Windworks (Static Encounter Lv 22)",
+         "note": "Only appears on Friday after defeating Mars inside the Windworks building. If you defeated her on a Friday you'll have to wait an entire week!"
+        },
+        {
+         "id": 426,
+         "how": "Evolve Drifloon at Lv 28"
+        },
+        {
+         "id": 427,
+         "how": "Eterna Forest (19% Lv 10-12 Any Time)\nGrand Underground - Spacious Cave, Grassland Cave, Riverbank Cave, Still-Water Cave, Sunlit Cavern (Lv 16-20)"
+        },
+        {
+         "id": 428,
+         "how": "Evolve Buneary with high happiness/friendship (160+)"
+        },
+        {
+         "id": 92,
+         "how": "Grand Underground - Dazzling Cave (Lv 16-20)"
+        },
+        {
+         "id": 93,
+         "how": "Evolve Gastly at Lv 25"
+        },
+        {
+         "id": 200,
+         "how": "Eterna Forest (20% Lv 10-11 Night)\nGrand Underground - Dazzling Cave (Lv 16-20)"
+        },
+        {
+         "id": 429,
+         "how": "Evolve Misdreavus with a Dusk Stone",
+         "note": "Obtained via Pickup (e.g. Aipom/Pachirisu) from Lv 11+"
+        },
+        {
+         "id": 433,
+         "how": "Route 211 (10% Lv 13 Any Time)\nMt Coronet (10% Lv 13)"
+        },
+        {
+         "id": 358,
+         "how": "Evolve Chingling with high happiness/friendship (160+) during the night"
+        },
+        {
+         "id": 307,
+         "how": "Route 211 (35% Lv 12-14 Morning/Day)\nRoute 211 (25% Lv 13-14 Night)\nMt Coronet (25% Lv 13-14 Any Time)"
+        },
+        {
+         "id": 308,
+         "how": "Evolve Meditite at Lv 37"
+        },
+        {
+         "id": 77,
+         "how": "Route 211 (10% Lv 13 Any Time)"
+        },
+        {
+         "id": 78,
+         "how": "Evolve Ponyta at Lv 40"
+        },
+        {
+         "id": 173,
+         "how": "Mt Coronet (25% Lv 12 Morning)\nMt Coronet (5% Lv 12 Day/Night)"
+        },
+        {
+         "id": 35,
+         "how": "Evolve Cleffa with high happiness/friendship (160+)"
+        },
+        {
+         "id": 36,
+         "how": "Evolve Clefairy with a Moon Stone",
+         "note": "Evolution stone found from mining in the Grand Underground"
+        },
+        {
+         "id": 441,
+         "how": "Eterna City Condominiums - Trade for Buizel (Lv 15)"
+        },
+        {
+         "id": 163,
+         "how": "Route 211 (10% Lv 14 Night)"
+        },
+        {
+         "id": 164,
+         "how": "Evolve Hoothoot at Lv 20"
+        },
+        {
+         "id": 446,
+         "how": "Honey Tree Encounter (1% Lv 5-15)",
+         "note": "Only on specific Munchlax trees as defined by your Trainer ID"
+        },
+        {
+         "id": 143,
+         "how": "Evolve Munchlax with high happiness/friendship (160+)"
+        },
+        {
+         "id": 451,
+         "how": "Grand Underground - Rocky Cave, Swampy Cave, Volcanic Cave, Sandsear Cave, Big Bluff Cavern (Lv 16-20)"
+        },
+        {
+         "id": 452,
+         "how": "Evolve Skorupi at Lv 40"
+        },
+        {
+         "id": 453,
+         "how": "Grand Underground - Swampy Cave, Riverbank Cave, Still-Water Cave (Lv 16-20)"
+        },
+        {
+         "id": 454,
+         "how": "Evolve Croagunk at Lv 37"
+        }
+       ]
+      },
+      {
+       "kind": "optional",
+       "label": "National Dex Pokemon (Optional at this point but required later)",
+       "species": [
+        {
+         "id": 81,
+         "how": "Grand Underground - Spacious Cave (Lv 16-20)"
+        },
+        {
+         "id": 82,
+         "how": "Evolve Magnemite at Lv 30"
+        },
+        {
+         "id": 462,
+         "how": "Evolve Magneton by level up in Mt Coronet\nEvolve Magneton with a Thunder Stone",
+         "note": "Evolution stone obtained from mining in the Grand Underground"
+        },
+        {
+         "id": 108,
+         "how": "Grand Underground - Spacious Cave, Fountainspring Cave, Swampy Cave, Riverbank Cave, Still-Water Cave (Lv 16-20)"
+        },
+        {
+         "id": 463,
+         "how": "Evolve Lickitung by level up whilst knowing Rollout",
+         "note": "Learns the move at Lv 6"
+        },
+        {
+         "id": 111,
+         "how": "Grand Underground - Spacious Cave, Rocky Cave, Sandsear Cave, Sunlit Cavern (Lv 16-20)"
+        },
+        {
+         "id": 112,
+         "how": "Evolve Rhyhorn at Lv 42"
+        },
+        {
+         "id": 238,
+         "how": "Grand Underground - Dazzling Cave (Lv 16-20)"
+        },
+        {
+         "id": 124,
+         "how": "Evolve Smoochum at Lv 30"
+        },
+        {
+         "id": 240,
+         "how": "Grand Underground - Volcanic Cave, Sandsear Cave (Lv 16-20)"
+        },
+        {
+         "id": 126,
+         "how": "Evolve Magby at Lv 30"
+        },
+        {
+         "id": 127,
+         "how": "Grand Underground - Grassland Cave, Riverbank Cave, Still-Water Cave, Big Bluff Cavern (Lv 16-20)"
+        },
+        {
+         "id": 175,
+         "how": "Grand Underground - Fountainspring Cave, Dazzling Cave (Lv 16-20)"
+        },
+        {
+         "id": 176,
+         "how": "Evolve Togepi with high happiness/friendship (160+)"
+        },
+        {
+         "id": 468,
+         "how": "Evolve Togetic with a Shiny Stone",
+         "note": "Obtained via Pickup (e.g. Aipom/Pachirisu) from Lv 11+"
+        },
+        {
+         "id": 216,
+         "how": "Grand Underground - Rocky Cave, Sunlit Cavern (Lv 16-20)"
+        },
+        {
+         "id": 217,
+         "how": "Evolve Teddiursa at Lv 30"
+        },
+        {
+         "id": 220,
+         "how": "Grand Underground - Swampy Cave (Lv 16-20)",
+         "note": "You'll need to catch one that already has Ancient Power as an egg move or Mamoswine will be impossible"
+        },
+        {
+         "id": 221,
+         "how": "Evolve Swinub at Lv 33"
+        },
+        {
+         "id": 473,
+         "how": "Evolve Piloswine by level up whilst knowing Ancient Power"
+        },
+        {
+         "id": 229,
+         "how": "Grand Underground - Spacious Cave, Volcanic Cave, Sandsear Cave, Dazzling Cave (Lv 16-20)"
+        },
+        {
+         "id": 280,
+         "how": "Grand Underground - Fountainspring Cave, Dazzling Cave (Lv 16-20)"
+        },
+        {
+         "id": 281,
+         "how": "Evolve Ralts at Lv 20"
+        },
+        {
+         "id": 282,
+         "how": "Evolve Kirlia at Lv 30"
+        },
+        {
+         "id": 475,
+         "how": "Evolve a male Kirlia with a Dawn Stone",
+         "note": "Obtained via Pickup (e.g. Aipom/Pachirisu) from Lv 11+"
+        },
+        {
+         "id": 333,
+         "how": "Grand Underground - Spacious Cave, Fountainspring Cave (Lv 16-20)"
+        },
+        {
+         "id": 334,
+         "how": "Evolve Swablu at Lv 35"
+        },
+        {
+         "id": 355,
+         "how": "Grand Underground - Dazzling Cave (Lv 16-20)"
+        },
+        {
+         "id": 356,
+         "how": "Evolve Duskull at Lv 37"
+        },
+        {
+         "id": 359,
+         "how": "Grand Underground - Spacious Cave, Grassland Cave, Dazzling Cave, Big Bluff Cavern (Lv 16-20)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 3 and 4 from Veilstone Gym and Pastoria Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 431,
+         "how": "Breed Purugly"
+        },
+        {
+         "id": 432,
+         "how": "Grand Underground - Spacious Cave, Grassland Cave, Riverbank Cave, Still-Water Cavern, Sunlit Cavern (Lv 25-29)",
+         "note": "Additional Grand Underground encounters are from registering Strength and/or Defog in your Poketch"
+        },
+        {
+         "id": 118,
+         "how": "Fish with Good Rod - Twinleaf Town, Lake Verity, Route 203, Route 204, Route 209, 212 North, Route 214 (45% Lv 10-25)",
+         "note": "Good Rod obtained on Route 209"
+        },
+        {
+         "id": 119,
+         "how": "Evolve Goldeen at Lv 33"
+        },
+        {
+         "id": 339,
+         "how": "Fish with Good Rod - Oreburgh Gate B1F, Route 205 North, Route 208, Route 212 South, Eterna City, Mt Coronet (45% Lv 10-25)\nFish with Good Rod - Ravaged Path (40% Lv 10-25)\nFish with Good Rod - Great Marsh (40% Lv 15-20)\nGrand Underground - Fountainspring Cave, Swampy Cave, Riverbank Cave, Still-Water Cavern (Lv 25-29)",
+         "note": "- Good Rod obtained on Route 209\n- Additional Grand Underground encounters are from registering Strength and/or Defog in your Poketch"
+        },
+        {
+         "id": 340,
+         "how": "Evolve Barboach at Lv 30"
+        },
+        {
+         "id": 436,
+         "how": "Route 206 (10% Lv 15 Any Time)\nWayward Cave (40% Lv 14-16)\nGrand Underground - Rocky Cave, Dazzling Cave, Big Bluff Cavern (Lv 25-29)",
+         "note": "Additional Grand Underground encounters are from registering Strength and/or Defog in your Poketch"
+        },
+        {
+         "id": 437,
+         "how": "Evolve Bronzor at Lv 33"
+        },
+        {
+         "id": 438,
+         "how": "Route 209 (25% Lv 16 Morning)\nRoute 209 (5% Day/Night)\nRoute 210 (25% Lv 18-20 Morning)\nRoute 210 (5% Lv 20 Day/Night)"
+        },
+        {
+         "id": 185,
+         "how": "Evolve Bonsly by level up whilst knowing Mimic\nRoute 214 (15% Lv 23-24 Any Time)",
+         "note": "Learns the move at Lv 16"
+        },
+        {
+         "id": 440,
+         "how": "Gift Egg - Hearthome City (Lv 1)"
+        },
+        {
+         "id": 113,
+         "how": "Evolve Happiny by level up whilst holding an Oval Stone during the day\nRoute 209 (5% Lv 16 Any Time)\nRoute 210 (5% Lv 18-20 Any Time)",
+         "note": "Oval Stone can be found in Lost Tower"
+        },
+        {
+         "id": 242,
+         "how": "Evolve Chansey with high happiness/friendship (160+)"
+        },
+        {
+         "id": 172,
+         "how": "Breed Pikachu\nTrophy Garden (30% Lv 16 Morning)\nTrophy Garden (10% Lv 16 Day/Night)"
+        },
+        {
+         "id": 25,
+         "how": "Evolve Pichu with high happiness/friendship (160+)\nTrophy Garden (10% Lv 18 Any Time)"
+        },
+        {
+         "id": 26,
+         "how": "Evolve Pikachu with a Thunder Stone",
+         "note": "Evolution stone obtained from mining in the Grand Underground"
+        },
+        {
+         "id": 442,
+         "how": "Route 209 (Static Encounter Lv 25)",
+         "note": "Place an Odd Keystone (e.g. found on Route 208) at the Hallowed Tower on Route 209 and then interact with 32 unique NPCs in the Grand Underground. Return to the Hallowed Tower to trigger the battle"
+        },
+        {
+         "id": 201,
+         "how": "Solaceon Ruins (100% Lv 14-25)"
+        },
+        {
+         "id": 194,
+         "how": "Breed Quagsire\nGreat Marsh - All Areas (20% Lv 20-24 Any Time)\nRoute 212 South (30% Lv 18 Any Time)\nGrand Underground - Fountainspring Cave, Swampy Cave (Lv 25-29)",
+         "note": "Additional Grand Underground encounters are from registering Strength and/or Defog in your Poketch"
+        },
+        {
+         "id": 195,
+         "how": "Evolve Wooper at Lv 20\nGreat Marsh - All Areas (10-15% Lv 21-26 Any Time)\nGrand Underground - Fountainspring Cave, Swampy Cave (Lv 25-29)",
+         "note": "Additional Grand Underground encounters are from registering Strength and/or Defog in your Poketch"
+        },
+        {
+         "id": 278,
+         "how": "Route 213 (20% Lv 20 Morning/Day)\nRoute 213 (10% Lv 20 Night)\nGrand Underground - Spacious Cave, Fountainspring Cave, Riverbank Cave, Still-Water Cavern (Lv 25-29)"
+        },
+        {
+         "id": 279,
+         "how": "Evolve Wingull at Lv 25"
+        },
+        {
+         "id": 203,
+         "how": "Route 214 (10% Lv 24 Any Time)\nValor Lakefront (30% Lv 21-22 Any Time)\nGrand Underground - Dazzling Cave (Lv 25-29)",
+         "note": "Additional Grand Underground encounters are from registering Strength and/or Defog in your Poketch"
+        },
+        {
+         "id": 449,
+         "how": "Maniac Tunnel (5-20% Lv 22-25)\nGrand Underground - Rocky Cave, Sandsear Cave, Big Bluff Cavern (Lv 25-29)",
+         "note": "- Encounter rate and level in Maniac Tunnel increase as you catch more forms of Unown\n- Additional Grand Underground encounters are from registering Strength and/or Defog in your Poketch"
+        },
+        {
+         "id": 450,
+         "how": "Evolve Hippopotas at Lv 34"
+        },
+        {
+         "id": 298,
+         "how": "Great Marsh - Areas 1, 2, 3, 4 and 6 (1% Lv 20-24 Any Time)\nGreat Marsh - Area 5 (5% Lv 20 Any Time)"
+        },
+        {
+         "id": 183,
+         "how": "Great Marsh - All Areas (10-15% Lv 21-26 Any Time)"
+        },
+        {
+         "id": 184,
+         "how": "Evolve Marill at Lv 18"
+        },
+        {
+         "id": 455,
+         "how": "Great Marsh Rare Spawn (10% Lv 22-26)",
+         "note": "Each area has a pool of 6 pokemon it chooses from each day and gives it a 10% encounter rate - Golduck, Roselia, Staravia, Skorupi, Croagunk and Carnivine. If any of the non-Carnivine pokemon appear, check the next area and hope you get lucky that Carnivine was picked to appear on one of the zones"
+        },
+        {
+         "id": 223,
+         "how": "Fish with Good Rod - Route 213, Pastoria City (45% Lv 10-25)",
+         "note": "Good Rod obtained on Route 209"
+        },
+        {
+         "id": 224,
+         "how": "Evolve Remoraid at Lv 25"
+        },
+        {
+         "id": 456,
+         "how": "Fish with Good Rod - Route 218, Route 219, Route 220, Route 221 (45% Lv 10-25)",
+         "note": "Good Rod obtained on Route 209"
+        },
+        {
+         "id": 457,
+         "how": "Evolve Finneon at Lv 31"
+        }
+       ]
+      },
+      {
+       "kind": "optional",
+       "label": "National Dex Pokemon (Optional at this point but required later)",
+       "species": [
+        {
+         "id": 228,
+         "how": "Breed Houndoom"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 5 from Hearthome Gym",
+     "groups": [
+      {
+       "kind": "optional",
+       "label": "National Dex Pokemon (Optional at this point but required later)",
+       "species": [
+        {
+         "id": 361,
+         "how": "Breed Glalie\nGrand Underground - Icy Cave (Lv 33-37)",
+         "note": "Enter the Grand Underground from Celestic Town"
+        },
+        {
+         "id": 362,
+         "how": "Evolve Snorunt at Lv 42\nGrand Underground - Icy Cave (Lv 33-37)",
+         "note": "Enter the Grand Underground from Celestic Town"
+        },
+        {
+         "id": 478,
+         "how": "Evolve a female Snorunt with a Dawn Stone"
+        }
+       ]
+      }
+     ],
+     "notes": [
+      "No Sinnoh Dex pokemon!"
+     ]
+    },
+    {
+     "title": "Pre Badge 6 from Canalave Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 208,
+         "how": "Iron Island B2F Riley Room (10% Lv 33-34)\nIron Island B3F (10% Lv 33-34)"
+        },
+        {
+         "id": 447,
+         "how": "Gift Egg - Iron Island (Lv 1)"
+        },
+        {
+         "id": 448,
+         "how": "Evolve Riolu with high happiness/friendship (160+) during the day"
+        },
+        {
+         "id": 72,
+         "how": "Breed Tentacruel\nSurf - Route 205, Route 213, Route 219, Route 220, Route 221, Valley Windworks, Fuego Ironworks, Pastoria City, Canalave City, Iron Island (60% Lv 20-30)"
+        },
+        {
+         "id": 73,
+         "how": "Evolve Tentacool at Lv 30\nSurf - Route 205, , Route 213, Route 219, Route 220, Route 221, Valley Windworks, Fuego Ironworks, Pastoria City, Canalave City, Iron Island (5% Lv 20-40)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 7 from Snowpoint Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 443,
+         "how": "Wayward Cave B1F (15% Lv 15-17)"
+        },
+        {
+         "id": 444,
+         "how": "Evolve Gible at Lv 24"
+        },
+        {
+         "id": 445,
+         "how": "Evolve Gabite at Lv 48"
+        },
+        {
+         "id": 349,
+         "how": "Fish with any rod - Mt Coronet B1F (50% Lv 10-20)",
+         "note": "4 random tiles are determined daily to have Feebas in them. Fish at least a couple of times per tile. Catch a female if needed. The ideal nature is Modest, Mild, Quiet or Rash for an easier time evolving it"
+        },
+        {
+         "id": 350,
+         "how": "Evolve Feebas by level up with a high Beauty stat (170+)",
+         "note": "Requires feeding blue poffins to enhance the stat"
+        },
+        {
+         "id": 459,
+         "how": "Route 216 (25% Lv 32-33 Any Time)\nRoute 217 (25% Lv 34-35 Any Time)\nAcuity Lakefront (25% Lv 34-35 Any Time)"
+        },
+        {
+         "id": 460,
+         "how": "Evolve Snover at Lv 40"
+        },
+        {
+         "id": 215,
+         "how": "Route 216 (25% Lv 32-33 Any Time)\nRoute 217 (25% Lv 34-35 Any Time)\nAcuity Lakefront (25% Lv 34-35 Any Time)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 8 from Sunyshore Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 439,
+         "how": "Breed Mr Mime whilst holding an Odd Incense",
+         "note": "Odd Incense obtained in Solaceon Ruins"
+        },
+        {
+         "id": 122,
+         "how": "Grand Underground - Dazzling Cave, Icy Cave, Whiteout Cave, Glacial Cavern, Stargleam Cavern (Lv 42-46)"
+        },
+        {
+         "id": 458,
+         "how": "Surf - Sunyshore City, Route 223 (10% Lv 30-45)"
+        },
+        {
+         "id": 226,
+         "how": "Evolve Manytke by level up with a Remoraid in the party"
+        },
+        {
+         "id": 480,
+         "how": "Lake Acuity (Static Encounter Lv 50)",
+         "note": "After Spear Pillar"
+        },
+        {
+         "id": 481,
+         "how": "Roaming Encounter (Lv 50)",
+         "note": "After Spear Pillar and interacting with it in Lake Verity. Can be tracked on the Marking Map on the Poketch!"
+        },
+        {
+         "id": 482,
+         "how": "Lake Valor (Static Encounter Lv 50)",
+         "note": "After Spear Pillar"
+        },
+        {
+         "id": 484,
+         "how": "Spear Pillar (Static Encounter Lv 47)"
+        }
+       ]
+      },
+      {
+       "kind": "optional",
+       "label": "National Dex Pokemon (Optional at this point but required later)",
+       "species": [
+        {
+         "id": 138,
+         "how": "Revive a Helix Fossil at Oreburgh Museum (Lv 1)",
+         "note": "Found from mining in the Grand Underground after catching Dialga/Palkia"
+        },
+        {
+         "id": 139,
+         "how": "Evolve Omanyte at Lv 40"
+        },
+        {
+         "id": 140,
+         "how": "Revive a Dome Fossil at Oreburgh Museum (Lv 1)",
+         "note": "Found from mining in the Grand Underground after catching Dialga/Palkia"
+        },
+        {
+         "id": 141,
+         "how": "Evolve Kabuto at Lv 40"
+        },
+        {
+         "id": 142,
+         "how": "Revive an Old Amber at Oreburgh Museum (Lv 1)",
+         "note": "Found from mining in the Grand Underground after catching Dialga/Palkia"
+        },
+        {
+         "id": 345,
+         "how": "Revive a Root Fossil at Oreburgh Museum (Lv 1)",
+         "note": "Found from mining in the Grand Underground after catching Dialga/Palkia"
+        },
+        {
+         "id": 346,
+         "how": "Evolve Lileep at Lv 40"
+        },
+        {
+         "id": 347,
+         "how": "Revive a Claw Fossil at Oreburgh Museum (Lv 1)",
+         "note": "Found from mining in the Grand Underground after catching Dialga/Palkia"
+        },
+        {
+         "id": 348,
+         "how": "Evolve Anorith at Lv 40"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Elite Four",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 1,
+         "how": "Grand Underground - Grassland Cave, Riverbank Cave, Swampy Cave, Bogsunk Cavern, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 2,
+         "how": "Evolve Bulbasaur at Lv 16"
+        },
+        {
+         "id": 3,
+         "how": "Evolve Ivysaur at Lv 32"
+        },
+        {
+         "id": 4,
+         "how": "Grand Underground - Sandsear Cave, Volcanic Cave (Lv 50-55)"
+        },
+        {
+         "id": 5,
+         "how": "Evolve Charmander at Lv 16"
+        },
+        {
+         "id": 6,
+         "how": "Evolve Charmeleon at Lv 36"
+        },
+        {
+         "id": 7,
+         "how": "Grand Underground - Fountainspring Cave, Riverbank Cave, Still-Water Cavern (Lv 50-55)"
+        },
+        {
+         "id": 8,
+         "how": "Evolve Squirtle at Lv 16"
+        },
+        {
+         "id": 9,
+         "how": "Evolve Wartortle at Lv 36"
+        },
+        {
+         "id": 13,
+         "how": "Grand Underground - Grassland Cave, Riverbank Cave, Spacious Cave, Swampy Cave, Bogsunk Cavern, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 14,
+         "how": "Evolve Weedle at Lv 7"
+        },
+        {
+         "id": 15,
+         "how": "Evolve Kakuna at Lv 10"
+        },
+        {
+         "id": 19,
+         "how": "Breed Raticate\nGrand Underground - Grassland Cave, Riverbank Cave, Spacious Cave, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 20,
+         "how": "Evolve Rattata at Lv 20\nGrand Underground - Grassland Cave, Spacious Cave, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 27,
+         "how": "Breed Sandslash\nGrand Underground - Rocky Cave, Sandsear Cave, Spacious Cave, Big Bluff Cavern (Lv 50-55)"
+        },
+        {
+         "id": 28,
+         "how": "Evolve Sandshrew at Lv 22\nGrand Underground - Rocky Cave, Sandsear Cave, Spacious Cave, Big Bluff Cavern (Lv 50-55)"
+        },
+        {
+         "id": 29,
+         "how": "Breed Nidoran M/Nidorino/Nidoking\nPoke Radar - Route 201 (2% Lv 2)\nGrand Underground - Dazzling Cave, Grassland Cave, Riverbank Cave, Swampy Cave, Bogsunk Cavern, Stargleam Cavern, Still-Water Cavern, Sunlit Cavern (Lv 50-55)",
+         "note": "50% chance of egg hatching as Nidoran M or F"
+        },
+        {
+         "id": 30,
+         "how": "Evolve Nidoran F at Lv 16\nPoke Radar - Route 221 (2% Lv 30)\nPoke Radar - Valor Lakefront (2% Lv 22)\nGrand Underground - Dazzling Cave, Grassland Cave, Riverbank Cave, Swampy Cave, Bogsunk Cavern, Stargleam Cavern, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 31,
+         "how": "Evolve Nidorina with a Moon Stone"
+        },
+        {
+         "id": 32,
+         "how": "Breed Nidoran F\nPoke Radar - Route 201 (20% Lv 3)\nGrand Underground - Dazzling Cave, Grassland Cave, Riverbank Cave, Bogsunk Cavern, Stargleam Cavern, Still-Water Cavern, Sunlit Cavern (Lv 50-55)",
+         "note": "50% chance of egg hatching as Nidoran M or F"
+        },
+        {
+         "id": 33,
+         "how": "Evolve Nidoran M at Lv 16\nPoke Radar - Route 221 (20% Lv 29)\nPoke Radar - Valor Lakefront (20% Lv 21-22)\nGrand Underground - Dazzling Cave, Grassland Cave, Riverbank Cave, Bogsunk Cavern, Stargleam Cavern, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 34,
+         "how": "Evolve Nidorino with a Moon Stone"
+        },
+        {
+         "id": 37,
+         "how": "Grand Underground - Sandsear Cave, Spacious Cave, Volcanic Cave (Lv 50-55)"
+        },
+        {
+         "id": 38,
+         "how": "Evolve Vulpix with a Fire Stone"
+        },
+        {
+         "id": 39,
+         "how": "Evolve Igglybuff with high happiness/friendship (160+)\nTrophy Garden - Daily Backlot Pokemon (5% Lv 16-18)",
+         "note": "Backlot pokemon is a pokemon that is only available in the garden after talking to Mr Backlot in the Mansion\nThe pokemon are in a set order"
+        },
+        {
+         "id": 40,
+         "how": "Evolve Jigglypuff with a Moon Stone"
+        },
+        {
+         "id": 43,
+         "how": "Breed Gloom/Vileplume/Bellossom\nGrand Underground - Grassland Cave, Riverbank Cave, Spacious Cave, Swampy Cave, Bogsunk Cavern, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 44,
+         "how": "Evolve Oddish at Lv 21\nGrand Underground - Grassland Cave, Riverbank Cave, Spacious Cave, Swampy Cave, Bogsunk Cavern, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 45,
+         "how": "Evolve Gloom with a Leaf Stone"
+        },
+        {
+         "id": 46,
+         "how": "Great Marsh Rare Spawn (10% Lv 22-26)\nGrand Underground - Grassland Cave, Swampy Cave, Bogsunk Cavern, Sunlit Cavern (Lv 50-55)",
+         "note": "The pool of rotating pokemon is now - Golduck, Roselia, Staravia, Skorupi, Croagunk, Carnivine, Paras, Exeggcute, Kangaskhan, Yanma, Shroomish, Gulpin, Drapion and Toxicroak"
+        },
+        {
+         "id": 47,
+         "how": "Evolve Paras at Lv 24"
+        },
+        {
+         "id": 48,
+         "how": "Breed Venomoth\nGrand Underground - Grassland Cave, Riverbank Cave, Spacious Cave, Swampy Cave, Bogsunk Cavern, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 49,
+         "how": "Evolve Venonat at Lv 31\nGrand Underground - Grassland Cave, Riverbank Cave, Spacious Cave, Swampy Cave, Bogsunk Cavern, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 52,
+         "how": "Trophy Garden - Daily Backlot Pokemon (5% Lv 16-18)",
+         "note": "Backlot pokemon is a pokemon that is only available in the garden after talking to Mr Backlot in the Mansion\nThe pokemon are in a set order"
+        },
+        {
+         "id": 53,
+         "how": "Evolve Meowth at Lv 28"
+        },
+        {
+         "id": 56,
+         "how": "Breed Primeape\nGrand Underground - Grassland Cave, Spacious Cave, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 57,
+         "how": "Evolve Mankey at Lv 28\nGrand Underground - Grassland Cave, Spacious Cave, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 60,
+         "how": "Breed Poliwhirl/Poliwrath\nGrand Underground - Fountainspring Cave, Grassland Cave, Riverbank Cave, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 61,
+         "how": "Evolve Poliwag at Lv 25\nGrand Underground - Fountainspring Cave, Grassland Cave, Riverbank Cave, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 62,
+         "how": "Evolve Poliwhirl with a Water Stone"
+        },
+        {
+         "id": 69,
+         "how": "Breed Weepinbell/Victreebel\nGrand Underground - Grassland Cave, Riverbank Cave, Swampy Cave, Bogsunk Cavern, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 70,
+         "how": "Evolve Bellsprout at Lv 21\nGrand Underground - Grassland Cave, Riverbank Cave, Swampy Cave, Bogsunk Cavern, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 71,
+         "how": "Evolve Weepinbell with a Leaf Stone"
+        },
+        {
+         "id": 79,
+         "how": "Poke Radar - Route 205 North (22% Lv 11-12)\nGrand Underground - Dazzling Cave, Fountainspring Cave, Grassland Cave, Riverbank Cave, Spacious Cave, Stargleam Cavern, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 80,
+         "how": "Evolve Slowpoke at Lv 37"
+        },
+        {
+         "id": 83,
+         "how": "Grand Underground - Fountainspring Cave, Grassland Cave, Spacious Cave, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 84,
+         "how": "Grand Underground - Grassland Cave, Spacious Cave, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 85,
+         "how": "Evolve Doduo at Lv 31"
+        },
+        {
+         "id": 88,
+         "how": "Poke Radar - Route 212 South (22% Lv 18-20)\nGrand Underground - Dazzling Cave, Swampy Cave, Bogsunk Cavern, Stargleam Cavern (Lv 50-55)"
+        },
+        {
+         "id": 89,
+         "how": "Evolve Grimer at Lv 38"
+        },
+        {
+         "id": 90,
+         "how": "Grand Underground - Fountainspring Cave, Riverbank Cave, Still-Water Cavern (Lv 50-55)"
+        },
+        {
+         "id": 91,
+         "how": "Evolve Shellder with a Water Stone"
+        },
+        {
+         "id": 96,
+         "how": "Grand Underground - Dazzling Cave, Stargleam Cavern (Lv 50-55)"
+        },
+        {
+         "id": 97,
+         "how": "Evolve Drowzee at Lv 26"
+        },
+        {
+         "id": 98,
+         "how": "Grand Underground - Dazzling Cave, Spacious Cave, Stargleam Cavern (Lv 50-55)"
+        },
+        {
+         "id": 99,
+         "how": "Evolve Krabby at Lv 28"
+        },
+        {
+         "id": 100,
+         "how": "Grand Underground - Dazzling Cave, Spacious Cave, Stargleam Cavern (Lv 50-55)"
+        },
+        {
+         "id": 101,
+         "how": "Evolve Voltorb at Lv 30"
+        },
+        {
+         "id": 102,
+         "how": "Great Marsh Rare Spawn (10% Lv 22-26)",
+         "note": "The pool of rotating pokemon is now - Golduck, Roselia, Staravia, Skorupi, Croagunk, Carnivine, Paras, Exeggcute, Kangaskhan, Yanma, Shroomish, Gulpin, Drapion and Toxicroak"
+        },
+        {
+         "id": 103,
+         "how": "Evolve Exeggcute with a Leaf Stone"
+        },
+        {
+         "id": 104,
+         "how": "Grand Underground - Dazzling Cave, Riverbank Cave, Rocky Cave, Big Bluff Cavern, Stargleam Cavern, Still-Water Cavern (Lv 50-55)"
+        },
+        {
+         "id": 105,
+         "how": "Evolve Cubone at Lv 28"
+        },
+        {
+         "id": 106,
+         "how": "Evolve Tyrogue at Lv 20 with Attack higher than Defense"
+        },
+        {
+         "id": 107,
+         "how": "Evolve Tyrogue at Lv 20 with Defense higher than Attack"
+        },
+        {
+         "id": 109,
+         "how": "Breed Weezing"
+        },
+        {
+         "id": 110,
+         "how": "Grand Underground - Swampy Cave, Bogsunk Cavern (Lv 50-55)"
+        },
+        {
+         "id": 114,
+         "how": "Breed Tangrowth\nGrand Underground - Swampy Cave, Bogsunk Cavern (Lv 50-55)"
+        },
+        {
+         "id": 115,
+         "how": "Great Marsh Rare Spawn (10% Lv 22-26)",
+         "note": "The pool of rotating pokemon is now - Golduck, Roselia, Staravia, Skorupi, Croagunk, Carnivine, Paras, Exeggcute, Kangaskhan, Yanma, Shroomish, Gulpin, Drapion and Toxicroak"
+        },
+        {
+         "id": 116,
+         "how": "Grand Underground - Fountainspring Cave, Riverbank Cave, Still-Water Cavern (Lv 50-55)"
+        },
+        {
+         "id": 117,
+         "how": "Evolve Horsea at Lv 32"
+        },
+        {
+         "id": 120,
+         "how": "Grand Underground - Fountainspring Cave, Icy Cave, Riverbank Cave, Glacial Cavern, Still-Water Cavern (Lv 50-55)"
+        },
+        {
+         "id": 121,
+         "how": "Evolve Staryu with a Water Stone"
+        },
+        {
+         "id": 128,
+         "how": "Poke Radar - Route 209 (2% Lv 16)\nPoke Radar - Route 210 (2% Lv 20)\nGrand Underground - Fountainspring Cave, Grassland Cave, Icy Cave, Riverbank Cave, Rocky Cave, Spacious Cave, Whiteout Cave, Big Bluff Cavern, Glacial Cavern, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 132,
+         "how": "Poke Radar - Route 218 (22% Lv 29-30)\nGrand Underground - Dazzling Cave, Stargleam Cavern (Lv 50-55)"
+        },
+        {
+         "id": 133,
+         "how": "Gift - Hearthome City (Lv 5)\nTrophy Garden - Daily Backlot Pokemon (5% Lv 16-18)",
+         "note": "- Gift from Bebe after getting the National Dex\n- Backlot pokemon is a pokemon that is only available in the garden after talking to Mr Backlot in the Mansion\nThe pokemon are in a set order"
+        },
+        {
+         "id": 134,
+         "how": "Evolve Eevee with a Water Stone"
+        },
+        {
+         "id": 135,
+         "how": "Evolve Eevee with a Thunder Stone"
+        },
+        {
+         "id": 136,
+         "how": "Evolve Eevee with a Fire Stone"
+        },
+        {
+         "id": 137,
+         "how": "Trophy Garden - Daily Backlot Pokemon (5% Lv 16-18)",
+         "note": "Backlot pokemon is a pokemon that is only available in the garden after talking to Mr Backlot in the Mansion\nThe pokemon are in a set order"
+        },
+        {
+         "id": 147,
+         "how": "Grand Underground - Fountainspring Cave (Lv 50-55)"
+        },
+        {
+         "id": 148,
+         "how": "Evolve Dratini at Lv 30"
+        },
+        {
+         "id": 149,
+         "how": "Evolve Dragonair at Lv 55"
+        },
+        {
+         "id": 152,
+         "how": "Grand Underground - Grassland Cave, Riverbank Cave, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 153,
+         "how": "Evolve Chikorita at Lv 16"
+        },
+        {
+         "id": 154,
+         "how": "Evolve Bayleef at Lv 32"
+        },
+        {
+         "id": 155,
+         "how": "Grand Underground - Sandsear Cave, Volcanic Cave (Lv 50-55)"
+        },
+        {
+         "id": 156,
+         "how": "Evolve Cyndaquil at Lv 14"
+        },
+        {
+         "id": 157,
+         "how": "Evolve Quilava at Lv 36"
+        },
+        {
+         "id": 158,
+         "how": "Grand Underground - Fountainspring Cave, Riverbank Cave, Still-Water Cavern (Lv 50-55)"
+        },
+        {
+         "id": 159,
+         "how": "Evolve Totodile at Lv 18"
+        },
+        {
+         "id": 160,
+         "how": "Evolve Croconaw at Lv 30"
+        },
+        {
+         "id": 161,
+         "how": "Breed Furret\nPoke Radar - Route 202 (22% Lv 2-4)\nGrand Underground - Rocky Cave, Spacious Cave, Volcanic Cave, Whiteout Cave, Big Bluff Cavern (Lv 50-55)"
+        },
+        {
+         "id": 162,
+         "how": "Evolve Sentret at Lv 15\nGrand Underground - Rocky Cave, Spacious Cave, Volcanic Cave, Whiteout Cave, Big Bluff Cavern (Lv 50-55)"
+        },
+        {
+         "id": 165,
+         "how": "Breed Ledian"
+        },
+        {
+         "id": 166,
+         "how": "Grand Underground - Fountainspring Cave, Grassland Cave, Riverbank Cave, Swampy Cave, Bogsunk Cavern, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 167,
+         "how": "Breed Ariados"
+        },
+        {
+         "id": 168,
+         "how": "Grand Underground - Grassland Cave, Swampy Cave, Bogsunk Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 170,
+         "how": "Breed Lanturn\nGrand Underground - Fountainspring Cave, Icy Cave, Glacial Cavern (Lv 50-55)"
+        },
+        {
+         "id": 171,
+         "how": "Evolve Chinchou at Lv 27\nGrand Underground - Fountainspring Cave, Icy Cave, Glacial Cavern (Lv 50-55)"
+        },
+        {
+         "id": 174,
+         "how": "Breed Jigglypuff/Wigglytuff\nTrophy Garden - Daily Backlot Pokemon (5% Lv 16-18)",
+         "note": "Backlot pokemon is a pokemon that is only available in the garden after talking to Mr Backlot in the Mansion\nThe pokemon are in a set order"
+        },
+        {
+         "id": 177,
+         "how": "Grand Underground - Dazzling Cave, Spacious Cave, Stargleam Cavern (Lv 50-55)"
+        },
+        {
+         "id": 178,
+         "how": "Evolve Natu at Lv 25"
+        },
+        {
+         "id": 179,
+         "how": "Breed Flaaffy/Ampharos\nPoke Radar - Valley Windworks (22% Lv 7-9)\nGrand Underground - Grassland Cave, Whiteout Cave, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 180,
+         "how": "Evolve Mareep at Lv 15\nPoke Radar - Route 222 (22% Lv 41-42)\nGrand Underground - Grassland Cave, Whiteout Cave, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 181,
+         "how": "Evolve Flaaffy at Lv 30"
+        },
+        {
+         "id": 182,
+         "how": "Evolve Gloom with a Sun Stone"
+        },
+        {
+         "id": 187,
+         "how": "Breed Skiploom/Jumpluff\nPoke Radar - Route 205 South (22% Lv 9-10)\nPoke Radar - Fuego Ironworks (20% Lv 29)\nGrand Underground - Grassland Cave, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 188,
+         "how": "Evolve Hoppip at Lv 18\nPoke Radar - Fuego Ironworks (2% Lv 30)\nGrand Underground - Grassland Cave, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 189,
+         "how": "Evolve Skiploom at Lv 27"
+        },
+        {
+         "id": 191,
+         "how": "Poke Radar - Route 204 North (22% Lv 6-8)\nGrand Underground - Grassland Cave, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 192,
+         "how": "Evolve Sunkern with a Sun Stone"
+        },
+        {
+         "id": 193,
+         "how": "Great Marsh Rare Spawn (10% Lv 22-26)",
+         "note": "The pool of rotating pokemon is now - Golduck, Roselia, Staravia, Skorupi, Croagunk, Carnivine, Paras, Exeggcute, Kangaskhan, Yanma, Shroomish, Gulpin, Drapion and Toxicroak"
+        },
+        {
+         "id": 196,
+         "how": "Evolve Eevee with high happiness/friendship (160+) during the day",
+         "note": "Remove any Fairy type moves before evolving!"
+        },
+        {
+         "id": 197,
+         "how": "Evolve Eevee with high happiness/friendship (160+) during the night",
+         "note": "Remove any Fairy type moves before evolving!"
+        },
+        {
+         "id": 202,
+         "how": "Poke Radar - Lake Verity (22% Lv 3-4)\nPoke Radar - Lake Acuity (22% Lv 34-36)\nPoke Radar - Lake Valor (22% Lv 35-36)\nGrand Underground - Dazzling Cave, Stargleam Cavern (Lv 50-55)"
+        },
+        {
+         "id": 204,
+         "how": "Grand Underground - Grassland Cave, Swampy Cave, Bogsunk Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 205,
+         "how": "Evolve Pineco at Lv 31"
+        },
+        {
+         "id": 209,
+         "how": "Grand Underground - Dazzling Cave, Stargleam Cavern (Lv 50-55)"
+        },
+        {
+         "id": 210,
+         "how": "Evolve Snubbull at Lv 23"
+        },
+        {
+         "id": 213,
+         "how": "Grand Underground - Grassland Cave, Riverbank Cave, Rocky Cave, Big Bluff Cavern, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 211,
+         "how": "Grand Underground - Fountainspring Cave, Riverbank Cave, Swampy Cave, Bogsunk Cavern, Still-Water Cavern (Lv 50-55)"
+        },
+        {
+         "id": 218,
+         "how": "Breed Magcargo\nGrand Underground - Sandsear Cave, Volcanic Cave (Lv 50-55)"
+        },
+        {
+         "id": 219,
+         "how": "Evolve Slugma at Lv 38\nGrand Underground - Volcanic Cave (Lv 50-55)"
+        },
+        {
+         "id": 222,
+         "how": "Grand Underground - Fountainspring Cave, Riverbank Cave, Still-Water Cavern (Lv 50-55)"
+        },
+        {
+         "id": 225,
+         "how": "Grand Underground - Icy Cave, Whiteout Cave, Glacial Cavern (Lv 50-55)"
+        },
+        {
+         "id": 231,
+         "how": "Grand Underground - Rocky Cave, Big Bluff Cavern (Lv 50-55)"
+        },
+        {
+         "id": 232,
+         "how": "Evolve Phanpy at Lv 25"
+        },
+        {
+         "id": 234,
+         "how": "Poke Radar - Route 207 (22% Lv 6-7)"
+        },
+        {
+         "id": 235,
+         "how": "Poke Radar - Route 212 North (22% Lv 16-18)"
+        },
+        {
+         "id": 236,
+         "how": "Poke Radar - Route 211 West (22% Lv 12-14)\nPoke Radar - Route 208 (22% Lv 17-18)\nGrand Underground - Grassland Cave, Riverbank Cave, Spacious Cave, Whiteout Cave, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 237,
+         "how": "Evolve Tyrogue at Lv 20 with equal Attack and Defense"
+        },
+        {
+         "id": 241,
+         "how": "Poke Radar - Route 209 (20% Lv 17)\nPoke Radar - Route 210 (20% Lv 19)\nGrand Underground - Grassland Cave, Spacious Cave, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 252,
+         "how": "Grand Underground - Grassland Cave, Riverbank Cave, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 253,
+         "how": "Evolve Treecko at Lv 16"
+        },
+        {
+         "id": 254,
+         "how": "Evolve Grovyle at Lv 36"
+        },
+        {
+         "id": 255,
+         "how": "Grand Underground - Sandsear Cave, Volcanic Cave (Lv 50-55)"
+        },
+        {
+         "id": 256,
+         "how": "Evolve Torchic at Lv 16"
+        },
+        {
+         "id": 257,
+         "how": "Evolve Combusken at Lv 36"
+        },
+        {
+         "id": 258,
+         "how": "Grand Underground - Fountainspring Cave, Riverbank Cave, Still-Water Cavern (Lv 50-55)"
+        },
+        {
+         "id": 259,
+         "how": "Evolve Mudkip at Lv 16"
+        },
+        {
+         "id": 260,
+         "how": "Evolve Marshtomp at Lv 36"
+        },
+        {
+         "id": 261,
+         "how": "Breed Mightyena\nGrand Underground - Dazzling Cave, Icy Cave, Spacious Cave, Glacial Cavern, Stargleam Cavern (Lv 50-55)"
+        },
+        {
+         "id": 262,
+         "how": "Grand Underground - Dazzling Cave, Spacious Cave, Glacial Cavern, Stargleam Cavern (Lv 50-55)"
+        },
+        {
+         "id": 263,
+         "how": "Grand Underground - Rocky Cave, Spacious Cave, Big Bluff Cavern (Lv 50-55)"
+        },
+        {
+         "id": 264,
+         "how": "Evolve Zigzagoon at Lv 20"
+        },
+        {
+         "id": 270,
+         "how": "Breed Lombre/Ludicolo\nGrand Underground - Fountainspring Cave, Grassland Cave, Riverbank Cave, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 271,
+         "how": "Evolve Lotad at Lv 14\nGrand Underground - Fountainspring Cave, Grassland Cave, Riverbank Cave, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 272,
+         "how": "Evolve Lombre with a Water Stone"
+        },
+        {
+         "id": 276,
+         "how": "Breed Swellow"
+        },
+        {
+         "id": 277,
+         "how": "Poke Radar - Route 213 (22% Lv 20-22)"
+        },
+        {
+         "id": 283,
+         "how": "Grand Underground - Fountainspring Cave, Riverbank Cave, Still-Water Cavern (Lv 50-55)"
+        },
+        {
+         "id": 284,
+         "how": "Evolve Surskit at Lv 22"
+        },
+        {
+         "id": 285,
+         "how": "Great Marsh Rare Spawn (10% Lv 22-26)",
+         "note": "The pool of rotating pokemon is now - Golduck, Roselia, Staravia, Skorupi, Croagunk, Carnivine, Paras, Exeggcute, Kangaskhan, Yanma, Shroomish, Gulpin, Drapion and Toxicroak"
+        },
+        {
+         "id": 286,
+         "how": "Evolve Shroomish at Lv 23"
+        },
+        {
+         "id": 290,
+         "how": "Poke Radar - Eterna Forest (22% Lv 10-12)\nGrand Underground - Grassland Cave, Riverbank Cave, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 291,
+         "how": "Evolve Nincada at Lv 20"
+        },
+        {
+         "id": 292,
+         "how": "Evolve Nincada at Lv 20 with a spare slot in the party and a pokeball in the bag"
+        },
+        {
+         "id": 293,
+         "how": "Breed Loudred/Exploud"
+        },
+        {
+         "id": 294,
+         "how": "Poke Radar - Mt Coronet Mountainside (22% Lv 39-40)",
+         "note": "The external area with snow at the top of the mountain"
+        },
+        {
+         "id": 295,
+         "how": "Evolve Loudred at Lv 40"
+        },
+        {
+         "id": 300,
+         "how": "Grand Underground - Spacious Cave (Lv 50-55)"
+        },
+        {
+         "id": 301,
+         "how": "Evolve Skitty with a Moon Stone"
+        },
+        {
+         "id": 302,
+         "how": "Grand Underground - Dazzling Cave, Stargleam Cavern (Lv 50-55)"
+        },
+        {
+         "id": 304,
+         "how": "Breed Lairon/Aggron\nGrand Underground - Icy Cave, Rocky Cave, Whiteout Cave, Big Bluff Cavern, Glacial Cavern (Lv 50-55)"
+        },
+        {
+         "id": 305,
+         "how": "Evolve Aron at Lv 32\nGrand Underground - Rocky Cave, Whiteout Cave, Big Bluff Cavern, Glacial Cavern (Lv 50-55)"
+        },
+        {
+         "id": 306,
+         "how": "Evolve Lairon at Lv 42"
+        },
+        {
+         "id": 311,
+         "how": "Trophy Garden - Daily Backlot Pokemon (5% Lv 16-18)",
+         "note": "Backlot pokemon is a pokemon that is only available in the garden after talking to Mr Backlot in the Mansion\nThe pokemon are in a set order"
+        },
+        {
+         "id": 312,
+         "how": "Trophy Garden - Daily Backlot Pokemon (5% Lv 16-18)",
+         "note": "Backlot pokemon is a pokemon that is only available in the garden after talking to Mr Backlot in the Mansion\nThe pokemon are in a set order"
+        },
+        {
+         "id": 313,
+         "how": "Breed Illumise\nGrand Underground - Dazzling Cave, Grassland Cave, Stargleam Cavern, Sunlit Cavern (Lv 50-55)",
+         "note": "50% chance of egg hatching as either Volbeat or Illumise"
+        },
+        {
+         "id": 314,
+         "how": "Breed Volbeat\nGrand Underground - Dazzling Cave, Grassland Cave, Stargleam Cavern, Sunlit Cavern (Lv 50-55)",
+         "note": "50% chance of egg hatching as either Volbeat or Illumise"
+        },
+        {
+         "id": 316,
+         "how": "Great Marsh Rare Spawn (10% Lv 22-26)",
+         "note": "The pool of rotating pokemon is now - Golduck, Roselia, Staravia, Skorupi, Croagunk, Carnivine, Paras, Exeggcute, Kangaskhan, Yanma, Shroomish, Gulpin, Drapion and Toxicroak"
+        },
+        {
+         "id": 317,
+         "how": "Evolve Gulpin at Lv 26"
+        },
+        {
+         "id": 318,
+         "how": "Grand Underground - Fountainspring Cave, Riverbank Cave, Still-Water Cavern (Lv 50-55)"
+        },
+        {
+         "id": 319,
+         "how": "Evolve Carvanha at Lv 30"
+        },
+        {
+         "id": 322,
+         "how": "Breed Camerupt\nGrand Underground - Rocky Cave, Sandsear Cave, Volcanic Cave, Big Bluff Cavern (Lv 50-55)"
+        },
+        {
+         "id": 323,
+         "how": "Evolve Numel at Lv 33\nGrand Underground - Rocky Cave, Sandsear Cave, Volcanic Cave, Big Bluff Cavern (Lv 50-55)"
+        },
+        {
+         "id": 324,
+         "how": "Grand Underground - Sandsear Cave, Volcanic Cave (Lv 50-55)"
+        },
+        {
+         "id": 328,
+         "how": "Breed Vibrava/Flygon\nGrand Underground - Rocky Cave, Sandsear Cave, Big Bluff Cavern (Lv 50-55)"
+        },
+        {
+         "id": 329,
+         "how": "Evolve Trapinch at Lv 35\nGrand Underground - Grassland Cave, Rocky Cave, Big Bluff Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 330,
+         "how": "Evolve Vibrava at Lv 45"
+        },
+        {
+         "id": 331,
+         "how": "Breed Cacturne\nGrand Underground - Grassland Cave, Rocky Cave, Swampy Cave, Big Bluff Cavern, Bogsunk Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 332,
+         "how": "Evolve Cacnea at Lv 32\nGrand Underground - Grassland Cave, Rocky Cave, Swampy Cave, Big Bluff Cavern, Bogsunk Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 336,
+         "how": "Grand Underground - Dazzling Cave, Grassland Cave, Swampy Cave, Bogsunk Cavern, Stargleam Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 337,
+         "how": "Grand Underground - Dazzling Cave, Riverbank Cave, Stargleam Cavern, Still-Water Cavern (Lv 50-55)"
+        },
+        {
+         "id": 341,
+         "how": "Breed Crawdaunt\nGrand Underground - Fountainspring Cave, Riverbank Cave, Spacious Cave, Still-Water Cavern (Lv 50-55)"
+        },
+        {
+         "id": 342,
+         "how": "Evolve Crawdaunt at Lv 30\nGrand Underground - Fountainspring Cave, Riverbank Cave, Spacious Cave, Still-Water Cavern (Lv 50-55)"
+        },
+        {
+         "id": 343,
+         "how": "Poke Radar - Route 206 (22% Lv 14-16)\nGrand Underground - Dazzling Cave, Big Bluff Cavern, Stargleam Cavern (Lv 50-55)"
+        },
+        {
+         "id": 344,
+         "how": "Evolve Baltoy at Lv 36"
+        },
+        {
+         "id": 351,
+         "how": "Trophy Garden - Daily Backlot Pokemon (5% Lv 16-18)",
+         "note": "Backlot pokemon is a pokemon that is only available in the garden after talking to Mr Backlot in the Mansion\nThe pokemon are in a set order"
+        },
+        {
+         "id": 353,
+         "how": "Breed Banette"
+        },
+        {
+         "id": 354,
+         "how": "Grand Underground - Dazzling Cave, Stargleam Cavern (Lv 50-55)"
+        },
+        {
+         "id": 357,
+         "how": "Grand Underground - Grassland Cave, Swampy Cave, Bogsunk Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 363,
+         "how": "Breed Sealeo/Walrein\nGrand Underground - Icy Cave, Whiteout Cave, Glacial Cavern (Lv 50-55)"
+        },
+        {
+         "id": 364,
+         "how": "Evolve Spheal at Lv 32\nGrand Underground - Icy Cave, Whiteout Cave, Glacial Cavern (Lv 50-55)"
+        },
+        {
+         "id": 365,
+         "how": "Evolve Sealeo at Lv 44\nGrand Underground - Icy Cave, Whiteout Cave, Glacial Cavern (Lv 50-55)"
+        },
+        {
+         "id": 366,
+         "how": "Grand Underground - Fountainspring Cave, Still-Water Cavern (Lv 50-55)"
+        },
+        {
+         "id": 371,
+         "how": "Breed Shelgon/Salamence\nGrand Underground - Dazzling Cave, Spacious Cave, Stargleam Cavern (Lv 50-55)"
+        },
+        {
+         "id": 372,
+         "how": "Evolve Bagon at Lv 30\nGrand Underground - Dazzling Cave, Spacious Cave, Stargleam Cavern (Lv 50-55)"
+        },
+        {
+         "id": 373,
+         "how": "Evolve Shelgon at Lv 50"
+        },
+        {
+         "id": 374,
+         "how": "Grand Underground - Icy Cave, Rocky Cave, Big Bluff Cavern, Glacial Cavern (Lv 50-55)"
+        },
+        {
+         "id": 375,
+         "how": "Evolve Beldum at Lv 20"
+        },
+        {
+         "id": 376,
+         "how": "Evolve Metang at Lv 45"
+        },
+        {
+         "id": 461,
+         "how": "Evolve Sneasel by level up at night whilst holding a Razor Claw",
+         "note": "Evolution obtained in Victory Road 1F"
+        },
+        {
+         "id": 465,
+         "how": "Evolve Tangela by level up whilst knowing Ancient Power\nGrand Underground - Swampy Cave, Bogsunk Cavern (Lv 50-55)",
+         "note": "Learns the move at Lv 24"
+        },
+        {
+         "id": 469,
+         "how": "Evolve Yanma by level up whilst knowing Ancient Power",
+         "note": "Learns the move at Lv 33"
+        },
+        {
+         "id": 470,
+         "how": "Evolve Eevee by level up in Eterna Forest\nEvolve Eevee with a Leaf Stone"
+        },
+        {
+         "id": 471,
+         "how": "Evolve Eevee by level up on Route 217"
+        },
+        {
+         "id": 479,
+         "how": "Old Chateau (Static Encounter Lv 20)",
+         "note": "Interact with the TV on 2F at night"
+        }
+       ]
+      },
+      {
+       "kind": "choice",
+       "label": "Remaining two starter lines",
+       "species": [
+        {
+         "id": 387,
+         "how": "Grand Underground - Grassland Cave, Riverbank Cave, Still-Water Cavern, Sunlit Cavern (Lv 50-55)"
+        },
+        {
+         "id": 388,
+         "how": "Evolve Turtwig at Lv 18"
+        },
+        {
+         "id": 389,
+         "how": "Evolve Grotle at Lv 32"
+        },
+        {
+         "id": 390,
+         "how": "Grand Underground - Sandsear Cave, Volcanic Cave (Lv 50-55)"
+        },
+        {
+         "id": 391,
+         "how": "Evolve Chimchar at Lv 14"
+        },
+        {
+         "id": 392,
+         "how": "Evolve Monferno at Lv 36"
+        },
+        {
+         "id": 393,
+         "how": "Grand Underground - Fountainspring Cave, Riverbank Cave, Still-Water Cavern (Lv 50-55)"
+        },
+        {
+         "id": 394,
+         "how": "Evolve Piplup at Lv 16"
+        },
+        {
+         "id": 395,
+         "how": "Evolve Prinplup at Lv 36"
+        }
+       ],
+       "options": [
+        [
+         387,
+         388,
+         389
+        ],
+        [
+         390,
+         391,
+         392
+        ],
+        [
+         393,
+         394,
+         395
+        ]
+       ],
+       "pick": 2,
+       "need": 3
+      }
+     ],
+     "notes": [
+      "Almost all pokemon in this section rely on having the National Pokedex unlocked and any previous optional pokemon are now required! Once you have seen all 150 pokemon in the Sinnoh Dex you can get this from Prof Rowan. Don't forget to visit Cynthia's grandmother in Celestic Town for the remaining box legendary. All other pokemon can be seen in trainer battles. Refer to this link if you haven't seen a particular pokemon yet"
+     ]
+    },
+    {
+     "title": "Post Game",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 16,
+         "how": "Swarm - Route 229 (40% Lv 51)"
+        },
+        {
+         "id": 17,
+         "how": "Evolve Pidgey at Lv 18"
+        },
+        {
+         "id": 18,
+         "how": "Evolve Pidgeotto at Lv 36"
+        },
+        {
+         "id": 21,
+         "how": "Breed Fearow\nRoute 225 (5% Lv 20-22 Any Time)\nRoute 226 (5% Lv 20-22 Any Time)"
+        },
+        {
+         "id": 22,
+         "how": "Evolve Spearow at Lv 20\nRoute 225 (40% Lv 50-51 Morning/Day)\nRoute 225 (20% Lv 51 Night)\nRoute 226 (40% Lv 51-52 Morning/Day)\nRoute 226 (20% Lv 52 Night)\nRoute 227 (20% Lv 54-55 Morning/Day)\nRoute 227 (10% Lv 55 Night)\nStark Mountain Exterior (20% Lv 54-55 Morning/Day)\nStark Mountain Exterior (10% Lv 55 Night)"
+        },
+        {
+         "id": 50,
+         "how": "Breed Dugtrio\nRoute 228 (5% Lv 23-25 Any Time)"
+        },
+        {
+         "id": 51,
+         "how": "Evolve Diglett at Lv 26\nRoute 228 (30% Lv 52-54 Any Time)"
+        },
+        {
+         "id": 131,
+         "how": "Surf - Victory Road 1F Back Room (10% Lv 40-60)"
+        },
+        {
+         "id": 144,
+         "how": "Ramanas Park (Static Encounter Lv 70)",
+         "note": "After exchanging 3 small Mysterious Shards or 1 large Mysterious Shard (now available from mining in the Grand Underground) and exchanging at the Ramanas Park shop for a Kanto Slate and using it in the Kanto room"
+        },
+        {
+         "id": 145,
+         "how": "Ramanas Park (Static Encounter Lv 70)",
+         "note": "After exchanging 3 small Mysterious Shards or 1 large Mysterious Shard (now available from mining in the Grand Underground) and exchanging at the Ramanas Park shop for a Kanto Slate and using it in the Kanto room"
+        },
+        {
+         "id": 146,
+         "how": "Ramanas Park (Static Encounter Lv 70)",
+         "note": "After exchanging 3 small Mysterious Shards or 1 large Mysterious Shard (now available from mining in the Grand Underground) and exchanging at the Ramanas Park shop for a Kanto Slate and using it in the Kanto room"
+        },
+        {
+         "id": 150,
+         "how": "Ramanas Park (Static Encounter Lv 70)",
+         "note": "After exchanging 3 small Mysterious Shards or 1 large Mysterious Shard (now available from mining in the Grand Underground) and exchanging at the Ramanas Park shop for a Genome Slate and using it in the Genome room. After catching all 3 Kanto birds or Johto beasts"
+        },
+        {
+         "id": 206,
+         "how": "Swarm - Route 208 (40% Lv 16)"
+        },
+        {
+         "id": 227,
+         "how": "Route 227 (5% Lv 56 Any Time)\nStark Mountain Exterior (5% Lv 56 Any Time)"
+        },
+        {
+         "id": 249,
+         "how": "Ramanas Park (Static Encounter Lv 70)",
+         "note": "After exchanging 3 small Mysterious Shards or 1 large Mysterious Shard (now available from mining in the Grand Underground) and exchanging at the Ramanas Park shop for a Squall Slate and using it in the Squall room. After catching all 3 Kanto birds"
+        },
+        {
+         "id": 287,
+         "how": "Swarm - Eterna Forest (40% Lv 10)"
+        },
+        {
+         "id": 288,
+         "how": "Evolve Slakoth at Lv 18"
+        },
+        {
+         "id": 289,
+         "how": "Evolve Vigoroth at Lv 36"
+        },
+        {
+         "id": 296,
+         "how": "Swarm - Route 225 (40% Lv 50-51)"
+        },
+        {
+         "id": 297,
+         "how": "Evolve Makuhita at Lv 24"
+        },
+        {
+         "id": 299,
+         "how": "Swarm - Route 206 (40% Lv 14)"
+        },
+        {
+         "id": 309,
+         "how": "Swarm - Valley Windworks (40% Lv 7)"
+        },
+        {
+         "id": 310,
+         "how": "Evolve Electrike at Lv 26"
+        },
+        {
+         "id": 320,
+         "how": "Breed Wailord\nFish with Super Rod - Route 223, Route 230 (40% Lv 30-40)",
+         "note": "Super Rod obtained in Fight Area"
+        },
+        {
+         "id": 321,
+         "how": "Evolve Wailmer at Lv 40\nFish with Super Rod - Route 223, Route 230 (5% Lv 35-55)",
+         "note": "Super Rod obtained in Fight Area"
+        },
+        {
+         "id": 325,
+         "how": "Swarm - Route 214 (40% Lv 22-23)"
+        },
+        {
+         "id": 326,
+         "how": "Evolve Spoink at Lv 32"
+        },
+        {
+         "id": 327,
+         "how": "Swarm - Route 227 (40% Lv 55)"
+        },
+        {
+         "id": 360,
+         "how": "Breed Wobbuffet whilst holding a Lax Incense",
+         "note": "Incense is found on Route 225"
+        },
+        {
+         "id": 369,
+         "how": "Fish with Super Rod - Route 226 (15% Lv 40-50)",
+         "note": "Super Rod obtained in Fight Area"
+        },
+        {
+         "id": 370,
+         "how": "Fish with Super Rod - Pokemon League, Route 224 (15% Lv 20-30)",
+         "note": "Super Rod obtained in Fight Area"
+        },
+        {
+         "id": 377,
+         "how": "Ramanas Park (Static Encounter Lv 70)",
+         "note": "After exchanging 3 small Mysterious Shards or 1 large Mysterious Shard (now available from mining in the Grand Underground) and exchanging at the Ramanas Park shop for a Discovery Slate and using it in the Discovery room. All three Regis must be caught before any other legendaries are unlocked"
+        },
+        {
+         "id": 378,
+         "how": "Ramanas Park (Static Encounter Lv 70)",
+         "note": "After exchanging 3 small Mysterious Shards or 1 large Mysterious Shard (now available from mining in the Grand Underground) and exchanging at the Ramanas Park shop for a Discovery Slate and using it in the Discovery room. All three Regis must be caught before any other legendaries are unlocked"
+        },
+        {
+         "id": 379,
+         "how": "Ramanas Park (Static Encounter Lv 70)",
+         "note": "After exchanging 3 small Mysterious Shards or 1 large Mysterious Shard (now available from mining in the Grand Underground) and exchanging at the Ramanas Park shop for a Discovery Slate and using it in the Discovery room. All three Regis must be caught before any other legendaries are unlocked"
+        },
+        {
+         "id": 380,
+         "how": "Ramanas Park (Static Encounter Lv 70)",
+         "note": "After exchanging 3 small Mysterious Shards or 1 large Mysterious Shard (now available from mining in the Grand Underground) and exchanging at the Ramanas Park shop for a Soul Slate and using it in the Soul room"
+        },
+        {
+         "id": 381,
+         "how": "Ramanas Park (Static Encounter Lv 70)",
+         "note": "After exchanging 3 small Mysterious Shards or 1 large Mysterious Shard (now available from mining in the Grand Underground) and exchanging at the Ramanas Park shop for a Soul Slate and using it in the Soul room"
+        },
+        {
+         "id": 382,
+         "how": "Ramanas Park (Static Encounter Lv 70)",
+         "note": "After exchanging 3 small Mysterious Shards or 1 large Mysterious Shard (now available from mining in the Grand Underground) and exchanging at the Ramanas Park shop for an Oceanic Slate Slate and using it in the Oceanic room. After catching all 3 Kanto birds or Johto beasts"
+        },
+        {
+         "id": 383,
+         "how": "Ramanas Park (Static Encounter Lv 70)",
+         "note": "After exchanging 3 small Mysterious Shards or 1 large Mysterious Shard (now available from mining in the Grand Underground) and exchanging at the Ramanas Park shop for a Tectonic Slate and using it in the Tectonic room. After catching all 3 Kanto birds or Johto beasts"
+        },
+        {
+         "id": 384,
+         "how": "Ramanas Park (Static Encounter Lv 70)",
+         "note": "After exchanging 3 small Mysterious Shards or 1 large Mysterious Shard (now available from mining in the Grand Underground) and exchanging at the Ramanas Park shop for a Stratospheric Slate and using it in the Stratospheric room. After catching all 3 Kanto birds or Johto beasts"
+        },
+        {
+         "id": 476,
+         "how": "Evolve Nosepass by level up in Mt Coronet"
+        },
+        {
+         "id": 485,
+         "how": "Stark Mountain (Static Encounter Lv 70)",
+         "note": "After reaching the Magma Stone in Stark Mountain then speaking to Buck's grandfather in the Survival Area"
+        },
+        {
+         "id": 486,
+         "how": "Snowpoint Temple B5F (Static Encounter Lv 70)",
+         "note": "Requires Regirock, Regice and Registeel in the party"
+        },
+        {
+         "id": 487,
+         "how": "Turnback Cave (Static Encounter Lv 70)",
+         "note": "Accessed via Sendoff Spring off of Route 214"
+        },
+        {
+         "id": 488,
+         "how": "Roaming Encounter (Lv 50)",
+         "note": "After awakening Cresselia on Fullmoon Island accessed from Canalave City"
+        }
+       ]
+      }
+     ],
+     "notes": [
+      "End of the challenge - Total 433 Pokemon Caught"
+     ]
+    }
+   ]
+  }
+ ]
+}

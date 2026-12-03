@@ -129,9 +129,9 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ### Professor Oak Challenge guides by Mewlax
 
-- **What:** the sections of the Professor Oak Challenge (`data/games/<pack>/oak.json`): which badge order opens the most, where each section ends, and the challenge's rules (no trades with other games, in-game trades allowed). The species lists are computed from this project's own encounter and evolution data and checked against the guides.
-- **Source:** Mewlax's guides for the main series games and ROM hacks, listed in the [Professor Oak Challenge Guides](https://www.reddit.com/r/ProfessorOak/comments/bj6yeh/professor_oak_challenge_guides/) post on r/ProfessorOak.
-- **License:** none stated. Used with Mewlax's permission (December 2026), on the condition that Mewlax is credited; the app's Oak Challenge page links the guides as well.
+- **What:** the Professor Oak Challenge lists in `data/games/<pack>/oak.json`, one per edition of the 27 official games Mewlax covers: the sections before each badge, the species of each section, the choice and optional groups, and the "how to obtain" text and notes of each entry (shown in English, as written). They are imported as they are from Mewlax's spreadsheets by `scripts/import-oak-sheets.py`, which checks its counts against each sheet's own section totals. HeartGold and SoulSilver use the lists without the Pokéwalker; Sword and Shield the lists with the Expansion Pass.
+- **Source:** Mewlax's guides and spreadsheets for the main series games, listed in the [Professor Oak Challenge Guides](https://www.reddit.com/r/ProfessorOak/comments/bj6yeh/professor_oak_challenge_guides/) post on r/ProfessorOak. ROM hacks have no list here.
+- **License:** none stated. Used with Mewlax's permission (December 2026), on the condition that Mewlax is credited; every Oak Challenge run names Mewlax with a link to that post, and links the game's guide.
 
 ### Pokémon Infinite Fusion (infinitefusion/infinitefusion-e18)
 

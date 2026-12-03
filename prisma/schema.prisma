@@ -98,6 +98,7 @@ model Run {
   customRoutes     CustomRoute[]
   routeEntries     RouteEntry[]
   trainerChecks    TrainerCheck[]
+  oakChecks        OakCheck[]
   members          RunMember[]
   syncSources      SyncSource[]
   syncProposals    SyncProposal[]
@@ -326,6 +327,21 @@ model TrainerCheck {
   run        Run      @relation(fields: [runId], references: [id], onDelete: Cascade)
 
   @@unique([runId, routeId, trainerKey])
+}
+
+// A species a player ticked on the Professor Oak Challenge list (a run with
+// settings.oakEdition; src/lib/oakChallenge.ts). One row per player and
+// species, whatever section lists it; catches the run records count on their
+// own and need no row. Travels in backups (v10).
+model OakCheck {
+  id        Int      @id @default(autoincrement())
+  runId     Int
+  player    Player
+  pokemonId Int
+  checkedAt DateTime @default(now())
+  run       Run      @relation(fields: [runId], references: [id], onDelete: Cascade)
+
+  @@unique([runId, player, pokemonId])
 }
 
 // --- Accounts (optional, src/lib/auth.ts) ----------------------------------

@@ -1,0 +1,2510 @@
+{
+ "source": "Mewlax's Professor Oak Challenge lists",
+ "credit": "https://www.reddit.com/r/ProfessorOak/comments/bj6yeh/professor_oak_challenge_guides/",
+ "editions": [
+  {
+   "key": "ultra-moon",
+   "name": "Ultra Moon",
+   "guide": "https://docs.google.com/document/d/1yOrRqkXRwcGAbw7ijBWf0-TnoitcNT0X5ffYzvL1DdY",
+   "sheet": "https://docs.google.com/spreadsheets/d/1YlMHKeFcf4iC-XIDvEQTginjwK3IW5zuisaM6zPD25s",
+   "sections": [
+    {
+     "title": "Pre Ilima's Trial/Normalium Z",
+     "groups": [
+      {
+       "kind": "choice",
+       "label": "Pick One Alola Starter",
+       "species": [
+        {
+         "id": 722,
+         "how": "Route 1 - Starter (Lv 5)"
+        },
+        {
+         "id": 723,
+         "how": "Evolve Rowlet at Lv 17"
+        },
+        {
+         "id": 724,
+         "how": "Evolve Dartrix at Lv 34"
+        },
+        {
+         "id": 725,
+         "how": "Route 1 - Starter (Lv 5)"
+        },
+        {
+         "id": 726,
+         "how": "Evolve Litten at Lv 17"
+        },
+        {
+         "id": 727,
+         "how": "Evolve Torracat at Lv 34"
+        },
+        {
+         "id": 728,
+         "how": "Route 1 - Starter (Lv 5)"
+        },
+        {
+         "id": 729,
+         "how": "Evolve Popplio at Lv 17"
+        },
+        {
+         "id": 730,
+         "how": "Evolve Brionne at Lv 34"
+        }
+       ],
+       "options": [
+        [
+         722,
+         723,
+         724
+        ],
+        [
+         725,
+         726,
+         727
+        ],
+        [
+         728,
+         729,
+         730
+        ]
+       ],
+       "pick": 1
+      },
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 731,
+         "how": "Route 1 - Eastern patches (20% Lv 2-3)\nRoute 1 - North eastern patch (20% Lv 2-4)"
+        },
+        {
+         "id": 732,
+         "how": "Evolve Pikipek at Lv 14"
+        },
+        {
+         "id": 733,
+         "how": "Evolve Trumbeak at Lv 28"
+        },
+        {
+         "id": 734,
+         "how": "Route 1 - Eastern patches (20% Lv 2-3 Day)\nRoute 1 - North eastern patch (20% Lv 2-4 Day)\nRoute 1 - Central Path/Near Iki Town - (35% Lv 2-3 Day)\nRoute 2 - Southern patches (10% Lv 6-9 Day)\nRoute 2 - Patches before Pokemon Center (10% Lv 7-10 Day)\nRoute 2 - Northern patch (20% Lv 7-10) Day"
+        },
+        {
+         "id": 735,
+         "how": "Evolve Yungoos at Lv 20 during the day"
+        },
+        {
+         "id": 19,
+         "how": "Route 1 - Eastern patches (20% Lv 2-3 Night)\nRoute 1 - North eastern patch (20% Lv 2-4 Night)\nRoute 1 - Central Path/Near Iki Town - (35% Lv 2-3 Night)\nRoute 2 - Southern patches (10% Lv 6-9 Night)\nRoute 2 - Patches before Pokemon Center (10% Lv 7-10 Night)\nRoute 2 - Northern patch (20% Lv 7-10 Night)"
+        },
+        {
+         "id": 20,
+         "how": "Evolve Rattata at Lv 20 during the night"
+        },
+        {
+         "id": 10,
+         "how": "Route 1 - Eastern patches (10% Lv 2-3)\nRoute 1 - North eastern patch (10% Lv 2-4)\nRoute 1 - Central Path/Near Iki Town - (35% Lv 2-3)"
+        },
+        {
+         "id": 11,
+         "how": "Evolve Caterpie at Lv 7"
+        },
+        {
+         "id": 12,
+         "how": "Evolve Metapod at Lv 10"
+        },
+        {
+         "id": 165,
+         "how": "Route 1 - Eastern patches (20% Lv 2-3 Day)\nRoute 1 - North eastern patch (20% Lv 2-4 Day)"
+        },
+        {
+         "id": 166,
+         "how": "Evolve Ledyba at Lv 18"
+        },
+        {
+         "id": 167,
+         "how": "Route 1 - Eastern patches (20% Lv 2-3 Night)\nRoute 1 - North eastern patch (20% Lv 2-4 Night)"
+        },
+        {
+         "id": 168,
+         "how": "Evolve Spinarak at Lv 22"
+        },
+        {
+         "id": 427,
+         "how": "Route 1 - Eastern patches (10% Lv 2-3)\nRoute 1 - North eastern patch (10% Lv 2-4)\nRoute 1 - Central Path/Near Iki Town - (30% Lv 2-3)"
+        },
+        {
+         "id": 428,
+         "how": "Evolve Buneary with high happiness/friendship (220+)"
+        },
+        {
+         "id": 686,
+         "how": "Hau'oli Outskirts (30% Lv 4-7)"
+        },
+        {
+         "id": 687,
+         "how": "Evolve Inkay at Lv 30 whilst the 3DS is held upside down"
+        },
+        {
+         "id": 570,
+         "how": "Trainers School (30% Lv 5-8)\nHau'oli City (10% Lv 5-8)"
+        },
+        {
+         "id": 571,
+         "how": "Evolve Zorua at Lv 30"
+        },
+        {
+         "id": 676,
+         "how": "Hau'oli City - Near Marina (15% Lv 6-9)\nHau'oli City - Near City Hall (25% Lv 6-9)\nRoute 2 - Southern patches (10% Lv 6-9)"
+        },
+        {
+         "id": 172,
+         "how": "Route 1 - Eastern patches (5% Lv 2-3)\nRoute 1 - North eastern patch (5% Lv 2-4)"
+        },
+        {
+         "id": 25,
+         "how": "Evolve Pichu with high happiness/friendship (220+)"
+        },
+        {
+         "id": 736,
+         "how": "Route 1 - Eastern patches (15% Lv 2-3)\nRoute 1 - North eastern patch (15% Lv 2-4)"
+        },
+        {
+         "id": 737,
+         "how": "Evolve Grubbin at Lv 20"
+        },
+        {
+         "id": 79,
+         "how": "Hau'oli Outskirts (20% Lv 4-7)"
+        },
+        {
+         "id": 80,
+         "how": "Evolve Slowpoke at Lv 37"
+        },
+        {
+         "id": 278,
+         "how": "Hau'oli Outskirts (50% Lv 4-7)\nHau'oli City - Near Marina (40% Lv 6-9)\nHau'oli City - Near City Hall (5% Lv 6-9)"
+        },
+        {
+         "id": 279,
+         "how": "Evolve Wingull at Lv 25"
+        },
+        {
+         "id": 63,
+         "how": "Hau'oli City - Near Marina (10% Lv 6-9)\nHau'oli City - Near City Hall (20% Lv 6-9)\nRoute 2 - Southern patches (10% Lv 6-9)"
+        },
+        {
+         "id": 64,
+         "how": "Evolve Abra at Lv 16"
+        },
+        {
+         "id": 52,
+         "how": "Trainers School (50% Lv 5-8)\nHau'oli City (10% Lv 6-9)\nRoute 2 - Southern patches (10% Lv 6-9)"
+        },
+        {
+         "id": 53,
+         "how": "Evolve Meowth with high happiness/friendship (220+)"
+        },
+        {
+         "id": 81,
+         "how": "Trainers School (10% Lv 5-8)\nHau'oli City (10% Lv 6-9)"
+        },
+        {
+         "id": 82,
+         "how": "Evolve Magnemite at Lv 30"
+        },
+        {
+         "id": 88,
+         "how": "Trainers School (10% Lv 5-8)\nHau'oli City - Near Marina (5% Lv 6-9)\nHau'oli City - Near City Hall (10% Lv 6-9)"
+        },
+        {
+         "id": 89,
+         "how": "Evolve Grimer at Lv 38"
+        },
+        {
+         "id": 439,
+         "how": "Hau'oli City - Near Marina (10% Lv 6-9)\nHau'oli City - Near City Hall (20% Lv 6-9)"
+        },
+        {
+         "id": 122,
+         "how": "Evolve Mime Jr by Level up whilst knowing Mimic",
+         "note": "Mime Jr learns the move at Lv 15"
+        },
+        {
+         "id": 23,
+         "how": "Route 2 - Southern patches (20% Lv 6-9)\nRoute 2 - Patches before Pokemon Center (20% Lv 7-10)\nRoute 2 Ambush Encounter (50% Lv 7-10)"
+        },
+        {
+         "id": 24,
+         "how": "Evolve Ekans at Lv 22"
+        },
+        {
+         "id": 206,
+         "how": "Route 2 Ambush Encounter (15% Lv 7-11)"
+        },
+        {
+         "id": 58,
+         "how": "Route 2 - Patches before Pokemon Center (10% Lv 7-10)\nRoute 2 - Northern patch (10% Lv 7-10)"
+        },
+        {
+         "id": 96,
+         "how": "Route 2 - Southern patches (10% Lv 6-9 Day)\nRoute 2 - Southern patches (20% Lv 6-9 Night)\nRoute 2 - Patches before Pokemon Center (10% Lv 7-10 Day)\nRoute 2 - Patches before Pokemon Center (20% Lv 7-10 Night)\nRoute 2 Ambush Encounter (5% Lv 7-10 Day)\nRoute 2 Ambush Encounter (30% Lv 7-10 Night)"
+        },
+        {
+         "id": 97,
+         "how": "Evolve Drowzee at Lv 26"
+        },
+        {
+         "id": 296,
+         "how": "Route 2 - Southern patches (20% Lv 6-9 Day)\nRoute 2 - Southern patches (10% Lv 6-9 Night)\nRoute 2 - Patches before Pokemon Center (20% Lv 7-10 Day)\nRoute 2 - Patches before Pokemon Center (10% Lv 7-10 Night)\nRoute 2 Ambush Encounter (30% Lv 7-11 Day)\nRoute 2 Ambush Encounter (5% Lv 7-11 Night)"
+        },
+        {
+         "id": 297,
+         "how": "Evolve Makuhita at Lv 24"
+        },
+        {
+         "id": 235,
+         "how": "Route 2 - Southern patches (10% Lv 6-9)\nRoute 2 - Patches before Pokemon Center (10% Lv 7-10)\nRoute 2 - Northern patch (10% Lv 7-10)"
+        },
+        {
+         "id": 739,
+         "how": "Route 2 - Berry Pile Encounter (100% Lv 7-10)"
+        },
+        {
+         "id": 92,
+         "how": "Hau'oli Cemetery (40% Lv 6-9)"
+        },
+        {
+         "id": 93,
+         "how": "Evolve Gastly at Lv 25"
+        },
+        {
+         "id": 425,
+         "how": "Hau'oli Cemetery (40% Lv 6-9 Day)"
+        },
+        {
+         "id": 426,
+         "how": "Evolve Drifloon at Lv 28"
+        },
+        {
+         "id": 198,
+         "how": "Hau'oli Cemetery (40% Lv 6-9 Night)"
+        },
+        {
+         "id": 41,
+         "how": "Hau'oli Cemetery (20% Lv 6-9)\nSandy Cave (70% Lv 6-9)"
+        },
+        {
+         "id": 42,
+         "how": "Evolve Zubat at Lv 22"
+        },
+        {
+         "id": 169,
+         "how": "Evolve Golbat with high happiness/friendship (220+)"
+        },
+        {
+         "id": 21,
+         "how": "Route 2 - Patches before Pokemon Center (10% Lv 7-10)\nRoute 2 - Northern patch (30% Lv 7-10)",
+         "note": "Catch a spare for a trade"
+        },
+        {
+         "id": 22,
+         "how": "Evolve Spearow at Lv 20"
+        },
+        {
+         "id": 701,
+         "how": "Route 2 - Trade for Spearow (Lv 8)"
+        },
+        {
+         "id": 742,
+         "how": "Route 2 - Patches before Pokemon Center (10% Lv 7-10)\nRoute 2 - Northern patch (30% Lv 7-10)"
+        },
+        {
+         "id": 743,
+         "how": "Evolve Cutiefly at Lv 25"
+        },
+        {
+         "id": 54,
+         "how": "Sandy Cave (30% Lv 6-9)"
+        },
+        {
+         "id": 55,
+         "how": "Evolve Psyduck at Lv 33"
+        }
+       ]
+      },
+      {
+       "kind": "optional",
+       "label": "Optional Pokemon (Not in Alola Dex)",
+       "species": [
+        {
+         "id": 1,
+         "how": "Island Scan - Route 2 (Lv 10)",
+         "note": "Melemele Island Scan on Friday"
+        },
+        {
+         "id": 2,
+         "how": "Evolve Bulbasaur at Lv 16"
+        },
+        {
+         "id": 3,
+         "how": "Evolve Ivysaur at Lv 32"
+        },
+        {
+         "id": 664,
+         "how": "Island Scan - Hau'oli City (Lv 9)",
+         "note": "Melemele Island Scan on Thursday"
+        },
+        {
+         "id": 665,
+         "how": "Evolve Scatterbug at Lv 9"
+        },
+        {
+         "id": 666,
+         "how": "Evolve Spewpa at Lv 12"
+        },
+        {
+         "id": 607,
+         "how": "Island Scan - Hau'oli Cemetery (Lv 10)",
+         "note": "Melemele Island Scan on Saturday"
+        },
+        {
+         "id": 608,
+         "how": "Evolve Litwick at Lv 41"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Hala's Grand Trial/Fightinium Z",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 440,
+         "how": "SOS from Pichu - Eastern patches (10% Lv 2-3)\nSOS from Pichu - North eastern patch (10% Lv 2-4)\nSOS from Mime Jr - Hau-oli City (10% Lv 6-9)\nSOS from Smoochum - Seaward Cave (10% Lv 9-12)"
+        },
+        {
+         "id": 113,
+         "how": "Evolve Happiny by level up whilst holding an Oval Stone during the day",
+         "note": "Wild Happiny has a chance of holding the item"
+        },
+        {
+         "id": 242,
+         "how": "Evolve Chansey with high happiness/friendship (220+)"
+        },
+        {
+         "id": 714,
+         "how": "Verdant Cavern (30% Lv 8-11)"
+        },
+        {
+         "id": 715,
+         "how": "Evolve Noibat at Lv 48"
+        },
+        {
+         "id": 50,
+         "how": "Verdant Cavern (35% Lv 8-11)"
+        },
+        {
+         "id": 51,
+         "how": "Evolve Diglett at Lv 26"
+        },
+        {
+         "id": 629,
+         "how": "Route 3 - Shadow Ambush (30% Lv 10-13)"
+        },
+        {
+         "id": 630,
+         "how": "Evolve Vullaby at Lv 54"
+        },
+        {
+         "id": 56,
+         "how": "Route 3 - All patches (30% Lv 9-12)"
+        },
+        {
+         "id": 57,
+         "how": "Evolve Mankey at Lv 28"
+        },
+        {
+         "id": 225,
+         "how": "Seaward Cave (20% Lv 9-12)"
+        },
+        {
+         "id": 741,
+         "how": "Melemele Meadow (20% Lv 10-12)"
+        },
+        {
+         "id": 669,
+         "how": "Melemele Meadow (20% Lv 10-12)"
+        },
+        {
+         "id": 670,
+         "how": "Evolve Flabebe at Lv 19"
+        },
+        {
+         "id": 548,
+         "how": "Melemele Meadow (20% Lv 10-12)"
+        },
+        {
+         "id": 549,
+         "how": "Evolve Petilil with a Sun Stone",
+         "note": "Evolution stone obtained via Pickup ability (e.g. Meowth) from Lv 11+"
+        },
+        {
+         "id": 238,
+         "how": "Seaward Cave (30% Lv 9-12)"
+        },
+        {
+         "id": 124,
+         "how": "Evolve Smoochum at Lv 30\nSOS from Smoochum - Seaward Cave (3% Lv 9-12)"
+        },
+        {
+         "id": 371,
+         "how": "Route 3 - Southern patches (1% Lv 9-12)"
+        },
+        {
+         "id": 372,
+         "how": "Evolve Bagon at Lv 30"
+        },
+        {
+         "id": 373,
+         "how": "Evolve Shelgon at Lv 50\nSOS from Bagon - Route 3 - Southern patches (1% Lv 9-12)",
+         "note": "Not recommended to try for the SOS as allies can only call one ally per battle at the moment so it's a 1% on an already 1% encounter!"
+        }
+       ]
+      },
+      {
+       "kind": "optional",
+       "label": "Optional Pokemon (Not in Alola Dex)",
+       "species": [
+        {
+         "id": 4,
+         "how": "Island Scan - Route 3 (Lv 12)",
+         "note": "Melemele Island Scan on Sunday"
+        },
+        {
+         "id": 5,
+         "how": "Evolve Charmander at Lv 16"
+        },
+        {
+         "id": 6,
+         "how": "Evolve Charmeleon at Lv 36"
+        },
+        {
+         "id": 7,
+         "how": "Island Scan - Seaward Cave (Lv 12)",
+         "note": "Melemele Island Scan on Monday"
+        },
+        {
+         "id": 8,
+         "how": "Evolve Squirtle at Lv 16"
+        },
+        {
+         "id": 9,
+         "how": "Evolve Wartortle at Lv 36"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Lana's Trial/Waterium Z",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 438,
+         "how": "Route 1 - Behind rocks (30% Lv 11-14)"
+        },
+        {
+         "id": 185,
+         "how": "Evolve Bonsly by levelling up whilst knowing Mimic\nSOS from Bonsly - Route 1 - Behind rocks (3% Lv 11-14)",
+         "note": "Bonsly learns Mimic at Lv 15"
+        },
+        {
+         "id": 446,
+         "how": "Route 1 - Behind rocks (10% Lv 11-14)"
+        },
+        {
+         "id": 143,
+         "how": "Evolve Munchlax with high happiness/friendship (220+)\nSOS from Munchlax - Route 1 - Behind rocks (1% Lv 11-14)"
+        },
+        {
+         "id": 199,
+         "how": "SOS from Slowpoke - Kala'e Bay (1% Lv 15-18)",
+         "note": "Recommended to use Adrenaline Orb"
+        },
+        {
+         "id": 86,
+         "how": "Surf - Seaward Cave (30% Lv 15-18)"
+        },
+        {
+         "id": 87,
+         "how": "Evolve Seel at Lv 34"
+        },
+        {
+         "id": 66,
+         "how": "Ten Carat Hill Farthest Hollow (30% Lv 11-14)"
+        },
+        {
+         "id": 67,
+         "how": "Evolve Machop at Lv 28"
+        },
+        {
+         "id": 524,
+         "how": "Ten Carat Hill Cave (20% Lv 11-14)\nTen Carat Hill Farthest Hollow (10% Lv 11-14)"
+        },
+        {
+         "id": 525,
+         "how": "Evolve Roggenrola at Lv 25"
+        },
+        {
+         "id": 703,
+         "how": "Ten Carat Hill Cave (20% Lv 11-14)\nTen Carat Hill Farthest Hollow (10% Lv 11-14)"
+        },
+        {
+         "id": 302,
+         "how": "SOS from Carbink - Ten Carat Hill Cave (67% Lv 11-14)"
+        },
+        {
+         "id": 303,
+         "how": "Ten Carat Hill Cave (30% Lv 11-14)"
+        },
+        {
+         "id": 744,
+         "how": "Route 1 - Behind rocks (20% Lv 11-14)\nTen Carat Hill Farthest Hollow (20% Lv 11-14)"
+        },
+        {
+         "id": 745,
+         "how": "Evolve Rockruff at Lv 25"
+        },
+        {
+         "id": 327,
+         "how": "Ten Carat Hill Farthest Hollow (30% Lv 11-14)"
+        },
+        {
+         "id": 72,
+         "how": "Surf - Any Melemele Waters (40% Lv 15-18)",
+         "note": "(Optional) Catch a spare for a trade"
+        },
+        {
+         "id": 73,
+         "how": "Evolve Tentacool at Lv 30"
+        },
+        {
+         "id": 456,
+         "how": "Surf - Any Melemele Waters (20% Lv 15-18)"
+        },
+        {
+         "id": 457,
+         "how": "Evolve Finneon at Lv 31"
+        },
+        {
+         "id": 223,
+         "how": "SOS from Mantyke - Any Melemele Waters (20% Lv 15-18)"
+        },
+        {
+         "id": 224,
+         "how": "Evolve Remoraid at Lv 25"
+        },
+        {
+         "id": 458,
+         "how": "Surf - Any Melemele Waters (20% Lv 15-18)"
+        },
+        {
+         "id": 226,
+         "how": "Evolve Mantyke by level up with a Remoraid in the party"
+        },
+        {
+         "id": 506,
+         "how": "Route 4 (20% Lv 11-14 Day)\nRoute 4 (30% Lv 11-14 Night)\nPaniola Ranch (20% Lv 12-15)\nRoute 5 (20% Lv 13-16)"
+        },
+        {
+         "id": 507,
+         "how": "Evolve Lillipup at Lv 16"
+        },
+        {
+         "id": 508,
+         "how": "Evolve Herdier at Lv 32"
+        },
+        {
+         "id": 133,
+         "how": "Breed Espeon/Umbreon/Sylveon\nRoute 4 (5% Lv 11-14)\nPaniola Ranch - Gift Egg (Lv 1)"
+        },
+        {
+         "id": 196,
+         "how": "Evolve Eevee with high happiness/friendship (220+) during the day\nSOS from Eevee - Route 4 (3% Lv 11-14 Day)"
+        },
+        {
+         "id": 197,
+         "how": "Evolve Eevee with high happiness/friendship (220+) during the night\nSOS from Eevee - Route 4 (3% Lv 11-14 Night)"
+        },
+        {
+         "id": 700,
+         "how": "Evolve Eevee by levelling up with two hearts of affection and knowing a Fairy type move",
+         "note": "Two hearts of affection are gained through Pokemon Refresh"
+        },
+        {
+         "id": 179,
+         "how": "Paniola Ranch (30% Lv 12-15)"
+        },
+        {
+         "id": 180,
+         "how": "Evolve Mareep at Lv 15"
+        },
+        {
+         "id": 181,
+         "how": "Evolve Flaaffy at Lv 30"
+        },
+        {
+         "id": 749,
+         "how": "Route 4 (20% Lv 11-14)\nPaniola Ranch (40% Lv 12-15)"
+        },
+        {
+         "id": 750,
+         "how": "Evolve Mudbray at Lv 30"
+        },
+        {
+         "id": 174,
+         "how": "Breed Jigglypuff/Wigglytuff\nRoute 4 (20% Lv 11-14 Day)"
+        },
+        {
+         "id": 39,
+         "how": "Evolve Igglybuff with high happiness/friendship (220+)\nSOS from Igglybuff - Route 4 (13% Lv 11-14)"
+        },
+        {
+         "id": 40,
+         "how": "Evolve Jigglypuff with a Moon Stone",
+         "note": "Evolution stone obtained via Pickup ability (e.g. Meowth) from Lv 11+ or as a 5% held item on wild Jigglypuff"
+        },
+        {
+         "id": 128,
+         "how": "Paniola Ranch (5% Lv 12-15)\nSOS from Miltank - Paniola Ranch (67% Lv 12-15)"
+        },
+        {
+         "id": 241,
+         "how": "Paniola Ranch (5% Lv 12-15)\nSOS from Tauros - Paniola Ranch (67% Lv 12-15)"
+        },
+        {
+         "id": 283,
+         "how": "Surf - Brooklet Hill (40% Lv 14-17 Night)"
+        },
+        {
+         "id": 284,
+         "how": "Evolve Surskit at Lv 22"
+        },
+        {
+         "id": 751,
+         "how": "Surf - Brooklet Hill (40% Lv 14-17 Day)"
+        },
+        {
+         "id": 752,
+         "how": "Evolve Dewpider at Lv 22"
+        },
+        {
+         "id": 753,
+         "how": "Route 5 (20% Lv 13-16)"
+        },
+        {
+         "id": 754,
+         "how": "Evolve Fomantis at Lv 34 during the day"
+        },
+        {
+         "id": 60,
+         "how": "Surf - Brooklet Hill (40% Lv 14-17)"
+        },
+        {
+         "id": 61,
+         "how": "Evolve Poliwag at Lv 25"
+        }
+       ]
+      },
+      {
+       "kind": "choice",
+       "label": "Pick one stone evolution",
+       "species": [
+        {
+         "id": 26,
+         "how": "Evolve Pikachu with a Thunder Stone",
+         "note": "One Fire/Water/Thunder Stone offered at the daycare after showing the hatched gift Eevee"
+        },
+        {
+         "id": 59,
+         "how": "Evolve Growlithe with a Fire Stone",
+         "note": "One Fire/Water/Thunder Stone offered at the daycare after showing the hatched gift Eevee"
+        },
+        {
+         "id": 134,
+         "how": "Evolve Eevee with a Water Stone",
+         "note": "One Fire/Water/Thunder Stone offered at the daycare after showing the hatched gift Eevee"
+        },
+        {
+         "id": 135,
+         "how": "Evolve Eevee with a Thunder Stone",
+         "note": "One Fire/Water/Thunder Stone offered at the daycare after showing the hatched gift Eevee"
+        },
+        {
+         "id": 136,
+         "how": "Evolve Eevee with a Fire Stone",
+         "note": "One Fire/Water/Thunder Stone offered at the daycare after showing the hatched gift Eevee"
+        },
+        {
+         "id": 62,
+         "how": "Evolve Poliwhirl with a Water Stone",
+         "note": "One Fire/Water/Thunder Stone offered at the daycare after showing the hatched gift Eevee"
+        }
+       ],
+       "options": [
+        [
+         26
+        ],
+        [
+         59
+        ],
+        [
+         134
+        ],
+        [
+         135
+        ],
+        [
+         136
+        ],
+        [
+         62
+        ]
+       ],
+       "pick": 1
+      },
+      {
+       "kind": "optional",
+       "label": "Optional Pokemon (Not in Alola Dex)",
+       "species": [
+        {
+         "id": 13,
+         "how": "Breed Beedrill"
+        },
+        {
+         "id": 14,
+         "how": "Evolve Weedle at Lv 7"
+        },
+        {
+         "id": 15,
+         "how": "Island Scan - Route 4 (Lv 14)",
+         "note": "- Akala Island Scan on Thursday\n- Catch a female for breeding"
+        },
+        {
+         "id": 95,
+         "how": "Island Scan - Ten Carat Hill Cave (Lv 14)",
+         "note": "Melemele Island Scan on Tuesday"
+        },
+        {
+         "id": 116,
+         "how": "Island Scan - Surf - Kala'e Bay (Lv 18)",
+         "note": "Melemele Island Scan on Wednesday"
+        },
+        {
+         "id": 117,
+         "how": "Evolve Horsea at Lv 32"
+        },
+        {
+         "id": 252,
+         "how": "Breed Grovyle/Sceptile"
+        },
+        {
+         "id": 253,
+         "how": "Island Scan - Route 5 (Lv 16)",
+         "note": "- Akala Island Scan on Friday\n- Catch a female for breeding"
+        },
+        {
+         "id": 254,
+         "how": "Evolve Grovyle at Lv 16"
+        }
+       ]
+      }
+     ],
+     "notes": [
+      "NOTE: Do not use the adrenaline orbs you can get in this section unless advised as you cannot purchase more yet!"
+     ]
+    },
+    {
+     "title": "Pre Kiawe's Trial/Firium Z",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 129,
+         "how": "Breed Gyarados\nFish - Seaward Cave, Paniola Town (90% Lv 10-17)\nFish - Route 7 (55% Lv 10-18)\nFish - Brooklet Hill Totem's Den (55% Lv 10-16)\nFish - Brooklet Hill (44% Lv 10-16)\nFish - Kala'e Bay (35% Lv 10-17)\nFish - Melemele Sea (25% Lv 10-17)\nFish Bubbling Spot - Route 7 (45% Lv 10-23)\nFish Bubbling Spot - Seaward Cave, Paniola Town (40% Lv 10-22)\nFish Bubbling Spot - Brooklet Hill, Brooklet Hill Totem's Den (40% Lv 10-21)\nFish Bubbling Spot - Kala'e Bay (25% Lv 10-22)\nFish Bubbling Spot - Melemele Sea (15% Lv 10-22)"
+        },
+        {
+         "id": 130,
+         "how": "Evolve Magikarp at Lv 20\nSOS from Magikarp - Seaward Cave, Kala'e Bay, Melemele Sea, Paniola Town, Brooklet Hill, Route 7 (3% Lv 10-23)"
+        },
+        {
+         "id": 339,
+         "how": "Breed Whiscash\nFish - Seaward Cave, Paniola Town (10% Lv 10-17)\nFish Bubbling Spot - Seaward Cave, Paniola Town (60% Lv 10-22)\nRoyal Avenue - Trade for Tentacool (Lv 21)"
+        },
+        {
+         "id": 340,
+         "how": "Evolve Barboach at Lv 30\nSOS from Barboach - Seaward Cave, Paniola Town (13% Lv 10-22)"
+        },
+        {
+         "id": 746,
+         "how": "Fish - Route 7 (40% Lv 10-18)\nFish - Brooklet Hill Totem's Den (40% Lv 10-16)\nFish - Kala'e Bay (35% Lv 10-17)\nFish - Melemele Sea (25% Lv 10-17)\nFish Bubbling Spot - Kala'e Bay (25% Lv 10-22)\nFish Bubbling Spot - Brooklet Hill Totem's Den (25% Lv 10-21)\nFish Bubbling Spot - Route 7 (20% Lv 10-23)\nFish Bubbling Spot - Melemele Sea (15% Lv 10-22)"
+        },
+        {
+         "id": 370,
+         "how": "Fish - Melemele Sea (25% Lv 10-17)\nFish Bubbling Spot - Melemele Sea (15% Lv 10-22)"
+        },
+        {
+         "id": 222,
+         "how": "Fish - Melemele Sea (5% Lv 10-17)\nFish Bubbling Spot - Melemele Sea East (5% Lv 10-22 Day)\nFish Bubbling Spot - Melemele Sea East (20% Lv 10-22 Night)\nFish Bubbling Spot - Melemele Sea West (35% Lv 10-22)"
+        },
+        {
+         "id": 747,
+         "how": "SOS from Corsola - Melemele Sea (33% Lv 10-22)"
+        },
+        {
+         "id": 748,
+         "how": "Evolve Mareanie at Lv 38"
+        },
+        {
+         "id": 90,
+         "how": "Fish - Kala'e Bay (5% Lv 10-17)\nFish Bubbling Spot - Kala'e Bay (35% Lv 10-22)"
+        },
+        {
+         "id": 366,
+         "how": "Fish - Melemele Sea (5% Lv 10-17)\nFish Bubbling Spot - Melemele Sea East (35% Lv 10-22 Day)\nFish Bubbling Spot - Melemele Sea East (20% Lv 10-22 Night)\nFish Bubbling Spot - Melemele Sea West (5% Lv 10-22)"
+        },
+        {
+         "id": 367,
+         "how": "SOS from Clamperl - Melemele Sea (3% Lv 10-22 Night)",
+         "note": "Recommended to use Adrenaline Orb"
+        },
+        {
+         "id": 368,
+         "how": "SOS from Clamperl - Melemele Sea (3% Lv 10-22 Day)",
+         "note": "Recommended to use Adrenaline Orb"
+        },
+        {
+         "id": 755,
+         "how": "Brooklet Hill (20% Lv 14-17 Night)"
+        },
+        {
+         "id": 756,
+         "how": "Evolve Morelull at Lv 24"
+        },
+        {
+         "id": 46,
+         "how": "Brooklet Hill (20% Lv 14-17 Day)"
+        },
+        {
+         "id": 47,
+         "how": "Evolve Paras at Lv 24"
+        },
+        {
+         "id": 118,
+         "how": "Breed Seaking\nFish - Brooklet Hill (30% Lv 10-16)\nFish Bubbling Spot - Brooklet Hill (25% Lv 10-21)"
+        },
+        {
+         "id": 119,
+         "how": "Evolve Goldeen at Lv 33\nSOS from Goldeen - Brooklet Hill (13% Lv 10-21)"
+        },
+        {
+         "id": 550,
+         "how": "Fish - Brooklet Hill (25% Lv 10-16)\nFish Bubbling Spot - Brooklet Hill (25% Lv 10-21)"
+        },
+        {
+         "id": 349,
+         "how": "Fish - Brooklet Hill (1% Lv 10-16)\nFish Bubbling Spot - Brooklet Hill (10% Lv 10-21)"
+        },
+        {
+         "id": 594,
+         "how": "Fish - Brooklet Hill Totem's Den (5% Lv 10-16)\nFish Bubbling Spot - Brooklet Hill Totem's Den (35% Lv 10-21)"
+        },
+        {
+         "id": 661,
+         "how": "Breed Fletchinder/Talonflame\nWela Volcano Park (30% Lv 16-19)"
+        },
+        {
+         "id": 662,
+         "how": "Evolve Fletchling at Lv 17\nSOS from Fletchling - Wela Volcano Park (13% Lv 16-19)"
+        },
+        {
+         "id": 663,
+         "how": "Evolve Fletchinder at Lv 35"
+        },
+        {
+         "id": 757,
+         "how": "Wela Volcano Park (30% Lv 16-19)"
+        },
+        {
+         "id": 758,
+         "how": "Evolve a female Salandit at Lv 33"
+        },
+        {
+         "id": 104,
+         "how": "Wela Volcano Park (24% Lv 16-19)"
+        },
+        {
+         "id": 105,
+         "how": "Evolve Cubone at Lv 28 at night"
+        },
+        {
+         "id": 115,
+         "how": "Wela Volcano Park (1% Lv 16-19)\nSOS from Cubone - Wela Volcano Park (10% Lv 16-19)"
+        },
+        {
+         "id": 240,
+         "how": "Breed Magmar\nWela Volcano Park (15% Lv 16-19)"
+        },
+        {
+         "id": 126,
+         "how": "Evolve Magby at Lv 30\nSOS from Magby - Welca Volcano Park (13% Lv 16-19)"
+        },
+        {
+         "id": 120,
+         "how": "Fish - Route 7 (5% Lv 10-18)\nFish Bubbling Spot - Route 7 (35% Lv 10-23)"
+        },
+        {
+         "id": 121,
+         "how": "SOS from Staryu - Route 7 (3% Lv 10-23)",
+         "note": "Recommended to use Adrenaline Orb"
+        },
+        {
+         "id": 246,
+         "how": "Diglett's Tunnel (10% Lv 20-23)"
+        },
+        {
+         "id": 247,
+         "how": "Evolve Larvitar at Lv 30"
+        },
+        {
+         "id": 248,
+         "how": "Evolve Pupitar at Lv 55"
+        },
+        {
+         "id": 771,
+         "how": "Surf - Route 7 (20% Lv 16-19)"
+        }
+       ]
+      },
+      {
+       "kind": "optional",
+       "label": "Optional Pokemon (Not in Alola Dex)",
+       "species": [
+        {
+         "id": 258,
+         "how": "Breed Marshtomp/Swampert"
+        },
+        {
+         "id": 259,
+         "how": "Island Scan - Brooklet Hill (Lv 17)",
+         "note": "- Akala Island Scan on Saturday\n- Catch a female for breeding"
+        },
+        {
+         "id": 260,
+         "how": "Evolve Marshtomp at Lv 36"
+        },
+        {
+         "id": 280,
+         "how": "Island Scan - Route 6 (Lv 17)",
+         "note": "- Akala Island Scan on Sunday\n- Catch a female for breeding"
+        },
+        {
+         "id": 281,
+         "how": "Evolve Ralts at Lv 20"
+        },
+        {
+         "id": 282,
+         "how": "Evolve Kirlia at Lv 30"
+        },
+        {
+         "id": 363,
+         "how": "Island Scan - Surf - Route 7 (Lv 19)",
+         "note": "Akala Island Scan on Monday"
+        },
+        {
+         "id": 364,
+         "how": "Evolve Spheal at Lv 32"
+        },
+        {
+         "id": 365,
+         "how": "Evolve Sealeo at Lv 44"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Mallow's Trial/Grassium Z",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 430,
+         "how": "Evolve Murkrow with a Dusk Stone",
+         "note": "Evolution stone obtained in Poke Pelago on Isle Aphun. Potential reward for embarking on the \"Path for Brilliant Stone Hunting!\" expedition. Requires Isle Aphun Lv 2 to unlock this expedition"
+        },
+        {
+         "id": 671,
+         "how": "Evolve Floette with a Shiny Stone",
+         "note": "Evolution stone obtained in Poke Pelago on Isle Aphun. Potential reward for embarking on the \"Path for Brilliant Stone Hunting!\" expedition. Requires Isle Aphun Lv 2 to unlock this expedition"
+        },
+        {
+         "id": 91,
+         "how": "Evolve Shellder with a Water Stone",
+         "note": "There's a free Water Stone in the water on Route 8. Otherwise, the evolution stone is obtained in Poke Pelago on Isle Aphun. Potential reward for embarking on the \"Path for Brilliant Stone Hunting!\" expedition. Requires Isle Aphun Lv 2 to unlock this expedition"
+        },
+        {
+         "id": 470,
+         "how": "Evolve Eevee by level up in the Moss Rock area of Lush Jungle",
+         "note": "This needs to be done with a Rare Candy! Check in at the cafe at a Pokemon Center if you've been feeding your pokemon beans in Pokemon Refresh, otherwise this needs to be obtained via Pickup Lv21+"
+        },
+        {
+         "id": 759,
+         "how": "Route 8 (10% Lv 17-20)\nSOS from Salandit - Route 8 (1% Lv 17-20)"
+        },
+        {
+         "id": 760,
+         "how": "Evolve Stufful at Lv 27"
+        },
+        {
+         "id": 352,
+         "how": "Dividing Peak Tunnel - Shadow Ambush (100% Lv 17-20)"
+        },
+        {
+         "id": 767,
+         "how": "Dividing Peak Tunnel (Overworld Encounter Lv 17-20)\nRoute 8 (Static Encounter Lv 17-20)",
+         "note": "On Route 8 you will need to surf around and approach via the water and run into it before it flees. Save before approaching it! You only have one shot at it otherwise you'll have to wait 24 hours for it to respawn"
+        },
+        {
+         "id": 768,
+         "how": "Evolve Wimpod at Lv 30"
+        },
+        {
+         "id": 138,
+         "how": "Revive a Helix Fossil on Route 8 (Lv 15)",
+         "note": "Fossil obtained in Poke Pelago on Isle Aphun. Potential reward for embarking on the \"Path for Rare Treasure Hunting!\" expedition. Requires Isle Aphun Lv 2 to unlock this expedition"
+        },
+        {
+         "id": 139,
+         "how": "Evolve Omanyte at Lv 40"
+        },
+        {
+         "id": 140,
+         "how": "Revive a Dome Fossil on Route 8 (Lv 15)",
+         "note": "Fossil obtained in Poke Pelago on Isle Aphun. Potential reward for embarking on the \"Path for Rare Treasure Hunting!\" expedition. Requires Isle Aphun Lv 2 to unlock this expedition"
+        },
+        {
+         "id": 141,
+         "how": "Evolve Kabuto at Lv 40"
+        },
+        {
+         "id": 345,
+         "how": "Revive a Root Fossil on Route 8 (Lv 15)",
+         "note": "Fossil obtained in Poke Pelago on Isle Aphun. Potential reward for embarking on the \"Path for Rare Treasure Hunting!\" expedition. Requires Isle Aphun Lv 2 to unlock this expedition"
+        },
+        {
+         "id": 346,
+         "how": "Evolve Lileep at Lv 40"
+        },
+        {
+         "id": 347,
+         "how": "Revive a Claw Fossil on Route 8 (Lv 15)",
+         "note": "Fossil obtained in Poke Pelago on Isle Aphun. Potential reward for embarking on the \"Path for Rare Treasure Hunting!\" expedition. Requires Isle Aphun Lv 2 to unlock this expedition"
+        },
+        {
+         "id": 348,
+         "how": "Evolve Anorith at Lv 40"
+        },
+        {
+         "id": 408,
+         "how": "Revive a Skull Fossil on Route 8 (Lv 15)",
+         "note": "Fossil obtained in Poke Pelago on Isle Aphun. Potential reward for embarking on the \"Path for Rare Treasure Hunting!\" expedition. Requires Isle Aphun Lv 2 to unlock this expedition"
+        },
+        {
+         "id": 409,
+         "how": "Evolve Cranidos at Lv 30"
+        },
+        {
+         "id": 410,
+         "how": "Revive an Armor Fossil on Route 8 (Lv 15)",
+         "note": "Fossil obtained in Poke Pelago on Isle Aphun. Potential reward for embarking on the \"Path for Rare Treasure Hunting!\" expedition. Requires Isle Aphun Lv 2 to unlock this expedition"
+        },
+        {
+         "id": 411,
+         "how": "Evolve Shieldon at Lv 30"
+        },
+        {
+         "id": 566,
+         "how": "Revive a Plume Fossil on Route 8 (Lv 15)",
+         "note": "Fossil obtained in Poke Pelago on Isle Aphun. Potential reward for embarking on the \"Path for Rare Treasure Hunting!\" expedition. Requires Isle Aphun Lv 2 to unlock this expedition"
+        },
+        {
+         "id": 567,
+         "how": "Evolve Archen at Lv 37"
+        },
+        {
+         "id": 564,
+         "how": "Revive a Cover Fossil on Route 8 (Lv 15)",
+         "note": "Fossil obtained in Poke Pelago on Isle Aphun. Potential reward for embarking on the \"Path for Rare Treasure Hunting!\" expedition. Requires Isle Aphun Lv 2 to unlock this expedition"
+        },
+        {
+         "id": 565,
+         "how": "Evolve Tirtouga at Lv 37"
+        },
+        {
+         "id": 696,
+         "how": "Revive a Jaw Fossil on Route 8 (Lv 15)",
+         "note": "Fossil obtained in Poke Pelago on Isle Aphun. Potential reward for embarking on the \"Path for Rare Treasure Hunting!\" expedition. Requires Isle Aphun Lv 2 to unlock this expedition"
+        },
+        {
+         "id": 697,
+         "how": "Evolve Tyrunt at Lv 39 during the day"
+        },
+        {
+         "id": 698,
+         "how": "Revive a Sail Fossil on Route 8 (Lv 15)",
+         "note": "Fossil obtained in Poke Pelago on Isle Aphun. Potential reward for embarking on the \"Path for Rare Treasure Hunting!\" expedition. Requires Isle Aphun Lv 2 to unlock this expedition"
+        },
+        {
+         "id": 699,
+         "how": "Evolve Amaura at Lv 39 during the night"
+        },
+        {
+         "id": 170,
+         "how": "Breed Lanturn\nFish - Route 8 (5% Lv 10-20)\nFish Bubbling Spot - Route 8 (35% Lv 10-25)"
+        },
+        {
+         "id": 171,
+         "how": "Evolve Chinchou at Lv 27\nSOS from Chinchou - Route 8 (13% Lv 10-25)"
+        }
+       ]
+      },
+      {
+       "kind": "choice",
+       "label": "Remaining stone evolutions from earlier",
+       "species": [
+        {
+         "id": 26,
+         "how": "Evolve Pikachu with a Thunder Stone",
+         "note": "Evolution stone obtained in Poke Pelago on Isle Aphun. Potential reward for embarking on the \"Path for Brilliant Stone Hunting!\" expedition. Requires Isle Aphun Lv 2 to unlock this expedition"
+        },
+        {
+         "id": 59,
+         "how": "Evolve Growlithe with a Fire Stone",
+         "note": "Evolution stone obtained in Poke Pelago on Isle Aphun. Potential reward for embarking on the \"Path for Brilliant Stone Hunting!\" expedition. Requires Isle Aphun Lv 2 to unlock this expedition"
+        },
+        {
+         "id": 134,
+         "how": "Evolve Eevee with a Water Stone",
+         "note": "There's a free Water Stone in the water on Route 8. Otherwise, the evolution stone is obtained in Poke Pelago on Isle Aphun. Potential reward for embarking on the \"Path for Brilliant Stone Hunting!\" expedition. Requires Isle Aphun Lv 2 to unlock this expedition"
+        },
+        {
+         "id": 135,
+         "how": "Evolve Eevee with a Thunder Stone",
+         "note": "Evolution stone obtained in Poke Pelago on Isle Aphun. Potential reward for embarking on the \"Path for Brilliant Stone Hunting!\" expedition. Requires Isle Aphun Lv 2 to unlock this expedition"
+        },
+        {
+         "id": 136,
+         "how": "Evolve Eevee with a Fire Stone",
+         "note": "Evolution stone obtained in Poke Pelago on Isle Aphun. Potential reward for embarking on the \"Path for Brilliant Stone Hunting!\" expedition. Requires Isle Aphun Lv 2 to unlock this expedition"
+        },
+        {
+         "id": 62,
+         "how": "Evolve Poliwhirl with a Water Stone",
+         "note": "There's a free Water Stone in the water on Route 8. Otherwise, the evolution stone is obtained in Poke Pelago on Isle Aphun. Potential reward for embarking on the \"Path for Brilliant Stone Hunting!\" expedition. Requires Isle Aphun Lv 2 to unlock this expedition"
+        }
+       ],
+       "options": [
+        [
+         26
+        ],
+        [
+         59
+        ],
+        [
+         134
+        ],
+        [
+         135
+        ],
+        [
+         136
+        ],
+        [
+         62
+        ]
+       ],
+       "pick": 5,
+       "need": 6
+      },
+      {
+       "kind": "optional",
+       "label": "Optional Pokemon (Not in Alola Dex)",
+       "species": [
+        {
+         "id": 255,
+         "how": "Breed Combusken/Blaziken"
+        },
+        {
+         "id": 256,
+         "how": "Island Scan - Route 8 (Lv 20)",
+         "note": "- Akala Island Scan on Tuesday\n- Catch a female for breeding"
+        },
+        {
+         "id": 257,
+         "how": "Evolve Combusken at Lv 36"
+        },
+        {
+         "id": 475,
+         "how": "Evolve a male Kirlia with a Dawn Stone",
+         "note": "Evolution stone obtained in Poke Pelago on Isle Aphun. Potential reward for embarking on the \"Path for Brilliant Stone Hunting!\" expedition. Requires Isle Aphun Lv 2 to unlock this expedition"
+        },
+        {
+         "id": 609,
+         "how": "Evolve Lampent with a Dusk Stone",
+         "note": "Evolution stone obtained in Poke Pelago on Isle Aphun. Potential reward for embarking on the \"Path for Brilliant Stone Hunting!\" expedition. Requires Isle Aphun Lv 2 to unlock this expedition"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Olivia's Grand Trial/Rockium Z",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 761,
+         "how": "Breed Steenee/Tsareena"
+        },
+        {
+         "id": 762,
+         "how": "Lush Jungle (10% Lv 19-22)"
+        },
+        {
+         "id": 763,
+         "how": "Evolve Steenee by levelling up whilst knowing Stomp",
+         "note": "Steenee learns Stomp at Lv 29"
+        },
+        {
+         "id": 764,
+         "how": "Lush Jungle (10% Lv 19-22)"
+        },
+        {
+         "id": 127,
+         "how": "Lush Jungle (4% Lv 19-22)"
+        },
+        {
+         "id": 163,
+         "how": "Breed Noctowl\nLush Jungle (10% Lv 19-22 Night)"
+        },
+        {
+         "id": 164,
+         "how": "Evolve Hoothoot at Lv 20\nSOS from Hoothoot - Lush Jungle (13% Lv 19-22)"
+        },
+        {
+         "id": 765,
+         "how": "Lush Jungle (5% Lv 19-22)"
+        },
+        {
+         "id": 704,
+         "how": "SOS Call - Lush Jungle whilst raining (10% Lv 19-22)",
+         "note": "Can be called by any pokemon"
+        },
+        {
+         "id": 705,
+         "how": "Evolve Goomy at Lv 40"
+        },
+        {
+         "id": 706,
+         "how": "Evolve Sliggoo at Lv 50 whilst raining in the overworld",
+         "note": "There is guaranteed rain between 5pm and 6pm in Lush Jungle"
+        },
+        {
+         "id": 351,
+         "how": "SOS Call - Lush Jungle whilst raining (1% Lv 19-22)\nSOS Call - Lush Jungle during a sandstorm (11% Lv 19-22)\nSOS Call - Lush Jungle whilst hailing (11% Lv 19-22)",
+         "note": "Can be called by any pokemon"
+        },
+        {
+         "id": 708,
+         "how": "Memorial Hill (30% Lv 21-24)"
+        },
+        {
+         "id": 177,
+         "how": "Breed Xatu\nAkala Outskirts (20% Lv 21-24 Day)"
+        },
+        {
+         "id": 178,
+         "how": "Evolve Natu at Lv 25\nSOS from Natu - Akala Outskirts (13% Lv 21-24)"
+        },
+        {
+         "id": 299,
+         "how": "Akala Outskirts (15% Lv 21-24)"
+        },
+        {
+         "id": 132,
+         "how": "Route 9 (Static Encounter Lv 29)\nKonikoni City (Static Encounter x4 Lv 29)",
+         "note": "As part of the Ditto Five sidequest, starting at the Route 9 Police Station"
+        }
+       ]
+      },
+      {
+       "kind": "optional",
+       "label": "Optional Pokemon (Not in Alola Dex)",
+       "species": [
+        {
+         "id": 679,
+         "how": "Island Scan - Akala Outskirts (Lv 24)",
+         "note": "Akala Island Scan on Wednesday"
+        },
+        {
+         "id": 680,
+         "how": "Evolve Honedge at Lv 35"
+        },
+        {
+         "id": 681,
+         "how": "Evolve Doublade with a Dusk Stone"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Sophocles's Trial/Electrium Z",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 186,
+         "how": "SOS Call - Malie Garden whilst raining (1% Lv 24-27 Night)",
+         "note": "Can be called by any pokemon. Watch out for Perish Song!"
+        },
+        {
+         "id": 769,
+         "how": "Hano Beach - Sand Encounter (30% Lv 22-25)"
+        },
+        {
+         "id": 770,
+         "how": "Evolve Sandygast at Lv 42"
+        },
+        {
+         "id": 568,
+         "how": "Malie City Puter Cape (30% Lv 25-28)"
+        },
+        {
+         "id": 569,
+         "how": "Evolve Trubbish at Lv 36"
+        },
+        {
+         "id": 572,
+         "how": "Malie City Puter Cape (20% Lv 25-28)"
+        },
+        {
+         "id": 573,
+         "how": "Evolve Minccino with a Shiny Stone"
+        },
+        {
+         "id": 204,
+         "how": "Route 10 - Rustling Tree (30% Lv 26-29)"
+        },
+        {
+         "id": 205,
+         "how": "Evolve Pineco at Lv 31"
+        },
+        {
+         "id": 227,
+         "how": "Route 10 (10% Lv 26-29)\nRoute 10 - Rustling Tree (20% Lv 26-29)\nRoute 11 - Southern patches (10% Lv 27-30)"
+        },
+        {
+         "id": 173,
+         "how": "Breed Clefairy/Clefable\nMount Hokulani (20% Lv 27-30 Night)"
+        },
+        {
+         "id": 35,
+         "how": "Evolve Cleffa with high happiness/friendship (220+)\nSOS from Cleffa - Mount Hokulani (13% Lv 27-30)"
+        },
+        {
+         "id": 36,
+         "how": "Evolve Clefairy with a Moon Stone"
+        },
+        {
+         "id": 605,
+         "how": "Mount Hokulani - Southern patches (20% Lv 27-30)\nMount Hokulani - Northern patch (30% Lv 27-30 Day)\nMount Hokulani - Northern patch (20% Lv 27-30 Night)"
+        },
+        {
+         "id": 606,
+         "how": "Evolve Elgyem at Lv 42"
+        },
+        {
+         "id": 774,
+         "how": "Mount Hokulani - Southern patches (10% Lv 27-30)\nMount Hokulani - Northern patch (40% Lv 27-30 Day)\nMount Hokulani - Northern patch (30% Lv 27-30 Night)"
+        },
+        {
+         "id": 374,
+         "how": "Mount Hokulani - Southern patches (10% Lv 27-30)\nMount Hokulani - Northern patch (20% Lv 27-30)"
+        },
+        {
+         "id": 375,
+         "how": "Evolve Beldum at Lv 20"
+        },
+        {
+         "id": 376,
+         "how": "Evolve Metang at Lv 45"
+        },
+        {
+         "id": 674,
+         "how": "Breed Pangoro\nRoute 10 (10% Lv 26-29)\nRoute 11 (20% Lv 26-29)"
+        },
+        {
+         "id": 675,
+         "how": "Evolve Pancham at Lv 32 with a Dark type pokemon in the party\nSOS from Pancham - Route 10, Route 11 (67% Lv 26-29)"
+        },
+        {
+         "id": 775,
+         "how": "Route 11 (30% Lv 26-29)"
+        },
+        {
+         "id": 239,
+         "how": "Breed Electabuzz\nMount Hokulani - Southern patches (10% Lv 27-30)"
+        },
+        {
+         "id": 125,
+         "how": "Evolve Elekid at Lv 30\nSOS from Elekid - Mount Hokulani - Southern Patches (13% Lv 27-30)"
+        }
+       ]
+      },
+      {
+       "kind": "optional",
+       "label": "Optional Pokemon (Not in Alola Dex)",
+       "species": [
+        {
+         "id": 16,
+         "how": "Breed Pidgeot"
+        },
+        {
+         "id": 17,
+         "how": "Evolve Pidgey at Lv 18"
+        },
+        {
+         "id": 18,
+         "how": "Island Scan - Route 10 (Lv 29)",
+         "note": "Ula'ula Island Scan on Thursday"
+        },
+        {
+         "id": 390,
+         "how": "Breed Monferno/Infernape"
+        },
+        {
+         "id": 391,
+         "how": "Island Scan - Route 11 (Lv 29)",
+         "note": "Ula'ula Island Scan on Friday"
+        },
+        {
+         "id": 392,
+         "how": "Evolve Monferno at Lv 36"
+        },
+        {
+         "id": 610,
+         "how": "Island Scan - Mount Hokulani (Lv 30)",
+         "note": "Ula'ula Island Scan on Saturday"
+        },
+        {
+         "id": 611,
+         "how": "Evolve Axew at Lv 38"
+        },
+        {
+         "id": 612,
+         "how": "Evolve Fraxure at Lv 48"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Acerola's Trial/Ghostium Z",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 738,
+         "how": "Evolve Charjabug by level up at Blush Mountain\nSOS from Charjabug - Blush Mountain (3% Lv 29-32)"
+        },
+        {
+         "id": 462,
+         "how": "Evolve Magneton by level up at Blush Mountain"
+        },
+        {
+         "id": 740,
+         "how": "Evolve Crabrawler by level up at Mount Lanakila"
+        },
+        {
+         "id": 709,
+         "how": "Tapu Village - Trade Phantump for Phantump",
+         "note": "Evolves as part of the trade"
+        },
+        {
+         "id": 476,
+         "how": "Evolve Nosepass by level up at Blush Mountain"
+        },
+        {
+         "id": 324,
+         "how": "Route 12 (20% Lv 29-32)\nBlush Mountain (20% Lv 29-32)"
+        },
+        {
+         "id": 702,
+         "how": "Blush Mountain (10% Lv 29-32)\nSOS from Togedemaru - Blush Mountain (20% Lv 29-32)"
+        },
+        {
+         "id": 777,
+         "how": "Blush Mountain (10% Lv 29-32)\nSOS from Dedenne - Blush Mountain (20% Lv 29-32)"
+        },
+        {
+         "id": 309,
+         "how": "Breed Manectric"
+        },
+        {
+         "id": 310,
+         "how": "Route 12 (20% Lv 29-32)"
+        },
+        {
+         "id": 74,
+         "how": "Breed Graveler"
+        },
+        {
+         "id": 75,
+         "how": "Route 12 (30% Lv 29-32)\nBlush Mountain (20% Lv 29-32)"
+        },
+        {
+         "id": 592,
+         "how": "Surf - Route 14 (20% Lv 30-33)\nRoute 14 (Static Encounter Lv 34)"
+        },
+        {
+         "id": 593,
+         "how": "Evolve Frillish at Lv 40"
+        },
+        {
+         "id": 779,
+         "how": "Fish - Route 13 (5% Lv 10-33)\nFish - Route 14 (5% Lv 10-34)\nFish Bubbling Spot - Route 13 (25% Lv 10-38)\nFish Bubbling Spot - Route 14 (25% Lv 10-39)"
+        },
+        {
+         "id": 359,
+         "how": "Tapu Village (10% Lv 30-33)\nMount Lanakila (20% Lv 30-33)"
+        },
+        {
+         "id": 361,
+         "how": "Tapu Village (20% Lv 30-33)\nMount Lanakila (30% Lv 30-33)"
+        },
+        {
+         "id": 362,
+         "how": "Evolve Snorunt at Lv 42"
+        },
+        {
+         "id": 478,
+         "how": "Evolve a female Snorunt with a Dawn Stone",
+         "note": "Evolution stone obtained in Poke Pelago on Isle Aphun. Potential reward for embarking on the \"Path for Brilliant Stone Hunting!\" expedition."
+        },
+        {
+         "id": 27,
+         "how": "Tapu Village (10% Lv 30-33)\nMount Lanakila (30% Lv 30-33)"
+        },
+        {
+         "id": 28,
+         "how": "Evolve Sandshrew with an Ice Stone",
+         "note": "Evolution stone obtained in Poke Pelago on Isle Aphun. Potential reward for embarking on the \"Path for Brilliant Stone Hunting!\" expedition"
+        },
+        {
+         "id": 582,
+         "how": "SOS Call - Tapu Village whilst hailing (10% Lv 30-33)\nSOS Call - Mount Lanakila whilst hailing (10% Lv 30-33)",
+         "note": "Can be called by any pokemon"
+        },
+        {
+         "id": 583,
+         "how": "Evolve Vanillite at Lv 35"
+        },
+        {
+         "id": 584,
+         "how": "Evolve Vanillish at Lv 47"
+        }
+       ]
+      },
+      {
+       "kind": "optional",
+       "label": "Optional Pokemon (Not in Alola Dex)",
+       "species": [
+        {
+         "id": 111,
+         "how": "Island Scan - Blush Mountain (Lv 32)",
+         "note": "Ula'ula Island Scan on Sunday"
+        },
+        {
+         "id": 112,
+         "how": "Evolve Rhyhorn at Lv 42"
+        },
+        {
+         "id": 220,
+         "how": "Island Scan - Tapu Village (Lv 33)",
+         "note": "Ula'ula Island Scan on Monday"
+        },
+        {
+         "id": 221,
+         "how": "Evolve Swinub at Lv 33"
+        },
+        {
+         "id": 473,
+         "how": "Evolve Piloswine by level up whilst knowing Ancient Power",
+         "note": "Without the move relearner, this requires getting a male Smeargle with Sketch to learn Ancient Power from a wild Minior (save before attempting in case you Sketch the wrong move) and breeding with a female Swinub to pass it down as an egg move."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Nanu's Grand Trial/Darkinium Z",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 94,
+         "how": "SOS from Haunter - Abandoned Megamart (1% Lv 31-34)"
+        },
+        {
+         "id": 551,
+         "how": "Breed Krokorok/Krookodile"
+        },
+        {
+         "id": 552,
+         "how": "Haina Desert (70% Lv 32-35)\nHaina Desert - Sand Encounter (70% Lv 32-35)"
+        },
+        {
+         "id": 553,
+         "how": "Evolve Krokorok at Lv 40"
+        },
+        {
+         "id": 328,
+         "how": "Haina Desert - Sand Encounter (10% Lv 32-35)"
+        },
+        {
+         "id": 329,
+         "how": "Evolve Trapinch at Lv 35"
+        },
+        {
+         "id": 330,
+         "how": "Evolve Vibrava at Lv 45"
+        },
+        {
+         "id": 443,
+         "how": "Breed Gabite/Garchomp"
+        },
+        {
+         "id": 444,
+         "how": "SOS Call - Haina Desert during a sandstorm (10% Lv 32-35)",
+         "note": "Can be called by any pokemon. There should always be a sandstorm at night"
+        },
+        {
+         "id": 445,
+         "how": "Evolve Gabite at Lv 48"
+        },
+        {
+         "id": 343,
+         "how": "SOS Call - Haina Desert (10% Lv 32-35)",
+         "note": "Can be called by any pokemon in any encounter method"
+        },
+        {
+         "id": 344,
+         "how": "Evolve Baltoy at Lv 36"
+        },
+        {
+         "id": 707,
+         "how": "Abandoned Megamart (15% Lv 31-34)"
+        },
+        {
+         "id": 778,
+         "how": "Abandoned Megamart (5% Lv 31-34)"
+        },
+        {
+         "id": 353,
+         "how": "Abandoned Megamart (30% Lv 31-34)"
+        },
+        {
+         "id": 354,
+         "how": "Evolve Shuppet at Lv 37"
+        },
+        {
+         "id": 559,
+         "how": "Route 16 (30% Lv 32-35)\nRoute 17 - Green Grass (40% Lv 33-36)\nRoute 17 - Brown Grass (20% Lv 33-36)"
+        },
+        {
+         "id": 560,
+         "how": "Evolve Scraggy at Lv 39"
+        },
+        {
+         "id": 624,
+         "how": "Breed Bisharp\nSOS from Bisharp - Route 17 - Brown Grass (100% Lv 33-36)"
+        },
+        {
+         "id": 625,
+         "how": "Evolve Pawniard at Lv 52\nRoute 17 - Brown Grass (5% Lv 33-36)"
+        }
+       ]
+      },
+      {
+       "kind": "optional",
+       "label": "Optional Pokemon (Not in Alola Dex)",
+       "species": [
+        {
+         "id": 387,
+         "how": "Breed Grotle/Torterra"
+        },
+        {
+         "id": 388,
+         "how": "Island Scan - Ula'ula Meadow (Lv 34)",
+         "note": "Ula'ula Island Scan on Wednesday"
+        },
+        {
+         "id": 389,
+         "how": "Evolve Grotle at Lv 32"
+        },
+        {
+         "id": 393,
+         "how": "Breed Prinplup/Empoleon"
+        },
+        {
+         "id": 394,
+         "how": "Island Scan - Route 16 (Lv 35)",
+         "note": "Ula'ula Island Scan on Tuesday"
+        },
+        {
+         "id": 395,
+         "how": "Evolve Prinplup at Lv 36"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Kommo-o's Trial/Dragonium Z",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 636,
+         "how": "Breed Volcarona\nLush Jungle Cave (1% Lv 41-44)"
+        },
+        {
+         "id": 637,
+         "how": "Evolve Larvesta at Lv 59\nSOS from Larvesta - Lush Jungle (1% Lv 41-44)"
+        },
+        {
+         "id": 209,
+         "how": "Breed Granbull"
+        },
+        {
+         "id": 210,
+         "how": "Poni Wilds, Ancient Poni Path (20% Lv 41-44)"
+        },
+        {
+         "id": 422,
+         "how": "Breed Gastrodon\nSeafolk Village - Trade for Granbull (Lv 44)"
+        },
+        {
+         "id": 423,
+         "how": "Evolve Shellos at Lv 30\nExeggutor Island (10% Lv 42-45)\nPoni Wilds, Ancient Poni Path (10% Lv 41-44)\nSurf - Poni Breaker Coast (20% Lv 41-44)"
+        },
+        {
+         "id": 369,
+         "how": "Fish - Poni Breaker Coast (1% Lv 10-44)\nFish Bubbling Spot - Poni Breaker Coast (10% Lv 10-49)"
+        },
+        {
+         "id": 781,
+         "how": "Fish - Seafolk Village (5% Lv 10-44)\nFish Bubbling Spot - Seafolk Village (35% Lv 10-49)"
+        },
+        {
+         "id": 318,
+         "how": "Breed Sharpedo\nFish - Poni Breaker Coast (10% Lv 10-44)\nFish Bubbling Spot - Poni Breaker Coast (20% Lv 10-49)"
+        },
+        {
+         "id": 319,
+         "how": "Evolve Carvanha at Lv 30\nSOS from Carvanha - Poni Breaker Coast (13% Lv 10-49)"
+        },
+        {
+         "id": 690,
+         "how": "Breed Dragalge"
+        },
+        {
+         "id": 691,
+         "how": "Poni Breaker Coast - Water Ambush (20% Lv 41-44)"
+        },
+        {
+         "id": 320,
+         "how": "Breed Wailord\nFish - Seafolk Village, Poni Breaker Coast (40% Lv 10-44)\nFish Bubbling Spot - Seafolk Village (25% Lv 10-49)\nFish Bubbling Spot - Poni Breaker Coast (30% Lv 10-49)\nPoni Breaker Coast - Water Ambush (70% Lv 41-44)"
+        },
+        {
+         "id": 321,
+         "how": "Evolve Wailmer at Lv 40\nSOS from Wailmer - Seafolk Village, Poni Breaker Coast (13% Lv 10-49)\nPoni Breaker Coast - Water Ambush (10% Lv 41-44)"
+        },
+        {
+         "id": 131,
+         "how": "Surf - Poni Breaker Coast (5% Lv 41-44)"
+        },
+        {
+         "id": 357,
+         "how": "Exeggutor Island (20% Lv 42-45)"
+        },
+        {
+         "id": 102,
+         "how": "Breed Exeggutor\nExeggutor Island (20% Lv 42-45)"
+        },
+        {
+         "id": 103,
+         "how": "Evolve Exeggcute with a Leaf Stone\nExeggutor Island (20% Lv 42-45)",
+         "note": "Can be purchased in Konikoni City now"
+        },
+        {
+         "id": 341,
+         "how": "Breed Crawdaunt\nFish - Vast Poni Canyon Caves (5% Lv 10-46)\nFish Bubbling Spot - Vast Poni Canyon Caves (35% Lv 10-51)",
+         "note": "Good Rod obtained in Coumarine City"
+        },
+        {
+         "id": 342,
+         "how": "Evolve Corphish at Lv 30\nSOS from Corphish - Vast Poni Canyon Caves (13% Lv 10-51)"
+        },
+        {
+         "id": 619,
+         "how": "Vast Poni Canyon - Canyon Area (20% Lv 43-46)"
+        },
+        {
+         "id": 620,
+         "how": "Evolve Mienfoo at Lv 50"
+        },
+        {
+         "id": 782,
+         "how": "Breed Hakamo-o/Kommo-o\nVast Poni Canyon - Canyon Area (5% Lv 43-46)"
+        },
+        {
+         "id": 783,
+         "how": "Evolve Jangmo-o at Lv 35\nSOS from Jangmo-o - Vast Poni Canyon - Canyon Area (97% Lv 43-46)",
+         "note": "5% chance of holding a Razor Claw required for an evolution later"
+        },
+        {
+         "id": 784,
+         "how": "Evolve Hakamo-o at Lv 45\nSOS from Jangmo-o - Vast Poni Canyon - Canyon Area (3% Lv 43-46)",
+         "note": "50% chance of holding a Razor Claw required for an evolution later"
+        },
+        {
+         "id": 200,
+         "how": "Poke Pelago Isle Abeens (2.70% Lv 37-43)"
+        },
+        {
+         "id": 429,
+         "how": "Evolve Misdreavus with a Dusk Stone"
+        },
+        {
+         "id": 142,
+         "how": "Seafolk Village - Gift (Lv 40)"
+        }
+       ]
+      },
+      {
+       "kind": "optional",
+       "label": "Optional Pokemon (Not in Alola Dex)",
+       "species": [
+        {
+         "id": 650,
+         "how": "Breed Chesnaught"
+        },
+        {
+         "id": 651,
+         "how": "Evolve Chespin at Lv 16"
+        },
+        {
+         "id": 652,
+         "how": "Island Scan - Exeggutor Island (Lv 45)",
+         "note": "Poni Island Scan on Thursday"
+        },
+        {
+         "id": 653,
+         "how": "Breed Delphox"
+        },
+        {
+         "id": 654,
+         "how": "Evolve Fennekin at Lv 16"
+        },
+        {
+         "id": 655,
+         "how": "Island Scan - Ancient Poni Path (Lv 43)",
+         "note": "Poni Island Scan on Saturday"
+        },
+        {
+         "id": 656,
+         "how": "Breed Greninja"
+        },
+        {
+         "id": 657,
+         "how": "Evolve Froakie at Lv 16"
+        },
+        {
+         "id": 658,
+         "how": "Island Scan - Poni Wilds (Lv 43)",
+         "note": "Poni Island Scan on Friday"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Mina's Trial/Fairium Z and Hapu's Grand Trial/Groundium Z",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 803,
+         "how": "Gift - Megalo Tower (Lv 40)"
+        },
+        {
+         "id": 792,
+         "how": "Mahalo Trail (Static Encounter Lv 60)",
+         "note": "After defeating Ilima as part of Mina's Trial"
+        },
+        {
+         "id": 793,
+         "how": "Ultra Warp Ride - Ultra Deep Sea (Static Encounter Lv 60)",
+         "note": "White wormhole:\n- No rings - 60% decreasing to 6% as you travel farther\n- 1 ring - Flat 2%"
+        },
+        {
+         "id": 795,
+         "how": "Ultra Warp Ride - Ultra Desert (Static Encounter Lv 60)",
+         "note": "White wormhole:\n- No rings - 35% increasing to 80% as you travel farther\n- 1 ring - 54% decreasing to 6% as you travel farther\n- 2 rings - Flat 2%"
+        },
+        {
+         "id": 796,
+         "how": "Ultra Warp Ride - Ultra Plant (Static Encounter Lv 60)",
+         "note": "White wormhole:\n- No rings - 2% increasing to 11% as you travel farther\n- 1 ring - 39% increasing to 71% as you travel farther\n- 2 rings - 54% decreasing to 6% as you travel farther"
+        },
+        {
+         "id": 797,
+         "how": "Ultra Warp Ride - Ultra Crater (Static Encounter Lv 60)",
+         "note": "White wormhole:\n- No rings - Flat 2%\n- 1 ring - 4% increasing to 20% as you travel farther\n- 2 rings - 39% increasing to 71% as you travel farther\n- 3 rings - 40% decreasing to 10% as you travel farther"
+        },
+        {
+         "id": 799,
+         "how": "Ultra Warp Ride - Ultra Plant (Static Encounter Lv 60)",
+         "note": "White wormhole:\n- No rings - Flat 1%\n- 1 ring - Flat 1%\n- 2 rings - 5% increasing to 21% as you travel farther\n- 3 rings - 60% increasing to 90% as you travel farther"
+        }
+       ]
+      },
+      {
+       "kind": "optional",
+       "label": "Optional Pokemon (Not in Alola Dex)",
+       "species": [
+        {
+         "id": 144,
+         "how": "Ultra Space Wilds - Red Wormhole (Static Encounter Lv 60)",
+         "note": "Legendary chances from wormholes:\n- No rings - Flat 3%\n- 1 ring - 4% increasing to 12% as you travel farther\n- 2 rings - 10% increasing to 34% as you travel farther\n- 3 rings - 100% chance"
+        },
+        {
+         "id": 145,
+         "how": "Ultra Space Wilds - Red Wormhole (Static Encounter Lv 60)",
+         "note": "Legendary chances from wormholes:\n- No rings - Flat 3%\n- 1 ring - 4% increasing to 12% as you travel farther\n- 2 rings - 10% increasing to 34% as you travel farther\n- 3 rings - 100% chance"
+        },
+        {
+         "id": 146,
+         "how": "Ultra Space Wilds - Red Wormhole (Static Encounter Lv 60)",
+         "note": "Legendary chances from wormholes:\n- No rings - Flat 3%\n- 1 ring - 4% increasing to 12% as you travel farther\n- 2 rings - 10% increasing to 34% as you travel farther\n- 3 rings - 100% chance"
+        },
+        {
+         "id": 150,
+         "how": "Ultra Space Wilds - Green Wormhole (Static Encounter Lv 60)",
+         "note": "Legendary chances from wormholes:\n- No rings - Flat 3%\n- 1 ring - 4% increasing to 12% as you travel farther\n- 2 rings - 10% increasing to 34% as you travel farther\n- 3 rings - 100% chance"
+        },
+        {
+         "id": 193,
+         "how": "Breed Yanmega"
+        },
+        {
+         "id": 469,
+         "how": "Ultra Space Wilds - Red Wormhole (Static Encounter Lv 60)"
+        },
+        {
+         "id": 194,
+         "how": "Breed Quagsire"
+        },
+        {
+         "id": 195,
+         "how": "Ultra Space Wilds - Blue Wormhole (Static Encounter Lv 60)"
+        },
+        {
+         "id": 218,
+         "how": "Breed Magcargo"
+        },
+        {
+         "id": 219,
+         "how": "Ultra Space Wilds - Yellow Wormhole (Static Encounter Lv 60)"
+        },
+        {
+         "id": 244,
+         "how": "Ultra Space Wilds - Green Wormhole (Static Encounter Lv 60)",
+         "note": "Legendary chances from wormholes:\n- No rings - Flat 3%\n- 1 ring - 4% increasing to 12% as you travel farther\n- 2 rings - 10% increasing to 34% as you travel farther\n- 3 rings - 100% chance"
+        },
+        {
+         "id": 249,
+         "how": "Ultra Space Wilds - Blue Wormhole (Static Encounter Lv 60)",
+         "note": "Legendary chances from wormholes:\n- No rings - Flat 3%\n- 1 ring - 4% increasing to 12% as you travel farther\n- 2 rings - 10% increasing to 34% as you travel farther\n- 3 rings - 100% chance"
+        },
+        {
+         "id": 270,
+         "how": "Breed Lombre/Ludicolo"
+        },
+        {
+         "id": 271,
+         "how": "Ultra Space Wilds - Blue Wormhole (Static Encounter Lv 60)"
+        },
+        {
+         "id": 272,
+         "how": "Evolve Lombre with a Water Stone"
+        },
+        {
+         "id": 273,
+         "how": "Breed Nuzleaf/Shiftry"
+        },
+        {
+         "id": 274,
+         "how": "Ultra Space Wilds - Green Wormhole (Static Encounter Lv 60)"
+        },
+        {
+         "id": 275,
+         "how": "Evolve Nuzleaf with a Leaf Stone"
+        },
+        {
+         "id": 276,
+         "how": "Breed Swellow"
+        },
+        {
+         "id": 277,
+         "how": "Ultra Space Wilds - Red Wormhole (Static Encounter Lv 60)"
+        },
+        {
+         "id": 307,
+         "how": "Breed Meditite"
+        },
+        {
+         "id": 308,
+         "how": "Ultra Space Wilds - Yellow Wormhole (Static Encounter Lv 60)"
+        },
+        {
+         "id": 325,
+         "how": "Breed Grumpig"
+        },
+        {
+         "id": 326,
+         "how": "Ultra Space Wilds - Green Wormhole (Static Encounter Lv 60)"
+        },
+        {
+         "id": 333,
+         "how": "Breed Altaria"
+        },
+        {
+         "id": 334,
+         "how": "Ultra Space Wilds - Red Wormhole (Static Encounter Lv 60)"
+        },
+        {
+         "id": 377,
+         "how": "Ultra Space Wilds - Yellow Wormhole (Static Encounter Lv 60)",
+         "note": "Legendary chances from wormholes:\n- No rings - Flat 3%\n- 1 ring - 4% increasing to 12% as you travel farther\n- 2 rings - 10% increasing to 34% as you travel farther\n- 3 rings - 100% chance"
+        },
+        {
+         "id": 378,
+         "how": "Ultra Space Wilds - Yellow Wormhole (Static Encounter Lv 60)",
+         "note": "Legendary chances from wormholes:\n- No rings - Flat 3%\n- 1 ring - 4% increasing to 12% as you travel farther\n- 2 rings - 10% increasing to 34% as you travel farther\n- 3 rings - 100% chance"
+        },
+        {
+         "id": 379,
+         "how": "Ultra Space Wilds - Yellow Wormhole (Static Encounter Lv 60)",
+         "note": "Legendary chances from wormholes:\n- No rings - Flat 3%\n- 1 ring - 4% increasing to 12% as you travel farther\n- 2 rings - 10% increasing to 34% as you travel farther\n- 3 rings - 100% chance"
+        },
+        {
+         "id": 380,
+         "how": "Ultra Space Wilds - Blue Wormhole (Static Encounter Lv 60)",
+         "note": "Legendary chances from wormholes:\n- No rings - Flat 3%\n- 1 ring - 4% increasing to 12% as you travel farther\n- 2 rings - 10% increasing to 34% as you travel farther\n- 3 rings - 100% chance"
+        },
+        {
+         "id": 382,
+         "how": "Ultra Space Wilds - Blue Wormhole (Static Encounter Lv 60)",
+         "note": "Legendary chances from wormholes:\n- No rings - Flat 3%\n- 1 ring - 4% increasing to 12% as you travel farther\n- 2 rings - 10% increasing to 34% as you travel farther\n- 3 rings - 100% chance"
+        },
+        {
+         "id": 418,
+         "how": "Breed Floatzel"
+        },
+        {
+         "id": 419,
+         "how": "Ultra Space Wilds - Blue Wormhole (Static Encounter Lv 60)"
+        },
+        {
+         "id": 449,
+         "how": "Breed Hippowdon"
+        },
+        {
+         "id": 450,
+         "how": "Ultra Space Wilds - Yellow Wormhole (Static Encounter Lv 60)"
+        },
+        {
+         "id": 451,
+         "how": "Breed Drapion"
+        },
+        {
+         "id": 452,
+         "how": "Ultra Space Wilds - Green Wormhole (Static Encounter Lv 60)"
+        },
+        {
+         "id": 459,
+         "how": "Breed Abomasnow"
+        },
+        {
+         "id": 460,
+         "how": "Ultra Space Wilds - Yellow Wormhole (Static Encounter Lv 60)"
+        },
+        {
+         "id": 480,
+         "how": "Ultra Space Wilds - Blue Wormhole (Static Encounter Lv 60)",
+         "note": "Legendary chances from wormholes:\n- No rings - Flat 3%\n- 1 ring - 4% increasing to 12% as you travel farther\n- 2 rings - 10% increasing to 34% as you travel farther\n- 3 rings - 100% chance"
+        },
+        {
+         "id": 481,
+         "how": "Ultra Space Wilds - Blue Wormhole (Static Encounter Lv 60)",
+         "note": "Legendary chances from wormholes:\n- No rings - Flat 3%\n- 1 ring - 4% increasing to 12% as you travel farther\n- 2 rings - 10% increasing to 34% as you travel farther\n- 3 rings - 100% chance"
+        },
+        {
+         "id": 482,
+         "how": "Ultra Space Wilds - Blue Wormhole (Static Encounter Lv 60)",
+         "note": "Legendary chances from wormholes:\n- No rings - Flat 3%\n- 1 ring - 4% increasing to 12% as you travel farther\n- 2 rings - 10% increasing to 34% as you travel farther\n- 3 rings - 100% chance"
+        },
+        {
+         "id": 484,
+         "how": "Ultra Space Wilds - Yellow Wormhole (Static Encounter Lv 60)",
+         "note": "Legendary chances from wormholes:\n- No rings - Flat 3%\n- 1 ring - 4% increasing to 12% as you travel farther\n- 2 rings - 10% increasing to 34% as you travel farther\n- 3 rings - 100% chance"
+        },
+        {
+         "id": 486,
+         "how": "Ultra Space Wilds - Yellow Wormhole (Static Encounter Lv 60)",
+         "note": "Legendary chances from wormholes:\n- No rings - Flat 3%\n- 1 ring - 4% increasing to 12% as you travel farther\n- 2 rings - 10% increasing to 34% as you travel farther\n- 3 rings - 100% chance"
+        },
+        {
+         "id": 488,
+         "how": "Ultra Space Wilds - Red Wormhole (Static Encounter Lv 60)",
+         "note": "Legendary chances from wormholes:\n- No rings - Flat 3%\n- 1 ring - 4% increasing to 12% as you travel farther\n- 2 rings - 10% increasing to 34% as you travel farther\n- 3 rings - 100% chance"
+        },
+        {
+         "id": 531,
+         "how": "Ultra Space Wilds - Green Wormhole (Static Encounter Lv 60)"
+        },
+        {
+         "id": 557,
+         "how": "Breed Crustle"
+        },
+        {
+         "id": 558,
+         "how": "Ultra Space Wilds - Yellow Wormhole (Static Encounter Lv 60)"
+        },
+        {
+         "id": 561,
+         "how": "Ultra Space Wilds - Red Wormhole (Static Encounter Lv 60)"
+        },
+        {
+         "id": 580,
+         "how": "Breed Swanna"
+        },
+        {
+         "id": 581,
+         "how": "Ultra Space Wilds - Red Wormhole (Static Encounter Lv 60)"
+        },
+        {
+         "id": 618,
+         "how": "Ultra Space Wilds - Blue Wormhole (Static Encounter Lv 60)"
+        },
+        {
+         "id": 638,
+         "how": "Ultra Space Wilds - Green Wormhole (Static Encounter Lv 60)",
+         "note": "Legendary chances from wormholes:\n- No rings - Flat 3%\n- 1 ring - 4% increasing to 12% as you travel farther\n- 2 rings - 10% increasing to 34% as you travel farther\n- 3 rings - 100% chance"
+        },
+        {
+         "id": 639,
+         "how": "Ultra Space Wilds - Green Wormhole (Static Encounter Lv 60)",
+         "note": "Legendary chances from wormholes:\n- No rings - Flat 3%\n- 1 ring - 4% increasing to 12% as you travel farther\n- 2 rings - 10% increasing to 34% as you travel farther\n- 3 rings - 100% chance"
+        },
+        {
+         "id": 640,
+         "how": "Ultra Space Wilds - Green Wormhole (Static Encounter Lv 60)",
+         "note": "Legendary chances from wormholes:\n- No rings - Flat 3%\n- 1 ring - 4% increasing to 12% as you travel farther\n- 2 rings - 10% increasing to 34% as you travel farther\n- 3 rings - 100% chance"
+        },
+        {
+         "id": 642,
+         "how": "Ultra Space Wilds - Red Wormhole (Static Encounter Lv 60)",
+         "note": "Legendary chances from wormholes:\n- No rings - Flat 3%\n- 1 ring - 4% increasing to 12% as you travel farther\n- 2 rings - 10% increasing to 34% as you travel farther\n- 3 rings - 100% chance"
+        },
+        {
+         "id": 644,
+         "how": "Ultra Space Wilds - Green Wormhole (Static Encounter Lv 60)",
+         "note": "Legendary chances from wormholes:\n- No rings - Flat 3%\n- 1 ring - 4% increasing to 12% as you travel farther\n- 2 rings - 10% increasing to 34% as you travel farther\n- 3 rings - 100% chance"
+        },
+        {
+         "id": 688,
+         "how": "Breed Barbaracle"
+        },
+        {
+         "id": 689,
+         "how": "Ultra Space Wilds - Blue Wormhole (Static Encounter Lv 60)"
+        },
+        {
+         "id": 694,
+         "how": "Breed Heliolisk"
+        },
+        {
+         "id": 695,
+         "how": "Ultra Space Wilds - Green Wormhole (Static Encounter Lv 60)"
+        },
+        {
+         "id": 717,
+         "how": "Ultra Space Wilds - Red Wormhole (Static Encounter Lv 60)",
+         "note": "Legendary chances from wormholes:\n- No rings - Flat 3%\n- 1 ring - 4% increasing to 12% as you travel farther\n- 2 rings - 10% increasing to 34% as you travel farther\n- 3 rings - 100% chance"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Elite Four",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 471,
+         "how": "Evolve Eevee by level up in the Ice Rock cave on Mount Lanakila"
+        },
+        {
+         "id": 804,
+         "how": "Evolve Poipole by level up whilst knowing Dragon Pulse",
+         "note": "Requires the move re-learner at the Pokemon League Pokemon Center"
+        },
+        {
+         "id": 780,
+         "how": "Mount Lanakila Caves (10% Lv 47-51)"
+        },
+        {
+         "id": 215,
+         "how": "Mount Lanakila - All Areas (20% Lv 47-51)"
+        },
+        {
+         "id": 461,
+         "how": "Evolve Sneasel by level up at night whilst holding a Razor Claw",
+         "note": "Held item from SOS Hakamo- (5%) or Kommo-o (50%)"
+        },
+        {
+         "id": 800,
+         "how": "Mount Lanakila (Static Encounter Lv 65)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Post Game",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 772,
+         "how": "Gift - Ancient Poni Path (Lv 60)"
+        },
+        {
+         "id": 773,
+         "how": "Evolve Type: Null with high happiness/friendship (220+)"
+        },
+        {
+         "id": 718,
+         "how": "Resolution Cave (Static Encounter Lv 60)"
+        },
+        {
+         "id": 137,
+         "how": "Gift - Route 15 Aether House (Lv 30)"
+        },
+        {
+         "id": 587,
+         "how": "Poni Plains - Rustling Tree (20% Lv 54-57)"
+        },
+        {
+         "id": 123,
+         "how": "Poni Plains - Rustling Bush (30% Lv 54-57)"
+        },
+        {
+         "id": 214,
+         "how": "Poni Grove (10% Lv 52-55)"
+        },
+        {
+         "id": 190,
+         "how": "Breed Ambipom\nPoni Plains - Rustling Tree (20% Lv 54-57)"
+        },
+        {
+         "id": 424,
+         "how": "Evolve Aipom by level up whilst knowing Double Hit\nSOS from Aipom - Poni Plains (3% Lv 54-57)"
+        },
+        {
+         "id": 667,
+         "how": "Breed Pyroar"
+        },
+        {
+         "id": 668,
+         "how": "Poni Plains - Grass Ambush (30% Lv 54-57)"
+        },
+        {
+         "id": 621,
+         "how": "Resolution Cave Exterior (15% Lv 56-59)\nResolution Cave Interior (20% Lv 56-59)"
+        },
+        {
+         "id": 108,
+         "how": "Poni Gauntlet (20% Lv 58-61)"
+        },
+        {
+         "id": 463,
+         "how": "Evolve Lickitung by level up whilst knowing Rollout",
+         "note": "Lickitung learns the move at Lv 33 and will have forgotten the move by this point so it will require breeding or the move re-learner"
+        },
+        {
+         "id": 447,
+         "how": "Breed Lucario\nPoni Grove (10% Lv 52-55 Day)"
+        },
+        {
+         "id": 448,
+         "how": "Evolve Riolu with high happiness/friendship (220+) during the day\nSOS from Riolu - Poni Grove (3% Lv 52-55)"
+        },
+        {
+         "id": 147,
+         "how": "Breed Dragonair/Dragonite\nFish - Poni Meadow (1% Lv 10-57)\nFish Bubbling Spot - Poni Meadow (10% Lv 10-57)\nFish - Poni Gauntlet (1% Lv 10-61)\nFish Bubbling Spot - Poni Gauntlet (10% Lv 10-66)"
+        },
+        {
+         "id": 148,
+         "how": "Evolve Dratini at Lv 30\nSOS from Dratini - Fish Poni Meadow (13% Lv 10-57)\nSOS from Dratini - Fish Poni Gauntlet (12% Lv 10-66)"
+        },
+        {
+         "id": 149,
+         "how": "Evolve Dragonair at Lv 55\nSOS from Dratini - Fish Poni Gauntlet (1% Lv 10-66)"
+        },
+        {
+         "id": 785,
+         "how": "Melemele Island - Ruins of Conflict (Static Encounter Lv 60)"
+        },
+        {
+         "id": 786,
+         "how": "Akala Island - Ruins of Life (Static Encounter Lv 60)"
+        },
+        {
+         "id": 787,
+         "how": "Ula'ula Island - Ruins of Abundance (Static Encounter Lv 60)",
+         "note": "Enter Haina Desert and go north, east, north, east, west, north to reach the Ruins"
+        },
+        {
+         "id": 788,
+         "how": "Poni Island - Ruins of Hope (Static Encounter Lv 60)"
+        },
+        {
+         "id": 789,
+         "how": "Gift - Lake of the Moone (Lv 5)",
+         "note": "Requires travelling through a wormhole at the Altar of the Sunne/Moone with the box legendary in your party"
+        },
+        {
+         "id": 790,
+         "how": "Evolve Cosmog at Lv 43"
+        },
+        {
+         "id": 805,
+         "how": "Poni Grove (Lv 60)",
+         "note": "During the events with the Ultra Recon Squad only"
+        },
+        {
+         "id": 801,
+         "how": "Hau'oli City - Gift (Lv 50)",
+         "note": "Scan QR code after becoming champion. Collect the pokemon from the mall"
+        }
+       ]
+      },
+      {
+       "kind": "optional",
+       "label": "Optional Pokemon (Not in Alola Dex)",
+       "species": [
+        {
+         "id": 100,
+         "how": "Breed Electrode"
+        },
+        {
+         "id": 101,
+         "how": "Aether Paradise - Team Rocket's Castle (Static Encounter Lv 60)",
+         "note": "ONLY during the Rainbow Rocket episode. Interact with a fake item for an Electrode encounter. Save the game first!"
+        },
+        {
+         "id": 304,
+         "how": "Breed Aggron"
+        },
+        {
+         "id": 305,
+         "how": "Evolve Aron at Lv 32"
+        },
+        {
+         "id": 306,
+         "how": "Island Scan - Poni Plains (Lv 57)",
+         "note": "Poni Island Scan on Monday"
+        },
+        {
+         "id": 479,
+         "how": "Island Scan - Poni Gauntlet (Lv 61)",
+         "note": "Poni Island Scan on Tuesday"
+        },
+        {
+         "id": 540,
+         "how": "Breed Leavanny"
+        },
+        {
+         "id": 541,
+         "how": "Evolve Sewaddle at Lv 20"
+        },
+        {
+         "id": 542,
+         "how": "Island Scan - Poni Meadow (Lv 57)",
+         "note": "Poni Island Scan on Wednesday"
+        },
+        {
+         "id": 602,
+         "how": "Breed Eelektross"
+        },
+        {
+         "id": 603,
+         "how": "Evolve Tynamo at Lv 39"
+        },
+        {
+         "id": 604,
+         "how": "Island Scan - Poni Grove (Lv 55)",
+         "note": "Poni Island Scan on Sunday"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -25,6 +25,7 @@ export type ActionError =
   | { key: "noPreEvolution" }
   | { key: "unknownLevelCap"; id: number }
   | { key: "unknownTrainer" }
+  | { key: "notOnOakList" }
   | { key: "presetNotFound"; id: number }
   | { key: "nameRequired" }
   | { key: "backupInvalid" }
@@ -95,6 +96,8 @@ export function formatActionError(error: ActionError, lang: Lang): string {
       return t.unknownLevelCap(error.id);
     case "unknownTrainer":
       return t.unknownTrainer;
+    case "notOnOakList":
+      return t.notOnOakList;
     case "presetNotFound":
       return t.presetNotFound(error.id);
     case "nameRequired":

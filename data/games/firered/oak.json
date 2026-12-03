@@ -1,69 +1,2022 @@
 {
-  "note": "Professor Oak Challenge sections for FireRed: catch and evolve everything reachable before the next badge is required, taking the badges in the order that opens the most first (Lt. Surge waits until the end). No trades with other games: trade evolutions and LeafGreen exclusives are out, in-game trades count. Routes accumulate: a route listed in an earlier section offers its surf or fishing encounters once that method is unlocked. Altering Cave offers only Zubat without a Mystery Gift event, and FireRed has no clock (no Espeon or Umbreon).",
-  "dexLimit": 151,
-  "clock": false,
-  "sections": [
+ "source": "Mewlax's Professor Oak Challenge lists",
+ "credit": "https://www.reddit.com/r/ProfessorOak/comments/bj6yeh/professor_oak_challenge_guides/",
+ "editions": [
+  {
+   "key": "firered",
+   "name": "FireRed",
+   "guide": "https://docs.google.com/document/d/1KF_Qkn5YnPcYvSDVaI3mMhS8RgBsHRsXmbXWCzOhRk0",
+   "sheet": "https://docs.google.com/spreadsheets/d/1dvi3u459QHWbtF22PHL6sFCgurG5iWOvsNpO8698urI",
+   "sections": [
     {
-      "key": "brock",
-      "capIds": [1],
-      "routes": [1, 2, 3, 4, 5, 6, 7],
-      "methods": ["walk", "gift", "static"]
+     "title": "Pre Badge 1 from Pewter Gym",
+     "groups": [
+      {
+       "kind": "choice",
+       "label": "Pick One Starter",
+       "species": [
+        {
+         "id": 1,
+         "how": "Gift from Prof. Oak (Lv 5)"
+        },
+        {
+         "id": 2,
+         "how": "Evolve Bulbasaur at Lv 16"
+        },
+        {
+         "id": 3,
+         "how": "Evolve Ivysaur at Lv 32"
+        },
+        {
+         "id": 4,
+         "how": "Gift from Prof. Oak (Lv 5)"
+        },
+        {
+         "id": 5,
+         "how": "Evolve Charmander at Lv 16"
+        },
+        {
+         "id": 6,
+         "how": "Evolve Charmeleon at Lv 36"
+        },
+        {
+         "id": 7,
+         "how": "Gift from Prof. Oak (Lv 5)"
+        },
+        {
+         "id": 8,
+         "how": "Evolve Squirtle at Lv 16"
+        },
+        {
+         "id": 9,
+         "how": "Evolve Wartortle at Lv 36"
+        }
+       ],
+       "options": [
+        [
+         1,
+         2,
+         3
+        ],
+        [
+         4,
+         5,
+         6
+        ],
+        [
+         7,
+         8,
+         9
+        ]
+       ],
+       "pick": 1
+      },
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 10,
+         "how": "Route 2 (5% Lv 4-5)\nViridian Forest (40% Lv 3-5)"
+        },
+        {
+         "id": 11,
+         "how": "Evolve Caterpie at Lv 7\nViridian Forest (5% Lv 5)"
+        },
+        {
+         "id": 12,
+         "how": "Evolve Metapod at Lv 10"
+        },
+        {
+         "id": 13,
+         "how": "Route 2 (5% Lv 4-5)\nViridian Forest (40% Lv 3-5)"
+        },
+        {
+         "id": 14,
+         "how": "Evolve Weedle at Lv 7\nViridian Forest (10% Lv 4-6)"
+        },
+        {
+         "id": 15,
+         "how": "Evolve Kakuna at Lv 10"
+        },
+        {
+         "id": 16,
+         "how": "Route 1 (50% Lv 2-5)\nRoute 2 (45% Lv 2-5)"
+        },
+        {
+         "id": 17,
+         "how": "Evolve Pidgey at Lv 18"
+        },
+        {
+         "id": 18,
+         "how": "Evolve Pidgeotto at Lv 36"
+        },
+        {
+         "id": 19,
+         "how": "Route 1 (50% Lv 2-4)\nRoute 22 (45% Lv 2-5)\nRoute 2 (45% Lv 2-5)"
+        },
+        {
+         "id": 20,
+         "how": "Evolve Rattata at Lv 20"
+        },
+        {
+         "id": 21,
+         "how": "Route 22 (10% Lv 3-5)",
+         "note": "Catch a spare for a trade"
+        },
+        {
+         "id": 22,
+         "how": "Evolve Spearow at Lv 20"
+        },
+        {
+         "id": 25,
+         "how": "Viridian Forest (5% Lv 3-5)"
+        },
+        {
+         "id": 56,
+         "how": "Route 22 (45% Lv 2-5)"
+        },
+        {
+         "id": 57,
+         "how": "Evolve Mankey at Lv 28"
+        }
+       ]
+      }
+     ]
     },
     {
-      "key": "misty",
-      "capIds": [2],
-      "routes": [8, 9, 53, 10, 12, 13, 14, 15, 16, 85, 17, 18, 11],
-      "methods": ["old-rod"],
-      "items": ["moon-stone"]
+     "title": "Pre Badge 2 from Cerulean Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 23,
+         "how": "Route 4 (25% Lv 6-12)\nRoute 11 (40% Lv 12-15)"
+        },
+        {
+         "id": 24,
+         "how": "Evolve Ekans at Lv 22"
+        },
+        {
+         "id": 29,
+         "how": "Route 3 (1% Lv 6)\nRoute 5 - Trade for Nidoran M (Same level as your pokemon)"
+        },
+        {
+         "id": 30,
+         "how": "Evolve Nidoran F at LV 16"
+        },
+        {
+         "id": 31,
+         "how": "Evolve Nidorina with a Moon Stone",
+         "note": "All four Moon Stones need to be obtained before jumping the ledge out of Mt Moon!!!\n- Moon Stone #1 item in Mt Moon 1F\n- Moon Stone #2 is hidden in the alcove on the right just before the fossils\n- Moon Stones #3 and #4 will need to be found as potential (5%) held items by wild Clefairy. Use TM for Thief (also found in Mt Moon) to steal them"
+        },
+        {
+         "id": 32,
+         "how": "Route 3 (14% Lv 6-7)"
+        },
+        {
+         "id": 33,
+         "how": "Evolve Nidoran M at Lv 16"
+        },
+        {
+         "id": 34,
+         "how": "Evolve Nidorino with a Moon Stone",
+         "note": "All four Moon Stones need to be obtained before jumping the ledge out of Mt Moon!!!\n- Moon Stone #1 item in Mt Moon 1F\n- Moon Stone #2 is hidden in the alcove on the right just before the fossils\n- Moon Stones #3 and #4 will need to be found as potential (5%) held items by wild Clefairy. Use TM for Thief (also found in Mt Moon) to steal them"
+        },
+        {
+         "id": 35,
+         "how": "Mt Moon 1F (1% Lv 8)\nMt Moon B2F (6% Lv 10-12)"
+        },
+        {
+         "id": 36,
+         "how": "Evolve Clefairy with a Moon Stone",
+         "note": "All four Moon Stones need to be obtained before jumping the ledge out of Mt Moon!!!\n- Moon Stone #1 item in Mt Moon 1F\n- Moon Stone #2 is hidden in the alcove on the right just before the fossils\n- Moon Stones #3 and #4 will need to be found as potential (5%) held items by wild Clefairy. Use TM for Thief (also found in Mt Moon) to steal them"
+        },
+        {
+         "id": 39,
+         "how": "Route 3 (10% Lv 3-4)"
+        },
+        {
+         "id": 40,
+         "how": "Evolve Jigglypuff with a Moon Stone",
+         "note": "All four Moon Stones need to be obtained before jumping the ledge out of Mt Moon!!!\n- Moon Stone #1 item in Mt Moon 1F\n- Moon Stone #2 is hidden in the alcove on the right just before the fossils\n- Moon Stones #3 and #4 will need to be found as potential (5%) held items by wild Clefairy. Use TM for Thief (also found in Mt Moon) to steal them"
+        },
+        {
+         "id": 41,
+         "how": "Mt Moon 1F (69% Lv 7-10)\nMt Moon B2F (49% Lv 8-11)"
+        },
+        {
+         "id": 42,
+         "how": "Evolve Zubat at Lv 22"
+        },
+        {
+         "id": 43,
+         "how": "Route 24, Route 25 (25% Lv 12-14)\nRoute 5, Route 6 (25% Lv 13-16)",
+         "note": "Consider catching another for a branched evolution much later"
+        },
+        {
+         "id": 44,
+         "how": "Evolve Oddish at Lv 21"
+        },
+        {
+         "id": 46,
+         "how": "Mt Moon 1F (5% Lv 8)\nMt Moon B1F (100% Lv 5-10)\nMt Moon B2F (15% Lv 10-12)"
+        },
+        {
+         "id": 47,
+         "how": "Evolve Paras at Lv 24"
+        },
+        {
+         "id": 50,
+         "how": "Diglett's Cave (95% Lv 15-22)"
+        },
+        {
+         "id": 51,
+         "how": "Evolve Diglett at Lv 26\nDiglett's Cave (5% Lv 29-31)"
+        },
+        {
+         "id": 52,
+         "how": "Route 5, Route 6 (35% Lv 10-16)"
+        },
+        {
+         "id": 53,
+         "how": "Evolve Meowth at Lv 28"
+        },
+        {
+         "id": 63,
+         "how": "Route 24 (15% Lv 8-12)\nRoute 25 (15% Lv 9-12)"
+        },
+        {
+         "id": 64,
+         "how": "Evolve Abra at Lv 16"
+        },
+        {
+         "id": 74,
+         "how": "Mt Moon 1F (25% Lv 7-9)\nMt Moon B2F (30% Lv 9-10)"
+        },
+        {
+         "id": 75,
+         "how": "Evolve Geodude at Lv 25"
+        },
+        {
+         "id": 83,
+         "how": "Vermilion City - Trade for Spearow (Same level as your pokemon)"
+        },
+        {
+         "id": 96,
+         "how": "Route 11 (25% Lv 11-15)"
+        },
+        {
+         "id": 97,
+         "how": "Evolve Drowzee at Lv 26"
+        },
+        {
+         "id": 122,
+         "how": "Route 2 - Trade for Abra (Same level as your pokemon)",
+         "note": "Accessed via Diglett's Cave"
+        },
+        {
+         "id": 129,
+         "how": "Route 4 Pokemon Center - Purchase for 500 (Lv 5)\nFish with Old Rod - Any body of water (100% Lv 5)"
+        },
+        {
+         "id": 130,
+         "how": "Evolve Magikarp at Lv 20"
+        }
+       ]
+      }
+     ],
+     "notes": [
+      "***IMPORTANT NOTE - ENSURE JIGGLYPUFF AND THE MT MOON CAPTURES AND THE MOON STONE FARMING IS DONE BEFORE LEAVING MT MOON AS YOU CANNOT RETURN IN THIS SECTION***"
+     ]
     },
     {
-      "key": "koga",
-      "capIds": [5],
-      "routes": [19, 20, 21, 24, 25, 26, 56, 22, 55, 57, 28, 29, 30, 23, 35, 34, 33, 31, 32, 58, 59],
-      "methods": ["good-rod", "super-rod"],
-      "items": ["fire-stone", "thunder-stone", "water-stone", "leaf-stone"]
+     "title": "Pre Badge 3 from Fuschia Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 26,
+         "how": "Evolve Pikachu with a Thunder Stone",
+         "note": "Stone purchased in Celadon Department Store"
+        },
+        {
+         "id": 45,
+         "how": "Evolve Gloom with a Leaf Stone",
+         "note": "Stone purchased in Celadon Department Store"
+        },
+        {
+         "id": 48,
+         "how": "Route 12, Route 13, Route 14, Route 15 (30% Lv 24-26)\nSafari Zone Area 1 (15% Lv 22)\nSafari Zone Area 4 (15% Lv 23)"
+        },
+        {
+         "id": 49,
+         "how": "Evolve Venonat at Lv 31\nSafari Zone Area 3, Area 4 (5% Lv 32)"
+        },
+        {
+         "id": 54,
+         "how": "Fish with Super Rod - Route 22, Route 25, Route 6, Viridian City, Fuchsia City (5% Lv 15-35)\nFish with Super Rod - Safari Zone (4% Lv 15-35)\nFish with Super Rod - Route 24, Route 10, Route 11, Route 12, Route 13, Pallet Town, Vermilion City (1% Lv 25-35)",
+         "note": "- Super Rod obtained on Route 12 after moving Snorlax"
+        },
+        {
+         "id": 55,
+         "how": "Evolve Psyduck at Lv 33"
+        },
+        {
+         "id": 58,
+         "how": "Route 8 (20% Lv 15-18)"
+        },
+        {
+         "id": 59,
+         "how": "Evolve Growlithe with a Fire Stone",
+         "note": "Stone purchased in Celadon Department Store"
+        },
+        {
+         "id": 60,
+         "how": "Fish with Good Rod - Route 22, Route 25, Route 6, Viridian City, Fuchsia City (60% Lv 5-15)\nFish with Good Rod - Safari Zone (20% Lv 5-15)\nFish with Super Rod - Route 22, Route 25, Route 6, Viridian City (40% Lv 15-25)",
+         "note": "- Good Rod obtained in Fuschia City\n- Super Rod obtained on Route 12 after moving Snorlax"
+        },
+        {
+         "id": 61,
+         "how": "Evolve Poliwag at Lv 25\nFish with Super Rod - Route 22, Route 25, Route 6, Viridian City (40% Lv 20-30)",
+         "note": "- Super Rod obtained on Route 12 after moving Snorlax"
+        },
+        {
+         "id": 62,
+         "how": "Evolve Poliwhirl with a Water Stone",
+         "note": "Stone purchased in Celadon Department Store"
+        },
+        {
+         "id": 66,
+         "how": "Rock Tunnel 1F (15% Lv 16-17)\nRock Tunnel B1F (10% Lv 17)"
+        },
+        {
+         "id": 67,
+         "how": "Evolve Machop at Lv 28"
+        },
+        {
+         "id": 84,
+         "how": "Route 16 (35% Lv 18-22)\nRoute 17, Route 18 (35% Lv 24-28)\nSafari Zone Area 2, Area 4 (20% Lv 26)"
+        },
+        {
+         "id": 85,
+         "how": "Evolve Doduo at Lv 31"
+        },
+        {
+         "id": 88,
+         "how": "Fish with Super Rod - Celadon City (1% Lv 30-40)",
+         "note": "- Super Rod obtained on Route 12 after moving Snorlax"
+        },
+        {
+         "id": 89,
+         "how": "Evolve Grimer at Lv 38"
+        },
+        {
+         "id": 90,
+         "how": "Fish with Super Rod - Pallet Town, Vermilion City (40% Lv 15-25)",
+         "note": "- Super Rod obtained on Route 12 after moving Snorlax"
+        },
+        {
+         "id": 91,
+         "how": "Evolve Shellder with a Water Stone",
+         "note": "Stone purchased in Celadon Department Store"
+        },
+        {
+         "id": 92,
+         "how": "Pokemon Tower 3F (90% Lv 13-19)\nPokemon Tower 4F, 5F (86% Lv 13-19)\nPokemon Tower 6F (85% Lv 17-19)\nPokemon Tower 7F (75% Lv 15-19)"
+        },
+        {
+         "id": 93,
+         "how": "Evolve Gastly at Lv 25\nPokemon Tower 3F (1% Lv 20)\nPokemon Tower 4F, 5F (5% Lv 20)\nPokemon Tower 6F (6% Lv 21-23)\nPokemon Tower 7F (15% Lv 23-25)"
+        },
+        {
+         "id": 95,
+         "how": "Rock Tunnel 1F (5% Lv 13-15)\nRock Tunnel B1F (10% Lv 13-17)"
+        },
+        {
+         "id": 98,
+         "how": "Fish with Good Rod - Route 24, Route 10, Route 11, Route 12, Route 13, Pallet Town, Vermilion City (20% Lv 5-15)\nFish with Super Rod - Vermilion City (4% Lv 25-30)",
+         "note": "- Good Rod obtained in Fuschia City\n- Super Rod obtained on Route 12 after moving Snorlax"
+        },
+        {
+         "id": 99,
+         "how": "Evolve Krabby at Lv 28"
+        },
+        {
+         "id": 100,
+         "how": "Route 10 (40% Lv 14-17)"
+        },
+        {
+         "id": 101,
+         "how": "Evolve Voltorb at Lv 30"
+        },
+        {
+         "id": 102,
+         "how": "Safari Zone Area 1 (20% Lv 24-25)\nSafari Zone Area 2 (20% Lv 23-25)\nSafari Zone Area 3, Area 4 (20% Lv 25-27)"
+        },
+        {
+         "id": 103,
+         "how": "Evolve Exeggcute with a Leaf Stone",
+         "note": "Stone purchased in Celadon Department Store"
+        },
+        {
+         "id": 104,
+         "how": "Pokemon Tower 3F - 5F (9% Lv 15-17)\nPokemon Tower 6F (9% Lv 17-19)\nPokemon Tower 7F (10% Lv 17-19)"
+        },
+        {
+         "id": 105,
+         "how": "Evolve Cubone at Lv 28"
+        },
+        {
+         "id": 108,
+         "how": "Route 18 Gatehouse - Trade for Golduck (Same level as your pokemon)"
+        },
+        {
+         "id": 111,
+         "how": "Safari Zone Area 1 (20% Lv 25)\nSafari Zone Area 3 (20% Lv 26)"
+        },
+        {
+         "id": 112,
+         "how": "Evolve Rhyhorn at Lv 42"
+        },
+        {
+         "id": 113,
+         "how": "Safari Zone Area 1 (1% Lv 23)\nSafari Zone Area 3 (4% Lv 26)"
+        },
+        {
+         "id": 115,
+         "how": "Safari Zone Area 2 (4% Lv 25)\nSafari Zone Area 4 (1% Lv 28)"
+        },
+        {
+         "id": 116,
+         "how": "Fish with Good Rod - Route 24, Route 10, Route 11, Route 12, Route 13, Pallet Town, Vermilion City (60% Lv 5-15)\nFish with Super Rod - Route 24, Route 10, Route 11, Route 12, Route 13 (84% Lv 15-35)\nFish with Super Rod - Pallet Town, Vermilion City (40% Lv 15-25)",
+         "note": "- Good Rod obtained in Fuschia City\n- Super Rod obtained on Route 12 after moving Snorlax"
+        },
+        {
+         "id": 117,
+         "how": "Evolve Seadra at Lv 32\nFish with Super Rod - Pallet Town (4% Lv 25-35)",
+         "note": "- Super Rod obtained on Route 12 after moving Snorlax"
+        },
+        {
+         "id": 118,
+         "how": "Fish with Good Rod - Safari Zone (60% Lv 5-15)\nFish with Good Rod - Route 25, Route 6, Viridian City, Fuchsia City (20% Lv 5-15)\nFish with Super Rod - Fuchsia City (40% Lv 15-25)",
+         "note": "- Good Rod obtained in Fuschia City\n- Super Rod obtained on Route 12 after moving Snorlax"
+        },
+        {
+         "id": 119,
+         "how": "Evolve Goldeen at Lv 33\nFish with Super Rod - Fuchsia City, Safari Zone (40% Lv 20-30)",
+         "note": "- Super Rod obtained on Route 12 after moving Snorlax"
+        },
+        {
+         "id": 123,
+         "how": "Celadon Game Corner - 5,500 Coins (Lv 25)\nSafari Zone Area 1 (4% Lv 23)\nSafari Zone Area 2 (1% Lv 28)"
+        },
+        {
+         "id": 124,
+         "how": "Cerulean City - Trade for Poliwhirl (Same level as your pokemon)"
+        },
+        {
+         "id": 128,
+         "how": "Safari Zone Area 3 (1% Lv 28)\nSafari Zone Area 4 (4% Lv 25)"
+        },
+        {
+         "id": 131,
+         "how": "Silph Co - Gift (Lv 25)",
+         "note": "Speak to NPC in the same room as the rival battle"
+        },
+        {
+         "id": 132,
+         "how": "Route 13, Route 15 (5% Lv 25)\nRoute 14 (15% Lv 23)"
+        },
+        {
+         "id": 133,
+         "how": "Celadon City - Gift (Lv 25)",
+         "note": "Enter the back entrance to Celadon Condominiums and reach the roof"
+        },
+        {
+         "id": 137,
+         "how": "Celadon Game Corner - 9,999 Coins (Lv 26)"
+        },
+        {
+         "id": 143,
+         "how": "Route 12, Route 16 (Static Encounter Lv 30)"
+        },
+        {
+         "id": 147,
+         "how": "Celadon Game Corner - 2,800 Coins (Lv 18)\nFish with Super Rod - Safari Zone (15% Lv 15-25)",
+         "note": "- Super Rod obtained on Route 12 after moving Snorlax"
+        },
+        {
+         "id": 148,
+         "how": "Evolve Dratini at Lv 30\nFish with Super Rod - Safari Zone (1% Lv 25-35)",
+         "note": "- Super Rod obtained on Route 12 after moving Snorlax"
+        },
+        {
+         "id": 149,
+         "how": "Evolve Dragonair at Lv 55"
+        }
+       ]
+      },
+      {
+       "kind": "choice",
+       "label": "Pick One Fighting Dojo Prize",
+       "species": [
+        {
+         "id": 106,
+         "how": "Saffron Dojo - Gift (Lv 30)",
+         "note": "After defeating the dojo leader"
+        },
+        {
+         "id": 107,
+         "how": "Saffron Dojo - Gift (Lv 30)",
+         "note": "After defeating the dojo leader"
+        }
+       ],
+       "options": [
+        [
+         106
+        ],
+        [
+         107
+        ]
+       ],
+       "pick": 1
+      },
+      {
+       "kind": "choice",
+       "label": "Pick One Eevee Evolution",
+       "species": [
+        {
+         "id": 134,
+         "how": "Evolve Eevee with a Water Stone",
+         "note": "Stone purchased in Celadon Department Store"
+        },
+        {
+         "id": 135,
+         "how": "Evolve Eevee with a Thunder Stone",
+         "note": "Stone purchased in Celadon Department Store"
+        },
+        {
+         "id": 136,
+         "how": "Evolve Eevee with a Fire Stone",
+         "note": "Stone purchased in Celadon Department Store"
+        }
+       ],
+       "options": [
+        [
+         134
+        ],
+        [
+         135
+        ],
+        [
+         136
+        ]
+       ],
+       "pick": 1
+      }
+     ]
     },
     {
-      "key": "blaine",
-      "capIds": [7],
-      "routes": [37, 38, 45, 39, 36, 60, 86, 40, 54, 62, 41],
-      "methods": ["surf"]
+     "title": "Pre Badge 4 from Cinnabar Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 72,
+         "how": "Surfing - Almost all waters e.g. sea routes (100% Lv 5-40)"
+        },
+        {
+         "id": 73,
+         "how": "Evolve Tentacool at Lv 30"
+        },
+        {
+         "id": 81,
+         "how": "Power Plant (30% Lv 22-25)"
+        },
+        {
+         "id": 82,
+         "how": "Evolve Magnemite at Lv 30\nPower Plant (10% Lv 31-34)"
+        },
+        {
+         "id": 86,
+         "how": "Seafoam Islands B1F (10% Lv 28)\nSeafoam Islands B2F (20% Lv 30-32)\nSeafoam Islands B3F (40% Lv 30-32)\nSurf - Seafoam Islands B3F (60% Lv 25-35)"
+        },
+        {
+         "id": 87,
+         "how": "Evolve Seel at Lv 34\nSeafoam Islands B3F (5% Lv 32-34)\nSurf - Seafoam Islands B3F (Lv 35-40)"
+        },
+        {
+         "id": 109,
+         "how": "Pokemon Mansion (30% Lv 28-30)\nSurf - Celadon City (1% Lv 30-40)"
+        },
+        {
+         "id": 110,
+         "how": "Evolve Koffing at Lv 35\nPokemon Mansion (5% Lv 32-34)"
+        },
+        {
+         "id": 114,
+         "how": "Route 21 (100% Lv 17-28)\nCinnabar Lab - Trade for Venonat (Same level as your pokemon)"
+        },
+        {
+         "id": 125,
+         "how": "Power Plant (5% Lv 32-35)"
+        },
+        {
+         "id": 142,
+         "how": "Revive an Old Amber (Lv 5)",
+         "note": "Old Amber obtained from side entrance of Pewter Museum"
+        },
+        {
+         "id": 145,
+         "how": "Power Plant (Static Encounter Lv 50)"
+        }
+       ]
+      },
+      {
+       "kind": "choice",
+       "label": "Revive One Fossil Line",
+       "species": [
+        {
+         "id": 138,
+         "how": "Revive at Cinnabar Lab from Helix Fossil (Lv 5)"
+        },
+        {
+         "id": 139,
+         "how": "Evolve Omanyte at Lv 40"
+        },
+        {
+         "id": 140,
+         "how": "Revive at Cinnabar Lab from Dome Fossil (Lv 5)"
+        },
+        {
+         "id": 141,
+         "how": "Evolve Kabuto at Lv 40"
+        }
+       ],
+       "options": [
+        [
+         138,
+         139
+        ],
+        [
+         140,
+         141
+        ]
+       ],
+       "pick": 1
+      }
+     ]
     },
     {
-      "key": "erika",
-      "capIds": [4],
-      "routes": [42, 63, 64, 43, 66, 67, 87, 68, 69]
+     "title": "Pre Badge 5 from Celadon Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 77,
+         "how": "Kindle Road (30% Lv 31-34)"
+        },
+        {
+         "id": 78,
+         "how": "Evolve Ponyta at Lv 40\nKindle Roaf (5% Lv 37-40)"
+        }
+       ]
+      }
+     ]
     },
     {
-      "key": "league",
-      "capIds": [3, 6, 8, 9, 10, 11, 12, 13],
-      "routes": [61, 65, 46, 47],
-      "methods": ["rock-smash"]
+     "title": "Pre Badges 6-8 and Elite Four",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 144,
+         "how": "Seafoam Islands B4F (Static Encounter Lv 50)"
+        },
+        {
+         "id": 146,
+         "how": "Mt Ember (Static Encounter Lv 50)"
+        }
+       ]
+      }
+     ]
     },
     {
-      "key": "postgame",
-      "capIds": [],
-      "routes": [48, 70, 49, 88, 71, 72, 73, 74, 75, 76, 77, 78, 89, 79, 80, 90, 81, 82, 83, 91, 52, 84],
-      "methods": ["egg"],
-      "items": ["sun-stone"],
-      "dexLimit": 386,
-      "breeding": true
+     "title": "Post Game",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 150,
+         "how": "Cerulean Cave B1F (Static Encounter Lv 70)"
+        },
+        {
+         "id": 161,
+         "how": "Five Isle Meadow (30% Lv 10-15)\nWater Path (30% Lv 10-15)\nCanyon Entrance (30% Lv 10-15)"
+        },
+        {
+         "id": 162,
+         "how": "Evolve Sentret at Lv 15"
+        },
+        {
+         "id": 165,
+         "how": "Pattern Bush (5% Lv 9-14)"
+        },
+        {
+         "id": 166,
+         "how": "Evolve Ledyba at Lv 18"
+        },
+        {
+         "id": 167,
+         "how": "Pattern Bush (30% Lv 9-14)"
+        },
+        {
+         "id": 168,
+         "how": "Evolve Spinarak at Lv 22"
+        },
+        {
+         "id": 169,
+         "how": "Evolve Golbat with high happiness/friendship (220+)"
+        },
+        {
+         "id": 172,
+         "how": "Breed Pikachu/Raichu (Lv 5)"
+        },
+        {
+         "id": 173,
+         "how": "Breed Clefairy/Clefable (Lv 5)"
+        },
+        {
+         "id": 174,
+         "how": "Breed Jigglypuff/Wigglytuff (Lv 5)"
+        },
+        {
+         "id": 175,
+         "how": "Gift Pokemon - Water Labyrinth (Lv5)",
+         "note": "Hatch from egg"
+        },
+        {
+         "id": 176,
+         "how": "Evolve Togepi with high happiness/friendship (220+)"
+        },
+        {
+         "id": 177,
+         "how": "Ruin Valley (25% Lv 15-20)"
+        },
+        {
+         "id": 178,
+         "how": "Evolve Natu at Lv 25"
+        },
+        {
+         "id": 182,
+         "how": "Evolve Gloom with a Sun Stone",
+         "note": "Sun Stone found in Ruin Valley"
+        },
+        {
+         "id": 187,
+         "how": "Surf - Anywhere on Five Isle (30% Lv 5-15)\nFive Isle Meadow (15% Lv 10-15)\nMemorial Pillar (100% Lv 6-16)"
+        },
+        {
+         "id": 188,
+         "how": "Evolve Hoppip at Lv 18"
+        },
+        {
+         "id": 189,
+         "how": "Evolve Skiploom at Lv 27"
+        },
+        {
+         "id": 193,
+         "how": "Ruin Valley (10% Lv 18)"
+        },
+        {
+         "id": 194,
+         "how": "Surf - Four Island (70% Lv 5-25)\nSurf - Icefall Cave 1F-1 (5% Lv 5-15)\nRuin Valley (10% Lv 15)\nSurf - Ruin Valley (100% Lv 5-25)"
+        },
+        {
+         "id": 195,
+         "how": "Evolve Wooper at Lv 20"
+        },
+        {
+         "id": 198,
+         "how": "Lost Cave (5% Lv 22)\nLost Cave Item Rooms (20% Lv 15-22)"
+        },
+        {
+         "id": 201,
+         "how": "Tanoby Ruins (100% Lv 25)",
+         "note": "After solving the Sevault Ruins puzzle"
+        },
+        {
+         "id": 202,
+         "how": "Cerulean Cave 1F (4% Lv 55)\nCerulean Cave 2F (5% Lv 58)\nCerulean Cave B1F (1% Lv 61)\nRuin Valley (5% Lv 25)"
+        },
+        {
+         "id": 206,
+         "how": "Three Isle Port (100% Lv 5-35)"
+        },
+        {
+         "id": 211,
+         "how": "Fish with Super Rod - Any sea routes on Five and Six Isle (40% Lv 15-25)"
+        },
+        {
+         "id": 214,
+         "how": "Pattern Bush (20% Lv 15-30)"
+        },
+        {
+         "id": 218,
+         "how": "Mt Ember Ruby Path (Encounter rate and level varies by floor up to 100% and Lv 36)"
+        },
+        {
+         "id": 219,
+         "how": "Evolve Slugma at Lv 38\nRock Smash - Mt Ember Ruby Path B2F (10% Lv 25-45)"
+        },
+        {
+         "id": 220,
+         "how": "Icefall Cave 1F-2 (50% Lv 23-31)\nIcefall Cave B1F (50% Lv 23-31)"
+        },
+        {
+         "id": 221,
+         "how": "Evolve Swinub at Lv 33"
+        },
+        {
+         "id": 225,
+         "how": "Icefall Cave 1F-2 (5% Lv 30)\nIcefall Cave B1F (5% Lv 30)"
+        },
+        {
+         "id": 227,
+         "how": "Sevault Canyon (5% Lv 30)"
+        },
+        {
+         "id": 231,
+         "how": "Canyon Entrance (15% Lv 10-15)\nSevault Canyon (20% Lv 20)"
+        },
+        {
+         "id": 232,
+         "how": "Evolve Phanpy at Lv 25"
+        },
+        {
+         "id": 236,
+         "how": "Breed Hitmonlee/Hitmonchan (Lv 5)"
+        },
+        {
+         "id": 237,
+         "how": "Evolve Tyrogue at Lv 20 with equal Attack and Defense"
+        },
+        {
+         "id": 238,
+         "how": "Breed Jynx (Lv 5)"
+        },
+        {
+         "id": 239,
+         "how": "Breed Electabuzz (Lv 5)"
+        },
+        {
+         "id": 242,
+         "how": "Evolve Chansey with high happiness/friendship (220+)"
+        },
+        {
+         "id": 246,
+         "how": "Sevault Canyon (5% Lv 15-20)"
+        },
+        {
+         "id": 247,
+         "how": "Evolve Larvitar at Lv 30"
+        },
+        {
+         "id": 248,
+         "how": "Evolve Pupitar at Lv 55"
+        },
+        {
+         "id": 249,
+         "how": "Navel Rock (Static Encounter Lv 70)",
+         "note": "Only available on the Switch versions. Event ticket is placed in your bag after defeating the Elite Four. Take the ferry from Vermilion City"
+        },
+        {
+         "id": 250,
+         "how": "Navel Rock (Static Encounter Lv 70)",
+         "note": "Only available on the Switch versions. Event ticket is placed in your bag after defeating the Elite Four. Take the ferry from Vermilion City"
+        },
+        {
+         "id": 360,
+         "how": "Breed Wobbuffet holding a Lax Incense (Lv 5)",
+         "note": "Lax Incense located in Lost Cave"
+        },
+        {
+         "id": 386,
+         "how": "Birth Island (Static Encounter Lv 30)",
+         "note": "Only available on the Switch versions. Event ticket is placed in your bag after defeating the Elite Four. Take the ferry from Vermilion City"
+        }
+       ]
+      },
+      {
+       "kind": "choice",
+       "label": "Remaining Eevee Evolutions",
+       "species": [
+        {
+         "id": 134,
+         "how": "Evolve Eevee with a Water Stone",
+         "note": "After breeding more Eevee"
+        },
+        {
+         "id": 135,
+         "how": "Evolve Eevee with a Thunder Stone",
+         "note": "After breeding more Eevee"
+        },
+        {
+         "id": 136,
+         "how": "Evolve Eevee with a Fire Stone",
+         "note": "After breeding more Eevee"
+        }
+       ],
+       "options": [
+        [
+         134
+        ],
+        [
+         135
+        ],
+        [
+         136
+        ]
+       ],
+       "pick": 2,
+       "need": 3
+      },
+      {
+       "kind": "choice",
+       "label": "Remaining Tyrogue evolution",
+       "species": [
+        {
+         "id": 106,
+         "how": "Evolve Tyrogue at Lv 20 with Attack higher than Defense"
+        },
+        {
+         "id": 107,
+         "how": "Evolve Tyrogue at Lv 20 with Defense higher than Attack"
+        }
+       ],
+       "options": [
+        [
+         106
+        ],
+        [
+         107
+        ]
+       ],
+       "pick": 1,
+       "need": 2
+      },
+      {
+       "kind": "choice",
+       "label": "One Roaming Legendary",
+       "species": [
+        {
+         "id": 243,
+         "how": "Roaming around Kanto (Lv50)",
+         "note": "If you chose Squirtle as your starter. Unlocks once you deliver the Sapphire to Celio. Due to the \"Roar Glitch\" and with this being the only roaming encounter, it is highly recommended to use the Master Ball. This glitch is fixed in the Switch versions."
+        },
+        {
+         "id": 244,
+         "how": "Roaming around Kanto (Lv50)",
+         "note": "If you chose Bulbasaur as your starter. Unlocks once you deliver the Sapphire to Celio. Due to the \"Roar Glitch\" and with this being the only roaming encounter, it is highly recommended to use the Master Ball. This glitch is fixed in the Switch versions."
+        },
+        {
+         "id": 245,
+         "how": "Roaming around Kanto (Lv50)",
+         "note": "If you chose Charmander as your starter. Unlocks once you deliver the Sapphire to Celio. With this being the only roaming encounter, it is highly recommended to use the Master Ball"
+        }
+       ],
+       "options": [
+        [
+         243
+        ],
+        [
+         244
+        ],
+        [
+         245
+        ]
+       ],
+       "pick": 1
+      }
+     ]
     }
-  ],
-  "trades": [
-    { "routeId": 6, "gives": 122, "wants": 63 },
-    { "routeId": 16, "gives": 83, "wants": 21 },
-    { "routeId": 17, "gives": 30, "wants": 33 },
-    { "routeId": 11, "gives": 124, "wants": 61 },
-    { "routeId": 30, "gives": 108, "wants": 55 },
-    { "routeId": 40, "gives": 86, "wants": 77 },
-    { "routeId": 40, "gives": 101, "wants": 26 },
-    { "routeId": 40, "gives": 114, "wants": 48 }
-  ],
-  "exclude": [
+   ]
+  },
+  {
+   "key": "leafgreen",
+   "name": "LeafGreen",
+   "guide": "https://docs.google.com/document/d/1KF_Qkn5YnPcYvSDVaI3mMhS8RgBsHRsXmbXWCzOhRk0",
+   "sheet": "https://docs.google.com/spreadsheets/d/1dvi3u459QHWbtF22PHL6sFCgurG5iWOvsNpO8698urI",
+   "sections": [
     {
-      "routeId": 80,
-      "pokemonIds": [179, 204, 228, 216, 190, 213, 234, 235]
+     "title": "Pre Badge 1 from Pewter Gym",
+     "groups": [
+      {
+       "kind": "choice",
+       "label": "Pick One Starter",
+       "species": [
+        {
+         "id": 1,
+         "how": "Gift from Prof. Oak (Lv 5)"
+        },
+        {
+         "id": 2,
+         "how": "Evolve Bulbasaur at Lv 16"
+        },
+        {
+         "id": 3,
+         "how": "Evolve Ivysaur at Lv 32"
+        },
+        {
+         "id": 4,
+         "how": "Gift from Prof. Oak (Lv 5)"
+        },
+        {
+         "id": 5,
+         "how": "Evolve Charmander at Lv 16"
+        },
+        {
+         "id": 6,
+         "how": "Evolve Charmeleon at Lv 36"
+        },
+        {
+         "id": 7,
+         "how": "Gift from Prof. Oak (Lv 5)"
+        },
+        {
+         "id": 8,
+         "how": "Evolve Squirtle at Lv 16"
+        },
+        {
+         "id": 9,
+         "how": "Evolve Wartortle at Lv 36"
+        }
+       ],
+       "options": [
+        [
+         1,
+         2,
+         3
+        ],
+        [
+         4,
+         5,
+         6
+        ],
+        [
+         7,
+         8,
+         9
+        ]
+       ],
+       "pick": 1
+      },
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 10,
+         "how": "Route 2 (5% Lv 4-5)\nViridian Forest (40% Lv 3-5)"
+        },
+        {
+         "id": 11,
+         "how": "Evolve Weedle at Lv 7\nViridian Forest (10% Lv 4-6)"
+        },
+        {
+         "id": 12,
+         "how": "Evolve Metapod at Lv 10"
+        },
+        {
+         "id": 13,
+         "how": "Route 2 (5% Lv 4-5)\nViridian Forest (40% Lv 3-5)"
+        },
+        {
+         "id": 14,
+         "how": "Evolve Weedle at Lv 7\nViridian Forest (5% Lv 5)"
+        },
+        {
+         "id": 15,
+         "how": "Evolve Kakuna at Lv 10"
+        },
+        {
+         "id": 16,
+         "how": "Route 1 (50% Lv 2-5)\nRoute 2 (45% Lv 2-5)"
+        },
+        {
+         "id": 17,
+         "how": "Evolve Pidgey at Lv 18"
+        },
+        {
+         "id": 18,
+         "how": "Evolve Pidgeotto at Lv 36"
+        },
+        {
+         "id": 19,
+         "how": "Route 1 (50% Lv 2-4)\nRoute 22 (45% Lv 2-5)\nRoute 2 (45% Lv 2-5)"
+        },
+        {
+         "id": 20,
+         "how": "Evolve Rattata at Lv 20"
+        },
+        {
+         "id": 21,
+         "how": "Route 22 (10% Lv 3-5)",
+         "note": "Catch a spare for a trade"
+        },
+        {
+         "id": 22,
+         "how": "Evolve Spearow at Lv 20"
+        },
+        {
+         "id": 25,
+         "how": "Viridian Forest (5% Lv 3-5)"
+        },
+        {
+         "id": 56,
+         "how": "Route 22 (45% Lv 2-5)"
+        },
+        {
+         "id": 57,
+         "how": "Evolve Mankey at Lv 28"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 2 from Cerulean Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 27,
+         "how": "Route 4 (25% Lv 6-12)\nRoute 11 (40% Lv 12-15)"
+        },
+        {
+         "id": 28,
+         "how": "Evolve Sandshrew at Lv 22"
+        },
+        {
+         "id": 29,
+         "how": "Route 3 (14% Lv 6-7)"
+        },
+        {
+         "id": 30,
+         "how": "Evolve Nidoran F at LV 16"
+        },
+        {
+         "id": 31,
+         "how": "Evolve Nidorina with a Moon Stone",
+         "note": "All four Moon Stones need to be obtained before jumping the ledge out of Mt Moon!!!\n- Moon Stone #1 item in Mt Moon 1F\n- Moon Stone #2 is hidden in the alcove on the right just before the fossils\n- Moon Stones #3 and #4 will need to be found as potential (5%) held items by wild Clefairy. Use TM for Thief (also found in Mt Moon) to steal them"
+        },
+        {
+         "id": 32,
+         "how": "Route 3 (1% Lv 6)\nRoute 5 - Trade for Nidoran F (Same level as your pokemon)"
+        },
+        {
+         "id": 33,
+         "how": "Evolve Nidoran M at Lv 16"
+        },
+        {
+         "id": 34,
+         "how": "Evolve Nidorino with a Moon Stone",
+         "note": "All four Moon Stones need to be obtained before jumping the ledge out of Mt Moon!!!\n- Moon Stone #1 item in Mt Moon 1F\n- Moon Stone #2 is hidden in the alcove on the right just before the fossils\n- Moon Stones #3 and #4 will need to be found as potential (5%) held items by wild Clefairy. Use TM for Thief (also found in Mt Moon) to steal them"
+        },
+        {
+         "id": 35,
+         "how": "Mt Moon 1F (1% Lv 8)\nMt Moon B2F (6% Lv 10-12)"
+        },
+        {
+         "id": 36,
+         "how": "Evolve Clefairy with a Moon Stone",
+         "note": "All four Moon Stones need to be obtained before jumping the ledge out of Mt Moon!!!\n- Moon Stone #1 item in Mt Moon 1F\n- Moon Stone #2 is hidden in the alcove on the right just before the fossils\n- Moon Stones #3 and #4 will need to be found as potential (5%) held items by wild Clefairy. Use TM for Thief (also found in Mt Moon) to steal them"
+        },
+        {
+         "id": 39,
+         "how": "Route 3 (10% Lv 3-4)"
+        },
+        {
+         "id": 40,
+         "how": "Evolve Jigglypuff with a Moon Stone",
+         "note": "All four Moon Stones need to be obtained before jumping the ledge out of Mt Moon!!!\n- Moon Stone #1 item in Mt Moon 1F\n- Moon Stone #2 is hidden in the alcove on the right just before the fossils\n- Moon Stones #3 and #4 will need to be found as potential (5%) held items by wild Clefairy. Use TM for Thief (also found in Mt Moon) to steal them"
+        },
+        {
+         "id": 41,
+         "how": "Mt Moon 1F (69% Lv 7-10)\nMt Moon B2F (49% Lv 8-11)"
+        },
+        {
+         "id": 42,
+         "how": "Evolve Zubat at Lv 22"
+        },
+        {
+         "id": 46,
+         "how": "Mt Moon 1F (5% Lv 8)\nMt Moon B1F (100% Lv 5-10)\nMt Moon B2F (15% Lv 10-12)"
+        },
+        {
+         "id": 47,
+         "how": "Evolve Paras at Lv 24"
+        },
+        {
+         "id": 50,
+         "how": "Diglett's Cave (95% Lv 15-22)"
+        },
+        {
+         "id": 51,
+         "how": "Evolve Diglett at Lv 26\nDiglett's Cave (5% Lv 29-31)"
+        },
+        {
+         "id": 52,
+         "how": "Route 5, Route 6 (35% Lv 10-16)"
+        },
+        {
+         "id": 53,
+         "how": "Evolve Meowth at Lv 28"
+        },
+        {
+         "id": 63,
+         "how": "Route 24 (15% Lv 8-12)\nRoute 25 (15% Lv 9-12)"
+        },
+        {
+         "id": 64,
+         "how": "Evolve Abra at Lv 16"
+        },
+        {
+         "id": 69,
+         "how": "Route 24, Route 25 (25% Lv 12-14)\nRoute 5, Route 6 (25% Lv 13-16)"
+        },
+        {
+         "id": 70,
+         "how": "Evolve Bellsprout at Lv 21"
+        },
+        {
+         "id": 74,
+         "how": "Mt Moon 1F (25% Lv 7-9)\nMt Moon B2F (30% Lv 9-10)"
+        },
+        {
+         "id": 75,
+         "how": "Evolve Geodude at Lv 25"
+        },
+        {
+         "id": 83,
+         "how": "Vermilion City - Trade for Spearow (Same level as your pokemon)"
+        },
+        {
+         "id": 96,
+         "how": "Route 11 (25% Lv 11-15)"
+        },
+        {
+         "id": 97,
+         "how": "Evolve Drowzee at Lv 26"
+        },
+        {
+         "id": 122,
+         "how": "Route 2 - Trade for Abra (Same level as your pokemon)",
+         "note": "Accessed via Diglett's Cave"
+        },
+        {
+         "id": 129,
+         "how": "Route 4 Pokemon Center - Purchase for 500 (Lv 5)\nFish with Old Rod - Any body of water (100% Lv 5)"
+        },
+        {
+         "id": 130,
+         "how": "Evolve Magikarp at Lv 20"
+        }
+       ]
+      }
+     ],
+     "notes": [
+      "***IMPORTANT NOTE - ENSURE JIGGLYPUFF AND THE MT MOON CAPTURES AND THE MOON STONE FARMING IS DONE BEFORE LEAVING MT MOON AS YOU CANNOT RETURN IN THIS SECTION***"
+     ]
+    },
+    {
+     "title": "Pre Badge 3 from Fuschia Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 26,
+         "how": "Evolve Pikachu with a Thunder Stone",
+         "note": "Stone purchased in Celadon Department Store"
+        },
+        {
+         "id": 37,
+         "how": "Route 8 (20% Lv 15-18)"
+        },
+        {
+         "id": 38,
+         "how": "Evolve Vulpix with a Fire Stone",
+         "note": "Stone purchased in Celadon Department Store"
+        },
+        {
+         "id": 48,
+         "how": "Route 12, Route 13, Route 14, Route 15 (30% Lv 24-26)\nSafari Zone Area 1 (15% Lv 22)\nSafari Zone Area 4 (15% Lv 23)"
+        },
+        {
+         "id": 49,
+         "how": "Evolve Venonat at Lv 31\nSafari Zone Area 3, Area 4 (5% Lv 32)"
+        },
+        {
+         "id": 60,
+         "how": "Fish with Good Rod - Route 22, Route 25, Route 6, Viridian City, Fuchsia City (60% Lv 5-15)\nFish with Good Rod - Safari Zone (20% Lv 5-15)\nFish with Super Rod - Route 22, Route 25, Route 6, Viridian City (40% Lv 15-25)",
+         "note": "- Good Rod obtained in Fuschia City\n- Super Rod obtained on Route 12 after moving Snorlax"
+        },
+        {
+         "id": 61,
+         "how": "Evolve Poliwag at Lv 25\nFish with Super Rod - Route 22, Route 25, Route 6, Viridian City (40% Lv 20-30)",
+         "note": "- Super Rod obtained on Route 12 after moving Snorlax"
+        },
+        {
+         "id": 62,
+         "how": "Evolve Poliwhirl with a Water Stone",
+         "note": "Stone purchased in Celadon Department Store"
+        },
+        {
+         "id": 66,
+         "how": "Rock Tunnel 1F (15% Lv 16-17)\nRock Tunnel B1F (10% Lv 17)"
+        },
+        {
+         "id": 67,
+         "how": "Evolve Machop at Lv 28"
+        },
+        {
+         "id": 71,
+         "how": "Evolve Weepinbell with a Leaf Stone",
+         "note": "Stone purchased in Celadon Department Store"
+        },
+        {
+         "id": 79,
+         "how": "Fish with Super Rod - Route 22, Route 25, Route 6, Viridian City, Fuchsia City (5% Lv 15-35)\nFish with Super Rod - Safari Zone (4% Lv 15-35)\nFish with Super Rod - Route 24, Route 10, Route 11, Route 12, Route 13, Pallet Town, Vermilion City (1% Lv 25-35)",
+         "note": "- Super Rod obtained on Route 12 after moving Snorlax"
+        },
+        {
+         "id": 80,
+         "how": "Evolve Slowpoke at Lv 37"
+        },
+        {
+         "id": 84,
+         "how": "Route 16 (35% Lv 18-22)\nRoute 17, Route 18 (35% Lv 24-28)\nSafari Zone Area 2, Area 4 (20% Lv 26)"
+        },
+        {
+         "id": 85,
+         "how": "Evolve Doduo at Lv 31"
+        },
+        {
+         "id": 88,
+         "how": "Fish with Super Rod - Celadon City (1% Lv 30-40)",
+         "note": "- Super Rod obtained on Route 12 after moving Snorlax"
+        },
+        {
+         "id": 89,
+         "how": "Evolve Grimer at Lv 38"
+        },
+        {
+         "id": 92,
+         "how": "Pokemon Tower 3F (90% Lv 13-19)\nPokemon Tower 4F, 5F (86% Lv 13-19)\nPokemon Tower 6F (85% Lv 17-19)\nPokemon Tower 7F (75% Lv 15-19)"
+        },
+        {
+         "id": 93,
+         "how": "Evolve Gastly at Lv 25\nPokemon Tower 3F (1% Lv 20)\nPokemon Tower 4F, 5F (5% Lv 20)\nPokemon Tower 6F (6% Lv 21-23)\nPokemon Tower 7F (15% Lv 23-25)"
+        },
+        {
+         "id": 95,
+         "how": "Rock Tunnel 1F (5% Lv 13-15)\nRock Tunnel B1F (10% Lv 13-17)"
+        },
+        {
+         "id": 98,
+         "how": "Fish with Good Rod - Route 24, Route 10, Route 11, Route 12, Route 13, Pallet Town, Vermilion City (60% Lv 5-15)\nFish with Super Rod - Route 24, Route 10, Route 11, Route 12, Route 13 (84% Lv 15-35)\nFish with Super Rod - Pallet Town, Vermilion City (40% Lv 15-25)",
+         "note": "- Good Rod obtained in Fuschia City\n- Super Rod obtained on Route 12 after moving Snorlax"
+        },
+        {
+         "id": 99,
+         "how": "Evolve Krabby at Lv 28\nFish with Super Rod - Pallet Town (4% Lv 25-35)",
+         "note": "- Super Rod obtained on Route 12 after moving Snorlax"
+        },
+        {
+         "id": 100,
+         "how": "Route 10 (40% Lv 14-17)"
+        },
+        {
+         "id": 101,
+         "how": "Evolve Voltorb at Lv 30"
+        },
+        {
+         "id": 102,
+         "how": "Safari Zone Area 1 (20% Lv 24-25)\nSafari Zone Area 2 (20% Lv 23-25)\nSafari Zone Area 3, Area 4 (20% Lv 25-27)"
+        },
+        {
+         "id": 103,
+         "how": "Evolve Exeggcute with a Leaf Stone",
+         "note": "Stone purchased in Celadon Department Store"
+        },
+        {
+         "id": 104,
+         "how": "Pokemon Tower 3F - 5F (9% Lv 15-17)\nPokemon Tower 6F (9% Lv 17-19)\nPokemon Tower 7F (10% Lv 17-19)"
+        },
+        {
+         "id": 105,
+         "how": "Evolve Cubone at Lv 28"
+        },
+        {
+         "id": 108,
+         "how": "Route 18 Gatehouse - Trade for Slowbro (Same level as your pokemon)"
+        },
+        {
+         "id": 111,
+         "how": "Safari Zone Area 1 (20% Lv 25)\nSafari Zone Area 3 (20% Lv 26)"
+        },
+        {
+         "id": 112,
+         "how": "Evolve Rhyhorn at Lv 42"
+        },
+        {
+         "id": 113,
+         "how": "Safari Zone Area 1 (1% Lv 23)\nSafari Zone Area 3 (4% Lv 26)"
+        },
+        {
+         "id": 115,
+         "how": "Safari Zone Area 2 (4% Lv 25)\nSafari Zone Area 4 (1% Lv 28)"
+        },
+        {
+         "id": 116,
+         "how": "Fish with Good Rod - Route 22, Route 10, Route 11, Route 12, Route 13, Pallet Town, Vermilion City (20% Lv 5-15)\nFish with Super Rod - Vermilion City (4% Lv 25-35)",
+         "note": "- Good Rod obtained in Fuschia City\n- Super Rod obtained on Route 12 after moving Snorlax"
+        },
+        {
+         "id": 117,
+         "how": "Evolve Seadra at Lv 32",
+         "note": "- Super Rod obtained on Route 12 after moving Snorlax"
+        },
+        {
+         "id": 118,
+         "how": "Fish with Good Rod - Safari Zone (60% Lv 5-15)\nFish with Good Rod - Route 25, Route 6, Viridian City, Fuchsia City (20% Lv 5-15)\nFish with Super Rod - Fuchsia City (40% Lv 15-25)",
+         "note": "- Good Rod obtained in Fuschia City\n- Super Rod obtained on Route 12 after moving Snorlax"
+        },
+        {
+         "id": 119,
+         "how": "Evolve Goldeen at Lv 33\nFish with Super Rod - Fuchsia City, Safari Zone (40% Lv 20-30)",
+         "note": "- Super Rod obtained on Route 12 after moving Snorlax"
+        },
+        {
+         "id": 120,
+         "how": "Fish with Super Rod - Pallet Town, Vermilion City (40% Lv 15-25)",
+         "note": "- Super Rod obtained on Route 12 after moving Snorlax"
+        },
+        {
+         "id": 121,
+         "how": "Evolve Staryu with a Water Stone",
+         "note": "Stone purchased in Celadon Department Store"
+        },
+        {
+         "id": 124,
+         "how": "Cerulean City - Trade for Poliwhirl (Same level as your pokemon)"
+        },
+        {
+         "id": 127,
+         "how": "Celadon Game Corner - 2,500 Coins (Lv 18)\nSafari Zone Area 1 (4% Lv 23)\nSafari Zone Area 2 (1% Lv 28)"
+        },
+        {
+         "id": 128,
+         "how": "Safari Zone Area 3 (1% Lv 28)\nSafari Zone Area 4 (4% Lv 25)"
+        },
+        {
+         "id": 131,
+         "how": "Silph Co - Gift (Lv 25)",
+         "note": "Speak to NPC in the same room as the rival battle"
+        },
+        {
+         "id": 132,
+         "how": "Route 13, Route 15 (5% Lv 25)\nRoute 14 (15% Lv 23)"
+        },
+        {
+         "id": 133,
+         "how": "Celadon City - Gift (Lv 25)",
+         "note": "Enter the back entrance to Celadon Condominiums and reach the roof"
+        },
+        {
+         "id": 137,
+         "how": "Celadon Game Corner - 6,500 Coins (Lv 18)"
+        },
+        {
+         "id": 143,
+         "how": "Route 12, Route 16 (Static Encounter Lv 30)"
+        },
+        {
+         "id": 147,
+         "how": "Celadon Game Corner - 4,600 Coins (Lv 24)\nFish with Super Rod - Safari Zone (15% Lv 15-25)",
+         "note": "- Super Rod obtained on Route 12 after moving Snorlax"
+        },
+        {
+         "id": 148,
+         "how": "Evolve Dratini at Lv 30\nFish with Super Rod - Safari Zone (1% Lv 25-35)",
+         "note": "- Super Rod obtained on Route 12 after moving Snorlax"
+        },
+        {
+         "id": 149,
+         "how": "Evolve Dragonair at Lv 55"
+        }
+       ]
+      },
+      {
+       "kind": "choice",
+       "label": "Pick One Fighting Dojo Prize",
+       "species": [
+        {
+         "id": 106,
+         "how": "Saffron Dojo - Gift (Lv 30)",
+         "note": "After defeating the dojo leader"
+        },
+        {
+         "id": 107,
+         "how": "Saffron Dojo - Gift (Lv 30)",
+         "note": "After defeating the dojo leader"
+        }
+       ],
+       "options": [
+        [
+         106
+        ],
+        [
+         107
+        ]
+       ],
+       "pick": 1
+      },
+      {
+       "kind": "choice",
+       "label": "Pick One Eevee Evolution",
+       "species": [
+        {
+         "id": 134,
+         "how": "Evolve Eevee with a Water Stone",
+         "note": "Stone purchased in Celadon Department Store"
+        },
+        {
+         "id": 135,
+         "how": "Evolve Eevee with a Thunder Stone",
+         "note": "Stone purchased in Celadon Department Store"
+        },
+        {
+         "id": 136,
+         "how": "Evolve Eevee with a Fire Stone",
+         "note": "Stone purchased in Celadon Department Store"
+        }
+       ],
+       "options": [
+        [
+         134
+        ],
+        [
+         135
+        ],
+        [
+         136
+        ]
+       ],
+       "pick": 1
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 4 from Cinnabar Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 72,
+         "how": "Surfing - Almost all waters e.g. sea routes (100% Lv 5-40)"
+        },
+        {
+         "id": 73,
+         "how": "Evolve Tentacool at Lv 30"
+        },
+        {
+         "id": 81,
+         "how": "Power Plant (30% Lv 22-25)"
+        },
+        {
+         "id": 82,
+         "how": "Evolve Magnemite at Lv 30\nPower Plant (15% Lv 31-34)"
+        },
+        {
+         "id": 86,
+         "how": "Seafoam Islands B1F (10% Lv 28)\nSeafoam Islands B2F (20% Lv 30-32)\nSeafoam Islands B3F (40% Lv 30-32)\nSurf - Seafoam Islands B3F (60% Lv 25-35)"
+        },
+        {
+         "id": 87,
+         "how": "Evolve Seel at Lv 34\nSeafoam Islands B3F (5% Lv 32-34)\nSurf - Seafoam Islands B3F (Lv 35-40)"
+        },
+        {
+         "id": 109,
+         "how": "Pokemon Mansion (5% Lv 28)\nSurf - Celadon City (1% Lv 30-40)"
+        },
+        {
+         "id": 110,
+         "how": "Evolve Koffing at Lv 35"
+        },
+        {
+         "id": 114,
+         "how": "Route 21 (100% Lv 17-28)\nCinnabar Lab - Trade for Venonat (Same level as your pokemon)"
+        },
+        {
+         "id": 142,
+         "how": "Revive an Old Amber (Lv 5)",
+         "note": "Old Amber obtained from side entrance of Pewter Museum"
+        },
+        {
+         "id": 145,
+         "how": "Power Plant (Static Encounter Lv 50)"
+        }
+       ]
+      },
+      {
+       "kind": "choice",
+       "label": "Revive One Fossil Line",
+       "species": [
+        {
+         "id": 138,
+         "how": "Revive at Cinnabar Lab from Helix Fossil (Lv 5)"
+        },
+        {
+         "id": 139,
+         "how": "Evolve Omanyte at Lv 40"
+        },
+        {
+         "id": 140,
+         "how": "Revive at Cinnabar Lab from Dome Fossil (Lv 5)"
+        },
+        {
+         "id": 141,
+         "how": "Evolve Kabuto at Lv 40"
+        }
+       ],
+       "options": [
+        [
+         138,
+         139
+        ],
+        [
+         140,
+         141
+        ]
+       ],
+       "pick": 1
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge 5 from Celadon Gym",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 77,
+         "how": "Kindle Road (30% Lv 31-34)"
+        },
+        {
+         "id": 78,
+         "how": "Evolve Ponyta at Lv 40\nKindle Roaf (5% Lv 37-40)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Badges 6-8 and Elite Four",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 126,
+         "how": "Mt Ember Base (5% Lv 38-40)"
+        },
+        {
+         "id": 144,
+         "how": "Seafoam Islands B4F (Static Encounter Lv 50)"
+        },
+        {
+         "id": 146,
+         "how": "Mt Ember (Static Encounter Lv 50)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Post Game",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 150,
+         "how": "Cerulean Cave B1F (Static Encounter Lv 70)"
+        },
+        {
+         "id": 161,
+         "how": "Five Isle Meadow (30% Lv 10-15)\nWater Path (30% Lv 10-15)\nCanyon Entrance (30% Lv 10-15)"
+        },
+        {
+         "id": 162,
+         "how": "Evolve Sentret at Lv 15"
+        },
+        {
+         "id": 165,
+         "how": "Pattern Bush (30% Lv 9-14)"
+        },
+        {
+         "id": 166,
+         "how": "Evolve Ledyba at Lv 18"
+        },
+        {
+         "id": 167,
+         "how": "Pattern Bush (5% Lv 9-14)"
+        },
+        {
+         "id": 168,
+         "how": "Evolve Spinarak at Lv 22"
+        },
+        {
+         "id": 169,
+         "how": "Evolve Golbat with high happiness/friendship (220+)"
+        },
+        {
+         "id": 172,
+         "how": "Breed Pikachu/Raichu (Lv 5)"
+        },
+        {
+         "id": 173,
+         "how": "Breed Clefairy/Clefable (Lv 5)"
+        },
+        {
+         "id": 174,
+         "how": "Breed Jigglypuff/Wigglytuff (Lv 5)"
+        },
+        {
+         "id": 175,
+         "how": "Gift Pokemon - Water Labyrinth (Lv5)",
+         "note": "Hatch from egg"
+        },
+        {
+         "id": 176,
+         "how": "Evolve Togepi with high happiness/friendship (220+)"
+        },
+        {
+         "id": 177,
+         "how": "Ruin Valley (25% Lv 15-20)"
+        },
+        {
+         "id": 178,
+         "how": "Evolve Natu at Lv 25"
+        },
+        {
+         "id": 183,
+         "how": "Surf - Four Island (70% Lv 5-25)\nSurf - Icefall Cave 1F-1 (5% Lv 5-15)\nRuin Valley (10% Lv 15)\nSurf - Ruin Valley (100% Lv 5-25)"
+        },
+        {
+         "id": 184,
+         "how": "Evolve Marill at Lv 18"
+        },
+        {
+         "id": 187,
+         "how": "Surf - Anywhere on Five Isle (30% Lv 5-15)\nFive Isle Meadow (15% Lv 10-15)\nMemorial Pillar (100% Lv 6-16)"
+        },
+        {
+         "id": 188,
+         "how": "Evolve Hoppip at Lv 18"
+        },
+        {
+         "id": 189,
+         "how": "Evolve Skiploom at Lv 27"
+        },
+        {
+         "id": 193,
+         "how": "Ruin Valley (10% Lv 18)"
+        },
+        {
+         "id": 200,
+         "how": "Lost Cave (5% Lv 22)\nLost Cave Item Rooms (20% Lv 15-22)"
+        },
+        {
+         "id": 201,
+         "how": "Tanoby Ruins (100% Lv 25)",
+         "note": "After solving the Sevault Ruins puzzle"
+        },
+        {
+         "id": 202,
+         "how": "Cerulean Cave 1F (4% Lv 55)\nCerulean Cave 2F (5% Lv 58)\nCerulean Cave B1F (1% Lv 61)\nRuin Valley (5% Lv 25)"
+        },
+        {
+         "id": 206,
+         "how": "Three Isle Port (100% Lv 5-35)"
+        },
+        {
+         "id": 214,
+         "how": "Pattern Bush (20% Lv 15-30)"
+        },
+        {
+         "id": 215,
+         "how": "Icefall Cave 1F-2 (5% Lv 30)\nIcefall Cave B1F (5% Lv 30)"
+        },
+        {
+         "id": 218,
+         "how": "Mt Ember Ruby Path (Encounter rate and level varies by floor up to 100% and Lv 36)"
+        },
+        {
+         "id": 219,
+         "how": "Evolve Slugma at Lv 38\nRock Smash - Mt Ember Ruby Path B2F (10% Lv 25-45)"
+        },
+        {
+         "id": 220,
+         "how": "Icefall Cave 1F-2 (50% Lv 23-31)\nIcefall Cave B1F (50% Lv 23-31)"
+        },
+        {
+         "id": 221,
+         "how": "Evolve Swinub at Lv 33"
+        },
+        {
+         "id": 223,
+         "how": "Fish with Super Rod - Any sea routes on Five and Six Isle (40% Lv 15-25)"
+        },
+        {
+         "id": 224,
+         "how": "Evolve Remoraid at Lv 25"
+        },
+        {
+         "id": 226,
+         "how": "Surf - Tanoby Ruins (5% Lv 35-40)"
+        },
+        {
+         "id": 231,
+         "how": "Canyon Entrance (15% Lv 10-15)\nSevault Canyon (20% Lv 20)"
+        },
+        {
+         "id": 232,
+         "how": "Evolve Phanpy at Lv 25"
+        },
+        {
+         "id": 236,
+         "how": "Breed Hitmonlee/Hitmonchan (Lv 5)"
+        },
+        {
+         "id": 237,
+         "how": "Evolve Tyrogue at Lv 20 with equal Attack and Defense"
+        },
+        {
+         "id": 238,
+         "how": "Breed Jynx (Lv 5)"
+        },
+        {
+         "id": 240,
+         "how": "Breed Magmar (Lv 5)"
+        },
+        {
+         "id": 242,
+         "how": "Evolve Chansey with high happiness/friendship (220+)"
+        },
+        {
+         "id": 246,
+         "how": "Sevault Canyon (5% Lv 15-20)"
+        },
+        {
+         "id": 247,
+         "how": "Evolve Larvitar at Lv 30"
+        },
+        {
+         "id": 248,
+         "how": "Evolve Pupitar at Lv 55"
+        },
+        {
+         "id": 249,
+         "how": "Navel Rock (Static Encounter Lv 70)",
+         "note": "Only available on the Switch versions. Event ticket is placed in your bag after defeating the Elite Four. Take the ferry from Vermilion City"
+        },
+        {
+         "id": 250,
+         "how": "Navel Rock (Static Encounter Lv 70)",
+         "note": "Only available on the Switch versions. Event ticket is placed in your bag after defeating the Elite Four. Take the ferry from Vermilion City"
+        },
+        {
+         "id": 298,
+         "how": "Breed Marill/Azumarill holding a Sea Incense (Lv 5)",
+         "note": "Sea Incense located in Lost Cave"
+        },
+        {
+         "id": 360,
+         "how": "Breed Wobbuffet holding a Lax Incense (Lv 5)",
+         "note": "Lax Incense located in Lost Cave"
+        },
+        {
+         "id": 386,
+         "how": "Birth Island (Static Encounter Lv 30)",
+         "note": "Only available on the Switch versions. Event ticket is placed in your bag after defeating the Elite Four. Take the ferry from Vermilion City"
+        }
+       ]
+      },
+      {
+       "kind": "choice",
+       "label": "Remaining Eevee Evolutions",
+       "species": [
+        {
+         "id": 134,
+         "how": "Evolve Eevee with a Water Stone",
+         "note": "After breeding more Eevee"
+        },
+        {
+         "id": 135,
+         "how": "Evolve Eevee with a Thunder Stone",
+         "note": "After breeding more Eevee"
+        },
+        {
+         "id": 136,
+         "how": "Evolve Eevee with a Fire Stone",
+         "note": "After breeding more Eevee"
+        }
+       ],
+       "options": [
+        [
+         134
+        ],
+        [
+         135
+        ],
+        [
+         136
+        ]
+       ],
+       "pick": 2,
+       "need": 3
+      },
+      {
+       "kind": "choice",
+       "label": "Remaining Tyrogue evolution",
+       "species": [
+        {
+         "id": 106,
+         "how": "Evolve Tyrogue at Lv 20 with Attack higher than Defense"
+        },
+        {
+         "id": 107,
+         "how": "Evolve Tyrogue at Lv 20 with Defense higher than Attack"
+        }
+       ],
+       "options": [
+        [
+         106
+        ],
+        [
+         107
+        ]
+       ],
+       "pick": 1,
+       "need": 2
+      },
+      {
+       "kind": "choice",
+       "label": "One Roaming Legendary",
+       "species": [
+        {
+         "id": 243,
+         "how": "Roaming around Kanto (Lv50)",
+         "note": "If you chose Squirtle as your starter. Unlocks once you deliver the Sapphire to Celio. Due to the \"Roar Glitch\" and with this being the only roaming encounter, it is highly recommended to use the Master Ball. This glitch is fixed in the Switch versions."
+        },
+        {
+         "id": 244,
+         "how": "Roaming around Kanto (Lv50)",
+         "note": "If you chose Bulbasaur as your starter. Unlocks once you deliver the Sapphire to Celio. Due to the \"Roar Glitch\" and with this being the only roaming encounter, it is highly recommended to use the Master Ball. This glitch is fixed in the Switch versions."
+        },
+        {
+         "id": 245,
+         "how": "Roaming around Kanto (Lv50)",
+         "note": "If you chose Charmander as your starter. Unlocks once you deliver the Sapphire to Celio. With this being the only roaming encounter, it is highly recommended to use the Master Ball"
+        }
+       ],
+       "options": [
+        [
+         243
+        ],
+        [
+         244
+        ],
+        [
+         245
+        ]
+       ],
+       "pick": 1
+      }
+     ]
     }
-  ]
+   ]
+  }
+ ]
 }
