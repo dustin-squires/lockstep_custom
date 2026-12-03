@@ -180,7 +180,7 @@ Details: [auto-tracking](docs/auto-tracking.md), [stream overlay](docs/overlay.m
 
 ## AI usage
 
-Lockstep is built largely with [Claude Code](https://claude.com/claude-code), Anthropic's AI coding tool. Its author decides what goes in, checks the changes and plays the app in real runs. The route lists, trainers and game mechanics are read from the games' own data and from the sources under [acknowledgements](#acknowledgements), not made up by the AI. The screenshots and videos show the real app.
+Lockstep is built with LLM-assisted coding tools, and nothing ships that its maintainer has not read, reviewed, tested and can answer for.
 
 ## Quick start
 
