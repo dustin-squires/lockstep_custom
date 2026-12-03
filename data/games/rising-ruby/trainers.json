@@ -1,4 +1,132 @@
 {
+ "4": [
+  {
+   "name": {
+    "en": "Brendan"
+   },
+   "class": {
+    "en": "Pokémon Trainer"
+   },
+   "levelCapId": 1,
+   "variant": "starter-water",
+   "team": [
+    {
+     "pokemonId": 252,
+     "level": 6,
+     "moves": [
+      "pound",
+      "leer"
+     ],
+     "ability": "overgrow"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Brendan"
+   },
+   "class": {
+    "en": "Pokémon Trainer"
+   },
+   "levelCapId": 1,
+   "variant": "starter-grass",
+   "team": [
+    {
+     "pokemonId": 255,
+     "level": 6,
+     "moves": [
+      "scratch",
+      "growl"
+     ],
+     "ability": "blaze"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Brendan"
+   },
+   "class": {
+    "en": "Pokémon Trainer"
+   },
+   "levelCapId": 1,
+   "variant": "starter-fire",
+   "team": [
+    {
+     "pokemonId": 258,
+     "level": 6,
+     "moves": [
+      "tackle",
+      "growl"
+     ],
+     "ability": "torrent"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "May"
+   },
+   "class": {
+    "en": "Pokémon Trainer"
+   },
+   "levelCapId": 1,
+   "variant": "starter-water",
+   "team": [
+    {
+     "pokemonId": 252,
+     "level": 6,
+     "moves": [
+      "pound",
+      "leer"
+     ],
+     "ability": "overgrow"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "May"
+   },
+   "class": {
+    "en": "Pokémon Trainer"
+   },
+   "levelCapId": 1,
+   "variant": "starter-grass",
+   "team": [
+    {
+     "pokemonId": 255,
+     "level": 6,
+     "moves": [
+      "scratch",
+      "growl"
+     ],
+     "ability": "blaze"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "May"
+   },
+   "class": {
+    "en": "Pokémon Trainer"
+   },
+   "levelCapId": 1,
+   "variant": "starter-fire",
+   "team": [
+    {
+     "pokemonId": 258,
+     "level": 6,
+     "moves": [
+      "tackle",
+      "growl"
+     ],
+     "ability": "torrent"
+    }
+   ]
+  }
+ ],
  "5": [
   {
    "name": {
@@ -2373,6 +2501,96 @@
      ],
      "item": "charizardite-y",
      "ability": "blaze"
+    }
+   ]
+  }
+ ],
+ "45": [
+  {
+   "name": {
+    "de": "Tate & Liza",
+    "en": "Tate & Liza",
+    "fr": "Tate & Liza",
+    "es": "Tate & Liza",
+    "it": "Tate & Liza"
+   },
+   "class": {
+    "en": "Leaders"
+   },
+   "levelCapId": 19,
+   "double": true,
+   "team": [
+    {
+     "pokemonId": 338,
+     "level": 60,
+     "moves": [
+      "light-screen",
+      "protect",
+      "stone-edge",
+      "flare-blitz"
+     ],
+     "item": "focus-sash",
+     "ability": "levitate"
+    },
+    {
+     "pokemonId": 337,
+     "level": 60,
+     "moves": [
+      "reflect",
+      "protect",
+      "psychic",
+      "moonblast"
+     ],
+     "item": "focus-sash",
+     "ability": "levitate"
+    },
+    {
+     "pokemonId": 437,
+     "level": 60,
+     "moves": [
+      "gyro-ball",
+      "earthquake",
+      "hypnosis",
+      "reflect"
+     ],
+     "item": "sitrus-berry",
+     "ability": "levitate"
+    },
+    {
+     "pokemonId": 199,
+     "level": 60,
+     "moves": [
+      "scald",
+      "focus-blast",
+      "psychic",
+      "fire-blast"
+     ],
+     "item": "assault-vest",
+     "ability": "own-tempo"
+    },
+    {
+     "pokemonId": 475,
+     "level": 62,
+     "moves": [
+      "close-combat",
+      "zen-headbutt",
+      "knock-off",
+      "leaf-blade"
+     ],
+     "item": "life-orb",
+     "ability": "justified"
+    },
+    {
+     "pokemonId": 282,
+     "level": 62,
+     "moves": [
+      "hyper-voice",
+      "psychic",
+      "thunderbolt",
+      "protect"
+     ],
+     "item": "gardevoirite",
+     "ability": "trace"
     }
    ]
   }
