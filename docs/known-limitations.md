@@ -4,6 +4,16 @@ What the route lists (wild Pokémon, trainers) and the opponent teams on the Jou
 
 The route lists show only for a run that plays without a randomizer; with one they would be wrong.
 
+## Which games list what
+
+| Games | Wild Pokémon | Trainers |
+| --- | --- | --- |
+| Generations 1–7 (Red/Blue to Ultra Sun/Ultra Moon) | yes | every trainer on the route |
+| Sword, Shield, Brilliant Diamond/Shining Pearl, Scarlet/Violet | yes | **only the level-cap fights** (gyms, rivals, villains, League) |
+| ROM hacks on the GBA and DS (Radical Red, Renegade Platinum, Blaze Black, ...) | yes | every trainer on the route |
+| Rising Ruby, Sinking Sapphire | yes | **only the level-cap fights** |
+| Infinite Fusion (Classic, Remix) | yes | **only the level-cap fights**, fusions included |
+
 ## Where the data comes from
 
 | Games | Wild Pokémon | Trainers |

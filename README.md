@@ -1,27 +1,27 @@
-<h1 align="center">Lockstep</h1>
+<div align="center">
 
-<p align="center"><strong>SoulLink &amp; Nuzlocke tracker</strong></p>
+<h1>Lockstep</h1>
 
-<p align="center">
-  A Nuzlocke tracker built around SoulLink: 2–4 players, linked deaths, the rules of your generation.<br>
-  Free, self-hosted, and live on every device at the table.
-</p>
+### SoulLink &amp; Nuzlocke tracker
 
-<p align="center">
-  <a href="https://smiei.github.io/lockstep/"><img alt="Website and guide" src="https://img.shields.io/badge/Website_%26_guide-0f3d30?style=for-the-badge" height="34"></a>
-  &nbsp;
-  <a href="https://try-lockstep.vercel.app/"><img alt="Try it online (experimental)" src="https://img.shields.io/badge/Try_it_online-experimental-2e7d4f?style=for-the-badge" height="34"></a>
-  &nbsp;
-  <a href="https://try-lockstep.vercel.app/demo"><img alt="Try the demo" src="https://img.shields.io/badge/Try_the_demo-3f9a76?style=for-the-badge" height="34"></a>
-  &nbsp;
-  <a href="https://buymeacoffee.com/smiei"><img alt="Buy me a coffee" src="https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" height="34"></a>
-</p>
+A Nuzlocke tracker built around SoulLink: 2–4 players, linked deaths, the rules of your generation.<br>
+Free, self-hosted, and live on every device at the table. Every main game from Red/Blue to Scarlet/Violet, 20 ROM hacks and Pokémon Infinite Fusion.
 
-<p align="center">
-  <a href="https://github.com/smiei/lockstep/releases"><img alt="Release" src="https://img.shields.io/github/v/release/smiei/lockstep?label=release"></a>
-  <a href="https://github.com/smiei/lockstep/pkgs/container/lockstep"><img alt="Image: ghcr.io/smiei/lockstep" src="https://img.shields.io/badge/image-ghcr.io%2Fsmiei%2Flockstep-2496ED?logo=docker&logoColor=white"></a>
-  <a href="LICENSE"><img alt="License: AGPL-3.0" src="https://img.shields.io/badge/license-AGPL--3.0-blue"></a>
-</p>
+<br>
+
+<a href="https://smiei.github.io/lockstep/"><img alt="Website and guide" src="https://img.shields.io/badge/Website_%26_guide-0f3d30?style=for-the-badge" height="34"></a>
+&nbsp;
+<a href="https://try-lockstep.vercel.app/"><img alt="Try it online (experimental)" src="https://img.shields.io/badge/Try_it_online-experimental-2e7d4f?style=for-the-badge" height="34"></a>
+&nbsp;
+<a href="https://try-lockstep.vercel.app/demo"><img alt="Try the demo" src="https://img.shields.io/badge/Try_the_demo-3f9a76?style=for-the-badge" height="34"></a>
+&nbsp;
+<a href="https://buymeacoffee.com/smiei"><img alt="Buy me a coffee" src="https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" height="34"></a>
+
+<a href="https://github.com/smiei/lockstep/releases"><img alt="Release" src="https://img.shields.io/github/v/release/smiei/lockstep?label=release"></a>
+<a href="https://github.com/smiei/lockstep/pkgs/container/lockstep"><img alt="Image: ghcr.io/smiei/lockstep" src="https://img.shields.io/badge/image-ghcr.io%2Fsmiei%2Flockstep-2496ED?logo=docker&logoColor=white"></a>
+<a href="LICENSE"><img alt="License: AGPL-3.0" src="https://img.shields.io/badge/license-AGPL--3.0-blue"></a>
+
+</div>
 
 https://github.com/user-attachments/assets/4779a7e7-4737-4941-a903-4d6ee552174a
 
@@ -36,74 +36,87 @@ A **Nuzlocke** lets you catch only the first Pokémon in each area, and a fainte
 
 </details>
 
-## Contents
+<p align="center">
+  <a href="#what-you-get">Features</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="#screenshots">Screenshots</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="#quick-start">Quick start</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="#supported-games">Supported games</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="#documentation">Documentation</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="#version-history">Versions</a>
+</p>
 
-- [What sets it apart](#what-sets-it-apart)
-- [Screenshots](#screenshots)
-- [Auto-tracking and stream overlay](#auto-tracking-and-stream-overlay)
-- [Pokémon Infinite Fusion](#pokémon-infinite-fusion)
-- [Quick start](#quick-start): Windows app, Docker, Pinokio, Node.js, or online
-- [Supported games](#supported-games)
-- [Documentation](#documentation)
-- [Version history](#version-history)
-- [Acknowledgements](#acknowledgements)
-- [License](#license)
-
-## What sets it apart
+## What you get
 
 You know the rules. This is what the tracker handles so you don't have to.
 
-### SoulLink, the way you actually play it
-- **2–4 players or solo**, each with their own catches per route. Every device at the table sees each change live.
-- **A link forms only once every player has caught on that route.** If one player's encounter fled or was knocked out, the pair never formed: the survivor stays in the box and never shows up as a link.
-- **Marking a link dead takes all of its Pokémon**, and records who lost theirs and how ("lost by Red · Lt. Surge's Raichu"). The run's **Memorial** keeps the list.
-- **Your team is linked too.** A team slot holds the whole link, and new catches fill free slots on their own.
+- **SoulLink the way you play it:** 2–4 players or solo. A link forms only once every player has caught on the route, and marking it dead takes all of its Pokémon, with who lost theirs and how.
+- **Plays along with your game:** auto-tracking from RetroArch, mGBA, BizHawk or DeSmuME enters catches, evolutions, the team and badges for every Generation 3 and 4 game. A stream overlay puts the run into OBS.
+- **Accurate to your generation:** the type chart, stats, catch rates, catch formula and balls your game actually had, and the clauses (Species, Shiny) in the variants groups really play.
+- **Planning the next fight:** wild Pokémon and trainers per route, the next opponent's team, level caps on a Journey drawn as a route, battle scout and team coverage.
+- **Yours:** runs on your PC or home server, no cloud, accounts optional. An installable phone app in English, German, French, Spanish and Italian.
 
-### Plays along with your game
-- **Auto-tracking:** catches, evolutions, nicknames, the team and badges are entered as you play, read from RetroArch or from a small Lua script in mGBA, BizHawk or DeSmuME. Every Generation 3 and 4 game, in any Western language.
-- **You choose what it does on its own:** catches, badges and deaths each automatically, only as a suggestion, or not at all. A catch that could belong to several routes comes as a note to pick the route.
-- **The fight in your game** shows up in Battle & Catch, ready to scout or to work out the catch chance.
-- **Stream overlay for OBS:** team, graveyard with a death counter per player, badges and the next fight, live on a see-through page.
+<details>
+<summary><strong>See all features</strong></summary>
 
-### Clauses that know the difference
-- **Species Clause** in three variants:
-  - across all players;
-  - per player;
-  - per player, but with a formed link locking its families for everyone.
-- Evolution families, statics and fusions are handled.
-- **Shiny Clause**: a shiny never locks its family.
-- The clauses only warn, they never block. Your group's house rules win.
-- **Rule presets** carry a ruleset, including your written rules, from one run to the next.
+<br>
 
-### Accurate to the generation you're playing
-- **The type chart, base stats, catch rates and move names your game actually had:** Gen 1's single Special, no Fairy type before Gen 6, pre-buff stats, old move names.
-- **Catch rates** use that generation's formula and ball list, Apricorn Balls included, up to Sword/Shield's and Scarlet/Violet's level and badge rules. Radical Red, Unbound, Run & Bun and Inclement Emerald use their own engine's balls and capture code.
-- **Randomizer evolutions:** the Universal Pokémon Randomizer ZX's impossible, easier and time-based evolution changes for every official Gen 1–7 game, generated from what the randomizer does.
-- **HeartGold/SoulSilver** (and Gold/Silver, Sacred Gold, Storm Silver) show Johto and Kanto as their own sections; a rule decides whether Kanto counts or is post-game.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### Planning the next fight
-- **What's on each route:** the wild Pokémon with method, levels, chance and time of day, and the trainers with their teams, moves and items, read from the games' own data or, for the newest games, from wikis. Tick a trainer off once it's beaten; the route counts how many are left. Shown only for a run that plays without a randomizer. See [which games have which lists](#encounter-and-trainer-lists).
-- **The opponent's team** under the next fight on the Journey, a rival's matching the players' starters.
-- **Level caps** for every gym leader, rival and Elite Four member, on a Journey drawn as a route with "you are here", and the next cap always in view. By default only gyms and the League set one, and the rest of the team stays a chosen number of levels below it.
-- **Battle scout:** the opponent's moves by level and its matchup against each player's team.
-- **Team coverage** (weaknesses and offensive gaps), judged at your last level cap rather than at level 100.
-- **Base-stat totals** now and fully evolved, with a note when an evolution is possible within the cap.
-- **Evolution items:** a list per player of every stone and trade item your living Pokémon still need.
+#### SoulLink
 
-### Your run in numbers
-- **Statistics** like the screen after a match: the run's verdict, a scorecard per player with a curve of the catches along the journey and every death on it, awards, and the figures of every stretch up to the next fight.
-- **Hall of fame:** the team each fight was won with.
-- **Memorial:** every loss with who lost it, how, and the fight that was next.
+- **2–4 players or solo**, each with their own catches per route; every device at the table sees each change live
+- **A link forms only once every player has caught.** If one player's encounter fled or was knocked out, the survivor stays in the box and never shows up as a link
+- **Marking a link dead takes all of its Pokémon**, and records who lost theirs and how ("lost by Red · Lt. Surge's Raichu")
+- **The team is linked too:** a team slot holds the whole link, and new catches fill free slots on their own
 
-### And also
-- **[Pokémon Infinite Fusion](#pokémon-infinite-fusion)** (Classic and Remix): fusions are one battle unit, and a fused catch locks both families.
-- **Custom routes** for areas a game pack doesn't list.
-- **Free-team mode** for runs that aren't Nuzlockes.
-- **Blind flight**, which hides every calculated hint, optionally locked on for the whole run.
-- **Guided tours** through the app and through the rules, in every language.
-- **An installable phone app** in 5 languages: English, German, French, Spanish and Italian. German and English are reviewed by hand; French, Spanish and Italian are machine-translated. The names of Pokémon and of every official game's places are the official ones in each language. ROM hacks keep their English names, as in the game.
-- **Backups** of one run or all of them.
-- No cloud: it runs on your PC or home server. **Accounts are optional**, for groups where not everybody should see every run.
+#### Clauses and rules
+
+- **Species Clause** across all players, per player, or per player with a formed link locking its families for everyone; evolution families, statics and fusions handled
+- **Shiny Clause:** a shiny never locks its family
+- The clauses warn, they never block: your group's house rules win
+- **Rule presets** carry a ruleset, written rules included, from one run to the next
+- **Free-team mode** for runs that aren't Nuzlockes, and **blind flight**, which hides every calculated hint
+
+#### Accurate to the generation
+
+- **The type chart, base stats, catch rates and move names your game had:** Gen 1's single Special, no Fairy type before Gen 6, pre-buff stats, old move names
+- **Catch rates** with that generation's formula and balls, Apricorn Balls included, up to Sword/Shield's and Scarlet/Violet's level and badge rules; Radical Red, Unbound, Run & Bun and Inclement Emerald with their own engine's code
+- **Randomizer evolutions:** the Universal Pokémon Randomizer ZX's evolution changes for every official Gen 1–7 game
+- **HeartGold/SoulSilver** show Johto and Kanto as their own sections; a rule decides whether Kanto counts
+
+</td>
+<td width="50%" valign="top">
+
+#### Plays along with your game
+
+- **Auto-tracking:** catches, evolutions, nicknames, the team and badges, read from RetroArch or a small Lua script in mGBA, BizHawk or DeSmuME; every Generation 3 and 4 game, any Western language
+- **Your choice per run:** catches, badges and deaths each automatically, only as a suggestion, or not at all
+- **The fight in your game** shows up in Battle & Catch, ready to scout or to work out the catch chance
+- **Stream overlay for OBS:** team, graveyard with a death counter per player, badges and the next fight
+
+#### Planning the next fight
+
+- **What's on each route:** wild Pokémon with method, levels, chance and time of day, and the trainers with their teams, moves and items, ticked off once beaten ([which games list what](docs/known-limitations.md#which-games-list-what))
+- **Level caps** for every gym leader, rival and Elite Four member on the Journey, with the opponent's team under the next fight
+- **Battle scout**, **team coverage** judged at your last level cap, base-stat totals now and fully evolved, and the evolution items each player still needs
+
+#### Your run in numbers
+
+- **Statistics** like the screen after a match: the verdict, a scorecard per player, awards
+- **Hall of fame** with the team each fight was won with, and a **Memorial** of every loss
+
+#### And also
+
+- **[Pokémon Infinite Fusion](#pokémon-infinite-fusion)** (Classic and Remix) with fusions as one battle unit
+- **Custom routes**, **backups** of one run or all, and your own **game packs**
+- **Guided tours** through the app and the rules
+- **Five languages**, with the official names of Pokémon and places in each; German and English reviewed by hand, French, Spanish and Italian machine-translated
+- **Accounts are optional**, for groups where not everybody should see every run
+
+</td>
+</tr>
+</table>
+
+Every tab and rule in detail: [features](docs/features.md) and the [guide on the website](https://smiei.github.io/lockstep/).
+
+</details>
 
 ## Screenshots
 
@@ -134,7 +147,7 @@ You know the rules. This is what the tracker handles so you don't have to.
   </tr>
 </table>
 
-## Auto-tracking and stream overlay
+### Auto-tracking and stream overlay
 
 Connect your emulator under **Settings → Auto-tracking from the game**, and Lockstep fills in the run while you play. What it cannot decide alone, it asks:
 
@@ -150,9 +163,9 @@ The **stream overlay** puts the run into OBS as a browser source, one source wit
 
 Details: [auto-tracking](docs/auto-tracking.md), [stream overlay](docs/overlay.md).
 
-## Pokémon Infinite Fusion
+### Pokémon Infinite Fusion
 
-Lockstep tracks [Pokémon Infinite Fusion](https://github.com/infinitefusion/infinitefusion-e18) runs, Classic and Remix, fusions included.
+[Pokémon Infinite Fusion](https://github.com/infinitefusion/infinitefusion-e18) runs, Classic and Remix: two catches fuse into one battle unit with the name, types and stats the game works out, and the community's fusion sprite. A catch can already be a fusion, a SoulLink death follows its routes across fusions, and the stats, moves, level caps and all 40 balls come from the game's own data. Details: [features](docs/features.md#pokémon-infinite-fusion).
 
 <table>
   <tr>
@@ -165,29 +178,19 @@ Lockstep tracks [Pokémon Infinite Fusion](https://github.com/infinitefusion/inf
   <img src="https://github.com/user-attachments/assets/47104f3d-c646-4a11-b933-d6229d5754cd" alt="Encounter tab: two catches entered as wild fusions with &quot;Caught as a fusion&quot;" width="85%">
 </p>
 
-- **Fuse on the Team tab:** two of a player's catches become one battle unit. Swap head and body, or split them again.
-- **Real fusion values:** name, types and base stats are worked out from the pair the way the game does it. The sprite is the community's hand-drawn fusion art, or the generated one where nobody has drawn it yet.
-- **Wild fusions:** a catch can already be a fusion ("Caught as a fusion" on the Encounter tab), or every catch is, with the randomizer rule "Fuse everything".
-- **SoulLink with fusions:** a pairing stays tied to its routes, so a death takes everything linked to it, across fusions. A fused catch locks both families for the Species Clause; you can switch that off.
-- **The game's own data:** stats, types, catch rates, moves, TM compatibility, the trainers' level caps, and the capture formula with all 40 of the game's balls.
+## AI usage
 
-Details: [features](docs/features.md#pokémon-infinite-fusion).
+Lockstep is built largely with [Claude Code](https://claude.com/claude-code), Anthropic's AI coding tool. Its author decides what goes in, checks the changes and plays the app in real runs. The route lists, trainers and game mechanics are read from the games' own data and from the sources under [acknowledgements](#acknowledgements), not made up by the AI. The screenshots and videos show the real app.
 
 ## Quick start
 
-Pick whatever fits you best. All four give you the same app at `http://localhost:3000`, or at your server's address.
+All of these give you the same app at `http://localhost:3000`, or at your server's address.
 
-**Just want to try it?** The public Lockstep at **[try-lockstep.vercel.app](https://try-lockstep.vercel.app/)** needs no install: create a run and share its link, or start [the demo](https://try-lockstep.vercel.app/demo) with an example run. It is an **experiment** on free hosting: it can be slow, pause or be reset, and auto-tracking, your own games, rule presets and accounts are missing ([what is different online](https://smiei.github.io/lockstep/start/online/)). **For your real runs, install Lockstep** with one of the four ways below.
+**Just want to try it?** The public Lockstep at **[try-lockstep.vercel.app](https://try-lockstep.vercel.app/)** needs no install: create a run and share its link, or start [the demo](https://try-lockstep.vercel.app/demo). It is an **experiment** on free hosting: it can be slow, pause or be reset, and auto-tracking, your own games, rule presets and accounts are missing ([what is different online](https://smiei.github.io/lockstep/start/online/)). **For your real runs, install Lockstep.**
 
 ### Windows app (one download)
 
-1. Download **`Lockstep-Setup-<version>.exe`** from the [latest release](https://github.com/smiei/lockstep/releases/latest) and run it. No admin rights needed; there is also a portable zip.
-2. Your browser opens with a short waiting page while the first start downloads the Pokémon sprites (a few minutes); it switches to Lockstep by itself. Lockstep then keeps running in the system tray.
-3. Friends on the same Wi-Fi open the address shown under **Address for other devices** in the tray menu. Allow access when the Windows firewall asks.
-
-The installer is not code-signed yet, so your browser or Windows may warn about it even though it is safe:
-- **Browser** ("may contain a virus", "not commonly downloaded"): keep or allow the download.
-- **Windows SmartScreen** ("Windows protected your PC"): click **More info → Run anyway**.
+Download **`Lockstep-Setup-<version>.exe`** from the [latest release](https://github.com/smiei/lockstep/releases/latest) and run it (no admin rights; a portable zip is there too). The first start downloads the Pokémon sprites for a few minutes, then Lockstep runs in the system tray; friends on the same Wi-Fi use the address under **Address for other devices** in its menu. The installer is not code-signed yet, so the browser or Windows SmartScreen may warn: keep the download, then **More info → Run anyway**. [More about the Windows app](docs/self-hosting.md#windows-app).
 
 ### Docker (home servers, NAS, Unraid)
 
@@ -215,27 +218,14 @@ volumes:
   covers:
 ```
 
-Save that as `compose.yaml` and run `docker compose up -d`. The first start downloads the Pokémon sprites, trainer pictures and game covers, which takes a few minutes.
+Save that as `compose.yaml` and run `docker compose up -d`. The first start downloads the Pokémon sprites, trainer pictures and game covers, which takes a few minutes. **On Unraid** you need none of this: open the **Apps** tab, search for **Lockstep** and install it.
 
-**On Unraid** you need none of this: open the **Apps** tab, search for **Lockstep** and install it.
+### Pinokio and Node.js
 
-### Pinokio (one click, Windows / macOS / Linux)
+- **[Pinokio](https://pinokio.co/)** (one click, Windows / macOS / Linux): on the **Explore** page, paste `https://github.com/smiei/lockstep-pinokio` into the **GitHub or Hugging Face URL** field, click **Go**, then **Install** and **Start**.
+- **Without Docker** (Node.js 20.19+): `git clone https://github.com/smiei/lockstep.git`, then in the `lockstep` folder `npm install`, `npm run setup` and `npm start`.
 
-1. Install [Pinokio](https://pinokio.co/).
-2. On the **Explore** page, paste `https://github.com/smiei/lockstep-pinokio` into the **GitHub or Hugging Face URL** field and click **Go**.
-3. Click **Install**, then **Start**.
-
-### Without Docker (Node.js 20.19+)
-
-```bash
-git clone https://github.com/smiei/lockstep.git
-cd lockstep
-npm install
-npm run setup
-npm start
-```
-
-**→ [Self-hosting guide](docs/self-hosting.md):** volumes, updating, backups, HTTPS for installing the app on a phone, trainer pictures, and a custom app icon.
+**→ [Self-hosting guide](docs/self-hosting.md):** volumes, environment variables, updating, backups, accounts, HTTPS for installing the app on a phone, trainer pictures, and a custom app icon.
 
 ## Supported games
 
@@ -269,24 +259,9 @@ Each with its own stats, types and moves, Pokémon up to Gen 9 and regional form
 
 - **[Pokémon Infinite Fusion](#pokémon-infinite-fusion)**, Classic and Remix, with fusions and the game's own data.
 
-Found a wrong route or name? Corrections are welcome as an issue.
+Every game lists the wild Pokémon per route. Trainers: every trainer on the route for Generations 1–7 and the GBA and DS hacks; only the level-cap fights for the Switch games, Rising Ruby, Sinking Sapphire and Infinite Fusion. Where each list comes from and what it leaves out: [known limitations](docs/known-limitations.md).
 
-### Encounter and trainer lists
-
-Which games list the wild Pokémon and trainers per route:
-
-| Games | Wild Pokémon | Trainers |
-| --- | --- | --- |
-| Generations 1–7 (Red/Blue to Ultra Sun/Ultra Moon) | yes | every trainer on the route |
-| Sword, Shield, Brilliant Diamond/Shining Pearl, Scarlet/Violet | yes | **only the level-cap fights** (gyms, rivals, villains, League) |
-| ROM hacks on the GBA and DS (Radical Red, Renegade Platinum, Blaze Black, ...) | yes | every trainer on the route |
-| Rising Ruby, Sinking Sapphire | yes | **only the level-cap fights** |
-| Infinite Fusion (Classic, Remix) | yes | **only the level-cap fights**, fusions included |
-
-Generations 1–5 and the ROM hacks are read from the games' own data. The 3DS games' route trainers and everything about the Switch games come from [PokéWiki](https://www.pokewiki.de/) and [pokemondb.net](https://pokemondb.net/), as the app does not read those games' files. Sword/Shield's Wild Area lists its Pokémon without the weather. Some level-cap fights of a few hacks have no team, where the copy the data was read from does not have that fight. The details are in [known limitations](docs/known-limitations.md).
-
-**Playing a ROM hack or another game?** A pack is the route list and the boss level caps; encounter and trainer lists are optional. You can import your own in the app or contribute it for everyone; see [game packs](docs/game-packs.md).
-
+**Playing a ROM hack or another game?** A pack is the route list and the boss level caps; encounter and trainer lists are optional. Import your own in the app or contribute it for everyone: [game packs](docs/game-packs.md). Found a wrong route or name? Corrections are welcome as an issue.
 
 ## Documentation
 
@@ -301,7 +276,10 @@ Generations 1–5 and the ROM hacks are read from the games' own data. The 3DS g
 
 ## Version history
 
-Docker tags follow `MAJOR.MINOR`: `latest` is always the newest release, and every version stays available under its own tag for rollbacks.
+Docker tags follow `MAJOR.MINOR`: `latest` is always the newest release, and every version stays available under its own tag for rollbacks. The latest: **6.2** brings auto-tracking from the game, a stream overlay for OBS and the Lockstep website.
+
+<details>
+<summary>Every version</summary>
 
 | Version | What it is |
 | --- | --- |
@@ -325,6 +303,8 @@ Docker tags follow `MAJOR.MINOR`: `latest` is always the newest release, and eve
 | `6.0` | New Run and Settings are pages of their own: the games as a grid of covers, the run and the app's settings on one page, and links to report a bug or suggest a feature. The Rules tab groups its switches by theme under a label of the rules in force, with a guided tour that explains them; a tour through the app and one for Infinite Fusion are offered on a device's first visit. Level caps count only gyms and the League by default, with an adjustable distance for the rest of the team; rival and villain fights were checked against the games. A Statistics page in the style of a game-over screen (the verdict, scorecards with a catch curve per player, awards, and a hall of fame with the team that won each fight and the figures of its stretch); the Overview lists the evolution items every player still needs; the Pokédex card shows whether the Species Clause has used up a family, and for whom. Optional accounts for a self-hosted server, so that everybody lists only their own runs. A death in the Memorial names the fight that was next. The Journey is a route: every fight a station on one line, gyms as their badge, "you are here" before the next fight, which is shown large with its cap; capless fights keep their level in brackets. The side rail adds the old cap under the next one. Route search on the Encounter tab, and "Open only" keeps the newest catch in view. Under Blindflug, Battle & Catch keeps the team one tap from its info cards. Next.js security update. Backup format v7. |
 | `6.1` | Every route lists its wild Pokémon (method, levels, chance, time of day) and its trainers with their teams, read from the games' own data: wild Pokémon for every main game, the ROM hacks and Infinite Fusion; every trainer for Generations 1–7 and the GBA and DS hacks, only the level-cap fights for the Switch games, Rising Ruby, Sinking Sapphire and Infinite Fusion. Trainers can be ticked off as beaten, and a tap on a listed Pokémon enters it for the route. The Journey shows the next opponent's team. What the lists leave out is in the new known-limitations page. A new run is asked whether it plays with a randomizer, since the lists only fit an unrandomized game. Trainer classes in all five languages. New ROM hack: Platinum Kaizo. Two-game packs (Red/Blue, X/Y, ...) get a cover split diagonally between both games. Backup format v8. |
 | `6.2` | Auto-tracking: catches, evolutions, nicknames, the team and badges are entered from the game running in RetroArch, or with a Lua script in mGBA, BizHawk or DeSmuME, for every Generation 3 and 4 game in any Western language; per run you choose what is entered, only suggested or left alone. A stream overlay for OBS (team, graveyard, badges, counters, for one to three players). The Lockstep website with a guide in English, German, French, Spanish and Italian. Security hardening after an audit. A demo with FireRed, Radical Red and Infinite Fusion for the public instance. Backup format v9. |
+
+</details>
 
 ## Acknowledgements
 
