@@ -6,7 +6,9 @@ read verbatim: sections, choice groups, optional groups, the "how to obtain" tex
 the notes. Nothing is added by hand; the sheet's own "End of Part N - Total X" lines
 are checked against what the import counts.
 
-Usage: python scripts/import-oak-sheets.py <folder with gen1.xlsx ... gen9.xlsx> [--write]
+Usage: python scripts/import-oak-sheets.py <folder> [--write]
+The folder holds gen1.xlsx ... gen9.xlsx and, for the ROM hacks, the guides'
+text exports ek.txt, ie-normal.txt, rr40n.txt (File > Download > .txt).
 Each workbook is the sheet's own export (File > Download > .xlsx, or
 https://docs.google.com/spreadsheets/d/<id>/export?format=xlsx). Needs openpyxl.
 """
@@ -224,6 +226,297 @@ def parse_tab(ws, idx, unknown):
     return sections, totals
 
 
+# ROM hacks: Mewlax has written guides (Google Docs) but no spreadsheets. Their
+# section tables are pictures, so the lists are read from the guides' text:
+# the bullet lines under each place ("* Bidoof--(Lv. 15)-->Bibarel"), the
+# first section that names a species keeps it, "Pick one:" lines open a
+# choice. The guides' own "Caught N" lines are printed beside the counts; the
+# result is marked approximate and the page says so.
+HACKS = {
+    "emerald-kaizo": ("emerald-kaizo", "Emerald Kaizo", "ek", DOC + "1MmfKm_3sBRoz4uEparbp32rEJ-PoG6HbaJvpK9UD1Ec"),
+    "inclement-emerald": ("inclement-emerald", "Inclement Emerald", "ie-normal", DOC + "1ThLRVVgMTKtOMsG0aJTAzEOJwhSPO2Cwza5xG_CWniw"),
+    "radical-red": ("radical-red", "Radical Red", "rr40n", DOC + "1Em6KTv7lJQ45JoHaCnaZD-vSyDZ2XjJubFtabLSiBDA"),
+}
+REGION_WORDS = {"Galar": "Galarian", "Alola": "Alolan", "Hisui": "Hisuian", "Paldea": "Paldean"}
+
+
+def guide_lookup(idx, token):
+    name = re.sub(r"\s*\(.*?\)\s*", " ", token).strip()
+    name = re.sub(r"\s+-\s+\S+$", "", name)  # "Lugia - <gift code>"
+    cands = [name, re.sub(r"\s+(male|female|Male|Female)$", "", name), re.sub(r"^(Male|Female)\s+", "", name)]
+    m = re.match(r"^(Galar|Alola|Hisui|Paldea)\s+(.+)$", name)
+    if m:
+        cands.append(f"{REGION_WORDS[m.group(1)]} {m.group(2)}")
+    cands.append(re.sub(r"^(Kanto|Johto|Hoenn|Sinnoh|Unova|Kalos)\s+", "", name))
+    for cand in cands:
+        pid = lookup(idx, cand)
+        if pid is not None:
+            return pid
+    return None
+
+
+def parse_guide(text, idx):
+    lines = text.replace("\r", "").replace("’", "'").replace("–", "-").replace("—", "-").split("\n")
+    sections, seen, caught = [], set(), []
+    cur = group = None
+    place = sub = None
+    pick = None  # an open "Pick one:" choice
+    for raw in lines:
+        line = raw.strip()
+        m = re.match(r"^Part \d+ - (.+)$", line)
+        if m:
+            cur = {"title": m.group(1).strip(), "groups": []}
+            sections.append(cur)
+            group, place, sub, pick = None, None, None, None
+            continue
+        m = re.search(r"(?:National Dex |^|\) )Caught (\d+)", line)
+        if m and cur is not None and "Hoenn Dex" not in line:
+            caught.append((len(sections), int(m.group(1))))
+            continue
+        if cur is None or not line:
+            continue
+        m = re.match(r"^Level Cap:?\s*(.+)$", line)
+        if m:
+            cur.setdefault("notes", []).append(line)
+            continue
+        if not line.startswith("* "):
+            if re.match(r"^Choices.*all other starter", line, re.I):
+                cur["allStarters"] = re.sub(r"^Choices\s*\(?|\):?$", "", line).strip()
+                continue
+            sm = re.match(r"^Choices \(Remaining (\w+) Stone Evolution", line, re.I)
+            if sm:
+                cur.setdefault("remainingStones", []).append(sm.group(1).title())
+                continue
+            sm = re.match(r"^(Leaf|Fire|Water|Thunder|Sun|Shiny|Moon|Dusk|Dawn|Ice) Stone Evolutions\b", line, re.I)
+            if sm:
+                # Radical Red: one evolution per stone now, the rest later
+                pick = {"kind": "choice", "label": f"One {sm.group(1).title()} Stone Evolution", "species": [], "options": [], "pick": 1, "stone": sm.group(1).title()}
+                cur["groups"].append(pick)
+                continue
+            pm = re.match(r"^(?:Pick|Choose) (one|two|three)\b.*:$", line, re.I)
+            if pm:
+                pick = {"kind": "choice", "label": line.rstrip(":"), "species": [], "options": [], "pick": NUMBERS[pm.group(1).lower()]}
+                cur["groups"].append(pick)
+                continue
+            pick = None
+            if re.search(r"\s-$", line) and len(line) < 70:
+                place, sub = line[:-1].strip(), None
+            elif len(line) < 32 and not line.endswith((".", ":", "!", "?")):
+                sub = line
+            continue
+        body = line[2:].strip()
+        method = None
+        pm = re.match(r"^\((Fishing|Surfing|Old Rod|Good Rod|Super Rod|Rock Smash|Headbutt|Gift|Trade)\)\s*(.+)$", body, re.I)
+        if pm:
+            method, body = pm.group(1), pm.group(2)
+        body = re.sub(r"--\((.*?)\)-->", r"-->\1-->", body)
+        alternatives = [b for b in re.split(r"\s+OR\s+", body)]
+        where = " · ".join(x for x in (place, sub, method) if x) or "See the guide"
+        for alt in alternatives:
+            ids, entries, prev, cond = [], [], None, None
+            for token in alt.split("-->"):
+                token = token.strip()
+                pid = guide_lookup(idx, token) if token else None
+                if pid is None:
+                    cond = token or cond
+                    continue
+                if prev is None:
+                    how = where
+                else:
+                    how = f"Evolve {prev}" + (f" ({cond})" if cond else "")
+                note = re.findall(r"\((.*?)\)", token)
+                prev, cond = re.sub(r"\s*\(.*?\)", "", token).strip(), None
+                if pid in seen:
+                    continue
+                seen.add(pid)
+                entry = {"id": pid, "how": how}
+                if note:
+                    entry["note"] = "; ".join(note)
+                entries.append(entry)
+                ids.append(pid)
+            if not entries:
+                continue
+            target = pick
+            if target is None and len(alternatives) > 1:
+                target = {"kind": "choice", "label": "Pick one", "species": [], "options": [], "pick": 1}
+                cur["groups"].append(target)
+                pick_alt = target
+            if target is not None:
+                target["species"].extend(entries)
+                target["options"].append(ids)
+            else:
+                if group is None or group not in cur["groups"] or group["kind"] != "all":
+                    group = {"kind": "all", "species": []}
+                    cur["groups"].append(group)
+                group["species"].extend(entries)
+        if len(alternatives) > 1:
+            group = None
+    for section in sections:
+        section["groups"] = [g for g in section["groups"] if g["species"]]
+        for g in section["groups"]:
+            if g["kind"] == "choice":
+                g["pick"] = min(g["pick"], len(g["options"]))
+    # "Choices (Remaining Leaf Stone Evolutions from the last section)": the
+    # stone's other options, listed again with the one picked before
+    stones = {g["stone"]: g for s in sections for g in s["groups"] if g.get("stone")}
+    for section in sections:
+        for stone in section.pop("remainingStones", []):
+            g = stones.get(stone)
+            if g and len(g["options"]) > 1:
+                section["groups"].append({
+                    "kind": "choice", "label": f"Remaining {stone} Stone Evolutions", "species": list(g["species"]),
+                    "options": [list(o) for o in g["options"]], "pick": len(g["options"]) - 1, "need": len(g["options"]),
+                })
+    for g in stones.values():
+        g.pop("stone", None)
+    return sections, caught
+
+
+def evolution_table(pack):
+    """Child edges with methods: the shared table plus the pack's own ("game")
+    evolutions, which win and may add edges."""
+    table = json.load(open(os.path.join(ROOT, "data", "evolutions.json"), encoding="utf-8"))
+    method = {e["id"]: e.get("method") for e in table}
+    children = {e["id"]: list(e.get("evolvesTo", [])) for e in table}
+    path = os.path.join(ROOT, "data", "games", pack, "evolution-overrides.json")
+    if os.path.exists(path):
+        for o in json.load(open(path, encoding="utf-8")):
+            if o.get("category") == "game":
+                method[o["to"]] = o["method"]
+                if o["to"] not in children.setdefault(o["from"], []):
+                    children[o["from"]].append(o["to"])
+    return children, method
+
+
+def fill_evolutions(sections, pack, by_id):
+    """The guides' text names most evolutions in its chains, but a level cap
+    can push a final stage into a later section that only shows it as a
+    picture. Add every further evolution the text leaves out: a level
+    evolution in the first section whose "Level Cap" allows it, anything else
+    beside its pre-evolution. Trade evolutions are left out (no trades with
+    other games). A choice's evolutions stay a choice."""
+    children, method = evolution_table(pack)
+    caps = []
+    for section in sections:
+        cap = None
+        for note in section.get("notes", []):
+            m = re.search(r"Level Cap:?\s*(?:Lv\.?\s*)?(\d+)", note)
+            if m:
+                cap = int(m.group(1))
+        caps.append(cap)
+    listed = {e["id"] for s in sections for g in s["groups"] for e in g["species"]}
+    game = json.load(open(os.path.join(ROOT, "data", "games", pack, "game.json"), encoding="utf-8"))
+    dex = game.get("dexLimit", 386)
+    added = 0
+
+    def target(start, mid):
+        m = method.get(mid) or {}
+        if m.get("kind") == "level" and any(c is not None for c in caps):
+            for i in range(start, len(sections)):
+                if caps[i] is None or caps[i] >= m["level"]:
+                    return i
+            return len(sections) - 1
+        return start
+
+    def how(parent, mid):
+        m = method.get(mid) or {}
+        cond = f"Lv. {m['level']}" if m.get("kind") == "level" else (m.get("item", "").replace("-", " ").title() if m.get("kind") == "item" else m.get("kind", ""))
+        return f"Evolve {by_id[parent]['names']['en']}" + (f" ({cond})" if cond else "")
+
+    for si in range(len(sections)):
+        for group in list(sections[si]["groups"]):
+            if group.get("filled"):
+                continue
+            queue = [(e["id"], None) for e in group["species"]]
+            option_of = {}
+            if group["kind"] == "choice":
+                for oi, option in enumerate(group["options"]):
+                    for pid in option:
+                        option_of[pid] = oi
+            while queue:
+                pid, _ = queue.pop(0)
+                for child in children.get(pid, []):
+                    if child in listed or child > dex or (method.get(child) or {}).get("kind") == "trade":
+                        continue
+                    listed.add(child)
+                    added += 1
+                    ti = target(si, child)
+                    entry = {"id": child, "how": how(pid, child), "note": "Added from the game's evolution data"}
+                    key = "choice" if group["kind"] == "choice" else "all"
+                    tgt = next((g for g in sections[ti]["groups"] if g.get("filled") == id(group)), None)
+                    if tgt is None:
+                        tgt = {"kind": key, "species": [], "filled": id(group)}
+                        if key == "choice":
+                            tgt.update({"label": f"{group['label']} (evolutions)", "options": [[] for _ in group["options"]], "pick": group["pick"]})
+                        sections[ti]["groups"].append(tgt)
+                    tgt["species"].append(entry)
+                    if key == "choice":
+                        oi = option_of.get(pid, 0)
+                        option_of[child] = oi
+                        tgt["options"][oi].append(child)
+                    queue.append((child, None))
+    for section in sections:
+        for g in section["groups"]:
+            if g.get("filled"):
+                g.pop("filled")
+                if g["kind"] == "choice":
+                    g["options"] = [o for o in g["options"] if o]
+                    g["pick"] = min(g["pick"], len(g["options"]))
+    return added
+
+
+def remaining_starters(sections, pack, by_id):
+    """A guide whose later section says "ALL other starter lines" (Inclement
+    Emerald) requires every starter line from there on: a "Remaining" group
+    of the full lines, the one picked first included."""
+    children, _ = evolution_table(pack)
+    first = next((g for s in sections for g in s["groups"] if g["kind"] == "choice"), None)
+    for section in sections:
+        label = section.pop("allStarters", None)
+        if not label or first is None:
+            continue
+        how = {e["id"]: e for s in sections for g in s["groups"] for e in g["species"]}
+        lines = []
+        for option in first["options"]:
+            line, queue = [], list(option)
+            while queue:
+                pid = queue.pop(0)
+                if pid in how and pid not in line:
+                    line.append(pid)
+                    queue.extend(children.get(pid, []))
+            lines.append(line)
+        # The lines' species move into the group (the text may list a final
+        # stage again as an ordinary entry)
+        members = {pid for line in lines for pid in line}
+        for other in sections:
+            for g in other["groups"]:
+                if g is not first and g["kind"] != "choice":
+                    g["species"] = [e for e in g["species"] if e["id"] not in members]
+            other["groups"] = [g for g in other["groups"] if g["species"]]
+        section["groups"].append({
+            "kind": "choice", "label": label, "options": lines,
+            "species": [how[pid] for line in lines for pid in line],
+            "pick": max(1, len(lines) - 1), "need": len(lines),
+        })
+
+
+# Radical Red's guide lists the Paradox Pokémon but keeps them out of its
+# "Caught" totals ("+8 Paradox Pokemon"): they become an optional group
+PARADOX = {984, 985, 986, 987, 988, 989, 990, 991, 992, 993, 994, 995, 1005, 1006, 1009, 1010, 1020, 1021, 1022, 1023}
+
+
+def split_paradox(sections):
+    for section in sections:
+        moved = []
+        for g in section["groups"]:
+            if g["kind"] == "all":
+                moved += [e for e in g["species"] if e["id"] in PARADOX]
+                g["species"] = [e for e in g["species"] if e["id"] not in PARADOX]
+        section["groups"] = [g for g in section["groups"] if g["species"]]
+        if moved:
+            section["groups"].append({"kind": "optional", "label": "Paradox Pokemon (not counted in the guide's totals)", "species": moved})
+
+
 def required(section):
     n = 0
     for g in section["groups"]:
@@ -248,7 +541,7 @@ def optional(section):
 def main():
     folder = sys.argv[1]
     write = "--write" in sys.argv
-    idx, _ = name_index()
+    idx, by_id = name_index()
     books = {}
     unknown = set()
     problems = 0
@@ -275,6 +568,29 @@ def main():
                 "sheet": "https://docs.google.com/spreadsheets/d/" + SHEETS[book],
                 "sections": sections,
             })
+        if write:
+            with open(os.path.join(ROOT, "data", "games", pack, "oak.json"), "w", encoding="utf-8", newline="\n") as f:
+                json.dump(out, f, ensure_ascii=False, indent=1)
+                f.write("\n")
+    for pack, (key, label, txt, guide) in HACKS.items():
+        path = os.path.join(folder, txt + ".txt")
+        if not os.path.exists(path):
+            print(f"  {pack}: {txt}.txt missing, skipped")
+            continue
+        sections, caught = parse_guide(open(path, encoding="utf-8").read(), idx)
+        filled = fill_evolutions(sections, pack, by_id)
+        remaining_starters(sections, pack, by_id)
+        split_paradox(sections)
+        got = 0
+        counts = []
+        for i, section in enumerate(sections, 1):
+            got += required(section)
+            sheet = [n for at, n in caught if at == i]
+            counts.append(f"{got}" + (f"/{sheet[-1]}" if sheet else "") + (f"+{optional(section)}" if optional(section) else ""))
+        print(f"  {pack} (approximate, counted/guide, {filled} evolutions added): " + " ".join(counts))
+        out = {"source": "Mewlax's Professor Oak Challenge guides", "credit": MASTER, "editions": [{
+            "key": key, "name": label, "guide": guide, "sheet": guide, "approximate": True, "sections": sections,
+        }]}
         if write:
             with open(os.path.join(ROOT, "data", "games", pack, "oak.json"), "w", encoding="utf-8", newline="\n") as f:
                 json.dump(out, f, ensure_ascii=False, indent=1)

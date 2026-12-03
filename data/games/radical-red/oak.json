@@ -1,0 +1,4803 @@
+{
+ "source": "Mewlax's Professor Oak Challenge guides",
+ "credit": "https://www.reddit.com/r/ProfessorOak/comments/bj6yeh/professor_oak_challenge_guides/",
+ "editions": [
+  {
+   "key": "radical-red",
+   "name": "Radical Red",
+   "guide": "https://docs.google.com/document/d/1Em6KTv7lJQ45JoHaCnaZD-vSyDZ2XjJubFtabLSiBDA",
+   "sheet": "https://docs.google.com/document/d/1Em6KTv7lJQ45JoHaCnaZD-vSyDZ2XjJubFtabLSiBDA",
+   "approximate": true,
+   "sections": [
+    {
+     "title": "Pre Badge #1 (Pewter Gym)",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 194,
+         "how": "Route 21 · Any Time",
+         "note": "Johto form during the day, Paldea at night"
+        },
+        {
+         "id": 915,
+         "how": "Route 21 · Any Time"
+        },
+        {
+         "id": 960,
+         "how": "Route 21 · Any Time"
+        },
+        {
+         "id": 557,
+         "how": "Route 21 · Any Time"
+        },
+        {
+         "id": 209,
+         "how": "Route 21 · Any Time"
+        },
+        {
+         "id": 278,
+         "how": "Route 21 · Any Time"
+        },
+        {
+         "id": 926,
+         "how": "Route 21 · Day Only"
+        },
+        {
+         "id": 951,
+         "how": "Route 21 · Day Only"
+        },
+        {
+         "id": 942,
+         "how": "Route 21 · Night Only"
+        },
+        {
+         "id": 270,
+         "how": "Route 21 · Night Only"
+        },
+        {
+         "id": 271,
+         "how": "Evolve Lotad (Lv. 14)"
+        },
+        {
+         "id": 129,
+         "how": "Route 21 · Old Rod Fishing"
+        },
+        {
+         "id": 90,
+         "how": "Route 21 · Old Rod Fishing"
+        },
+        {
+         "id": 72,
+         "how": "Pallet Town"
+        },
+        {
+         "id": 688,
+         "how": "Pallet Town"
+        },
+        {
+         "id": 263,
+         "how": "Route 1 · Any Time",
+         "note": "Hoenn form during the day, Galarian at night"
+        },
+        {
+         "id": 19,
+         "how": "Route 1 · Any Time",
+         "note": "Kanto form during the day, Alolan at night"
+        },
+        {
+         "id": 52,
+         "how": "Route 1 · Any Time",
+         "note": "Kanto form during the day, Galarian at night"
+        },
+        {
+         "id": 16,
+         "how": "Route 1 · Any Time"
+        },
+        {
+         "id": 513,
+         "how": "Route 1 · Any Time"
+        },
+        {
+         "id": 399,
+         "how": "Route 1 · Day Only"
+        },
+        {
+         "id": 400,
+         "how": "Evolve Bidoof (Lv. 15)"
+        },
+        {
+         "id": 619,
+         "how": "Route 1 · Day Only"
+        },
+        {
+         "id": 734,
+         "how": "Route 1 · Day Only"
+        },
+        {
+         "id": 928,
+         "how": "Route 1 · Day Only"
+        },
+        {
+         "id": 261,
+         "how": "Route 1 · Night Only"
+        },
+        {
+         "id": 559,
+         "how": "Route 1 · Night Only"
+        },
+        {
+         "id": 163,
+         "how": "Route 1 · Night Only"
+        },
+        {
+         "id": 273,
+         "how": "Route 1 · Night Only"
+        },
+        {
+         "id": 274,
+         "how": "Evolve Seedot (Lv. 14)"
+        },
+        {
+         "id": 21,
+         "how": "Viridian City · Any Time"
+        },
+        {
+         "id": 504,
+         "how": "Viridian City · Any Time"
+        },
+        {
+         "id": 613,
+         "how": "Viridian City · Any Time"
+        },
+        {
+         "id": 831,
+         "how": "Viridian City · Day Only"
+        },
+        {
+         "id": 403,
+         "how": "Viridian City · Day Only"
+        },
+        {
+         "id": 404,
+         "how": "Evolve Shinx (Lv. 15)"
+        },
+        {
+         "id": 971,
+         "how": "Viridian City · Day Only"
+        },
+        {
+         "id": 731,
+         "how": "Viridian City · Day Only"
+        },
+        {
+         "id": 732,
+         "how": "Evolve Pikipek (Lv. 14)"
+        },
+        {
+         "id": 459,
+         "how": "Viridian City · Day Only"
+        },
+        {
+         "id": 921,
+         "how": "Viridian City · Night Only"
+        },
+        {
+         "id": 179,
+         "how": "Viridian City · Night Only"
+        },
+        {
+         "id": 180,
+         "how": "Evolve Mareep (Lv. 15)"
+        },
+        {
+         "id": 353,
+         "how": "Viridian City · Night Only"
+        },
+        {
+         "id": 940,
+         "how": "Viridian City · Night Only"
+        },
+        {
+         "id": 220,
+         "how": "Viridian City · Night Only"
+        },
+        {
+         "id": 366,
+         "how": "Viridian City · Old Rod"
+        },
+        {
+         "id": 183,
+         "how": "Viridian City · Old Rod"
+        },
+        {
+         "id": 56,
+         "how": "Route 22 · Any Time"
+        },
+        {
+         "id": 396,
+         "how": "Route 22 · Any Time"
+        },
+        {
+         "id": 397,
+         "how": "Evolve Starly (Lv. 14)"
+        },
+        {
+         "id": 755,
+         "how": "Route 22 · Any Time"
+        },
+        {
+         "id": 744,
+         "how": "Route 22 · Any Time"
+        },
+        {
+         "id": 769,
+         "how": "Route 22 · Any Time"
+        },
+        {
+         "id": 515,
+         "how": "Route 22 · Any Time"
+        },
+        {
+         "id": 406,
+         "how": "Route 22 · Day Only"
+        },
+        {
+         "id": 315,
+         "how": "Evolve Budew (Happiness during the day)"
+        },
+        {
+         "id": 69,
+         "how": "Route 22 · Day Only"
+        },
+        {
+         "id": 506,
+         "how": "Route 22 · Day Only"
+        },
+        {
+         "id": 43,
+         "how": "Route 22 · Day Only"
+        },
+        {
+         "id": 819,
+         "how": "Route 22 · Night Only"
+        },
+        {
+         "id": 27,
+         "how": "Route 22 · Night Only",
+         "note": "Alola"
+        },
+        {
+         "id": 669,
+         "how": "Route 22 · Night Only"
+        },
+        {
+         "id": 840,
+         "how": "Route 22 · Night Only"
+        },
+        {
+         "id": 46,
+         "how": "Route 22 · Night Only"
+        },
+        {
+         "id": 341,
+         "how": "Route 22 · Old Rod"
+        },
+        {
+         "id": 54,
+         "how": "Route 22 · Old Rod"
+        },
+        {
+         "id": 511,
+         "how": "Route 2 · Any Time"
+        },
+        {
+         "id": 161,
+         "how": "Route 2 · Any Time"
+        },
+        {
+         "id": 162,
+         "how": "Evolve Sentret (Lv. 15)"
+        },
+        {
+         "id": 63,
+         "how": "Route 2 · Any Time"
+        },
+        {
+         "id": 77,
+         "how": "Route 2 · Any Time",
+         "note": "Kanto form during the day, Galar form at night"
+        },
+        {
+         "id": 231,
+         "how": "Route 2 · Any Time"
+        },
+        {
+         "id": 307,
+         "how": "Route 2 · Any Time"
+        },
+        {
+         "id": 667,
+         "how": "Route 2 · Day Only"
+        },
+        {
+         "id": 228,
+         "how": "Route 2 · Night Only"
+        },
+        {
+         "id": 165,
+         "how": "Viridian Forest · Any Time"
+        },
+        {
+         "id": 412,
+         "how": "Viridian Forest · Any Time",
+         "note": "Sandy Cloak during the day, Trash Cloak at night"
+        },
+        {
+         "id": 25,
+         "how": "Viridian Forest · Any Time"
+        },
+        {
+         "id": 10,
+         "how": "Viridian Forest · Day Only"
+        },
+        {
+         "id": 11,
+         "how": "Evolve Caterpie (Lv. 7)"
+        },
+        {
+         "id": 12,
+         "how": "Evolve Metapod (Lv. 10)"
+        },
+        {
+         "id": 285,
+         "how": "Viridian Forest · Day Only"
+        },
+        {
+         "id": 13,
+         "how": "Viridian Forest · Day Only"
+        },
+        {
+         "id": 14,
+         "how": "Evolve Weedle (Lv. 7)"
+        },
+        {
+         "id": 15,
+         "how": "Evolve Kakuna (Lv. 10)"
+        },
+        {
+         "id": 540,
+         "how": "Viridian Forest · Day Only"
+        },
+        {
+         "id": 664,
+         "how": "Viridian Forest · Day Only"
+        },
+        {
+         "id": 665,
+         "how": "Evolve Scatterbug (Lv. 9)"
+        },
+        {
+         "id": 666,
+         "how": "Evolve Spewpa (Lv. 12)"
+        },
+        {
+         "id": 283,
+         "how": "Viridian Forest · Day Only"
+        },
+        {
+         "id": 595,
+         "how": "Viridian Forest · Day Only"
+        },
+        {
+         "id": 265,
+         "how": "Viridian Forest · Night Only"
+        },
+        {
+         "id": 266,
+         "how": "Evolve Wurmple (Lv. 7)"
+        },
+        {
+         "id": 267,
+         "how": "Evolve Silcoon (Lv. 10)"
+        },
+        {
+         "id": 268,
+         "how": "Evolve Wurmple (Lv. 7)"
+        },
+        {
+         "id": 269,
+         "how": "Evolve Cascoon (Lv. 10)"
+        },
+        {
+         "id": 290,
+         "how": "Viridian Forest · Night Only"
+        },
+        {
+         "id": 401,
+         "how": "Viridian Forest · Night Only"
+        },
+        {
+         "id": 402,
+         "how": "Evolve Kricketot (Lv. 10)"
+        },
+        {
+         "id": 948,
+         "how": "Viridian Forest · Night Only"
+        },
+        {
+         "id": 167,
+         "how": "Viridian Forest · Night Only"
+        },
+        {
+         "id": 872,
+         "how": "Viridian Forest · Night Only"
+        },
+        {
+         "id": 873,
+         "how": "Evolve Snom (Happiness during the night)"
+        },
+        {
+         "id": 953,
+         "how": "Viridian Forest · Night Only"
+        },
+        {
+         "id": 946,
+         "how": "Viridian Forest · Any Time"
+        },
+        {
+         "id": 919,
+         "how": "Viridian Forest · Any Time"
+        },
+        {
+         "id": 415,
+         "how": "Viridian Forest · Day Only",
+         "note": "female"
+        },
+        {
+         "id": 287,
+         "how": "Viridian Forest · Day Only"
+        },
+        {
+         "id": 736,
+         "how": "Viridian Forest · Day Only"
+        },
+        {
+         "id": 710,
+         "how": "Viridian Forest · Day Only"
+        },
+        {
+         "id": 917,
+         "how": "Viridian Forest · Night Only"
+        },
+        {
+         "id": 918,
+         "how": "Evolve Tarountula (Lv. 14)"
+        },
+        {
+         "id": 824,
+         "how": "Viridian Forest · Night Only"
+        },
+        {
+         "id": 825,
+         "how": "Evolve Blipbug (Lv. 10)"
+        },
+        {
+         "id": 708,
+         "how": "Viridian Forest · Night Only"
+        },
+        {
+         "id": 50,
+         "how": "Diglett's Cave · Any Time",
+         "note": "Kanto form during the day, Alola form at night"
+        },
+        {
+         "id": 932,
+         "how": "Diglett's Cave · Any Time"
+        },
+        {
+         "id": 562,
+         "how": "Diglett's Cave · Any Time",
+         "note": "Unova form during the day, Galar form at night"
+        },
+        {
+         "id": 714,
+         "how": "Diglett's Cave · Any Time"
+        },
+        {
+         "id": 74,
+         "how": "Diglett's Cave · Any Time",
+         "note": "Kanto form during the day, Alola form at night"
+        },
+        {
+         "id": 328,
+         "how": "Diglett's Cave · Any Time"
+        },
+        {
+         "id": 322,
+         "how": "Diglett's Cave · Any Time"
+        },
+        {
+         "id": 436,
+         "how": "Diglett's Cave · Any Time"
+        },
+        {
+         "id": 843,
+         "how": "Diglett's Cave · Day Only"
+        },
+        {
+         "id": 66,
+         "how": "Diglett's Cave · Day Only"
+        },
+        {
+         "id": 674,
+         "how": "Diglett's Cave · Night Only"
+        },
+        {
+         "id": 551,
+         "how": "Diglett's Cave · Night Only"
+        },
+        {
+         "id": 433,
+         "how": "Pewter City"
+        },
+        {
+         "id": 358,
+         "how": "Evolve Chingling (Happiness during the night)"
+        },
+        {
+         "id": 88,
+         "how": "Pewter City · Any Time",
+         "note": "Kanto form during the day, Alola form at night"
+        },
+        {
+         "id": 102,
+         "how": "Pewter City · Any Time"
+        },
+        {
+         "id": 610,
+         "how": "Pewter City · Any Time"
+        },
+        {
+         "id": 23,
+         "how": "Pewter City · Any Time"
+        },
+        {
+         "id": 438,
+         "how": "Pewter City · Any Time"
+        },
+        {
+         "id": 185,
+         "how": "Evolve Bonsly (Level up while knowing Mimic)"
+        },
+        {
+         "id": 854,
+         "how": "Pewter City · Any Time"
+        },
+        {
+         "id": 742,
+         "how": "Pewter City · Day Only"
+        },
+        {
+         "id": 325,
+         "how": "Pewter City · Day Only"
+        },
+        {
+         "id": 187,
+         "how": "Pewter City · Day Only"
+        },
+        {
+         "id": 672,
+         "how": "Pewter City · Night Only"
+        },
+        {
+         "id": 677,
+         "how": "Pewter City · Night Only"
+        },
+        {
+         "id": 92,
+         "how": "Pewter City · Night Only"
+        }
+       ]
+      },
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 1011,
+         "how": "Evolve Applin (Syrupy Apple)",
+         "note": "Added from the game's evolution data"
+        },
+        {
+         "id": 1019,
+         "how": "Evolve Dipplin (levelMove)",
+         "note": "Added from the game's evolution data"
+        }
+       ]
+      }
+     ],
+     "notes": [
+      "Level Cap: Lv15"
+     ]
+    },
+    {
+     "title": "Pre Badge #2 (Cerulean Gym)",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 661,
+         "how": "Route 3 · Any Time"
+        },
+        {
+         "id": 662,
+         "how": "Evolve Fletchling (Lv. 17)"
+        },
+        {
+         "id": 827,
+         "how": "Route 3 · Any Time"
+        },
+        {
+         "id": 828,
+         "how": "Evolve Nickit (Lv. 18)"
+        },
+        {
+         "id": 39,
+         "how": "Route 3 · Any Time"
+        },
+        {
+         "id": 40,
+         "how": "Evolve Jigglypuff (Moon Stone)"
+        },
+        {
+         "id": 10107,
+         "how": "Route 3 · Any Time"
+        },
+        {
+         "id": 53,
+         "how": "Evolve Alolan Meowth (Happiness)"
+        },
+        {
+         "id": 32,
+         "how": "Route 3 · Day Only"
+        },
+        {
+         "id": 33,
+         "how": "Evolve Nidoran M (Lv. 16)"
+        },
+        {
+         "id": 34,
+         "how": "Evolve Nidorino (Moon Stone)"
+        },
+        {
+         "id": 434,
+         "how": "Route 3 · Day Only"
+        },
+        {
+         "id": 427,
+         "how": "Route 3 · Day Only"
+        },
+        {
+         "id": 428,
+         "how": "Evolve Buneary (Happiness)"
+        },
+        {
+         "id": 944,
+         "how": "Route 3 · Night Only"
+        },
+        {
+         "id": 29,
+         "how": "Route 3 · Night Only"
+        },
+        {
+         "id": 30,
+         "how": "Evolve Nidoran F (Lv. 16)"
+        },
+        {
+         "id": 31,
+         "how": "Evolve Nidorina (Moon Stone)"
+        },
+        {
+         "id": 431,
+         "how": "Route 3 · Night Only"
+        },
+        {
+         "id": 855,
+         "how": "Evolve Sinistea (Moon Stone)"
+        },
+        {
+         "id": 519,
+         "how": "Route 4 · Any Time"
+        },
+        {
+         "id": 417,
+         "how": "Route 4 · Any Time"
+        },
+        {
+         "id": 193,
+         "how": "Route 4 · Any Time"
+        },
+        {
+         "id": 924,
+         "how": "Route 4 · Any Time"
+        },
+        {
+         "id": 821,
+         "how": "Route 4 · Any Time"
+        },
+        {
+         "id": 822,
+         "how": "Evolve Rookidee (Lv. 16)"
+        },
+        {
+         "id": 41,
+         "how": "Mt Moon · Any Time"
+        },
+        {
+         "id": 42,
+         "how": "Evolve Zubat (Lv. 22)"
+        },
+        {
+         "id": 35,
+         "how": "Mt Moon · Any Time"
+        },
+        {
+         "id": 36,
+         "how": "Evolve Clefairy (Moon Stone)"
+        },
+        {
+         "id": 236,
+         "how": "Mt Moon · Any Time"
+        },
+        {
+         "id": 106,
+         "how": "Evolve Tyrogue (Lv. 20 with higher Attack than Defense)"
+        },
+        {
+         "id": 107,
+         "how": "Evolve Tyrogue (Lv. 20 with higher Defense than Attack)"
+        },
+        {
+         "id": 237,
+         "how": "Evolve Tyrogue (Lv. 20 with equal Attack and Defense)"
+        },
+        {
+         "id": 605,
+         "how": "Mt Moon · Any Time"
+        },
+        {
+         "id": 296,
+         "how": "Mt Moon · Day Only"
+        },
+        {
+         "id": 833,
+         "how": "Mt Moon · Day Only"
+        },
+        {
+         "id": 834,
+         "how": "Evolve Chewtle (Lv. 22)"
+        },
+        {
+         "id": 527,
+         "how": "Mt Moon · Day Only"
+        },
+        {
+         "id": 528,
+         "how": "Evolve Woobat (Happiness)"
+        },
+        {
+         "id": 532,
+         "how": "Mt Moon · Day Only"
+        },
+        {
+         "id": 538,
+         "how": "Mt Moon · Day Only"
+        },
+        {
+         "id": 535,
+         "how": "Mt Moon · Night Only"
+        },
+        {
+         "id": 206,
+         "how": "Mt Moon · Night Only"
+        },
+        {
+         "id": 539,
+         "how": "Mt Moon · Night Only"
+        },
+        {
+         "id": 216,
+         "how": "Mt Moon · Any Time"
+        },
+        {
+         "id": 324,
+         "how": "Mt Moon · Any Time"
+        },
+        {
+         "id": 957,
+         "how": "Mt Moon · Any Time"
+        },
+        {
+         "id": 218,
+         "how": "Mt Moon · Any Time"
+        },
+        {
+         "id": 447,
+         "how": "Mt Moon · Any Time"
+        },
+        {
+         "id": 448,
+         "how": "Evolve Riolu (Happiness during the day)"
+        },
+        {
+         "id": 837,
+         "how": "Mt Moon · Day Only"
+        },
+        {
+         "id": 838,
+         "how": "Evolve Rolycoly (Lv. 17)"
+        },
+        {
+         "id": 343,
+         "how": "Mt Moon · Day Only"
+        },
+        {
+         "id": 524,
+         "how": "Mt Moon · Night Only"
+        },
+        {
+         "id": 200,
+         "how": "Mt Moon · Night Only"
+        },
+        {
+         "id": 624,
+         "how": "Mt Moon · Any Time"
+        },
+        {
+         "id": 529,
+         "how": "Mt Moon · Any Time"
+        },
+        {
+         "id": 749,
+         "how": "Mt Moon · Any Time"
+        },
+        {
+         "id": 95,
+         "how": "Mt Moon · Any Time"
+        },
+        {
+         "id": 408,
+         "how": "Mt Moon · Day Only"
+        },
+        {
+         "id": 238,
+         "how": "Mt Moon · Day Only"
+        },
+        {
+         "id": 965,
+         "how": "Mt Moon · Day Only"
+        },
+        {
+         "id": 338,
+         "how": "Mt Moon · Day Only"
+        },
+        {
+         "id": 303,
+         "how": "Mt Moon · Night Only"
+        },
+        {
+         "id": 337,
+         "how": "Mt Moon · Night Only"
+        },
+        {
+         "id": 410,
+         "how": "Mt Moon · Night Only"
+        },
+        {
+         "id": 517,
+         "how": "Mt Moon · Night Only"
+        },
+        {
+         "id": 518,
+         "how": "Evolve Munna (Moon Stone)"
+        },
+        {
+         "id": 974,
+         "how": "Mt Moon · Night Only"
+        },
+        {
+         "id": 878,
+         "how": "Mt Moon · Night Only"
+        },
+        {
+         "id": 81,
+         "how": "Mt Moon · Night Only"
+        },
+        {
+         "id": 169,
+         "how": "Evolve Golbat (Happiness)"
+        },
+        {
+         "id": 288,
+         "how": "Evolve Slakoth (Lv. 16)"
+        },
+        {
+         "id": 64,
+         "how": "Evolve Abra (Lv. 16)"
+        },
+        {
+         "id": 922,
+         "how": "Evolve Pawmi (Lv. 16)"
+        },
+        {
+         "id": 670,
+         "how": "Evolve Flabebe (Lv. 16)"
+        },
+        {
+         "id": 413,
+         "how": "Evolve Burmy Female (Lv. 16)"
+        },
+        {
+         "id": 414,
+         "how": "Evolve Burmy male (Lv. 16)"
+        },
+        {
+         "id": 164,
+         "how": "Evolve Hoothoot (Lv. 16)"
+        },
+        {
+         "id": 166,
+         "how": "Evolve Ledyba (Lv. 16)"
+        },
+        {
+         "id": 168,
+         "how": "Evolve Spinarak (Lv. 16)"
+        },
+        {
+         "id": 262,
+         "how": "Evolve Poochyena (Lv. 16)"
+        },
+        {
+         "id": 264,
+         "how": "Evolve Zigzagoon (Lv. 16)"
+        },
+        {
+         "id": 20,
+         "how": "Evolve Rattata (Lv. 16)"
+        },
+        {
+         "id": 17,
+         "how": "Evolve Pidgey (Lv. 16)"
+        },
+        {
+         "id": 505,
+         "how": "Evolve Patrat (Lv. 16)"
+        },
+        {
+         "id": 188,
+         "how": "Evolve Hoppip (Lv. 16)"
+        },
+        {
+         "id": 189,
+         "how": "Evolve Skiploom (Lv. 27)"
+        },
+        {
+         "id": 954,
+         "how": "Evolve Rellor (Lv. 16)"
+        },
+        {
+         "id": 916,
+         "how": "Evolve Lechonk (Lv. 16)"
+        },
+        {
+         "id": 44,
+         "how": "Evolve Oddish (Lv. 16)"
+        },
+        {
+         "id": 507,
+         "how": "Evolve Lillipup (Lv. 16)"
+        },
+        {
+         "id": 291,
+         "how": "Evolve Nincada (Lv. 16)"
+        },
+        {
+         "id": 292,
+         "how": "Evolve Nincada (Lv. 16 with a spare slot in the party and a pokeball in the bag)"
+        },
+        {
+         "id": 735,
+         "how": "Evolve Yungoos (Lv. 16 during the day)"
+        },
+        {
+         "id": 541,
+         "how": "Evolve Sewaddle (Lv. 16)"
+        },
+        {
+         "id": 542,
+         "how": "Evolve Swadloon (Happiness)"
+        },
+        {
+         "id": 184,
+         "how": "Evolve Marill (Lv. 18)"
+        },
+        {
+         "id": 195,
+         "how": "Evolve Wooper (Lv. 20)"
+        },
+        {
+         "id": 10253,
+         "how": "Mt Moon · Night Only"
+        },
+        {
+         "id": 980,
+         "how": "Evolve Paldean Wooper (Lv. 20)"
+        },
+        {
+         "id": 22,
+         "how": "Evolve Spearow (Lv. 20)"
+        },
+        {
+         "id": 130,
+         "how": "Evolve Magikarp (Lv. 20)"
+        },
+        {
+         "id": 737,
+         "how": "Evolve Grubbin (Lv. 20)"
+        },
+        {
+         "id": 416,
+         "how": "Evolve Combee female (Lv. 21)"
+        },
+        {
+         "id": 284,
+         "how": "Evolve Surskit (Lv. 21)"
+        },
+        {
+         "id": 70,
+         "how": "Evolve Bellsprout (Lv. 21)"
+        },
+        {
+         "id": 961,
+         "how": "Evolve Wiglett (Lv. 22)"
+        },
+        {
+         "id": 51,
+         "how": "Evolve Diglett (Lv. 22)"
+        },
+        {
+         "id": 28,
+         "how": "Evolve Sandshrew (Lv. 22)"
+        },
+        {
+         "id": 24,
+         "how": "Evolve Ekans (Lv. 22)"
+        },
+        {
+         "id": 536,
+         "how": "Evolve Tympole (Lv. 23)"
+        },
+        {
+         "id": 229,
+         "how": "Evolve Houndour (Lv. 23)"
+        },
+        {
+         "id": 933,
+         "how": "Evolve Nacli (Lv. 23)"
+        },
+        {
+         "id": 958,
+         "how": "Evolve Tinkatink (Lv. 23)"
+        },
+        {
+         "id": 525,
+         "how": "Evolve Roggenrola (Lv. 23)"
+        },
+        {
+         "id": 75,
+         "how": "Evolve Geodude (Lv. 23)"
+        },
+        {
+         "id": 219,
+         "how": "Evolve Slugma (Lv. 23)"
+        },
+        {
+         "id": 210,
+         "how": "Evolve Snubbull (Lv. 23)"
+        },
+        {
+         "id": 929,
+         "how": "Evolve Smoliv (Lv. 23)"
+        },
+        {
+         "id": 820,
+         "how": "Evolve Skwovet (Lv. 23)"
+        },
+        {
+         "id": 943,
+         "how": "Evolve Maschiff (Lv. 23)"
+        },
+        {
+         "id": 93,
+         "how": "Evolve Gastly (Lv. 23)"
+        },
+        {
+         "id": 47,
+         "how": "Evolve Paras (Lv. 23)"
+        },
+        {
+         "id": 920,
+         "how": "Evolve Nymble (Lv. 23)"
+        },
+        {
+         "id": 678,
+         "how": "Evolve Espurr (Lv. 23)"
+        },
+        {
+         "id": 297,
+         "how": "Evolve Makuhita (Lv. 24)"
+        },
+        {
+         "id": 533,
+         "how": "Evolve Timburr (Lv. 24)"
+        },
+        {
+         "id": 832,
+         "how": "Evolve Wooloo (Lv. 24)"
+        },
+        {
+         "id": 756,
+         "how": "Evolve Morelull (Lv. 24)"
+        },
+        {
+         "id": 925,
+         "how": "Evolve Tandemaus (Lv. 25)"
+        },
+        {
+         "id": 232,
+         "how": "Evolve Phanpy (Lv. 25)"
+        },
+        {
+         "id": 286,
+         "how": "Evolve Shroomish (Lv. 25)"
+        },
+        {
+         "id": 279,
+         "how": "Evolve Wingull (Lv. 25)"
+        },
+        {
+         "id": 941,
+         "how": "Evolve Wattrel (Lv. 25)"
+        },
+        {
+         "id": 745,
+         "how": "Evolve Rockruff (Lv. 25)"
+        },
+        {
+         "id": 743,
+         "how": "Evolve Cutiefly (Lv. 25)"
+        },
+        {
+         "id": 927,
+         "how": "Evolve Fidough (Lv. 26)"
+        },
+        {
+         "id": 124,
+         "how": "Evolve Smoochum (Lv. 27)"
+        },
+        {
+         "id": 826,
+         "how": "Evolve Dottler (Lv. 27)"
+        },
+        {
+         "id": 945,
+         "how": "Evolve Shroodle (Lv. 27)"
+        },
+        {
+         "id": 55,
+         "how": "Evolve Psyduck (Lv. 27)"
+        },
+        {
+         "id": 947,
+         "how": "Evolve Bramblin (Lv. 27)"
+        },
+        {
+         "id": 455,
+         "how": "Cerulean City"
+        },
+        {
+         "id": 692,
+         "how": "Cerulean City"
+        },
+        {
+         "id": 950,
+         "how": "Route 24 · Any Time"
+        },
+        {
+         "id": 280,
+         "how": "Route 24 · Any Time"
+        },
+        {
+         "id": 281,
+         "how": "Evolve Ralts (Lv. 20)"
+        },
+        {
+         "id": 835,
+         "how": "Route 24 · Any Time"
+        },
+        {
+         "id": 836,
+         "how": "Evolve Yamper (Lv. 25)"
+        },
+        {
+         "id": 938,
+         "how": "Route 24 · Any Time"
+        },
+        {
+         "id": 588,
+         "how": "Route 24 · Any Time"
+        },
+        {
+         "id": 548,
+         "how": "Route 24 · Day Only"
+        },
+        {
+         "id": 313,
+         "how": "Route 24 · Day Only"
+        },
+        {
+         "id": 314,
+         "how": "Route 24 · Night Only"
+        },
+        {
+         "id": 198,
+         "how": "Route 24 · Night Only"
+        },
+        {
+         "id": 546,
+         "how": "Route 24 · Night Only"
+        },
+        {
+         "id": 418,
+         "how": "Route 24 · Night Only"
+        },
+        {
+         "id": 419,
+         "how": "Evolve Buizel (Lv. 26)"
+        },
+        {
+         "id": 318,
+         "how": "Route 24 · Old Rod"
+        },
+        {
+         "id": 531,
+         "how": "Route 25 · Any Time"
+        },
+        {
+         "id": 333,
+         "how": "Route 25 · Any Time"
+        },
+        {
+         "id": 84,
+         "how": "Route 25 · Any Time"
+        },
+        {
+         "id": 931,
+         "how": "Route 25 · Any Time"
+        },
+        {
+         "id": 276,
+         "how": "Route 25 · Any Time"
+        },
+        {
+         "id": 277,
+         "how": "Evolve Taillow (Lv. 22)"
+        },
+        {
+         "id": 190,
+         "how": "Route 25 · Any Time"
+        },
+        {
+         "id": 935,
+         "how": "Route 25 · Any Time"
+        },
+        {
+         "id": 937,
+         "how": "Evolve Charcadet (Moon Stone)"
+        },
+        {
+         "id": 293,
+         "how": "Route 25 · Day Only"
+        },
+        {
+         "id": 294,
+         "how": "Evolve Whismur (Lv. 20)"
+        },
+        {
+         "id": 204,
+         "how": "Route 25 · Day Only"
+        },
+        {
+         "id": 335,
+         "how": "Route 25 · Day Only"
+        },
+        {
+         "id": 239,
+         "how": "Route 25 · Day Only"
+        },
+        {
+         "id": 125,
+         "how": "Evolve Elekid (Lv. 27)"
+        },
+        {
+         "id": 48,
+         "how": "Route 25 · Night Only"
+        },
+        {
+         "id": 49,
+         "how": "Evolve Venonat (Lv. 27)"
+        },
+        {
+         "id": 336,
+         "how": "Route 25 · Night Only"
+        },
+        {
+         "id": 509,
+         "how": "Route 25 · Night Only"
+        },
+        {
+         "id": 510,
+         "how": "Evolve Purrloin (Lv. 20)"
+        },
+        {
+         "id": 240,
+         "how": "Route 25 · Night Only"
+        },
+        {
+         "id": 126,
+         "how": "Evolve Magby (Lv. 27)"
+        },
+        {
+         "id": 170,
+         "how": "Route 25 · Old Rod"
+        },
+        {
+         "id": 171,
+         "how": "Evolve Chinchou (Lv. 27)"
+        },
+        {
+         "id": 868,
+         "how": "Route 25 · Raid Den"
+        },
+        {
+         "id": 856,
+         "how": "Route 5 · Any Time"
+        },
+        {
+         "id": 58,
+         "how": "Route 5 · Any Time",
+         "note": "Kanto form during the day, Hisui form at night"
+        },
+        {
+         "id": 37,
+         "how": "Route 5 · Any Time",
+         "note": "Kanto form during the day, Alola form at night"
+        },
+        {
+         "id": 425,
+         "how": "Route 5 · Any Time"
+        },
+        {
+         "id": 684,
+         "how": "Route 5 · Day Only"
+        },
+        {
+         "id": 577,
+         "how": "Route 5 · Day Only"
+        },
+        {
+         "id": 574,
+         "how": "Route 5 · Night Only"
+        },
+        {
+         "id": 682,
+         "how": "Route 5 · Night Only"
+        },
+        {
+         "id": 111,
+         "how": "Route 5 · Raid Den"
+        },
+        {
+         "id": 741,
+         "how": "Route 5 · Raid Den"
+        },
+        {
+         "id": 172,
+         "how": "Evolve Pikachu (Breed)"
+        },
+        {
+         "id": 173,
+         "how": "Route 5 · Raid Den"
+        },
+        {
+         "id": 174,
+         "how": "Route 5 · Raid Den"
+        },
+        {
+         "id": 298,
+         "how": "Route 5 · Raid Den"
+        },
+        {
+         "id": 133,
+         "how": "Route 5 · Raid Den"
+        },
+        {
+         "id": 196,
+         "how": "Evolve Eevee (Happiness during the day)"
+        },
+        {
+         "id": 197,
+         "how": "Evolve Eevee (Happiness during the night)"
+        },
+        {
+         "id": 700,
+         "how": "Evolve Eevee (Level up with a Fairy type move)"
+        },
+        {
+         "id": 702,
+         "how": "Route 6 · Any Time"
+        },
+        {
+         "id": 676,
+         "how": "Route 6 · Any Time"
+        },
+        {
+         "id": 850,
+         "how": "Route 6 · Any Time"
+        },
+        {
+         "id": 175,
+         "how": "Route 6 · Any Time"
+        },
+        {
+         "id": 176,
+         "how": "Evolve Togepi (Happiness)"
+        },
+        {
+         "id": 420,
+         "how": "Route 6 · Day Only"
+        },
+        {
+         "id": 421,
+         "how": "Evolve Cherubi (Lv. 25)"
+        },
+        {
+         "id": 191,
+         "how": "Route 6 · Day Only"
+        },
+        {
+         "id": 108,
+         "how": "Route 6 · Day Only"
+        },
+        {
+         "id": 316,
+         "how": "Route 6 · Day Only"
+        },
+        {
+         "id": 317,
+         "how": "Evolve Gulpin (Lv. 26)"
+        },
+        {
+         "id": 955,
+         "how": "Route 6 · Day Only"
+        },
+        {
+         "id": 761,
+         "how": "Route 6 · Night Only"
+        },
+        {
+         "id": 762,
+         "how": "Evolve Bounsweet (Lv. 21)"
+        },
+        {
+         "id": 829,
+         "how": "Route 6 · Night Only"
+        },
+        {
+         "id": 830,
+         "how": "Evolve Gossifleur (Lv. 20)"
+        },
+        {
+         "id": 568,
+         "how": "Route 6 · Night Only"
+        },
+        {
+         "id": 775,
+         "how": "Route 6 · Night Only"
+        },
+        {
+         "id": 522,
+         "how": "Route 6 · Raid Den"
+        },
+        {
+         "id": 523,
+         "how": "Evolve Blitzle (Lv. 27)"
+        },
+        {
+         "id": 10166,
+         "how": "Vermilion City"
+        },
+        {
+         "id": 865,
+         "how": "Evolve Galarian Farfetch'd (Happiness)"
+        },
+        {
+         "id": 846,
+         "how": "Vermilion City"
+        },
+        {
+         "id": 847,
+         "how": "Evolve Arrokuda (Lv. 26)"
+        },
+        {
+         "id": 456,
+         "how": "Vermilion City"
+        },
+        {
+         "id": 457,
+         "how": "Evolve Finneon (Lv. 23)"
+        },
+        {
+         "id": 138,
+         "how": "Vermilion City"
+        },
+        {
+         "id": 140,
+         "how": "Vermilion City"
+        },
+        {
+         "id": 345,
+         "how": "Vermilion City"
+        },
+        {
+         "id": 566,
+         "how": "Vermilion City"
+        },
+        {
+         "id": 564,
+         "how": "Vermilion City"
+        },
+        {
+         "id": 696,
+         "how": "Vermilion City"
+        },
+        {
+         "id": 10173,
+         "how": "Good Rod Fishing Tour",
+         "note": "Route 21"
+        },
+        {
+         "id": 98,
+         "how": "Good Rod Fishing Tour",
+         "note": "Route 21"
+        },
+        {
+         "id": 211,
+         "how": "Good Rod Fishing Tour",
+         "note": "Route 21"
+        },
+        {
+         "id": 339,
+         "how": "Good Rod Fishing Tour",
+         "note": "Pallet Town"
+        },
+        {
+         "id": 223,
+         "how": "Good Rod Fishing Tour",
+         "note": "Viridian City"
+        },
+        {
+         "id": 224,
+         "how": "Evolve Remoraid (Lv. 25)"
+        },
+        {
+         "id": 458,
+         "how": "Good Rod Fishing Tour",
+         "note": "Route 22"
+        },
+        {
+         "id": 747,
+         "how": "Good Rod Fishing Tour",
+         "note": "Route 22"
+        },
+        {
+         "id": 746,
+         "how": "Good Rod Fishing Tour",
+         "note": "Cerulean City"
+        },
+        {
+         "id": 978,
+         "how": "Good Rod Fishing Tour",
+         "note": "Cerulean City"
+        },
+        {
+         "id": 320,
+         "how": "Good Rod Fishing Tour",
+         "note": "Route 24"
+        },
+        {
+         "id": 751,
+         "how": "Good Rod Fishing Tour",
+         "note": "Route 25"
+        },
+        {
+         "id": 752,
+         "how": "Evolve Dewpider (Lv. 22)"
+        },
+        {
+         "id": 118,
+         "how": "Good Rod Fishing Tour",
+         "note": "Route 25"
+        },
+        {
+         "id": 690,
+         "how": "Good Rod Fishing Tour",
+         "note": "Route 6"
+        },
+        {
+         "id": 10164,
+         "how": "Good Rod Fishing Tour",
+         "note": "Route 6"
+        },
+        {
+         "id": 550,
+         "how": "Good Rod Fishing Tour",
+         "note": "Route 6"
+        },
+        {
+         "id": 592,
+         "how": "Good Rod Fishing Tour",
+         "note": "Vermilion City"
+        },
+        {
+         "id": 618,
+         "how": "Diglett's Cave · Any Time",
+         "note": "Unova form during the day, Galar form at night"
+        },
+        {
+         "id": 207,
+         "how": "Diglett's Cave · Any Time"
+        },
+        {
+         "id": 449,
+         "how": "Diglett's Cave · Any Time"
+        },
+        {
+         "id": 622,
+         "how": "Diglett's Cave · Day Only"
+        },
+        {
+         "id": 422,
+         "how": "Diglett's Cave · Night Only"
+        },
+        {
+         "id": 599,
+         "how": "Diglett's Cave · Raid Den"
+        },
+        {
+         "id": 874,
+         "how": "Diglett's Cave · Raid Den"
+        },
+        {
+         "id": 122,
+         "how": "Diglett's Cave · Raid Den"
+        },
+        {
+         "id": 347,
+         "how": "Diglett's Cave · Raid Den"
+        },
+        {
+         "id": 698,
+         "how": "Diglett's Cave · Raid Den"
+        },
+        {
+         "id": 96,
+         "how": "Route 11 · Any Time"
+        },
+        {
+         "id": 97,
+         "how": "Evolve Drowzee (Lv. 26)"
+        },
+        {
+         "id": 580,
+         "how": "Route 11 · Any Time"
+        },
+        {
+         "id": 659,
+         "how": "Route 11 · Any Time"
+        },
+        {
+         "id": 660,
+         "how": "Evolve Bunnelby (Lv. 20)"
+        },
+        {
+         "id": 561,
+         "how": "Route 11 · Any Time"
+        },
+        {
+         "id": 556,
+         "how": "Route 11 · Day Only"
+        },
+        {
+         "id": 759,
+         "how": "Route 11 · Day Only"
+        },
+        {
+         "id": 760,
+         "how": "Evolve Stufful (Lv. 27)"
+        },
+        {
+         "id": 973,
+         "how": "Route 11 · Day Only"
+        },
+        {
+         "id": 331,
+         "how": "Route 11 · Night Only"
+        },
+        {
+         "id": 962,
+         "how": "Route 11 · Night Only"
+        },
+        {
+         "id": 116,
+         "how": "Route 11 · Old Rod"
+        },
+        {
+         "id": 779,
+         "how": "Route 11 · Good Rod"
+        },
+        {
+         "id": 369,
+         "how": "Route 11 · Good Rod"
+        },
+        {
+         "id": 767,
+         "how": "SS Anne · Old Rod"
+        },
+        {
+         "id": 120,
+         "how": "SS Anne · Good Rod"
+        },
+        {
+         "id": 976,
+         "how": "SS Anne · Good Rod"
+        },
+        {
+         "id": 440,
+         "how": "Wonder Eggs return"
+        },
+        {
+         "id": 113,
+         "how": "Evolve Happiny (Shiny Stone)"
+        },
+        {
+         "id": 242,
+         "how": "Evolve Chansey (Happiness)"
+        },
+        {
+         "id": 177,
+         "how": "Wonder Eggs return"
+        },
+        {
+         "id": 178,
+         "how": "Evolve Natu (Lv. 25)"
+        },
+        {
+         "id": 360,
+         "how": "Wonder Eggs return"
+        },
+        {
+         "id": 202,
+         "how": "Evolve Wynaut (Lv. 15)"
+        },
+        {
+         "id": 349,
+         "how": "Wonder Eggs return"
+        },
+        {
+         "id": 350,
+         "how": "Evolve Feebas (Prism Scale)"
+        },
+        {
+         "id": 99,
+         "how": "Evolve Krabby (Lv. 28)"
+        },
+        {
+         "id": 226,
+         "how": "Evolve Mantyke (Level up with Remoraid in the party)"
+        }
+       ]
+      },
+      {
+       "kind": "choice",
+       "label": "One Leaf Stone Evolution",
+       "species": [
+        {
+         "id": 45,
+         "how": "Evolve Gloom (Leaf Stone)"
+        },
+        {
+         "id": 71,
+         "how": "Evolve Weepinbell (Leaf Stone)"
+        },
+        {
+         "id": 103,
+         "how": "Evolve Exeggcute (Leaf Stone)"
+        },
+        {
+         "id": 470,
+         "how": "Evolve Eevee (Leaf Stone)"
+        },
+        {
+         "id": 275,
+         "how": "Evolve Nuzleaf (Leaf Stone)"
+        },
+        {
+         "id": 512,
+         "how": "Evolve Pansage (Leaf Stone)"
+        },
+        {
+         "id": 841,
+         "how": "Evolve Applin (Leaf Stone)"
+        }
+       ],
+       "options": [
+        [
+         45
+        ],
+        [
+         71
+        ],
+        [
+         103
+        ],
+        [
+         470
+        ],
+        [
+         275
+        ],
+        [
+         512
+        ],
+        [
+         841
+        ]
+       ],
+       "pick": 1
+      },
+      {
+       "kind": "choice",
+       "label": "One Fire Stone Evolution",
+       "species": [
+        {
+         "id": 38,
+         "how": "Evolve Vulpix (Fire Stone)"
+        },
+        {
+         "id": 59,
+         "how": "Evolve Growlithe (Fire Stone)"
+        },
+        {
+         "id": 136,
+         "how": "Evolve Eevee (Fire Stone)"
+        },
+        {
+         "id": 514,
+         "how": "Evolve Pansear (Fire Stone)"
+        },
+        {
+         "id": 952,
+         "how": "Evolve Capsakid (Fire Stone)"
+        }
+       ],
+       "options": [
+        [
+         38
+        ],
+        [
+         59
+        ],
+        [
+         136
+        ],
+        [
+         514
+        ],
+        [
+         952
+        ]
+       ],
+       "pick": 1
+      },
+      {
+       "kind": "choice",
+       "label": "One Water Stone Evolution",
+       "species": [
+        {
+         "id": 91,
+         "how": "Evolve Shellder (Water Stone)"
+        },
+        {
+         "id": 121,
+         "how": "Evolve Staryu (Water Stone)"
+        },
+        {
+         "id": 134,
+         "how": "Evolve Eevee (Water Stone)"
+        },
+        {
+         "id": 272,
+         "how": "Evolve Lombre (Water Stone)"
+        },
+        {
+         "id": 516,
+         "how": "Evolve Panpour (Water Stone)"
+        },
+        {
+         "id": 367,
+         "how": "Evolve Clamperl (Water Stone)"
+        }
+       ],
+       "options": [
+        [
+         91
+        ],
+        [
+         121
+        ],
+        [
+         134
+        ],
+        [
+         272
+        ],
+        [
+         516
+        ],
+        [
+         367
+        ]
+       ],
+       "pick": 1
+      },
+      {
+       "kind": "choice",
+       "label": "One Thunder Stone Evolution",
+       "species": [
+        {
+         "id": 26,
+         "how": "Evolve Pikachu (Thunder Stone)"
+        },
+        {
+         "id": 135,
+         "how": "Evolve Eevee (Thunder Stone)"
+        },
+        {
+         "id": 738,
+         "how": "Evolve Charjabug (Thunder Stone)"
+        },
+        {
+         "id": 939,
+         "how": "Evolve Tadbulb (Thunder Stone)"
+        }
+       ],
+       "options": [
+        [
+         26
+        ],
+        [
+         135
+        ],
+        [
+         738
+        ],
+        [
+         939
+        ]
+       ],
+       "pick": 1,
+       "stone": "Thunder"
+      },
+      {
+       "kind": "choice",
+       "label": "One Sun Stone Evolution",
+       "species": [
+        {
+         "id": 182,
+         "how": "Evolve Gloom (Sun Stone)"
+        },
+        {
+         "id": 192,
+         "how": "Evolve Sunkern (Sun Stone)"
+        },
+        {
+         "id": 547,
+         "how": "Evolve Cottonee (Sun Stone)"
+        },
+        {
+         "id": 549,
+         "how": "Evolve Petilil (Sun Stone)"
+        },
+        {
+         "id": 368,
+         "how": "Evolve Clamperl (Sun Stone)"
+        },
+        {
+         "id": 842,
+         "how": "Evolve Applin (Sun Stone)"
+        },
+        {
+         "id": 936,
+         "how": "Evolve Charcadet (Sun Stone)"
+        }
+       ],
+       "options": [
+        [
+         182
+        ],
+        [
+         192
+        ],
+        [
+         547
+        ],
+        [
+         549
+        ],
+        [
+         368
+        ],
+        [
+         842
+        ],
+        [
+         936
+        ]
+       ],
+       "pick": 1,
+       "stone": "Sun"
+      },
+      {
+       "kind": "choice",
+       "label": "One Shiny Stone Evolution",
+       "species": [
+        {
+         "id": 468,
+         "how": "Evolve Togetic (Shiny Stone)"
+        },
+        {
+         "id": 407,
+         "how": "Evolve Roselia (Shiny Stone)"
+        },
+        {
+         "id": 671,
+         "how": "Evolve Floette (Shiny Stone)"
+        },
+        {
+         "id": 683,
+         "how": "Evolve Spritzee (Shiny Stone)"
+        },
+        {
+         "id": 685,
+         "how": "Evolve Swirlix (Shiny Stone)"
+        },
+        {
+         "id": 869,
+         "how": "Evolve Milcery (Shiny Stone)"
+        }
+       ],
+       "options": [
+        [
+         468
+        ],
+        [
+         407
+        ],
+        [
+         671
+        ],
+        [
+         683
+        ],
+        [
+         685
+        ],
+        [
+         869
+        ]
+       ],
+       "pick": 1,
+       "stone": "Shiny"
+      }
+     ],
+     "notes": [
+      "Level Cap: Lv22 before Mt Moon, Lv27 afterwards",
+      "Level Cap Evolutions -"
+     ]
+    },
+    {
+     "title": "Pre Badge #3 (Celadon Gym)",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 73,
+         "how": "Evolve Tentacool (Lv. 28)"
+        },
+        {
+         "id": 949,
+         "how": "Evolve Toedscool (Lv. 28)"
+        },
+        {
+         "id": 205,
+         "how": "Evolve Pineco (Lv. 28)"
+        },
+        {
+         "id": 10161,
+         "how": "See the guide"
+        },
+        {
+         "id": 863,
+         "how": "Evolve Galar Meowth (Lv. 28)"
+        },
+        {
+         "id": 78,
+         "how": "Evolve Ponyta (Lv. 28)"
+        },
+        {
+         "id": 426,
+         "how": "Evolve Drifloon (Lv. 28)"
+        },
+        {
+         "id": 217,
+         "how": "Evolve Teddiursa (Lv. 28)"
+        },
+        {
+         "id": 342,
+         "how": "Evolve Corphish (Lv. 28)"
+        },
+        {
+         "id": 620,
+         "how": "Evolve Mienfoo (Lv. 28)"
+        },
+        {
+         "id": 432,
+         "how": "Evolve Glameow (Lv. 28)"
+        },
+        {
+         "id": 581,
+         "how": "Evolve Ducklett (Lv. 28)"
+        },
+        {
+         "id": 733,
+         "how": "Evolve Trumbeak (Lv. 28)"
+        },
+        {
+         "id": 435,
+         "how": "Evolve Stunky (Lv. 28)"
+        },
+        {
+         "id": 552,
+         "how": "Evolve Sandile (Lv. 28)"
+        },
+        {
+         "id": 520,
+         "how": "See the guide"
+        },
+        {
+         "id": 521,
+         "how": "Evolve Tranquill (Lv. 28)"
+        },
+        {
+         "id": 585,
+         "how": "See the guide"
+        },
+        {
+         "id": 586,
+         "how": "Evolve Deerling (Lv. 28)"
+        },
+        {
+         "id": 851,
+         "how": "Evolve Sizzlipede (Lv. 28)"
+        },
+        {
+         "id": 332,
+         "how": "Evolve Cacnea (Lv. 28)"
+        },
+        {
+         "id": 673,
+         "how": "Evolve Skiddo (Lv. 28)"
+        },
+        {
+         "id": 668,
+         "how": "Evolve Litleo (Lv. 28)"
+        },
+        {
+         "id": 578,
+         "how": "Evolve Solosis (Lv. 28)"
+        },
+        {
+         "id": 575,
+         "how": "Evolve Gothita (Lv. 28)"
+        },
+        {
+         "id": 57,
+         "how": "Evolve Mankey (Lv. 28)"
+        },
+        {
+         "id": 857,
+         "how": "Evolve Hatenna (Lv. 28)"
+        },
+        {
+         "id": 569,
+         "how": "Evolve Trubbish (Lv. 28)"
+        },
+        {
+         "id": 67,
+         "how": "Evolve Machop (Lv. 28)"
+        },
+        {
+         "id": 221,
+         "how": "Evolve Swinub (Lv. 28)"
+        },
+        {
+         "id": 473,
+         "how": "Evolve Piloswine (Level up knowing Ancient Power)",
+         "note": "can evolve as early as Lv29 if you catch Swinub with it as an egg move"
+        },
+        {
+         "id": 982,
+         "how": "Evolve Dunsparce (Lv. 28 after learning Hyper Drill)"
+        },
+        {
+         "id": 763,
+         "how": "Evolve Steenee (Lv. 29 after learning Stomp)"
+        },
+        {
+         "id": 750,
+         "how": "Evolve Mudbray (Lv. 30)"
+        },
+        {
+         "id": 405,
+         "how": "Evolve Luxio (Lv. 30)"
+        },
+        {
+         "id": 181,
+         "how": "Evolve Flaaffy (Lv. 30)"
+        },
+        {
+         "id": 282,
+         "how": "Evolve Kirlia (Lv. 30)"
+        },
+        {
+         "id": 768,
+         "how": "Evolve Wimpod (Lv. 30)"
+        },
+        {
+         "id": 340,
+         "how": "Evolve Barboach (Lv. 30)"
+        },
+        {
+         "id": 319,
+         "how": "Evolve Carvanha (Lv. 30)"
+        },
+        {
+         "id": 82,
+         "how": "Evolve Magnemite (Lv. 30)"
+        },
+        {
+         "id": 423,
+         "how": "Evolve Shellos (Lv. 30)"
+        },
+        {
+         "id": 409,
+         "how": "Evolve Cranidos (Lv. 30)"
+        },
+        {
+         "id": 411,
+         "how": "Evolve Shieldon (Lv. 30)"
+        },
+        {
+         "id": 346,
+         "how": "Evolve Lileep (Lv. 30)"
+        },
+        {
+         "id": 348,
+         "how": "Evolve Anorith (Lv. 30)"
+        },
+        {
+         "id": 972,
+         "how": "Evolve Greavard (Lv. 30 during the night)"
+        },
+        {
+         "id": 530,
+         "how": "Evolve Drilbur (Lv. 31)"
+        },
+        {
+         "id": 85,
+         "how": "Evolve Doduo (Lv. 31)"
+        },
+        {
+         "id": 326,
+         "how": "Evolve Spoink (Lv. 32)"
+        },
+        {
+         "id": 923,
+         "how": "Evolve Pawmo (Lv. 32)"
+        },
+        {
+         "id": 508,
+         "how": "Evolve Herdier (Lv. 32)"
+        },
+        {
+         "id": 117,
+         "how": "Evolve Horsea (Lv. 32)"
+        },
+        {
+         "id": 230,
+         "how": "Evolve Seadra (Prism Scale)"
+        },
+        {
+         "id": 596,
+         "how": "Evolve Joltik (Lv. 32)"
+        },
+        {
+         "id": 424,
+         "how": "Evolve Aipom (Lv. 32 after learning Double Hit)"
+        },
+        {
+         "id": 675,
+         "how": "Evolve Pancham (Lv. 32 and a Dark type in the party)"
+        },
+        {
+         "id": 119,
+         "how": "Evolve Goldeen (Lv. 33)"
+        },
+        {
+         "id": 437,
+         "how": "Evolve Bronzor (Lv. 33)"
+        },
+        {
+         "id": 323,
+         "how": "Evolve Numel (Lv. 33)"
+        },
+        {
+         "id": 469,
+         "how": "Evolve Yanma (Lv. 33 after learning Ancient Power)"
+        },
+        {
+         "id": 463,
+         "how": "Evolve Lickitung (Lv. 33 after learning Rollout)"
+        },
+        {
+         "id": 606,
+         "how": "Evolve Elgyem (Lv. 34)"
+        },
+        {
+         "id": 879,
+         "how": "Evolve Cufant (Lv. 34)"
+        },
+        {
+         "id": 329,
+         "how": "Evolve Trapinch (Lv. 34)"
+        },
+        {
+         "id": 558,
+         "how": "Evolve Dwebble (Lv. 34)"
+        },
+        {
+         "id": 398,
+         "how": "Evolve Staravia (Lv. 34)"
+        },
+        {
+         "id": 693,
+         "how": "Evolve Clauncher (Lv. 34)"
+        },
+        {
+         "id": 966,
+         "how": "Evolve Varoom (Lv. 34)"
+        },
+        {
+         "id": 450,
+         "how": "Evolve Hippopotas (Lv. 34)"
+        },
+        {
+         "id": 839,
+         "how": "Evolve Carkol (Lv. 34)"
+        },
+        {
+         "id": 139,
+         "how": "Evolve Omanyte (Lv. 34)"
+        },
+        {
+         "id": 141,
+         "how": "Evolve Kabuto (Lv. 34)"
+        },
+        {
+         "id": 565,
+         "how": "Evolve Tirtouga (Lv. 34)"
+        },
+        {
+         "id": 567,
+         "how": "Evolve Archen (Lv. 34)"
+        },
+        {
+         "id": 956,
+         "how": "Evolve Flittle (Lv. 34)"
+        },
+        {
+         "id": 563,
+         "how": "Evolve Unova Yamask (Lv. 34)"
+        },
+        {
+         "id": 623,
+         "how": "Evolve Golett (Lv. 34)"
+        },
+        {
+         "id": 127,
+         "how": "Backtracking with Cut"
+        },
+        {
+         "id": 109,
+         "how": "Backtracking with Cut"
+        },
+        {
+         "id": 859,
+         "how": "Backtracking with Cut"
+        },
+        {
+         "id": 860,
+         "how": "Evolve Impidimp (Lv. 27)"
+        },
+        {
+         "id": 142,
+         "how": "Backtracking with Cut"
+        },
+        {
+         "id": 876,
+         "how": "Route 9 · Any Time"
+        },
+        {
+         "id": 616,
+         "how": "Route 9 · Any Time"
+        },
+        {
+         "id": 357,
+         "how": "Route 9 · Any Time"
+        },
+        {
+         "id": 451,
+         "how": "Route 9 · Any Time"
+        },
+        {
+         "id": 439,
+         "how": "Route 9 · Day Only"
+        },
+        {
+         "id": 554,
+         "how": "Route 9 · Day Only"
+        },
+        {
+         "id": 757,
+         "how": "Route 9 · Night Only"
+        },
+        {
+         "id": 758,
+         "how": "Evolve Salandit female (Lv. 33)"
+        },
+        {
+         "id": 870,
+         "how": "Route 9 · Raid Den"
+        },
+        {
+         "id": 776,
+         "how": "Route 9 · Raid Den"
+        },
+        {
+         "id": 114,
+         "how": "Route 9 · Raid Den"
+        },
+        {
+         "id": 300,
+         "how": "Route 10 · Any Time"
+        },
+        {
+         "id": 301,
+         "how": "Evolve Skitty (Moon Stone)"
+        },
+        {
+         "id": 871,
+         "how": "Route 10 · Any Time"
+        },
+        {
+         "id": 311,
+         "how": "Route 10 · Day Only"
+        },
+        {
+         "id": 694,
+         "how": "Route 10 · Day Only"
+        },
+        {
+         "id": 100,
+         "how": "Route 10 · Day Only"
+        },
+        {
+         "id": 101,
+         "how": "Evolve Kanto Voltorb (Lv. 28)",
+         "note": "Hisui Voltorb found at night and evolves with a Leaf Stone if you want that one instead!"
+        },
+        {
+         "id": 453,
+         "how": "Route 10 · Day Only"
+        },
+        {
+         "id": 587,
+         "how": "Route 10 · Night Only"
+        },
+        {
+         "id": 312,
+         "how": "Route 10 · Night Only"
+        },
+        {
+         "id": 309,
+         "how": "Route 10 · Night Only"
+        },
+        {
+         "id": 310,
+         "how": "Evolve Electrike (Lv. 26)"
+        },
+        {
+         "id": 10235,
+         "how": "Route 10 · Night Only"
+        },
+        {
+         "id": 602,
+         "how": "Route 10 · Old Rod"
+        },
+        {
+         "id": 570,
+         "how": "Route 10 · Raid Den"
+        },
+        {
+         "id": 571,
+         "how": "Evolve Zorua (Lv. 30)"
+        },
+        {
+         "id": 848,
+         "how": "Route 10 · Raid Den"
+        },
+        {
+         "id": 849,
+         "how": "Evolve Toxel (Lv. 30)"
+        },
+        {
+         "id": 597,
+         "how": "Rock Tunnel · Any Time"
+        },
+        {
+         "id": 703,
+         "how": "Rock Tunnel · Any Time"
+        },
+        {
+         "id": 304,
+         "how": "Rock Tunnel · Any Time"
+        },
+        {
+         "id": 305,
+         "how": "Evolve Aron (Lv. 32)"
+        },
+        {
+         "id": 774,
+         "how": "Rock Tunnel · Any Time"
+        },
+        {
+         "id": 631,
+         "how": "Rock Tunnel · Any Time"
+        },
+        {
+         "id": 632,
+         "how": "Rock Tunnel · Any Time"
+        },
+        {
+         "id": 213,
+         "how": "Rock Tunnel · Day Only"
+        },
+        {
+         "id": 969,
+         "how": "Rock Tunnel · Any Time"
+        },
+        {
+         "id": 361,
+         "how": "Rock Tunnel · Day Only"
+        },
+        {
+         "id": 215,
+         "how": "Rock Tunnel · Night Only"
+        },
+        {
+         "id": 104,
+         "how": "Rock Tunnel · Night Only"
+        },
+        {
+         "id": 105,
+         "how": "Evolve Cubone (Lv. 28)"
+        },
+        {
+         "id": 299,
+         "how": "Rock Tunnel · Night Only"
+        },
+        {
+         "id": 225,
+         "how": "Rock Tunnel · Raid Den"
+        },
+        {
+         "id": 875,
+         "how": "Rock Tunnel · Raid Den"
+        },
+        {
+         "id": 86,
+         "how": "Lavender Town and Route 12"
+        },
+        {
+         "id": 87,
+         "how": "Evolve Seel (Lv. 34)"
+        },
+        {
+         "id": 363,
+         "how": "Lavender Town and Route 12"
+        },
+        {
+         "id": 364,
+         "how": "Evolve Spheal (Lv. 32)"
+        },
+        {
+         "id": 370,
+         "how": "Lavender Town and Route 12"
+        },
+        {
+         "id": 128,
+         "how": "Lavender Town and Route 12"
+        },
+        {
+         "id": 10241,
+         "how": "Lavender Town and Route 12"
+        },
+        {
+         "id": 704,
+         "how": "Evolve Hisui Sliggoo (Breed)"
+        },
+        {
+         "id": 543,
+         "how": "Route 8 · Any Time"
+        },
+        {
+         "id": 544,
+         "how": "Evolve Venipede (Lv. 22)"
+        },
+        {
+         "id": 545,
+         "how": "Evolve Whirlipede (Lv. 30)"
+        },
+        {
+         "id": 572,
+         "how": "Route 8 · Any Time"
+        },
+        {
+         "id": 764,
+         "how": "Route 8 · Day Only"
+        },
+        {
+         "id": 626,
+         "how": "Route 8 · Day Only"
+        },
+        {
+         "id": 203,
+         "how": "Route 8 · Day Only"
+        },
+        {
+         "id": 241,
+         "how": "Route 8 · Day Only"
+        },
+        {
+         "id": 359,
+         "how": "Route 8 · Night Only"
+        },
+        {
+         "id": 234,
+         "how": "Route 8 · Night Only"
+        },
+        {
+         "id": 780,
+         "how": "Route 8 · Night Only"
+        },
+        {
+         "id": 902,
+         "how": "Route 8 · Raid Den"
+        },
+        {
+         "id": 686,
+         "how": "Route 7 · Any Time"
+        },
+        {
+         "id": 687,
+         "how": "Evolve Inkay (Lv. 30)"
+        },
+        {
+         "id": 137,
+         "how": "Route 7 · Any Time"
+        },
+        {
+         "id": 766,
+         "how": "Route 7 · Day Only"
+        },
+        {
+         "id": 627,
+         "how": "Route 7 · Day Only"
+        },
+        {
+         "id": 628,
+         "how": "Evolve Rufflet (Lv. 36)"
+        },
+        {
+         "id": 765,
+         "how": "Route 7 · Night Only"
+        },
+        {
+         "id": 629,
+         "how": "Route 7 · Night Only"
+        },
+        {
+         "id": 65,
+         "how": "Evolve Kadabra (Link Cable)"
+        },
+        {
+         "id": 94,
+         "how": "Evolve Haunter (Link Cable)"
+        },
+        {
+         "id": 68,
+         "how": "Evolve Machoke (Link Cable)"
+        },
+        {
+         "id": 76,
+         "how": "Evolve Graveler (Link Cable)"
+        },
+        {
+         "id": 467,
+         "how": "Evolve Magmar (Link Cable)"
+        },
+        {
+         "id": 466,
+         "how": "Evolve Electabuzz (Link Cable)"
+        },
+        {
+         "id": 534,
+         "how": "Evolve Gurdurr (Link Cable)"
+        },
+        {
+         "id": 526,
+         "how": "Evolve Boldore (Link Cable)"
+        },
+        {
+         "id": 589,
+         "how": "Evolve Karrablast (Link Cable)"
+        },
+        {
+         "id": 617,
+         "how": "Evolve Shelmet (Link Cable)"
+        },
+        {
+         "id": 709,
+         "how": "Evolve Phantump (Link Cable)"
+        },
+        {
+         "id": 711,
+         "how": "Evolve Pumpkaboo (Link Cable)"
+        },
+        {
+         "id": 79,
+         "how": "Celadon City"
+        },
+        {
+         "id": 199,
+         "how": "Evolve Slowpoke (King's Rock)"
+        },
+        {
+         "id": 208,
+         "how": "Evolve Onix (Metal Coat)"
+        },
+        {
+         "id": 476,
+         "how": "Evolve Nosepass (Metal Coat)"
+        },
+        {
+         "id": 233,
+         "how": "Evolve Porygon (Upgrade)"
+        },
+        {
+         "id": 474,
+         "how": "Evolve Porygon2 (Dusk Stone)"
+        },
+        {
+         "id": 1,
+         "how": "Celadon City"
+        },
+        {
+         "id": 2,
+         "how": "Evolve Bulbasaur (Lv. 16)"
+        },
+        {
+         "id": 152,
+         "how": "Celadon City"
+        },
+        {
+         "id": 153,
+         "how": "Evolve Chikorita (Lv. 16)"
+        },
+        {
+         "id": 154,
+         "how": "Evolve Bayleef (Lv. 32)"
+        },
+        {
+         "id": 252,
+         "how": "Celadon City"
+        },
+        {
+         "id": 253,
+         "how": "Evolve Treecko (Lv. 16)"
+        },
+        {
+         "id": 387,
+         "how": "Celadon City"
+        },
+        {
+         "id": 388,
+         "how": "Evolve Turtwig (Lv. 16)"
+        },
+        {
+         "id": 495,
+         "how": "Celadon City"
+        },
+        {
+         "id": 496,
+         "how": "Evolve Snivy (Lv. 16)"
+        },
+        {
+         "id": 650,
+         "how": "Celadon City"
+        },
+        {
+         "id": 651,
+         "how": "Evolve Chespin (Lv. 16)"
+        },
+        {
+         "id": 722,
+         "how": "Celadon City"
+        },
+        {
+         "id": 723,
+         "how": "Evolve Rowlet (Lv. 16)"
+        },
+        {
+         "id": 810,
+         "how": "Celadon City"
+        },
+        {
+         "id": 811,
+         "how": "Evolve Grookey (Lv. 16)"
+        },
+        {
+         "id": 906,
+         "how": "Celadon City"
+        },
+        {
+         "id": 907,
+         "how": "Evolve Sprigatito (Lv. 16)"
+        },
+        {
+         "id": 4,
+         "how": "Celadon City"
+        },
+        {
+         "id": 5,
+         "how": "Evolve Charmander (Lv. 16)"
+        },
+        {
+         "id": 155,
+         "how": "Celadon City"
+        },
+        {
+         "id": 156,
+         "how": "Evolve Cyndaquil (Lv. 16)"
+        },
+        {
+         "id": 255,
+         "how": "Celadon City"
+        },
+        {
+         "id": 256,
+         "how": "Evolve Torchic (Lv. 16)"
+        },
+        {
+         "id": 390,
+         "how": "Celadon City"
+        },
+        {
+         "id": 391,
+         "how": "Evolve Chimchar (Lv. 16)"
+        },
+        {
+         "id": 498,
+         "how": "Celadon City"
+        },
+        {
+         "id": 499,
+         "how": "Evolve Tepig (Lv. 16)"
+        },
+        {
+         "id": 653,
+         "how": "Celadon City"
+        },
+        {
+         "id": 654,
+         "how": "Evolve Fennekin (Lv. 16)"
+        },
+        {
+         "id": 725,
+         "how": "Celadon City"
+        },
+        {
+         "id": 726,
+         "how": "Evolve Litten (Lv. 16)"
+        },
+        {
+         "id": 813,
+         "how": "Celadon City"
+        },
+        {
+         "id": 814,
+         "how": "Evolve Scorbunny (Lv. 16)"
+        },
+        {
+         "id": 909,
+         "how": "Celadon City"
+        },
+        {
+         "id": 910,
+         "how": "Evolve Fuecoco (Lv. 16)"
+        },
+        {
+         "id": 7,
+         "how": "Celadon City"
+        },
+        {
+         "id": 8,
+         "how": "Evolve Squirtle (Lv. 16)"
+        },
+        {
+         "id": 158,
+         "how": "Celadon City"
+        },
+        {
+         "id": 159,
+         "how": "Evolve Totodile (Lv. 16)"
+        },
+        {
+         "id": 258,
+         "how": "Celadon City"
+        },
+        {
+         "id": 259,
+         "how": "Evolve Mudkip (Lv. 16)"
+        },
+        {
+         "id": 393,
+         "how": "Celadon City"
+        },
+        {
+         "id": 394,
+         "how": "Evolve Piplup (Lv. 16)"
+        },
+        {
+         "id": 501,
+         "how": "Celadon City"
+        },
+        {
+         "id": 502,
+         "how": "Evolve Oshawott (Lv. 16)"
+        },
+        {
+         "id": 656,
+         "how": "Celadon City"
+        },
+        {
+         "id": 657,
+         "how": "Evolve Froakie (Lv. 16)"
+        },
+        {
+         "id": 728,
+         "how": "Celadon City"
+        },
+        {
+         "id": 729,
+         "how": "Evolve Popplio (Lv. 16)"
+        },
+        {
+         "id": 816,
+         "how": "Celadon City"
+        },
+        {
+         "id": 817,
+         "how": "Evolve Sobble (Lv. 16)"
+        },
+        {
+         "id": 912,
+         "how": "Celadon City"
+        },
+        {
+         "id": 913,
+         "how": "Evolve Quaxly (Lv. 16)"
+        },
+        {
+         "id": 441,
+         "how": "Celadon City"
+        },
+        {
+         "id": 60,
+         "how": "Celadon City"
+        },
+        {
+         "id": 61,
+         "how": "Evolve Poliwag (Lv. 25)"
+        },
+        {
+         "id": 62,
+         "how": "Evolve Poliwhirl (Water Stone)"
+        },
+        {
+         "id": 186,
+         "how": "Evolve Poliwhirl (King's Rock)"
+        },
+        {
+         "id": 227,
+         "how": "Route 16 · Any Time"
+        },
+        {
+         "id": 777,
+         "how": "Route 16 · Any Time"
+        },
+        {
+         "id": 968,
+         "how": "Route 16 · Any Time"
+        },
+        {
+         "id": 214,
+         "how": "Route 16 · Day Only"
+        },
+        {
+         "id": 123,
+         "how": "Route 16 · Night Only"
+        },
+        {
+         "id": 212,
+         "how": "Evolve Scyther (Metal Coat)"
+        },
+        {
+         "id": 900,
+         "how": "Evolve Scyther (King's Rock)"
+        },
+        {
+         "id": 845,
+         "how": "Route 16 · Raid Den"
+        }
+       ]
+      },
+      {
+       "kind": "choice",
+       "label": "One Thunder Stone Evolution",
+       "species": [
+        {
+         "id": 462,
+         "how": "Evolve Magneton (Thunder Stone)"
+        }
+       ],
+       "options": [
+        [
+         462
+        ]
+       ],
+       "pick": 1
+      },
+      {
+       "kind": "choice",
+       "label": "One Sun Stone Evolution",
+       "species": [
+        {
+         "id": 695,
+         "how": "Evolve Helioptile (Sun Stone)"
+        }
+       ],
+       "options": [
+        [
+         695
+        ]
+       ],
+       "pick": 1
+      },
+      {
+       "kind": "choice",
+       "label": "One Shiny Stone Evolution",
+       "species": [
+        {
+         "id": 573,
+         "how": "Evolve Minccino (Shiny Stone)"
+        }
+       ],
+       "options": [
+        [
+         573
+        ]
+       ],
+       "pick": 1
+      },
+      {
+       "kind": "choice",
+       "label": "One Dusk Stone Evolution",
+       "species": [
+        {
+         "id": 429,
+         "how": "Evolve Misdreavus (Dusk Stone)"
+        },
+        {
+         "id": 430,
+         "how": "Evolve Murkrow (Dusk Stone)"
+        },
+        {
+         "id": 472,
+         "how": "Evolve Gligar (Dusk Stone)"
+        },
+        {
+         "id": 461,
+         "how": "Evolve Johto Sneasel (Dusk Stone)"
+        }
+       ],
+       "options": [
+        [
+         429
+        ],
+        [
+         430
+        ],
+        [
+         472
+        ],
+        [
+         461
+        ]
+       ],
+       "pick": 1
+      },
+      {
+       "kind": "choice",
+       "label": "One Dawn Stone Evolution",
+       "species": [
+        {
+         "id": 475,
+         "how": "Evolve Kirlia male (Dawn Stone)"
+        },
+        {
+         "id": 478,
+         "how": "Evolve Snorunt female (Dawn Stone)"
+        }
+       ],
+       "options": [
+        [
+         475
+        ],
+        [
+         478
+        ]
+       ],
+       "pick": 1
+      },
+      {
+       "kind": "choice",
+       "label": "One Ice Stone Evolution",
+       "species": [
+        {
+         "id": 975,
+         "how": "Evolve Cetoddle (Ice Stone)"
+        },
+        {
+         "id": 471,
+         "how": "Evolve Eevee (Ice Stone)"
+        }
+       ],
+       "options": [
+        [
+         975
+        ],
+        [
+         471
+        ]
+       ],
+       "pick": 1
+      },
+      {
+       "kind": "choice",
+       "label": "Remaining Leaf Stone Evolutions",
+       "species": [
+        {
+         "id": 45,
+         "how": "Evolve Gloom (Leaf Stone)"
+        },
+        {
+         "id": 71,
+         "how": "Evolve Weepinbell (Leaf Stone)"
+        },
+        {
+         "id": 103,
+         "how": "Evolve Exeggcute (Leaf Stone)"
+        },
+        {
+         "id": 470,
+         "how": "Evolve Eevee (Leaf Stone)"
+        },
+        {
+         "id": 275,
+         "how": "Evolve Nuzleaf (Leaf Stone)"
+        },
+        {
+         "id": 512,
+         "how": "Evolve Pansage (Leaf Stone)"
+        },
+        {
+         "id": 841,
+         "how": "Evolve Applin (Leaf Stone)"
+        }
+       ],
+       "options": [
+        [
+         45
+        ],
+        [
+         71
+        ],
+        [
+         103
+        ],
+        [
+         470
+        ],
+        [
+         275
+        ],
+        [
+         512
+        ],
+        [
+         841
+        ]
+       ],
+       "pick": 6,
+       "need": 7
+      },
+      {
+       "kind": "choice",
+       "label": "Remaining Fire Stone Evolutions",
+       "species": [
+        {
+         "id": 38,
+         "how": "Evolve Vulpix (Fire Stone)"
+        },
+        {
+         "id": 59,
+         "how": "Evolve Growlithe (Fire Stone)"
+        },
+        {
+         "id": 136,
+         "how": "Evolve Eevee (Fire Stone)"
+        },
+        {
+         "id": 514,
+         "how": "Evolve Pansear (Fire Stone)"
+        },
+        {
+         "id": 952,
+         "how": "Evolve Capsakid (Fire Stone)"
+        }
+       ],
+       "options": [
+        [
+         38
+        ],
+        [
+         59
+        ],
+        [
+         136
+        ],
+        [
+         514
+        ],
+        [
+         952
+        ]
+       ],
+       "pick": 4,
+       "need": 5
+      },
+      {
+       "kind": "choice",
+       "label": "Remaining Water Stone Evolutions",
+       "species": [
+        {
+         "id": 91,
+         "how": "Evolve Shellder (Water Stone)"
+        },
+        {
+         "id": 121,
+         "how": "Evolve Staryu (Water Stone)"
+        },
+        {
+         "id": 134,
+         "how": "Evolve Eevee (Water Stone)"
+        },
+        {
+         "id": 272,
+         "how": "Evolve Lombre (Water Stone)"
+        },
+        {
+         "id": 516,
+         "how": "Evolve Panpour (Water Stone)"
+        },
+        {
+         "id": 367,
+         "how": "Evolve Clamperl (Water Stone)"
+        }
+       ],
+       "options": [
+        [
+         91
+        ],
+        [
+         121
+        ],
+        [
+         134
+        ],
+        [
+         272
+        ],
+        [
+         516
+        ],
+        [
+         367
+        ]
+       ],
+       "pick": 5,
+       "need": 6
+      },
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 981,
+         "how": "Evolve Girafarig (levelMove)",
+         "note": "Added from the game's evolution data"
+        }
+       ]
+      },
+      {
+       "kind": "choice",
+       "label": "All other starters and their second stages",
+       "options": [
+        [
+         45
+        ],
+        [
+         71
+        ],
+        [
+         103
+        ],
+        [
+         470
+        ],
+        [
+         275
+        ],
+        [
+         512
+        ],
+        [
+         841
+        ]
+       ],
+       "species": [
+        {
+         "id": 45,
+         "how": "Evolve Gloom (Leaf Stone)"
+        },
+        {
+         "id": 71,
+         "how": "Evolve Weepinbell (Leaf Stone)"
+        },
+        {
+         "id": 103,
+         "how": "Evolve Exeggcute (Leaf Stone)"
+        },
+        {
+         "id": 470,
+         "how": "Evolve Eevee (Leaf Stone)"
+        },
+        {
+         "id": 275,
+         "how": "Evolve Nuzleaf (Leaf Stone)"
+        },
+        {
+         "id": 512,
+         "how": "Evolve Pansage (Leaf Stone)"
+        },
+        {
+         "id": 841,
+         "how": "Evolve Applin (Leaf Stone)"
+        }
+       ],
+       "pick": 6,
+       "need": 7
+      }
+     ],
+     "notes": [
+      "Level Cap: Lv34",
+      "Level Cap Evolutions -"
+     ]
+    },
+    {
+     "title": "Pre Badge #4 (Saffron Gym)",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 10179,
+         "how": "See the guide"
+        },
+        {
+         "id": 867,
+         "how": "Evolve Galar Yamask (Lv. 35)"
+        },
+        {
+         "id": 555,
+         "how": "Evolve Darumaka (Lv. 35)"
+        },
+        {
+         "id": 970,
+         "how": "Evolve Glimmet (Lv. 35)"
+        },
+        {
+         "id": 110,
+         "how": "Evolve Koffing (Lv. 35)"
+        },
+        {
+         "id": 930,
+         "how": "Evolve Dolliv (Lv. 35)"
+        },
+        {
+         "id": 334,
+         "how": "Evolve Swablu (Lv. 35)"
+        },
+        {
+         "id": 689,
+         "how": "Evolve Binacle (Lv. 35)"
+        },
+        {
+         "id": 663,
+         "how": "Evolve Fletchinder (Lv. 35)"
+        },
+        {
+         "id": 10175,
+         "how": "See the guide"
+        },
+        {
+         "id": 862,
+         "how": "Evolve Galar Linoone (Lv. 35 during the night)"
+        },
+        {
+         "id": 979,
+         "how": "Evolve Primeape (Lv. 35 after learning Shadow Punch)"
+        },
+        {
+         "id": 537,
+         "how": "Evolve Palpitoad (Lv. 36)"
+        },
+        {
+         "id": 844,
+         "how": "Evolve Silicobra (Lv. 36)"
+        },
+        {
+         "id": 460,
+         "how": "Evolve Snover (Lv. 36)"
+        },
+        {
+         "id": 861,
+         "how": "Evolve Morgrem (Lv. 36)"
+        },
+        {
+         "id": 344,
+         "how": "Evolve Baltoy (Lv. 36)"
+        },
+        {
+         "id": 354,
+         "how": "Evolve Shuppet (Lv. 36)"
+        },
+        {
+         "id": 295,
+         "how": "Evolve Loudred (Lv. 36)"
+        },
+        {
+         "id": 715,
+         "how": "Evolve Noibat (Lv. 36)"
+        },
+        {
+         "id": 625,
+         "how": "Evolve Pawniard (Lv. 36)"
+        },
+        {
+         "id": 603,
+         "how": "Evolve Tynamo (Lv. 36)"
+        },
+        {
+         "id": 604,
+         "how": "Evolve Eelektrik (Thunder Stone)"
+        },
+        {
+         "id": 959,
+         "how": "Evolve Tinkatuff (Lv. 36)"
+        },
+        {
+         "id": 18,
+         "how": "Evolve Pidgeotto (Lv. 36)"
+        },
+        {
+         "id": 614,
+         "how": "Evolve Cubchoo (Lv. 36)"
+        },
+        {
+         "id": 576,
+         "how": "Evolve Gothorita (Lv. 36)"
+        },
+        {
+         "id": 289,
+         "how": "Evolve Vigoroth (Lv. 36)"
+        },
+        {
+         "id": 260,
+         "how": "Evolve Marshtomp (Lv. 36)"
+        },
+        {
+         "id": 914,
+         "how": "Evolve Quaxwell (Lv. 36)"
+        },
+        {
+         "id": 730,
+         "how": "Evolve Brionne (Lv. 36)"
+        },
+        {
+         "id": 395,
+         "how": "Evolve Prinplup (Lv. 36)"
+        },
+        {
+         "id": 727,
+         "how": "Evolve Torracat (Lv. 36)"
+        },
+        {
+         "id": 157,
+         "how": "Evolve Quilava (Lv. 36)"
+        },
+        {
+         "id": 3,
+         "how": "Evolve Ivysaur (Lv. 36)"
+        },
+        {
+         "id": 257,
+         "how": "Evolve Combusken (Lv. 36)"
+        },
+        {
+         "id": 724,
+         "how": "Evolve Dartrix (Lv. 36)"
+        },
+        {
+         "id": 658,
+         "how": "Evolve Frogadier (Lv. 36)"
+        },
+        {
+         "id": 503,
+         "how": "Evolve Dewott (Lv. 36)"
+        },
+        {
+         "id": 160,
+         "how": "Evolve Croconaw (Lv. 36)"
+        },
+        {
+         "id": 911,
+         "how": "Evolve Crocalor (Lv. 36)"
+        },
+        {
+         "id": 655,
+         "how": "Evolve Braixen (Lv. 36)"
+        },
+        {
+         "id": 815,
+         "how": "Evolve Raboot (Lv. 36)"
+        },
+        {
+         "id": 818,
+         "how": "Evolve Drizzile (Lv. 36)"
+        },
+        {
+         "id": 500,
+         "how": "Evolve Pignite (Lv. 36)"
+        },
+        {
+         "id": 6,
+         "how": "Evolve Charmeleon (Lv. 36)"
+        },
+        {
+         "id": 392,
+         "how": "Evolve Monferno (Lv. 36)"
+        },
+        {
+         "id": 908,
+         "how": "Evolve Floragato (Lv. 36)"
+        },
+        {
+         "id": 497,
+         "how": "Evolve Servine (Lv. 36)"
+        },
+        {
+         "id": 652,
+         "how": "Evolve Quilladin (Lv. 36)"
+        },
+        {
+         "id": 9,
+         "how": "Evolve Wartortle (Lv. 36)"
+        },
+        {
+         "id": 812,
+         "how": "Evolve Thwackey (Lv. 36)"
+        },
+        {
+         "id": 389,
+         "how": "Evolve Grotle (Lv. 36)"
+        },
+        {
+         "id": 254,
+         "how": "Evolve Grovyle (Lv. 36)"
+        },
+        {
+         "id": 611,
+         "how": "Evolve Axew (Lv. 36)"
+        },
+        {
+         "id": 80,
+         "how": "Evolve Slowpoke (Lv. 37)"
+        },
+        {
+         "id": 454,
+         "how": "Evolve Croagunk (Lv. 37)"
+        },
+        {
+         "id": 308,
+         "how": "Evolve Meditite (Lv. 37)"
+        },
+        {
+         "id": 823,
+         "how": "Evolve Corvisquire (Lv. 38)"
+        },
+        {
+         "id": 748,
+         "how": "Evolve Mareanie (Lv. 38)"
+        },
+        {
+         "id": 864,
+         "how": "Evolve Galar Corsola (Lv. 38)"
+        },
+        {
+         "id": 600,
+         "how": "Evolve Klink (Lv. 38)"
+        },
+        {
+         "id": 934,
+         "how": "Evolve Naclstack (Lv. 38)"
+        },
+        {
+         "id": 465,
+         "how": "Evolve Tangela (Lv. 38 after learning Ancient Power)"
+        },
+        {
+         "id": 697,
+         "how": "Evolve Tyrunt (Lv. 39 during the day)"
+        },
+        {
+         "id": 699,
+         "how": "Evolve Amaura (Lv. 39 during the night)"
+        },
+        {
+         "id": 560,
+         "how": "Evolve Scraggy (Lv. 39)"
+        },
+        {
+         "id": 593,
+         "how": "Evolve Frillish (Lv. 40)"
+        },
+        {
+         "id": 89,
+         "how": "Evolve Grimer (Lv. 40)"
+        },
+        {
+         "id": 553,
+         "how": "Evolve Krokorok (Lv. 40)"
+        },
+        {
+         "id": 321,
+         "how": "Evolve Wailmer (Lv. 40)"
+        },
+        {
+         "id": 452,
+         "how": "Evolve Skorupi (Lv. 40)"
+        },
+        {
+         "id": 598,
+         "how": "Evolve Ferroseed (Lv. 40)"
+        },
+        {
+         "id": 579,
+         "how": "Evolve Duosion (Lv. 41)"
+        },
+        {
+         "id": 858,
+         "how": "Evolve Hattrem (Lv. 42)"
+        },
+        {
+         "id": 112,
+         "how": "Evolve Rhyhorn (Lv. 42)"
+        },
+        {
+         "id": 464,
+         "how": "Evolve Rhydon (Link Cable)"
+        },
+        {
+         "id": 362,
+         "how": "Evolve Snorunt (Lv. 42)"
+        },
+        {
+         "id": 770,
+         "how": "Evolve Sandygast (Lv. 42)"
+        },
+        {
+         "id": 306,
+         "how": "Evolve Lairon (Lv. 42)"
+        },
+        {
+         "id": 10168,
+         "how": "See the guide"
+        },
+        {
+         "id": 866,
+         "how": "Evolve Galar Mr Mime (Lv. 42)"
+        },
+        {
+         "id": 691,
+         "how": "Evolve Skrelp (Lv. 44)"
+        },
+        {
+         "id": 365,
+         "how": "Evolve Sealeo (Lv. 44)"
+        },
+        {
+         "id": 899,
+         "how": "Evolve Stantler (Lv. 44)"
+        },
+        {
+         "id": 330,
+         "how": "Evolve Vibrava (Lv. 44)"
+        },
+        {
+         "id": 612,
+         "how": "Evolve Fraxure (Lv. 44)"
+        },
+        {
+         "id": 147,
+         "how": "The Game Corner"
+        },
+        {
+         "id": 148,
+         "how": "Evolve Dratini (Lv. 30)"
+        },
+        {
+         "id": 246,
+         "how": "The Game Corner"
+        },
+        {
+         "id": 247,
+         "how": "Evolve Larvitar (Lv. 30)"
+        },
+        {
+         "id": 374,
+         "how": "The Game Corner"
+        },
+        {
+         "id": 375,
+         "how": "Evolve Beldum (Lv. 20)"
+        },
+        {
+         "id": 376,
+         "how": "Evolve Metang (Lv. 45)"
+        },
+        {
+         "id": 371,
+         "how": "The Game Corner"
+        },
+        {
+         "id": 372,
+         "how": "Evolve Bagon (Lv. 30)"
+        },
+        {
+         "id": 443,
+         "how": "The Game Corner"
+        },
+        {
+         "id": 444,
+         "how": "Evolve Gible (Lv. 24)"
+        },
+        {
+         "id": 636,
+         "how": "The Game Corner"
+        },
+        {
+         "id": 633,
+         "how": "The Game Corner"
+        },
+        {
+         "id": 634,
+         "how": "Evolve Deino (Lv. 44)"
+        },
+        {
+         "id": 782,
+         "how": "The Game Corner"
+        },
+        {
+         "id": 783,
+         "how": "Evolve Jangmo-o (Lv. 35)"
+        },
+        {
+         "id": 784,
+         "how": "Evolve Hakamo-o (Lv. 45)"
+        },
+        {
+         "id": 885,
+         "how": "The Game Corner"
+        },
+        {
+         "id": 679,
+         "how": "The Game Corner"
+        },
+        {
+         "id": 680,
+         "how": "Evolve Honedge (Lv. 35)"
+        },
+        {
+         "id": 681,
+         "how": "Evolve Doublade (Dusk Stone)"
+        },
+        {
+         "id": 996,
+         "how": "The Game Corner"
+        },
+        {
+         "id": 997,
+         "how": "Evolve Frigibax (Lv. 35)"
+        },
+        {
+         "id": 630,
+         "how": "Evolve Vullaby (Lv. 45)"
+        },
+        {
+         "id": 903,
+         "how": "Evolve Hisui Sneasel (Lv. 47)"
+        },
+        {
+         "id": 302,
+         "how": "Pokemon Tower"
+        },
+        {
+         "id": 608,
+         "how": "Pokemon Tower"
+        },
+        {
+         "id": 609,
+         "how": "Evolve Lampent (Dusk Stone)"
+        },
+        {
+         "id": 607,
+         "how": "Evolve Chandelure (Breed)"
+        },
+        {
+         "id": 356,
+         "how": "Pokemon Tower"
+        },
+        {
+         "id": 477,
+         "how": "Evolve Dusclops (Link Cable)"
+        },
+        {
+         "id": 355,
+         "how": "Evolve Dusknoir (Breed)"
+        },
+        {
+         "id": 442,
+         "how": "Pokemon Tower"
+        },
+        {
+         "id": 479,
+         "how": "Pokemon Tower"
+        },
+        {
+         "id": 143,
+         "how": "Dealing with roadblocks"
+        },
+        {
+         "id": 446,
+         "how": "Evolve Snorlax (Breed)"
+        },
+        {
+         "id": 131,
+         "how": "Silph Co"
+        },
+        {
+         "id": 445,
+         "how": "Evolve Gabite (Lv. 48)"
+        },
+        {
+         "id": 901,
+         "how": "Evolve Ursaring (Lv. 48)"
+        },
+        {
+         "id": 601,
+         "how": "Evolve Klang (Lv. 49)"
+        },
+        {
+         "id": 373,
+         "how": "Evolve Shelgon (Lv. 50)"
+        },
+        {
+         "id": 983,
+         "how": "Evolve Bisharp (Lv. 50)"
+        },
+        {
+         "id": 886,
+         "how": "Evolve Dreepy (Lv. 50)"
+        },
+        {
+         "id": 705,
+         "how": "EVEN MORE Level Cap Evolutions"
+        },
+        {
+         "id": 706,
+         "how": "Evolve Sliggoo (Lv. 50 in the rain)"
+        },
+        {
+         "id": 998,
+         "how": "Evolve Arctibax (Lv. 54)"
+        },
+        {
+         "id": 248,
+         "how": "Evolve Pupitar (Lv. 55)"
+        },
+        {
+         "id": 149,
+         "how": "Evolve Dragonair (Lv. 55)"
+        },
+        {
+         "id": 963,
+         "how": "EVEN MORE Level Cap Evolutions"
+        },
+        {
+         "id": 964,
+         "how": "Evolve Finizen (Lv. 38)"
+        },
+        {
+         "id": 781,
+         "how": "Seviian Egg"
+        }
+       ]
+      }
+     ],
+     "notes": [
+      "Level Cap:",
+      "Level Cap Evolutions -"
+     ]
+    },
+    {
+     "title": "Pre Badge #5 (Vermilion Gym)",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 637,
+         "how": "Evolve Larvesta (Lv. 59)"
+        },
+        {
+         "id": 635,
+         "how": "Evolve Zweilous (Lv. 59)"
+        },
+        {
+         "id": 883,
+         "how": "Route 12"
+        },
+        {
+         "id": 881,
+         "how": "Route 12"
+        },
+        {
+         "id": 713,
+         "how": "Route 12"
+        },
+        {
+         "id": 712,
+         "how": "Evolve Avalugg (Breed)"
+        },
+        {
+         "id": 10234,
+         "how": "Route 13"
+        },
+        {
+         "id": 904,
+         "how": "Evolve Hisui Qwilfish (Lv. 36)"
+        },
+        {
+         "id": 884,
+         "how": "Route 13"
+        },
+        {
+         "id": 754,
+         "how": "Route 13"
+        },
+        {
+         "id": 753,
+         "how": "Evolve Lurantis (Breed)"
+        },
+        {
+         "id": 132,
+         "how": "Route 15"
+        },
+        {
+         "id": 591,
+         "how": "Route 15"
+        },
+        {
+         "id": 590,
+         "how": "Evolve Amoonguss (Breed)"
+        },
+        {
+         "id": 594,
+         "how": "Super Rod Fishing Tour",
+         "note": "Vermilion City"
+        },
+        {
+         "id": 977,
+         "how": "Super Rod Fishing Tour",
+         "note": "Route 12"
+        },
+        {
+         "id": 877,
+         "how": "Route 18 and Route 17"
+        },
+        {
+         "id": 882,
+         "how": "Route 18 and Route 17"
+        },
+        {
+         "id": 880,
+         "how": "Route 18 and Route 17"
+        },
+        {
+         "id": 967,
+         "how": "Route 18 and Route 17"
+        },
+        {
+         "id": 808,
+         "how": "The Safari Zone · Any Time"
+        },
+        {
+         "id": 809,
+         "how": "Evolve Meltan (Metal Coat)"
+        },
+        {
+         "id": 327,
+         "how": "The Safari Zone · Any Time"
+        },
+        {
+         "id": 352,
+         "how": "The Safari Zone · Any Time"
+        },
+        {
+         "id": 701,
+         "how": "The Safari Zone · Super Rod"
+        },
+        {
+         "id": 351,
+         "how": "The Safari Zone · Super Rod"
+        },
+        {
+         "id": 115,
+         "how": "The Safari Zone · Super Rod"
+        },
+        {
+         "id": 707,
+         "how": "The Safari Zone · Super Rod"
+        },
+        {
+         "id": 999,
+         "how": "The Safari Zone · Super Rod"
+        },
+        {
+         "id": 1000,
+         "how": "Evolve Gimmighoul (Lv. 45)"
+        },
+        {
+         "id": 771,
+         "how": "The Safari Zone · Good Rod"
+        },
+        {
+         "id": 621,
+         "how": "The Safari Zone · Any Time"
+        },
+        {
+         "id": 235,
+         "how": "The Safari Zone · Any Time"
+        },
+        {
+         "id": 740,
+         "how": "The Safari Zone · Any Time"
+        },
+        {
+         "id": 739,
+         "how": "Evolve Crabominable (Breed)"
+        },
+        {
+         "id": 377,
+         "how": "Legendary Clean Up"
+        },
+        {
+         "id": 378,
+         "how": "Legendary Clean Up"
+        },
+        {
+         "id": 379,
+         "how": "Legendary Clean Up"
+        },
+        {
+         "id": 640,
+         "how": "Legendary Clean Up",
+         "note": "Viridian Forest"
+        },
+        {
+         "id": 638,
+         "how": "Legendary Clean Up",
+         "note": "Mt Moon"
+        },
+        {
+         "id": 639,
+         "how": "Legendary Clean Up",
+         "note": "Rock Tunnel"
+        }
+       ]
+      },
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 1018,
+         "how": "Evolve Duraludon (Metal Alloy)",
+         "note": "Added from the game's evolution data"
+        }
+       ]
+      },
+      {
+       "kind": "optional",
+       "label": "Paradox Pokemon (not counted in the guide's totals)",
+       "species": [
+        {
+         "id": 992,
+         "how": "The Safari Zone · Day Only"
+        },
+        {
+         "id": 994,
+         "how": "The Safari Zone · Night Only"
+        },
+        {
+         "id": 989,
+         "how": "The Safari Zone · Super Rod"
+        },
+        {
+         "id": 985,
+         "how": "The Safari Zone · Super Rod"
+        },
+        {
+         "id": 986,
+         "how": "The Safari Zone · Night Only"
+        },
+        {
+         "id": 988,
+         "how": "The Safari Zone · Any Time"
+        },
+        {
+         "id": 995,
+         "how": "The Safari Zone · Day Only"
+        },
+        {
+         "id": 993,
+         "how": "The Safari Zone · Night Only"
+        }
+       ]
+      }
+     ],
+     "notes": [
+      "Level Cap: Lv59",
+      "Level Cap Evolutions -"
+     ]
+    },
+    {
+     "title": "Pre Badge #6 (Fuchsia Gym)",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 887,
+         "how": "Evolve Drakloak (Lv. 60)"
+        }
+       ]
+      }
+     ],
+     "notes": [
+      "Level Cap: Lv68",
+      "Level Cap Evolutions:"
+     ]
+    },
+    {
+     "title": "Pre Badge #7 (Cinnabar Gym)",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 243,
+         "how": "See the guide",
+         "note": "Route 2"
+        },
+        {
+         "id": 244,
+         "how": "See the guide",
+         "note": "Route 2"
+        },
+        {
+         "id": 245,
+         "how": "See the guide",
+         "note": "Route 2"
+        },
+        {
+         "id": 719,
+         "how": "See the guide",
+         "note": "Route 16"
+        },
+        {
+         "id": 718,
+         "how": "See the guide",
+         "note": "Route 16"
+        },
+        {
+         "id": 480,
+         "how": "See the guide",
+         "note": "Route 10"
+        },
+        {
+         "id": 481,
+         "how": "See the guide",
+         "note": "Route 10"
+        },
+        {
+         "id": 482,
+         "how": "See the guide",
+         "note": "Route 10"
+        },
+        {
+         "id": 898,
+         "how": "See the guide",
+         "note": "Route 25"
+        },
+        {
+         "id": 251,
+         "how": "See the guide",
+         "note": "Route 25"
+        },
+        {
+         "id": 800,
+         "how": "See the guide",
+         "note": "Route 25"
+        },
+        {
+         "id": 145,
+         "how": "Surfing Tour"
+        },
+        {
+         "id": 778,
+         "how": "Cinnabar Island"
+        },
+        {
+         "id": 144,
+         "how": "Seafoam Islands"
+        },
+        {
+         "id": 853,
+         "how": "Seafoam Islands"
+        },
+        {
+         "id": 852,
+         "how": "Evolve Grapploct (Breed)"
+        },
+        {
+         "id": 647,
+         "how": "Seafoam Islands"
+        },
+        {
+         "id": 584,
+         "how": "Seafoam Islands"
+        },
+        {
+         "id": 582,
+         "how": "Evolve Vanilluxe (Breed)"
+        },
+        {
+         "id": 583,
+         "how": "Evolve Vanillite (Lv. 35)"
+        },
+        {
+         "id": 615,
+         "how": "Seafoam Islands"
+        }
+       ]
+      }
+     ],
+     "notes": [
+      "Level Cap: Lv73 at the beginning, Lv76 after defeating May"
+     ]
+    },
+    {
+     "title": "Pre Badge #8 (Viridian Gym)",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 772,
+         "how": "Cerulean Cave"
+        },
+        {
+         "id": 773,
+         "how": "Evolve Type: Null (Happiness)"
+        },
+        {
+         "id": 805,
+         "how": "Cerulean Cave"
+        },
+        {
+         "id": 799,
+         "how": "Cerulean Cave"
+        },
+        {
+         "id": 796,
+         "how": "Cerulean Cave"
+        },
+        {
+         "id": 794,
+         "how": "Cerulean Cave"
+        },
+        {
+         "id": 793,
+         "how": "Cerulean Cave"
+        },
+        {
+         "id": 891,
+         "how": "Cerulean Cave"
+        },
+        {
+         "id": 892,
+         "how": "Evolve Kubfu (Water/Dusk Stone)"
+        },
+        {
+         "id": 488,
+         "how": "Cerulean Cave",
+         "note": "Route 13"
+        },
+        {
+         "id": 494,
+         "how": "Cerulean Cave",
+         "note": "Route 13"
+        },
+        {
+         "id": 721,
+         "how": "Cerulean Cave",
+         "note": "Route 13"
+        },
+        {
+         "id": 893,
+         "how": "Cerulean Cave",
+         "note": "Viridian Forest"
+        },
+        {
+         "id": 492,
+         "how": "Cerulean Cave",
+         "note": "Viridian Forest"
+        },
+        {
+         "id": 897,
+         "how": "Cerulean Cave",
+         "note": "Pokemon Mansion"
+        },
+        {
+         "id": 720,
+         "how": "Cerulean Cave",
+         "note": "Pokemon Mansion"
+        },
+        {
+         "id": 895,
+         "how": "Cerulean Cave",
+         "note": "Pokemon Mansion"
+        },
+        {
+         "id": 807,
+         "how": "Cerulean Cave",
+         "note": "Power Plant"
+        },
+        {
+         "id": 894,
+         "how": "Cerulean Cave",
+         "note": "Power Plant"
+        },
+        {
+         "id": 896,
+         "how": "Cerulean Cave",
+         "note": "Seafoam Islands"
+        }
+       ]
+      },
+      {
+       "kind": "optional",
+       "label": "Paradox Pokemon (not counted in the guide's totals)",
+       "species": [
+        {
+         "id": 984,
+         "how": "Cerulean Cave"
+        },
+        {
+         "id": 990,
+         "how": "Cerulean Cave"
+        },
+        {
+         "id": 1010,
+         "how": "Cerulean Cave",
+         "note": "Viridian Forest"
+        },
+        {
+         "id": 1006,
+         "how": "Cerulean Cave",
+         "note": "Power Plant"
+        }
+       ]
+      }
+     ],
+     "notes": [
+      "Level Cap: Lv79 at the start, Lv81 after Ariana and Archer"
+     ]
+    },
+    {
+     "title": "Pre Elite Four",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 381,
+         "how": "Roamers Appear!"
+        },
+        {
+         "id": 380,
+         "how": "Roamers Appear!"
+        },
+        {
+         "id": 641,
+         "how": "Roamers Appear!"
+        },
+        {
+         "id": 642,
+         "how": "Roamers Appear!"
+        },
+        {
+         "id": 645,
+         "how": "Roamers Appear!"
+        },
+        {
+         "id": 1001,
+         "how": "Roamers Appear!"
+        },
+        {
+         "id": 1002,
+         "how": "Roamers Appear!"
+        },
+        {
+         "id": 1003,
+         "how": "Roamers Appear!"
+        },
+        {
+         "id": 1004,
+         "how": "Roamers Appear!"
+        },
+        {
+         "id": 146,
+         "how": "On to Victory!"
+        },
+        {
+         "id": 648,
+         "how": "On to Victory!"
+        },
+        {
+         "id": 649,
+         "how": "On to Victory!"
+        },
+        {
+         "id": 385,
+         "how": "On to Victory!"
+        }
+       ]
+      },
+      {
+       "kind": "optional",
+       "label": "Paradox Pokemon (not counted in the guide's totals)",
+       "species": [
+        {
+         "id": 1009,
+         "how": "Roamers Appear!"
+        },
+        {
+         "id": 987,
+         "how": "On to Victory!"
+        },
+        {
+         "id": 991,
+         "how": "On to Victory!"
+        },
+        {
+         "id": 1005,
+         "how": "On to Victory!"
+        }
+       ]
+      }
+     ],
+     "notes": [
+      "Level Cap: Lv82 at the start, Lv85 after defeating Brendan"
+     ]
+    },
+    {
+     "title": "Post Game",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 250,
+         "how": "Mystery Gifts"
+        },
+        {
+         "id": 249,
+         "how": "Mystery Gifts"
+        },
+        {
+         "id": 383,
+         "how": "Mystery Gifts"
+        },
+        {
+         "id": 384,
+         "how": "Mystery Gifts"
+        },
+        {
+         "id": 386,
+         "how": "Mystery Gifts"
+        },
+        {
+         "id": 483,
+         "how": "Mystery Gifts"
+        },
+        {
+         "id": 484,
+         "how": "Mystery Gifts"
+        },
+        {
+         "id": 491,
+         "how": "Mystery Gifts"
+        },
+        {
+         "id": 643,
+         "how": "Mystery Gifts"
+        },
+        {
+         "id": 644,
+         "how": "Mystery Gifts"
+        },
+        {
+         "id": 716,
+         "how": "Mystery Gifts"
+        },
+        {
+         "id": 717,
+         "how": "Mystery Gifts"
+        },
+        {
+         "id": 888,
+         "how": "Mystery Gifts"
+        },
+        {
+         "id": 889,
+         "how": "Mystery Gifts"
+        },
+        {
+         "id": 1007,
+         "how": "Mystery Gifts"
+        },
+        {
+         "id": 1008,
+         "how": "Mystery Gifts"
+        },
+        {
+         "id": 787,
+         "how": "6 Star Legendary Raids",
+         "note": "Viridian Forest"
+        },
+        {
+         "id": 786,
+         "how": "6 Star Legendary Raids",
+         "note": "Pokemon Mansion"
+        },
+        {
+         "id": 785,
+         "how": "6 Star Legendary Raids",
+         "note": "Power Plant"
+        },
+        {
+         "id": 646,
+         "how": "6 Star Legendary Raids",
+         "note": "Seafoam Islands"
+        },
+        {
+         "id": 788,
+         "how": "6 Star Legendary Raids",
+         "note": "Seafoam Islands"
+        },
+        {
+         "id": 490,
+         "how": "6 Star Legendary Raids",
+         "note": "Seafoam Islands"
+        },
+        {
+         "id": 489,
+         "how": "Evolve Manaphy (Breed)"
+        },
+        {
+         "id": 806,
+         "how": "6 Star Legendary Raids",
+         "note": "Cerulean Cave"
+        },
+        {
+         "id": 798,
+         "how": "6 Star Legendary Raids",
+         "note": "Cerulean Cave"
+        },
+        {
+         "id": 803,
+         "how": "6 Star Legendary Raids",
+         "note": "Cerulean Cave"
+        },
+        {
+         "id": 804,
+         "how": "Evolve Poipole (Level up knowing Dragon Pulse)"
+        },
+        {
+         "id": 795,
+         "how": "6 Star Legendary Raids",
+         "note": "Cerulean Cave"
+        },
+        {
+         "id": 797,
+         "how": "6 Star Legendary Raids",
+         "note": "Cerulean Cave"
+        },
+        {
+         "id": 485,
+         "how": "The Sevii Islands"
+        },
+        {
+         "id": 382,
+         "how": "Chipping Away At The Last Legendaries"
+        },
+        {
+         "id": 801,
+         "how": "Chipping Away At The Last Legendaries"
+        },
+        {
+         "id": 802,
+         "how": "Chipping Away At The Last Legendaries"
+        },
+        {
+         "id": 150,
+         "how": "Chipping Away At The Last Legendaries"
+        },
+        {
+         "id": 151,
+         "how": "Chipping Away At The Last Legendaries"
+        },
+        {
+         "id": 789,
+         "how": "Chipping Away At The Last Legendaries"
+        },
+        {
+         "id": 790,
+         "how": "Evolve Cosmog (Lv. 43)"
+        },
+        {
+         "id": 905,
+         "how": "Chipping Away At The Last Legendaries"
+        }
+       ]
+      },
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 791,
+         "how": "Evolve Cosmoem (Lv. 53)",
+         "note": "Added from the game's evolution data"
+        },
+        {
+         "id": 792,
+         "how": "Evolve Cosmoem (Lv. 53)",
+         "note": "Added from the game's evolution data"
+        }
+       ]
+      }
+     ],
+     "notes": [
+      "Level Cap: Lv100"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3565 @@
+{
+ "source": "Mewlax's Professor Oak Challenge guides",
+ "credit": "https://www.reddit.com/r/ProfessorOak/comments/bj6yeh/professor_oak_challenge_guides/",
+ "editions": [
+  {
+   "key": "inclement-emerald",
+   "name": "Inclement Emerald",
+   "guide": "https://docs.google.com/document/d/1ThLRVVgMTKtOMsG0aJTAzEOJwhSPO2Cwza5xG_CWniw",
+   "sheet": "https://docs.google.com/document/d/1ThLRVVgMTKtOMsG0aJTAzEOJwhSPO2Cwza5xG_CWniw",
+   "approximate": true,
+   "sections": [
+    {
+     "title": "Pre Badge 1 (Rustboro Gym)",
+     "groups": [
+      {
+       "kind": "choice",
+       "label": "Pick one",
+       "species": [
+        {
+         "id": 1,
+         "how": "Littleroot Town"
+        },
+        {
+         "id": 2,
+         "how": "Evolve Bulbasaur (Lv. 16)"
+        },
+        {
+         "id": 4,
+         "how": "Littleroot Town"
+        },
+        {
+         "id": 5,
+         "how": "Evolve Charmander (Lv. 16)"
+        },
+        {
+         "id": 7,
+         "how": "Littleroot Town"
+        },
+        {
+         "id": 8,
+         "how": "Evolve Squirtle (Lv. 16)"
+        },
+        {
+         "id": 152,
+         "how": "Littleroot Town"
+        },
+        {
+         "id": 153,
+         "how": "Evolve Chikorita (Lv. 16)"
+        },
+        {
+         "id": 155,
+         "how": "Littleroot Town"
+        },
+        {
+         "id": 156,
+         "how": "Evolve Cyndaquil (Lv. 14)"
+        },
+        {
+         "id": 158,
+         "how": "Littleroot Town"
+        },
+        {
+         "id": 159,
+         "how": "Evolve Totodile (Lv. 16)"
+        },
+        {
+         "id": 258,
+         "how": "Littleroot Town"
+        },
+        {
+         "id": 259,
+         "how": "Evolve Mudkip (Lv. 16)"
+        },
+        {
+         "id": 252,
+         "how": "Littleroot Town"
+        },
+        {
+         "id": 253,
+         "how": "Evolve Treecko (Lv. 16)"
+        },
+        {
+         "id": 255,
+         "how": "Littleroot Town"
+        },
+        {
+         "id": 256,
+         "how": "Evolve Torchic (Lv. 16)"
+        },
+        {
+         "id": 387,
+         "how": "Littleroot Town"
+        },
+        {
+         "id": 388,
+         "how": "Evolve Turtwig (Lv. 16)"
+        },
+        {
+         "id": 390,
+         "how": "Littleroot Town"
+        },
+        {
+         "id": 391,
+         "how": "Evolve Chimchar (Lv. 14)"
+        },
+        {
+         "id": 393,
+         "how": "Littleroot Town"
+        },
+        {
+         "id": 394,
+         "how": "Evolve Piplup (Lv. 16)"
+        },
+        {
+         "id": 495,
+         "how": "Littleroot Town"
+        },
+        {
+         "id": 496,
+         "how": "Evolve Snivy (Lv. 16)"
+        },
+        {
+         "id": 498,
+         "how": "Littleroot Town"
+        },
+        {
+         "id": 499,
+         "how": "Evolve Tepig (Lv. 16)"
+        },
+        {
+         "id": 501,
+         "how": "Littleroot Town"
+        },
+        {
+         "id": 502,
+         "how": "Evolve Oshawott (Lv. 16)"
+        },
+        {
+         "id": 650,
+         "how": "Littleroot Town"
+        },
+        {
+         "id": 651,
+         "how": "Evolve Chespin (Lv. 16)"
+        },
+        {
+         "id": 653,
+         "how": "Littleroot Town"
+        },
+        {
+         "id": 654,
+         "how": "Evolve Fennekin (Lv. 16)"
+        },
+        {
+         "id": 656,
+         "how": "Littleroot Town"
+        },
+        {
+         "id": 657,
+         "how": "Evolve Froakie (Lv. 16)"
+        },
+        {
+         "id": 722,
+         "how": "Littleroot Town"
+        },
+        {
+         "id": 723,
+         "how": "Evolve Rowlet (Lv. 16)"
+        },
+        {
+         "id": 725,
+         "how": "Littleroot Town"
+        },
+        {
+         "id": 726,
+         "how": "Evolve Litten (Lv. 16)"
+        },
+        {
+         "id": 728,
+         "how": "Littleroot Town"
+        },
+        {
+         "id": 729,
+         "how": "Evolve Popplio (Lv. 16)"
+        }
+       ],
+       "options": [
+        [
+         1,
+         2
+        ],
+        [
+         4,
+         5
+        ],
+        [
+         7,
+         8
+        ],
+        [
+         152,
+         153
+        ],
+        [
+         155,
+         156
+        ],
+        [
+         158,
+         159
+        ],
+        [
+         258,
+         259
+        ],
+        [
+         252,
+         253
+        ],
+        [
+         255,
+         256
+        ],
+        [
+         387,
+         388
+        ],
+        [
+         390,
+         391
+        ],
+        [
+         393,
+         394
+        ],
+        [
+         495,
+         496
+        ],
+        [
+         498,
+         499
+        ],
+        [
+         501,
+         502
+        ],
+        [
+         650,
+         651
+        ],
+        [
+         653,
+         654
+        ],
+        [
+         656,
+         657
+        ],
+        [
+         722,
+         723
+        ],
+        [
+         725,
+         726
+        ],
+        [
+         728,
+         729
+        ]
+       ],
+       "pick": 1
+      },
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 263,
+         "how": "Route 101"
+        },
+        {
+         "id": 261,
+         "how": "Route 101"
+        },
+        {
+         "id": 265,
+         "how": "Route 101"
+        },
+        {
+         "id": 266,
+         "how": "Evolve Wurmple (Lv. 7)"
+        },
+        {
+         "id": 267,
+         "how": "Evolve Silcoon (Lv. 10)"
+        },
+        {
+         "id": 268,
+         "how": "Evolve Wurmple (Lv. 7)"
+        },
+        {
+         "id": 269,
+         "how": "Evolve Cascoon (Lv. 10)"
+        },
+        {
+         "id": 570,
+         "how": "Route 101"
+        },
+        {
+         "id": 506,
+         "how": "Route 101"
+        },
+        {
+         "id": 507,
+         "how": "Evolve Lillipup (Lv. 16)"
+        },
+        {
+         "id": 540,
+         "how": "Route 101"
+        },
+        {
+         "id": 438,
+         "how": "Route 101"
+        },
+        {
+         "id": 185,
+         "how": "Evolve Bonsly (Level up knowing Mimic)"
+        },
+        {
+         "id": 278,
+         "how": "Route 103"
+        },
+        {
+         "id": 422,
+         "how": "Route 103"
+        },
+        {
+         "id": 403,
+         "how": "Route 103"
+        },
+        {
+         "id": 404,
+         "how": "Evolve Shinx (Lv. 15)"
+        },
+        {
+         "id": 209,
+         "how": "Route 103"
+        },
+        {
+         "id": 522,
+         "how": "Route 103"
+        },
+        {
+         "id": 736,
+         "how": "Route 103"
+        },
+        {
+         "id": 401,
+         "how": "Route 103"
+        },
+        {
+         "id": 402,
+         "how": "Evolve Kricketot (Lv. 10)"
+        },
+        {
+         "id": 129,
+         "how": "Route 103 · Fishing"
+        },
+        {
+         "id": 72,
+         "how": "Route 103 · Fishing"
+        },
+        {
+         "id": 280,
+         "how": "Route 102"
+        },
+        {
+         "id": 270,
+         "how": "Route 102"
+        },
+        {
+         "id": 271,
+         "how": "Evolve Lotad (Lv. 14)"
+        },
+        {
+         "id": 273,
+         "how": "Route 102"
+        },
+        {
+         "id": 274,
+         "how": "Evolve Seedot (Lv. 14)"
+        },
+        {
+         "id": 399,
+         "how": "Route 102"
+        },
+        {
+         "id": 400,
+         "how": "Evolve Bidoof (Lv. 15)"
+        },
+        {
+         "id": 535,
+         "how": "Route 102"
+        },
+        {
+         "id": 574,
+         "how": "Route 102"
+        },
+        {
+         "id": 283,
+         "how": "Route 102"
+        },
+        {
+         "id": 118,
+         "how": "Route 102 · Fishing"
+        },
+        {
+         "id": 341,
+         "how": "Route 102 · Fishing"
+        },
+        {
+         "id": 276,
+         "how": "Petalburg City and Route 104"
+        },
+        {
+         "id": 298,
+         "how": "Petalburg City and Route 104"
+        },
+        {
+         "id": 183,
+         "how": "Evolve Azurill (Happiness)"
+        },
+        {
+         "id": 161,
+         "how": "Petalburg City and Route 104"
+        },
+        {
+         "id": 162,
+         "how": "Evolve Sentret (Lv. 15)"
+        },
+        {
+         "id": 519,
+         "how": "Petalburg City and Route 104"
+        },
+        {
+         "id": 667,
+         "how": "Petalburg City and Route 104"
+        },
+        {
+         "id": 406,
+         "how": "Petalburg City and Route 104"
+        },
+        {
+         "id": 315,
+         "how": "Evolve Budew (Happiness during the day)"
+        },
+        {
+         "id": 659,
+         "how": "Petalburg City and Route 104"
+        },
+        {
+         "id": 165,
+         "how": "Petalburg City and Route 104"
+        },
+        {
+         "id": 370,
+         "how": "Petalburg City and Route 104 · Fishing"
+        },
+        {
+         "id": 285,
+         "how": "Petalburg Woods"
+        },
+        {
+         "id": 287,
+         "how": "Petalburg Woods"
+        },
+        {
+         "id": 708,
+         "how": "Petalburg Woods"
+        },
+        {
+         "id": 709,
+         "how": "Evolve Phantump (Happiness)"
+        },
+        {
+         "id": 16,
+         "how": "Petalburg Woods"
+        },
+        {
+         "id": 46,
+         "how": "Petalburg Woods"
+        },
+        {
+         "id": 427,
+         "how": "Petalburg Woods"
+        },
+        {
+         "id": 428,
+         "how": "Evolve Buneary (Happiness)"
+        },
+        {
+         "id": 172,
+         "how": "Petalburg Woods"
+        },
+        {
+         "id": 25,
+         "how": "Evolve Pichu (Happiness)"
+        },
+        {
+         "id": 10,
+         "how": "Berries!"
+        },
+        {
+         "id": 11,
+         "how": "Evolve Caterpie (Lv. 7)"
+        },
+        {
+         "id": 12,
+         "how": "Evolve Metapod (Lv. 10)"
+        },
+        {
+         "id": 13,
+         "how": "Berries!"
+        },
+        {
+         "id": 14,
+         "how": "Evolve Weedle (Lv. 7)"
+        },
+        {
+         "id": 15,
+         "how": "Evolve Kakuna (Lv. 10)"
+        },
+        {
+         "id": 664,
+         "how": "Berries!"
+        },
+        {
+         "id": 665,
+         "how": "Evolve Scatterbug (Lv. 9)"
+        },
+        {
+         "id": 666,
+         "how": "Evolve Spewpa (Lv. 12)"
+        },
+        {
+         "id": 415,
+         "how": "Berries!",
+         "note": "catch a female!"
+        },
+        {
+         "id": 669,
+         "how": "Berries!"
+        },
+        {
+         "id": 742,
+         "how": "Berries!"
+        },
+        {
+         "id": 420,
+         "how": "Berries!"
+        },
+        {
+         "id": 313,
+         "how": "Berries!"
+        },
+        {
+         "id": 314,
+         "how": "Berries!"
+        },
+        {
+         "id": 739,
+         "how": "Berries!"
+        },
+        {
+         "id": 412,
+         "how": "Berries!",
+         "note": "male and female for later"
+        },
+        {
+         "id": 190,
+         "how": "Berries!"
+        },
+        {
+         "id": 731,
+         "how": "Berries!"
+        },
+        {
+         "id": 732,
+         "how": "Evolve Pikipek (Lv. 14)"
+        },
+        {
+         "id": 446,
+         "how": "Berries!"
+        },
+        {
+         "id": 143,
+         "how": "Evolve Munchlax (Happiness)"
+        },
+        {
+         "id": 624,
+         "how": "Rustboro City"
+        },
+        {
+         "id": 32,
+         "how": "Rustboro City"
+        },
+        {
+         "id": 33,
+         "how": "Evolve Nidoran M (Lv. 16)"
+        },
+        {
+         "id": 29,
+         "how": "Rustboro City"
+        },
+        {
+         "id": 30,
+         "how": "Evolve Nidoran F (Lv. 16)"
+        },
+        {
+         "id": 548,
+         "how": "Rustboro City"
+        },
+        {
+         "id": 546,
+         "how": "Rustboro City"
+        },
+        {
+         "id": 133,
+         "how": "Rustboro City"
+        },
+        {
+         "id": 700,
+         "how": "Evolve Eevee (Level up with a Fairy type move)"
+        },
+        {
+         "id": 431,
+         "how": "Rustboro City"
+        },
+        {
+         "id": 602,
+         "how": "Route 115 and Seaspray Cave"
+        },
+        {
+         "id": 41,
+         "how": "Route 115 and Seaspray Cave"
+        },
+        {
+         "id": 54,
+         "how": "Route 115 and Seaspray Cave"
+        },
+        {
+         "id": 194,
+         "how": "Route 115 and Seaspray Cave"
+        },
+        {
+         "id": 527,
+         "how": "Route 115 and Seaspray Cave"
+        },
+        {
+         "id": 528,
+         "how": "Evolve Woobat (Happiness)"
+        },
+        {
+         "id": 618,
+         "how": "Route 115 and Seaspray Cave"
+        },
+        {
+         "id": 98,
+         "how": "Route 115 and Seaspray Cave · Fishing"
+        },
+        {
+         "id": 746,
+         "how": "Route 115 and Seaspray Cave · Fishing"
+        },
+        {
+         "id": 320,
+         "how": "Route 115 and Seaspray Cave",
+         "note": "Route 115 Fishing"
+        },
+        {
+         "id": 300,
+         "how": "Route 116"
+        },
+        {
+         "id": 293,
+         "how": "Route 116"
+        },
+        {
+         "id": 290,
+         "how": "Route 116"
+        },
+        {
+         "id": 672,
+         "how": "Route 116"
+        },
+        {
+         "id": 396,
+         "how": "Route 116"
+        },
+        {
+         "id": 397,
+         "how": "Evolve Starly (Lv. 14)"
+        },
+        {
+         "id": 179,
+         "how": "Route 116"
+        },
+        {
+         "id": 180,
+         "how": "Evolve Mareep (Lv. 15)"
+        },
+        {
+         "id": 447,
+         "how": "Route 116"
+        },
+        {
+         "id": 448,
+         "how": "Evolve Riolu (Happiness during the day)"
+        },
+        {
+         "id": 595,
+         "how": "Route 116"
+        },
+        {
+         "id": 228,
+         "how": "Route 116"
+        },
+        {
+         "id": 714,
+         "how": "Rusturf Tunnel"
+        },
+        {
+         "id": 715,
+         "how": "Evolve Noibat (Happiness during the night)"
+        },
+        {
+         "id": 206,
+         "how": "Rusturf Tunnel"
+        },
+        {
+         "id": 216,
+         "how": "Rusturf Tunnel"
+        },
+        {
+         "id": 433,
+         "how": "Rusturf Tunnel"
+        },
+        {
+         "id": 358,
+         "how": "Evolve Chingling (Happiness during the night)"
+        },
+        {
+         "id": 529,
+         "how": "Rusturf Tunnel"
+        },
+        {
+         "id": 246,
+         "how": "Rusturf Tunnel"
+        },
+        {
+         "id": 524,
+         "how": "Rusturf Tunnel"
+        },
+        {
+         "id": 531,
+         "how": "Honey Encounters",
+         "note": "Everywhere"
+        },
+        {
+         "id": 541,
+         "how": "Honey Encounters",
+         "note": "Route 101"
+        },
+        {
+         "id": 542,
+         "how": "Evolve Swadloon (Happiness)"
+        },
+        {
+         "id": 281,
+         "how": "Honey Encounters",
+         "note": "Route 102"
+        },
+        {
+         "id": 575,
+         "how": "Honey Encounters",
+         "note": "Route 102"
+        },
+        {
+         "id": 737,
+         "how": "Honey Encounters",
+         "note": "Route 103"
+        },
+        {
+         "id": 504,
+         "how": "Honey Encounters",
+         "note": "Route 104"
+        },
+        {
+         "id": 734,
+         "how": "Honey Encounters",
+         "note": "Route 104"
+        },
+        {
+         "id": 17,
+         "how": "Honey Encounters",
+         "note": "Petalburg Woods"
+        },
+        {
+         "id": 674,
+         "how": "Honey Encounters",
+         "note": "Route 116"
+        },
+        {
+         "id": 509,
+         "how": "Honey Encounters",
+         "note": "Route 116"
+        }
+       ]
+      },
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 34,
+         "how": "Evolve Nidorino (Moon Stone)",
+         "note": "Added from the game's evolution data"
+        },
+        {
+         "id": 31,
+         "how": "Evolve Nidorina (Moon Stone)",
+         "note": "Added from the game's evolution data"
+        },
+        {
+         "id": 197,
+         "how": "Evolve Eevee (Moon Stone)",
+         "note": "Added from the game's evolution data"
+        },
+        {
+         "id": 301,
+         "how": "Evolve Skitty (Moon Stone)",
+         "note": "Added from the game's evolution data"
+        },
+        {
+         "id": 292,
+         "how": "Evolve Nincada (shed)",
+         "note": "Added from the game's evolution data"
+        }
+       ]
+      }
+     ],
+     "notes": [
+      "Level Cap: 16"
+     ]
+    },
+    {
+     "title": "Pre Badge #2 (Dewford Gym)",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 166,
+         "how": "Evolve Ledyba (Lv. 18)"
+        },
+        {
+         "id": 184,
+         "how": "Evolve Marill (Lv. 18)"
+        },
+        {
+         "id": 262,
+         "how": "Evolve Poochyena (Lv. 18)"
+        },
+        {
+         "id": 288,
+         "how": "Evolve Slakoth (Lv. 18)"
+        },
+        {
+         "id": 670,
+         "how": "Evolve Flabebe (Lv. 19)"
+        },
+        {
+         "id": 130,
+         "how": "Evolve Magikarp (Lv. 20)"
+        },
+        {
+         "id": 195,
+         "how": "Evolve Wooper (Lv. 20)"
+        },
+        {
+         "id": 264,
+         "how": "Evolve Zigzagoon (Lv. 20)"
+        },
+        {
+         "id": 294,
+         "how": "Evolve Whismur (Lv. 20)"
+        },
+        {
+         "id": 414,
+         "how": "Evolve Burmy male (Lv. 20)"
+        },
+        {
+         "id": 413,
+         "how": "Evolve Burmy female (Lv. 20)"
+        },
+        {
+         "id": 505,
+         "how": "Evolve Patrat (Lv. 20)"
+        },
+        {
+         "id": 510,
+         "how": "Evolve Purrloin (Lv. 20)"
+        },
+        {
+         "id": 603,
+         "how": "Evolve Tynamo (Lv. 20)"
+        },
+        {
+         "id": 660,
+         "how": "Evolve Bunnelby (Lv. 20)"
+        },
+        {
+         "id": 735,
+         "how": "Evolve Yungoos (Lv. 20 during the day)"
+        },
+        {
+         "id": 416,
+         "how": "Evolve Combee female (Lv. 21)"
+        },
+        {
+         "id": 520,
+         "how": "Evolve Pidove (Lv. 21)"
+        },
+        {
+         "id": 42,
+         "how": "Evolve Zubat (Lv. 22)"
+        },
+        {
+         "id": 169,
+         "how": "Evolve Golbat (Happiness)"
+        },
+        {
+         "id": 277,
+         "how": "Evolve Taillow (Lv. 22)"
+        },
+        {
+         "id": 284,
+         "how": "Evolve Surskit (Lv. 22)"
+        },
+        {
+         "id": 210,
+         "how": "Evolve Snubbull (Lv. 23)"
+        },
+        {
+         "id": 286,
+         "how": "Evolve Shroomish (Lv. 23)"
+        },
+        {
+         "id": 47,
+         "how": "Evolve Paras (Lv. 24)"
+        },
+        {
+         "id": 229,
+         "how": "Evolve Houndour (Lv. 24)"
+        },
+        {
+         "id": 279,
+         "how": "Evolve Wingull (Lv. 25)"
+        },
+        {
+         "id": 421,
+         "how": "Evolve Cherubi (Lv. 25)"
+        },
+        {
+         "id": 525,
+         "how": "Evolve Roggenrola (Lv. 25)"
+        },
+        {
+         "id": 536,
+         "how": "Evolve Tympole (Lv. 25)"
+        },
+        {
+         "id": 743,
+         "how": "Evolve Cutiefly (Lv. 25)"
+        },
+        {
+         "id": 167,
+         "how": "Cutting Encounters"
+        },
+        {
+         "id": 168,
+         "how": "Evolve Spinarak (Lv. 22)"
+        },
+        {
+         "id": 753,
+         "how": "Cutting Encounters"
+        },
+        {
+         "id": 543,
+         "how": "Return to Petalburg Woods"
+        },
+        {
+         "id": 544,
+         "how": "Evolve Venipede (Lv. 22)"
+        },
+        {
+         "id": 511,
+         "how": "Return to Petalburg Woods"
+        },
+        {
+         "id": 515,
+         "how": "Return to Petalburg Woods"
+        },
+        {
+         "id": 513,
+         "how": "Return to Petalburg Woods"
+        },
+        {
+         "id": 755,
+         "how": "Return to Petalburg Woods"
+        },
+        {
+         "id": 756,
+         "how": "Evolve Morelull (Lv. 24)"
+        },
+        {
+         "id": 761,
+         "how": "Return to Petalburg Woods"
+        },
+        {
+         "id": 762,
+         "how": "Evolve Bounsweet (Lv. 18)"
+        },
+        {
+         "id": 102,
+         "how": "Return to Petalburg Woods",
+         "note": "Cut"
+        },
+        {
+         "id": 48,
+         "how": "Return to Petalburg Woods",
+         "note": "Cut"
+        },
+        {
+         "id": 43,
+         "how": "Return to Petalburg Woods"
+        },
+        {
+         "id": 44,
+         "how": "Evolve Oddish (Lv. 21)"
+        },
+        {
+         "id": 69,
+         "how": "Return to Petalburg Woods"
+        },
+        {
+         "id": 70,
+         "how": "Evolve Bellsprout (Lv. 21)"
+        },
+        {
+         "id": 193,
+         "how": "Return to Petalburg Woods"
+        },
+        {
+         "id": 453,
+         "how": "Return to Petalburg Woods"
+        },
+        {
+         "id": 200,
+         "how": "Return to Petalburg Woods"
+        },
+        {
+         "id": 198,
+         "how": "Return to Petalburg Woods"
+        },
+        {
+         "id": 587,
+         "how": "Return to Petalburg Woods"
+        },
+        {
+         "id": 751,
+         "how": "Return to Petalburg Woods"
+        },
+        {
+         "id": 752,
+         "how": "Evolve Dewpider (Lv. 22)"
+        },
+        {
+         "id": 704,
+         "how": "Return to Petalburg Woods",
+         "note": "Honey"
+        },
+        {
+         "id": 79,
+         "how": "Return to Petalburg Woods · Old Rod"
+        },
+        {
+         "id": 199,
+         "how": "Evolve Slowpoke (Level up holding a King's Rock)"
+        },
+        {
+         "id": 60,
+         "how": "Return to Petalburg Woods · Old Rod"
+        },
+        {
+         "id": 61,
+         "how": "Evolve Poliwag (Lv. 25)"
+        },
+        {
+         "id": 120,
+         "how": "New Areas in Dewford Town"
+        },
+        {
+         "id": 90,
+         "how": "New Areas in Dewford Town"
+        },
+        {
+         "id": 223,
+         "how": "New Areas in Dewford Town"
+        },
+        {
+         "id": 224,
+         "how": "Evolve Remoraid (Lv. 25)"
+        },
+        {
+         "id": 456,
+         "how": "New Areas in Dewford Town"
+        },
+        {
+         "id": 357,
+         "how": "New Areas in Dewford Town"
+        },
+        {
+         "id": 741,
+         "how": "New Areas in Dewford Town"
+        },
+        {
+         "id": 682,
+         "how": "New Areas in Dewford Town",
+         "note": "Honey"
+        },
+        {
+         "id": 684,
+         "how": "New Areas in Dewford Town",
+         "note": "Honey"
+        },
+        {
+         "id": 92,
+         "how": "New Areas in Dewford Town"
+        },
+        {
+         "id": 93,
+         "how": "Evolve Gastly (Lv. 25)"
+        },
+        {
+         "id": 577,
+         "how": "New Areas in Dewford Town"
+        },
+        {
+         "id": 607,
+         "how": "New Areas in Dewford Town"
+        },
+        {
+         "id": 19,
+         "how": "New Areas in Dewford Town"
+        },
+        {
+         "id": 20,
+         "how": "Evolve Rattata (Lv. 20)"
+        },
+        {
+         "id": 163,
+         "how": "New Areas in Dewford Town"
+        },
+        {
+         "id": 164,
+         "how": "Evolve Hoothoot (Lv. 20)"
+        },
+        {
+         "id": 439,
+         "how": "New Areas in Dewford Town"
+        },
+        {
+         "id": 122,
+         "how": "Evolve Mime Jr (Level up knowing Mimic)"
+        },
+        {
+         "id": 686,
+         "how": "Route 106 and Granite Cave"
+        },
+        {
+         "id": 418,
+         "how": "Route 106 and Granite Cave"
+        },
+        {
+         "id": 441,
+         "how": "Route 106 and Granite Cave"
+        },
+        {
+         "id": 692,
+         "how": "Route 106 and Granite Cave"
+        },
+        {
+         "id": 690,
+         "how": "Route 106 and Granite Cave"
+        },
+        {
+         "id": 74,
+         "how": "Route 106 and Granite Cave"
+        },
+        {
+         "id": 75,
+         "how": "Evolve Geodude (Lv. 25)"
+        },
+        {
+         "id": 296,
+         "how": "Route 106 and Granite Cave"
+        },
+        {
+         "id": 297,
+         "how": "Evolve Makuhita (Lv. 24)"
+        },
+        {
+         "id": 304,
+         "how": "Route 106 and Granite Cave"
+        },
+        {
+         "id": 63,
+         "how": "Route 106 and Granite Cave"
+        },
+        {
+         "id": 64,
+         "how": "Evolve Abra (Lv. 16)"
+        },
+        {
+         "id": 65,
+         "how": "Evolve Kadabra (Happiness)"
+        },
+        {
+         "id": 610,
+         "how": "Route 106 and Granite Cave"
+        },
+        {
+         "id": 532,
+         "how": "Route 106 and Granite Cave"
+        },
+        {
+         "id": 533,
+         "how": "Evolve Timburr (Lv. 25)"
+        },
+        {
+         "id": 302,
+         "how": "Route 106 and Granite Cave"
+        },
+        {
+         "id": 303,
+         "how": "Route 106 and Granite Cave"
+        },
+        {
+         "id": 95,
+         "how": "Route 106 and Granite Cave"
+        },
+        {
+         "id": 703,
+         "how": "Route 106 and Granite Cave"
+        },
+        {
+         "id": 104,
+         "how": "Route 106 and Granite Cave"
+        },
+        {
+         "id": 436,
+         "how": "Route 106 and Granite Cave"
+        },
+        {
+         "id": 374,
+         "how": "Route 106 and Granite Cave"
+        },
+        {
+         "id": 375,
+         "how": "Evolve Beldum (Lv. 20)"
+        },
+        {
+         "id": 747,
+         "how": "Route 109, Slateport City and Route 110"
+        },
+        {
+         "id": 222,
+         "how": "Route 109, Slateport City and Route 110"
+        },
+        {
+         "id": 771,
+         "how": "Route 109, Slateport City and Route 110"
+        },
+        {
+         "id": 769,
+         "how": "Route 109, Slateport City and Route 110"
+        },
+        {
+         "id": 116,
+         "how": "Route 109, Slateport City and Route 110"
+        },
+        {
+         "id": 592,
+         "how": "Route 109, Slateport City and Route 110"
+        },
+        {
+         "id": 309,
+         "how": "Route 109, Slateport City and Route 110"
+        },
+        {
+         "id": 316,
+         "how": "Route 109, Slateport City and Route 110"
+        },
+        {
+         "id": 311,
+         "how": "Route 109, Slateport City and Route 110"
+        },
+        {
+         "id": 312,
+         "how": "Route 109, Slateport City and Route 110"
+        },
+        {
+         "id": 568,
+         "how": "Route 109, Slateport City and Route 110"
+        },
+        {
+         "id": 81,
+         "how": "Route 109, Slateport City and Route 110"
+        },
+        {
+         "id": 417,
+         "how": "Route 109, Slateport City and Route 110"
+        },
+        {
+         "id": 434,
+         "how": "Route 109, Slateport City and Route 110"
+        },
+        {
+         "id": 23,
+         "how": "Route 109, Slateport City and Route 110",
+         "note": "Honey"
+        },
+        {
+         "id": 24,
+         "how": "Evolve Ekans (Lv. 22)"
+        },
+        {
+         "id": 84,
+         "how": "Route 109, Slateport City and Route 110",
+         "note": "Honey"
+        },
+        {
+         "id": 208,
+         "how": "Evolve Onix (Level up holding a Metal Coat)"
+        },
+        {
+         "id": 275,
+         "how": "Evolve Nuzleaf (Leaf Stone)"
+        },
+        {
+         "id": 512,
+         "how": "Evolve Pansage (Leaf Stone)"
+        },
+        {
+         "id": 470,
+         "how": "Evolve Eevee (Leaf Stone)"
+        },
+        {
+         "id": 45,
+         "how": "Evolve Gloom (Leaf Stone)"
+        },
+        {
+         "id": 103,
+         "how": "Evolve Exeggcute (Leaf Stone)",
+         "note": "or use the Sun Stone for Alolan Exeggutor"
+        },
+        {
+         "id": 71,
+         "how": "Evolve Weepinbell (Leaf Stone)"
+        },
+        {
+         "id": 136,
+         "how": "Evolve Eevee (Fire Stone)"
+        },
+        {
+         "id": 514,
+         "how": "Evolve Pansear (Fire Stone)"
+        },
+        {
+         "id": 134,
+         "how": "Evolve Eevee (Water Stone)"
+        },
+        {
+         "id": 272,
+         "how": "Evolve Lombre (Water Stone)"
+        },
+        {
+         "id": 516,
+         "how": "Evolve Panpour (Water Stone)"
+        },
+        {
+         "id": 62,
+         "how": "Evolve Poliwhirl (Water Stone)"
+        },
+        {
+         "id": 121,
+         "how": "Evolve Staryu (Water Stone)"
+        },
+        {
+         "id": 91,
+         "how": "Evolve Shellder (Water Stone)"
+        },
+        {
+         "id": 135,
+         "how": "Evolve Eevee (Thunder Stone)"
+        },
+        {
+         "id": 26,
+         "how": "Evolve Pikachu (Thunder Stone)",
+         "note": "or use the Sun Stone for Alolan Raichu"
+        },
+        {
+         "id": 604,
+         "how": "Evolve Eelektrik (Thunder Stone)"
+        },
+        {
+         "id": 471,
+         "how": "Evolve Eevee (Ice Stone)"
+        },
+        {
+         "id": 740,
+         "how": "Evolve Crabrawler (Ice Stone)"
+        },
+        {
+         "id": 182,
+         "how": "Evolve Gloom (Sun Stone)"
+        },
+        {
+         "id": 196,
+         "how": "Evolve Eevee (Sun Stone)"
+        },
+        {
+         "id": 549,
+         "how": "Evolve Petilil (Sun Stone)"
+        },
+        {
+         "id": 547,
+         "how": "Evolve Cottonee (Sun Stone)"
+        }
+       ]
+      },
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 291,
+         "how": "Evolve Nincada (Lv. 20)",
+         "note": "Added from the game's evolution data"
+        }
+       ]
+      }
+     ],
+     "notes": [
+      "Level Cap: 25"
+     ]
+    },
+    {
+     "title": "Pre Badge #3 (Mauville Gym)",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 526,
+         "how": "Evolve Boldore (Happiness)"
+        },
+        {
+         "id": 186,
+         "how": "Evolve Poliwhirl (Level up holding a King's Rock)"
+        },
+        {
+         "id": 94,
+         "how": "Evolve Haunter (Happiness)"
+        },
+        {
+         "id": 76,
+         "how": "Evolve Graveler (Happiness)"
+        },
+        {
+         "id": 534,
+         "how": "Evolve Gurdurr (Happiness)"
+        },
+        {
+         "id": 310,
+         "how": "Evolve Electrike (Lv. 26)"
+        },
+        {
+         "id": 317,
+         "how": "Evolve Gulpin (Lv. 26)"
+        },
+        {
+         "id": 419,
+         "how": "Evolve Buizel (Lv. 26)"
+        },
+        {
+         "id": 523,
+         "how": "Evolve Blitzle (Lv. 27)"
+        },
+        {
+         "id": 733,
+         "how": "Evolve Trumbeak (Lv. 28)"
+        },
+        {
+         "id": 99,
+         "how": "Evolve Krabby (Lv. 28)"
+        },
+        {
+         "id": 105,
+         "how": "Evolve Cubone (Lv. 28)"
+        },
+        {
+         "id": 763,
+         "how": "Evolve Steenee (Level up knowing Stomp)"
+        },
+        {
+         "id": 687,
+         "how": "Evolve Inkay (Lv. 30)"
+        },
+        {
+         "id": 571,
+         "how": "Evolve Zorua (Lv. 30)"
+        },
+        {
+         "id": 423,
+         "how": "Evolve Shellos (Lv. 30)"
+        },
+        {
+         "id": 405,
+         "how": "Evolve Luxio (Lv. 30)"
+        },
+        {
+         "id": 181,
+         "how": "Evolve Flaaffy (Lv. 30)"
+        },
+        {
+         "id": 217,
+         "how": "Evolve Teddiursa (Lv. 30)"
+        },
+        {
+         "id": 247,
+         "how": "Evolve Larvitar (Lv. 30)"
+        },
+        {
+         "id": 73,
+         "how": "Evolve Tentacool (Lv. 30)"
+        },
+        {
+         "id": 545,
+         "how": "Evolve Whirlipede (Lv. 30)"
+        },
+        {
+         "id": 82,
+         "how": "Evolve Magnemite (Lv. 30)"
+        },
+        {
+         "id": 342,
+         "how": "Evolve Corphish (Lv. 30)"
+        },
+        {
+         "id": 282,
+         "how": "Evolve Kirlia (Lv. 30)"
+        },
+        {
+         "id": 530,
+         "how": "Evolve Drilbur (Lv. 31)"
+        },
+        {
+         "id": 49,
+         "how": "Evolve Venonat (Lv. 31)"
+        },
+        {
+         "id": 457,
+         "how": "Evolve Finneon (Lv. 31)"
+        },
+        {
+         "id": 608,
+         "how": "Evolve Litwick (Lv. 31)"
+        },
+        {
+         "id": 85,
+         "how": "Evolve Doduo (Lv. 31)"
+        },
+        {
+         "id": 521,
+         "how": "Evolve Tranquill (Lv. 32)"
+        },
+        {
+         "id": 673,
+         "how": "Evolve Skiddo (Lv. 32)"
+        },
+        {
+         "id": 675,
+         "how": "Evolve Pancham (Lv. 32 with a Dark type in the party)"
+        },
+        {
+         "id": 578,
+         "how": "Evolve Solosis (Lv. 32)"
+        },
+        {
+         "id": 305,
+         "how": "Evolve Aron (Lv. 32)"
+        },
+        {
+         "id": 508,
+         "how": "Evolve Herdier (Lv. 32)"
+        },
+        {
+         "id": 117,
+         "how": "Evolve Horsea (Lv. 32)"
+        },
+        {
+         "id": 230,
+         "how": "Evolve Seadra (Level up holding a Dragon Scale)"
+        },
+        {
+         "id": 424,
+         "how": "Evolve Aipom (Level up knowing Double Hit)"
+        },
+        {
+         "id": 469,
+         "how": "Evolve Yanma (Level up knowing Ancient Power)"
+        },
+        {
+         "id": 55,
+         "how": "Evolve Psyduck (Lv. 33)"
+        },
+        {
+         "id": 119,
+         "how": "Evolve Goldeen (Lv. 33)"
+        },
+        {
+         "id": 398,
+         "how": "Evolve Staravia (Lv. 34)"
+        },
+        {
+         "id": 754,
+         "how": "Evolve Fomantis (Lv. 34 during the day)"
+        },
+        {
+         "id": 435,
+         "how": "Evolve Stunky (Lv. 34)"
+        },
+        {
+         "id": 668,
+         "how": "Evolve Litleo (Lv. 35)"
+        },
+        {
+         "id": 537,
+         "how": "Evolve Palpitoad (Lv. 36)"
+        },
+        {
+         "id": 289,
+         "how": "Evolve Vigoroth (Lv. 36)"
+        },
+        {
+         "id": 18,
+         "how": "Evolve Pidgeotto (Lv. 36)"
+        },
+        {
+         "id": 596,
+         "how": "Evolve Joltik (Lv. 36)"
+        },
+        {
+         "id": 569,
+         "how": "Evolve Trubbish (Lv. 36)"
+        },
+        {
+         "id": 454,
+         "how": "Evolve Croagunk (Lv. 37)"
+        },
+        {
+         "id": 80,
+         "how": "Evolve Slowpoke (Lv. 37)"
+        },
+        {
+         "id": 693,
+         "how": "Evolve Clauncher (Lv. 37)"
+        },
+        {
+         "id": 691,
+         "how": "Evolve Skrelp (Lv. 37)"
+        },
+        {
+         "id": 432,
+         "how": "Evolve Glameow (Lv. 38)"
+        },
+        {
+         "id": 748,
+         "how": "Evolve Mareanie (Lv. 38)"
+        },
+        {
+         "id": 611,
+         "how": "Evolve Axew (Lv. 38)"
+        },
+        {
+         "id": 437,
+         "how": "Evolve Bronzor (Lv. 38)"
+        },
+        {
+         "id": 170,
+         "how": "Off to Mauville"
+        },
+        {
+         "id": 171,
+         "how": "Evolve Chinchou (Lv. 27)"
+        },
+        {
+         "id": 475,
+         "how": "Evolve Male Kirlia (Dawn Stone)"
+        },
+        {
+         "id": 204,
+         "how": "Off to Mauville"
+        },
+        {
+         "id": 205,
+         "how": "Evolve Pineco (Lv. 31)"
+        },
+        {
+         "id": 683,
+         "how": "Evolve Spritzee (Level up holding Sachet)"
+        },
+        {
+         "id": 685,
+         "how": "Evolve Swirlix (Level up holding Whipped Dream)"
+        },
+        {
+         "id": 137,
+         "how": "Mauville City"
+        },
+        {
+         "id": 233,
+         "how": "Evolve Porygon (Level up holding Upgrade)"
+        },
+        {
+         "id": 10103,
+         "how": "Mauville City"
+        },
+        {
+         "id": 10104,
+         "how": "Evolve Alolan Vulpix (Ice Stone)"
+        },
+        {
+         "id": 10101,
+         "how": "Mauville City"
+        },
+        {
+         "id": 10102,
+         "how": "Evolve Alolan Sandshrew (Ice Stone)"
+        },
+        {
+         "id": 10112,
+         "how": "Mauville City"
+        },
+        {
+         "id": 10113,
+         "how": "Evolve Alolan Grimer (Lv. 38)"
+        },
+        {
+         "id": 10105,
+         "how": "Mauville City"
+        },
+        {
+         "id": 10106,
+         "how": "Evolve Alolan Diglett (Lv. 26)"
+        },
+        {
+         "id": 86,
+         "how": "Cycling Tour"
+        },
+        {
+         "id": 87,
+         "how": "Evolve Seel (Lv. 34)"
+        },
+        {
+         "id": 220,
+         "how": "Cycling Tour"
+        },
+        {
+         "id": 221,
+         "how": "Evolve Swinub (Lv. 33)"
+        },
+        {
+         "id": 473,
+         "how": "Evolve Piloswine) (Level up knowing Ancient Power))"
+        },
+        {
+         "id": 361,
+         "how": "Cycling Tour"
+        },
+        {
+         "id": 362,
+         "how": "Evolve Snorunt (Lv. 30)"
+        },
+        {
+         "id": 478,
+         "how": "Cycling Tour"
+        },
+        {
+         "id": 215,
+         "how": "Cycling Tour"
+        },
+        {
+         "id": 712,
+         "how": "Cycling Tour"
+        },
+        {
+         "id": 713,
+         "how": "Evolve Bergmite (Lv. 37)"
+        },
+        {
+         "id": 238,
+         "how": "Cycling Tour"
+        },
+        {
+         "id": 124,
+         "how": "Evolve Smoochum (Lv. 30)"
+        },
+        {
+         "id": 582,
+         "how": "Cycling Tour"
+        },
+        {
+         "id": 583,
+         "how": "Evolve Vanillite (Lv. 25)"
+        },
+        {
+         "id": 584,
+         "how": "Evolve Vanillish (Lv. 37)"
+        },
+        {
+         "id": 363,
+         "how": "Cycling Tour"
+        },
+        {
+         "id": 364,
+         "how": "Evolve Spheal (Lv. 32)"
+        },
+        {
+         "id": 613,
+         "how": "Cycling Tour",
+         "note": "Honey"
+        },
+        {
+         "id": 614,
+         "how": "Evolve Cubchoo (Lv. 37)"
+        },
+        {
+         "id": 459,
+         "how": "Cycling Tour",
+         "note": "Honey"
+        },
+        {
+         "id": 225,
+         "how": "Cycling Tour",
+         "note": "Honey"
+        },
+        {
+         "id": 615,
+         "how": "Cycling Tour",
+         "note": "Honey"
+        },
+        {
+         "id": 318,
+         "how": "Routes Surrounding Mauville"
+        },
+        {
+         "id": 319,
+         "how": "Evolve Carvanha (Lv. 30)"
+        },
+        {
+         "id": 339,
+         "how": "Routes Surrounding Mauville"
+        },
+        {
+         "id": 340,
+         "how": "Evolve Barboach (Lv. 30)"
+        },
+        {
+         "id": 175,
+         "how": "Routes Surrounding Mauville"
+        },
+        {
+         "id": 176,
+         "how": "Evolve Togepi (Happiness)"
+        },
+        {
+         "id": 371,
+         "how": "Routes Surrounding Mauville"
+        },
+        {
+         "id": 372,
+         "how": "Evolve Bagon (Lv. 30)"
+        },
+        {
+         "id": 353,
+         "how": "Routes Surrounding Mauville"
+        },
+        {
+         "id": 354,
+         "how": "Evolve Shuppet (Lv. 37)"
+        },
+        {
+         "id": 111,
+         "how": "Routes Surrounding Mauville"
+        },
+        {
+         "id": 767,
+         "how": "Routes Surrounding Mauville"
+        },
+        {
+         "id": 768,
+         "how": "Evolve Wimpod (Lv. 30)"
+        },
+        {
+         "id": 77,
+         "how": "Routes Surrounding Mauville"
+        },
+        {
+         "id": 597,
+         "how": "Routes Surrounding Mauville"
+        },
+        {
+         "id": 147,
+         "how": "Routes Surrounding Mauville"
+        },
+        {
+         "id": 148,
+         "how": "Evolve Dratini (Lv. 30)"
+        },
+        {
+         "id": 349,
+         "how": "Routes Surrounding Mauville"
+        },
+        {
+         "id": 350,
+         "how": "Evolve Feebas (Level up holding a Prism Scale)"
+        },
+        {
+         "id": 52,
+         "how": "Routes Surrounding Mauville"
+        },
+        {
+         "id": 53,
+         "how": "Evolve Meowth (Lv. 28)"
+        },
+        {
+         "id": 585,
+         "how": "Routes Surrounding Mauville"
+        },
+        {
+         "id": 586,
+         "how": "Evolve Deerling (Lv. 34)"
+        },
+        {
+         "id": 572,
+         "how": "Routes Surrounding Mauville"
+        },
+        {
+         "id": 83,
+         "how": "Routes Surrounding Mauville"
+        },
+        {
+         "id": 616,
+         "how": "Routes Surrounding Mauville",
+         "note": "Honey"
+        },
+        {
+         "id": 617,
+         "how": "Evolve Shelmet (Level up with Karrablast in the party)"
+        },
+        {
+         "id": 588,
+         "how": "Routes Surrounding Mauville",
+         "note": "Honey"
+        },
+        {
+         "id": 589,
+         "how": "Evolve Karrablast (Level up with Shelmet in the party)"
+        },
+        {
+         "id": 191,
+         "how": "Routes Surrounding Mauville",
+         "note": "Cut"
+        },
+        {
+         "id": 192,
+         "how": "Evolve Sunkern (Sun Stone)"
+        },
+        {
+         "id": 440,
+         "how": "Verdanturf Town"
+        },
+        {
+         "id": 113,
+         "how": "Evolve Happiny (Level up holding an Oval Stone during the day)"
+        },
+        {
+         "id": 242,
+         "how": "Evolve Chansey (Happiness)"
+        },
+        {
+         "id": 517,
+         "how": "Verdanturf Town"
+        },
+        {
+         "id": 518,
+         "how": "Evolve Munna (Moon Stone)"
+        },
+        {
+         "id": 677,
+         "how": "Verdanturf Town"
+        },
+        {
+         "id": 678,
+         "how": "Evolve Espurr (Lv. 25)"
+        },
+        {
+         "id": 759,
+         "how": "Verdanturf Town"
+        },
+        {
+         "id": 760,
+         "how": "Evolve Stufful (Lv. 27)"
+        }
+       ]
+      },
+      {
+       "kind": "choice",
+       "label": "61 new entries - your final starter evolution and ALL other starter lines",
+       "options": [
+        [
+         1,
+         2,
+         3
+        ],
+        [
+         4,
+         5,
+         6
+        ],
+        [
+         7,
+         8,
+         9
+        ],
+        [
+         152,
+         153,
+         154
+        ],
+        [
+         155,
+         156,
+         157
+        ],
+        [
+         158,
+         159,
+         160
+        ],
+        [
+         258,
+         259,
+         260
+        ],
+        [
+         252,
+         253,
+         254
+        ],
+        [
+         255,
+         256,
+         257
+        ],
+        [
+         387,
+         388,
+         389
+        ],
+        [
+         390,
+         391,
+         392
+        ],
+        [
+         393,
+         394,
+         395
+        ],
+        [
+         495,
+         496,
+         497
+        ],
+        [
+         498,
+         499,
+         500
+        ],
+        [
+         501,
+         502,
+         503
+        ],
+        [
+         650,
+         651,
+         652
+        ],
+        [
+         653,
+         654,
+         655
+        ],
+        [
+         656,
+         657,
+         658
+        ],
+        [
+         722,
+         723,
+         724
+        ],
+        [
+         725,
+         726,
+         727
+        ],
+        [
+         728,
+         729,
+         730
+        ]
+       ],
+       "species": [
+        {
+         "id": 1,
+         "how": "Littleroot Town"
+        },
+        {
+         "id": 2,
+         "how": "Evolve Bulbasaur (Lv. 16)"
+        },
+        {
+         "id": 3,
+         "how": "Evolve Ivysaur (Lv. 32)"
+        },
+        {
+         "id": 4,
+         "how": "Littleroot Town"
+        },
+        {
+         "id": 5,
+         "how": "Evolve Charmander (Lv. 16)"
+        },
+        {
+         "id": 6,
+         "how": "Evolve Charmeleon (Lv. 36)"
+        },
+        {
+         "id": 7,
+         "how": "Littleroot Town"
+        },
+        {
+         "id": 8,
+         "how": "Evolve Squirtle (Lv. 16)"
+        },
+        {
+         "id": 9,
+         "how": "Evolve Wartortle (Lv. 36)"
+        },
+        {
+         "id": 152,
+         "how": "Littleroot Town"
+        },
+        {
+         "id": 153,
+         "how": "Evolve Chikorita (Lv. 16)"
+        },
+        {
+         "id": 154,
+         "how": "Evolve Bayleef (Lv. 32)"
+        },
+        {
+         "id": 155,
+         "how": "Littleroot Town"
+        },
+        {
+         "id": 156,
+         "how": "Evolve Cyndaquil (Lv. 14)"
+        },
+        {
+         "id": 157,
+         "how": "Evolve Quilava (Lv. 36)"
+        },
+        {
+         "id": 158,
+         "how": "Littleroot Town"
+        },
+        {
+         "id": 159,
+         "how": "Evolve Totodile (Lv. 16)"
+        },
+        {
+         "id": 160,
+         "how": "Evolve Croconaw (Lv. 30)"
+        },
+        {
+         "id": 258,
+         "how": "Littleroot Town"
+        },
+        {
+         "id": 259,
+         "how": "Evolve Mudkip (Lv. 16)"
+        },
+        {
+         "id": 260,
+         "how": "Evolve Marshtomp (Lv. 36)"
+        },
+        {
+         "id": 252,
+         "how": "Littleroot Town"
+        },
+        {
+         "id": 253,
+         "how": "Evolve Treecko (Lv. 16)"
+        },
+        {
+         "id": 254,
+         "how": "Evolve Grovyle (Lv. 36)"
+        },
+        {
+         "id": 255,
+         "how": "Littleroot Town"
+        },
+        {
+         "id": 256,
+         "how": "Evolve Torchic (Lv. 16)"
+        },
+        {
+         "id": 257,
+         "how": "Evolve Combusken (Lv. 36)"
+        },
+        {
+         "id": 387,
+         "how": "Littleroot Town"
+        },
+        {
+         "id": 388,
+         "how": "Evolve Turtwig (Lv. 16)"
+        },
+        {
+         "id": 389,
+         "how": "Evolve Grotle (Lv. 32)"
+        },
+        {
+         "id": 390,
+         "how": "Littleroot Town"
+        },
+        {
+         "id": 391,
+         "how": "Evolve Chimchar (Lv. 14)"
+        },
+        {
+         "id": 392,
+         "how": "Evolve Monferno (Lv. 36)"
+        },
+        {
+         "id": 393,
+         "how": "Littleroot Town"
+        },
+        {
+         "id": 394,
+         "how": "Evolve Piplup (Lv. 16)"
+        },
+        {
+         "id": 395,
+         "how": "Evolve Prinplup (Lv. 36)"
+        },
+        {
+         "id": 495,
+         "how": "Littleroot Town"
+        },
+        {
+         "id": 496,
+         "how": "Evolve Snivy (Lv. 16)"
+        },
+        {
+         "id": 497,
+         "how": "Evolve Servine (Lv. 36)"
+        },
+        {
+         "id": 498,
+         "how": "Littleroot Town"
+        },
+        {
+         "id": 499,
+         "how": "Evolve Tepig (Lv. 16)"
+        },
+        {
+         "id": 500,
+         "how": "Evolve Pignite (Lv. 36)"
+        },
+        {
+         "id": 501,
+         "how": "Littleroot Town"
+        },
+        {
+         "id": 502,
+         "how": "Evolve Oshawott (Lv. 16)"
+        },
+        {
+         "id": 503,
+         "how": "Evolve Dewott (Lv. 36)"
+        },
+        {
+         "id": 650,
+         "how": "Littleroot Town"
+        },
+        {
+         "id": 651,
+         "how": "Evolve Chespin (Lv. 16)"
+        },
+        {
+         "id": 652,
+         "how": "Evolve Quilladin (Lv. 36)"
+        },
+        {
+         "id": 653,
+         "how": "Littleroot Town"
+        },
+        {
+         "id": 654,
+         "how": "Evolve Fennekin (Lv. 16)"
+        },
+        {
+         "id": 655,
+         "how": "Evolve Braixen (Lv. 36)"
+        },
+        {
+         "id": 656,
+         "how": "Littleroot Town"
+        },
+        {
+         "id": 657,
+         "how": "Evolve Froakie (Lv. 16)"
+        },
+        {
+         "id": 658,
+         "how": "Evolve Frogadier (Lv. 36)"
+        },
+        {
+         "id": 722,
+         "how": "Littleroot Town"
+        },
+        {
+         "id": 723,
+         "how": "Evolve Rowlet (Lv. 16)"
+        },
+        {
+         "id": 724,
+         "how": "Evolve Dartrix (Lv. 34)"
+        },
+        {
+         "id": 725,
+         "how": "Littleroot Town"
+        },
+        {
+         "id": 726,
+         "how": "Evolve Litten (Lv. 16)"
+        },
+        {
+         "id": 727,
+         "how": "Evolve Torracat (Lv. 34)"
+        },
+        {
+         "id": 728,
+         "how": "Littleroot Town"
+        },
+        {
+         "id": 729,
+         "how": "Evolve Popplio (Lv. 16)"
+        },
+        {
+         "id": 730,
+         "how": "Evolve Brionne (Lv. 34)"
+        }
+       ],
+       "pick": 20,
+       "need": 21
+      }
+     ],
+     "notes": [
+      "Level Cap: 38"
+     ]
+    },
+    {
+     "title": "Pre Badge #4 (Lavaridge Gym)",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 593,
+         "how": "Evolve Frillish (Lv. 40)"
+        },
+        {
+         "id": 295,
+         "how": "Evolve Loudred (Lv. 40)"
+        },
+        {
+         "id": 321,
+         "how": "Evolve Wailmer (Lv. 40)"
+        },
+        {
+         "id": 705,
+         "how": "Evolve Goomy (Lv. 40)"
+        },
+        {
+         "id": 78,
+         "how": "Evolve Ponyta (Lv. 40)"
+        },
+        {
+         "id": 460,
+         "how": "Evolve Snover (Lv. 40)"
+        },
+        {
+         "id": 598,
+         "how": "Evolve Ferroseed (Lv. 40)"
+        },
+        {
+         "id": 576,
+         "how": "Evolve Gothorita (Lv. 41)"
+        },
+        {
+         "id": 579,
+         "how": "Evolve Duosion (Lv. 41)"
+        },
+        {
+         "id": 625,
+         "how": "Evolve Pawniard (Lv. 42)"
+        },
+        {
+         "id": 770,
+         "how": "Evolve Sandygast (Lv. 42)"
+        },
+        {
+         "id": 306,
+         "how": "Evolve Lairon (Lv. 42)"
+        },
+        {
+         "id": 112,
+         "how": "Evolve Rhyhorn (Lv. 42)"
+        },
+        {
+         "id": 365,
+         "how": "Evolve Sealeo (Lv. 44)"
+        },
+        {
+         "id": 376,
+         "how": "Evolve Metang (Lv. 45)"
+        },
+        {
+         "id": 612,
+         "how": "Evolve Fraxure (Lv. 48)"
+        },
+        {
+         "id": 373,
+         "how": "Evolve Shelgon (Lv. 50)"
+        },
+        {
+         "id": 688,
+         "how": "Rock Smash"
+        },
+        {
+         "id": 689,
+         "how": "Evolve Binacle (Lv. 39)"
+        },
+        {
+         "id": 557,
+         "how": "Rock Smash"
+        },
+        {
+         "id": 558,
+         "how": "Evolve Dwebble (Lv. 34)"
+        },
+        {
+         "id": 299,
+         "how": "Rock Smash"
+        },
+        {
+         "id": 476,
+         "how": "Evolve Nosepass (Thunder Stone)"
+        },
+        {
+         "id": 138,
+         "how": "Rock Smash"
+        },
+        {
+         "id": 139,
+         "how": "Evolve Omanyte (Lv. 40)"
+        },
+        {
+         "id": 140,
+         "how": "Rock Smash"
+        },
+        {
+         "id": 141,
+         "how": "Evolve Kabuto (Lv. 40)"
+        },
+        {
+         "id": 142,
+         "how": "Rock Smash"
+        },
+        {
+         "id": 345,
+         "how": "Rock Smash"
+        },
+        {
+         "id": 346,
+         "how": "Evolve Lileep (Lv. 40)"
+        },
+        {
+         "id": 347,
+         "how": "Rock Smash"
+        },
+        {
+         "id": 348,
+         "how": "Evolve Anorith (Lv. 40)"
+        },
+        {
+         "id": 408,
+         "how": "Rock Smash"
+        },
+        {
+         "id": 409,
+         "how": "Evolve Cranidos (Lv. 30)"
+        },
+        {
+         "id": 410,
+         "how": "Rock Smash"
+        },
+        {
+         "id": 411,
+         "how": "Evolve Shieldon (Lv. 30)"
+        },
+        {
+         "id": 566,
+         "how": "Rock Smash"
+        },
+        {
+         "id": 567,
+         "how": "Evolve Archen (Lv. 37)"
+        },
+        {
+         "id": 564,
+         "how": "Rock Smash"
+        },
+        {
+         "id": 565,
+         "how": "Evolve Tirtouga (Lv. 37)"
+        },
+        {
+         "id": 698,
+         "how": "Rock Smash"
+        },
+        {
+         "id": 699,
+         "how": "Evolve Amaura (Lv. 39 during the night)"
+        },
+        {
+         "id": 696,
+         "how": "Rock Smash"
+        },
+        {
+         "id": 697,
+         "how": "Evolve Tyrunt (Lv. 39 during the day)"
+        },
+        {
+         "id": 322,
+         "how": "Route 112,  Fiery Path and Route 113"
+        },
+        {
+         "id": 323,
+         "how": "Evolve Numel (Lv. 33)"
+        },
+        {
+         "id": 67,
+         "how": "Route 112,  Fiery Path and Route 113"
+        },
+        {
+         "id": 68,
+         "how": "Evolve Machoke (Happiness)"
+        },
+        {
+         "id": 236,
+         "how": "Route 112,  Fiery Path and Route 113"
+        },
+        {
+         "id": 106,
+         "how": "Evolve Tyrogue (Lv. 20 with Atk higher then Def)"
+        },
+        {
+         "id": 107,
+         "how": "Evolve Tyrogue (Lv. 20 with Def higher then Atk)"
+        },
+        {
+         "id": 237,
+         "how": "Evolve Tyrogue (Lv. 20 with Atk and Def equal)"
+        },
+        {
+         "id": 539,
+         "how": "Route 112,  Fiery Path and Route 113"
+        },
+        {
+         "id": 538,
+         "how": "Route 112,  Fiery Path and Route 113"
+        },
+        {
+         "id": 627,
+         "how": "Route 112,  Fiery Path and Route 113"
+        },
+        {
+         "id": 628,
+         "how": "Evolve Rufflet (Lv. 34)"
+        },
+        {
+         "id": 629,
+         "how": "Route 112,  Fiery Path and Route 113"
+        },
+        {
+         "id": 630,
+         "how": "Evolve Vullaby (Lv. 34)"
+        },
+        {
+         "id": 218,
+         "how": "Route 112,  Fiery Path and Route 113"
+        },
+        {
+         "id": 219,
+         "how": "Evolve Slugma (Lv. 38)"
+        },
+        {
+         "id": 324,
+         "how": "Route 112,  Fiery Path and Route 113"
+        },
+        {
+         "id": 109,
+         "how": "Route 112,  Fiery Path and Route 113"
+        },
+        {
+         "id": 110,
+         "how": "Evolve Koffing (Lv. 35)"
+        },
+        {
+         "id": 240,
+         "how": "Route 112,  Fiery Path and Route 113"
+        },
+        {
+         "id": 126,
+         "how": "Evolve Magby (Lv. 30)"
+        },
+        {
+         "id": 631,
+         "how": "Route 112,  Fiery Path and Route 113"
+        },
+        {
+         "id": 632,
+         "how": "Route 112,  Fiery Path and Route 113"
+        },
+        {
+         "id": 327,
+         "how": "Route 112,  Fiery Path and Route 113"
+        },
+        {
+         "id": 707,
+         "how": "Route 112,  Fiery Path and Route 113"
+        },
+        {
+         "id": 559,
+         "how": "Route 112,  Fiery Path and Route 113"
+        },
+        {
+         "id": 560,
+         "how": "Evolve Scraggy (Lv. 39)"
+        },
+        {
+         "id": 626,
+         "how": "Route 112,  Fiery Path and Route 113"
+        },
+        {
+         "id": 227,
+         "how": "Route 112,  Fiery Path and Route 113"
+        },
+        {
+         "id": 662,
+         "how": "Route 112,  Fiery Path and Route 113"
+        },
+        {
+         "id": 663,
+         "how": "Evolve Fletchinder (Lv. 35)"
+        },
+        {
+         "id": 619,
+         "how": "Route 112,  Fiery Path and Route 113"
+        },
+        {
+         "id": 620,
+         "how": "Evolve Mienfoo (Lv. 40)"
+        },
+        {
+         "id": 407,
+         "how": "Evolve Roselia (Shiny Stone)"
+        },
+        {
+         "id": 671,
+         "how": "Evolve Floette (Shiny Stone)"
+        },
+        {
+         "id": 573,
+         "how": "Evolve Minccino (Shiny Stone)"
+        },
+        {
+         "id": 468,
+         "how": "Evolve Togetic (Shiny Stone)"
+        },
+        {
+         "id": 429,
+         "how": "Evolve Misdreavus (Dusk Stone)"
+        },
+        {
+         "id": 430,
+         "how": "Evolve Murkrow (Dusk Stone)"
+        },
+        {
+         "id": 609,
+         "how": "Evolve Lampent (Dusk Stone)"
+        },
+        {
+         "id": 333,
+         "how": "Route 114 and the Good Rod"
+        },
+        {
+         "id": 334,
+         "how": "Evolve Swablu (Lv. 35)"
+        },
+        {
+         "id": 580,
+         "how": "Route 114 and the Good Rod"
+        },
+        {
+         "id": 581,
+         "how": "Evolve Ducklett (Lv. 35)"
+        },
+        {
+         "id": 335,
+         "how": "Route 114 and the Good Rod"
+        },
+        {
+         "id": 336,
+         "how": "Route 114 and the Good Rod"
+        },
+        {
+         "id": 231,
+         "how": "Route 114 and the Good Rod"
+        },
+        {
+         "id": 232,
+         "how": "Evolve Phanpy (Lv. 25)"
+        },
+        {
+         "id": 451,
+         "how": "Route 114 and the Good Rod"
+        },
+        {
+         "id": 452,
+         "how": "Evolve Skorupi (Lv. 40)"
+        },
+        {
+         "id": 213,
+         "how": "Route 114 and the Good Rod"
+        },
+        {
+         "id": 779,
+         "how": "Route 114 and the Good Rod"
+        },
+        {
+         "id": 594,
+         "how": "Route 114 and the Good Rod"
+        },
+        {
+         "id": 211,
+         "how": "Route 114 and the Good Rod"
+        },
+        {
+         "id": 550,
+         "how": "Route 114 and the Good Rod"
+        },
+        {
+         "id": 337,
+         "how": "Meteor Falls"
+        },
+        {
+         "id": 338,
+         "how": "Meteor Falls"
+        },
+        {
+         "id": 35,
+         "how": "Meteor Falls"
+        },
+        {
+         "id": 36,
+         "how": "Evolve Clefairy (Moon Stone)"
+        },
+        {
+         "id": 774,
+         "how": "Meteor Falls"
+        },
+        {
+         "id": 633,
+         "how": "Meteor Falls"
+        },
+        {
+         "id": 634,
+         "how": "Evolve Deino (Lv. 40)"
+        },
+        {
+         "id": 621,
+         "how": "Meteor Falls"
+        },
+        {
+         "id": 326,
+         "how": "Jagged Pass, Ember Path and Ashen Woods"
+        },
+        {
+         "id": 757,
+         "how": "Jagged Pass, Ember Path and Ashen Woods"
+        },
+        {
+         "id": 758,
+         "how": "Evolve Salandit female (Lv. 33)"
+        },
+        {
+         "id": 57,
+         "how": "Jagged Pass, Ember Path and Ashen Woods"
+        },
+        {
+         "id": 207,
+         "how": "Jagged Pass, Ember Path and Ashen Woods"
+        },
+        {
+         "id": 472,
+         "how": "Evolve Gligar (Level up at night holding a Razor Fang)"
+        },
+        {
+         "id": 22,
+         "how": "Jagged Pass, Ember Path and Ashen Woods"
+        },
+        {
+         "id": 749,
+         "how": "Jagged Pass, Ember Path and Ashen Woods"
+        },
+        {
+         "id": 750,
+         "how": "Evolve Mudbray (Lv. 30)"
+        },
+        {
+         "id": 782,
+         "how": "Jagged Pass, Ember Path and Ashen Woods"
+        },
+        {
+         "id": 783,
+         "how": "Evolve Jangmo-o (Lv. 35)"
+        },
+        {
+         "id": 784,
+         "how": "Evolve Hakamo-o (Lv. 45)"
+        },
+        {
+         "id": 776,
+         "how": "Jagged Pass, Ember Path and Ashen Woods"
+        },
+        {
+         "id": 461,
+         "how": "Evolve Sneasel (Level up at night holding a Razor Claw)"
+        },
+        {
+         "id": 467,
+         "how": "Evolve Magmar (Level up holding a Magmarizer)"
+        },
+        {
+         "id": 636,
+         "how": "Jagged Pass, Ember Path and Ashen Woods"
+        },
+        {
+         "id": 637,
+         "how": "Evolve Larvesta (Lv. 49)"
+        },
+        {
+         "id": 58,
+         "how": "Jagged Pass, Ember Path and Ashen Woods"
+        },
+        {
+         "id": 59,
+         "how": "Evolve Growlithe (Fire Stone)"
+        },
+        {
+         "id": 127,
+         "how": "Jagged Pass, Ember Path and Ashen Woods"
+        },
+        {
+         "id": 214,
+         "how": "Jagged Pass, Ember Path and Ashen Woods"
+        },
+        {
+         "id": 123,
+         "how": "Jagged Pass, Ember Path and Ashen Woods"
+        },
+        {
+         "id": 212,
+         "how": "Evolve Scyther (Level up holding a Metal Coat)"
+        },
+        {
+         "id": 360,
+         "how": "A Few More Eggs"
+        },
+        {
+         "id": 202,
+         "how": "Evolve Wynaut (Lv. 15)"
+        },
+        {
+         "id": 66,
+         "how": "A Few More Eggs"
+        },
+        {
+         "id": 661,
+         "how": "A Few More Eggs"
+        },
+        {
+         "id": 173,
+         "how": "A Few More Eggs"
+        },
+        {
+         "id": 56,
+         "how": "Evolve Primeape (Breed)"
+        },
+        {
+         "id": 21,
+         "how": "Evolve Fearow (Breed)"
+        },
+        {
+         "id": 325,
+         "how": "Evolve Grumpig (Breed)"
+        }
+       ]
+      }
+     ],
+     "notes": [
+      "Level Cap: 50"
+     ]
+    },
+    {
+     "title": "Pre Badge #5 (Petalburg Gym)",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 635,
+         "how": "Evolve Zweilous (Lv. 54)"
+        },
+        {
+         "id": 248,
+         "how": "Evolve Pupitar (Lv. 55)"
+        },
+        {
+         "id": 149,
+         "how": "Evolve Dragonair (Lv. 55)"
+        },
+        {
+         "id": 551,
+         "how": "Route 111 Desert"
+        },
+        {
+         "id": 552,
+         "how": "Evolve Sandile (Lv. 29)"
+        },
+        {
+         "id": 553,
+         "how": "Evolve Krokorok (Lv. 40)"
+        },
+        {
+         "id": 331,
+         "how": "Route 111 Desert"
+        },
+        {
+         "id": 332,
+         "how": "Evolve Cacnea (Lv. 32)"
+        },
+        {
+         "id": 343,
+         "how": "Route 111 Desert"
+        },
+        {
+         "id": 344,
+         "how": "Evolve Baltoy (Lv. 36)"
+        },
+        {
+         "id": 328,
+         "how": "Route 111 Desert"
+        },
+        {
+         "id": 329,
+         "how": "Evolve Trapinch (Lv. 35)"
+        },
+        {
+         "id": 330,
+         "how": "Evolve Vibrava (Lv. 45)"
+        },
+        {
+         "id": 443,
+         "how": "Route 111 Desert"
+        },
+        {
+         "id": 444,
+         "how": "Evolve Gible (Lv. 24)"
+        },
+        {
+         "id": 445,
+         "how": "Evolve Gabite (Lv. 48)"
+        },
+        {
+         "id": 556,
+         "how": "Route 111 Desert"
+        },
+        {
+         "id": 449,
+         "how": "Route 111 Desert"
+        },
+        {
+         "id": 450,
+         "how": "Evolve Hippopotas (Lv. 34)"
+        },
+        {
+         "id": 464,
+         "how": "Evolve Rhydon (Level up holding a Protector)"
+        },
+        {
+         "id": 562,
+         "how": "Mirage Tower and Sandstrewn Ruins"
+        },
+        {
+         "id": 563,
+         "how": "Evolve Yamask (Lv. 34)"
+        },
+        {
+         "id": 622,
+         "how": "Mirage Tower and Sandstrewn Ruins"
+        },
+        {
+         "id": 623,
+         "how": "Evolve Golett (Lv. 43)"
+        },
+        {
+         "id": 554,
+         "how": "Mirage Tower and Sandstrewn Ruins"
+        },
+        {
+         "id": 555,
+         "how": "Evolve Darumaka (Lv. 35)"
+        },
+        {
+         "id": 679,
+         "how": "Mirage Tower and Sandstrewn Ruins"
+        },
+        {
+         "id": 680,
+         "how": "Evolve Honedge (Lv. 35)"
+        },
+        {
+         "id": 681,
+         "how": "Evolve Doublade (Dusk Stone)"
+        },
+        {
+         "id": 561,
+         "how": "Mirage Tower and Sandstrewn Ruins"
+        },
+        {
+         "id": 369,
+         "how": "Mirage Tower and Sandstrewn Ruins"
+        },
+        {
+         "id": 178,
+         "how": "Mirage Tower and Sandstrewn Ruins"
+        },
+        {
+         "id": 177,
+         "how": "Evolve Xatu) (Breed))"
+        },
+        {
+         "id": 694,
+         "how": "Mirage Tower and Sandstrewn Ruins"
+        },
+        {
+         "id": 695,
+         "how": "Evolve Helioptile (Sun Stone)"
+        },
+        {
+         "id": 744,
+         "how": "Mirage Tower and Sandstrewn Ruins"
+        },
+        {
+         "id": 745,
+         "how": "Evolve Rockruff (Lv. 25)",
+         "note": "form depends on time of day"
+        },
+        {
+         "id": 203,
+         "how": "Mirage Tower and Sandstrewn Ruins"
+        },
+        {
+         "id": 701,
+         "how": "Mirage Tower and Sandstrewn Ruins"
+        },
+        {
+         "id": 188,
+         "how": "Mirage Tower and Sandstrewn Ruins"
+        },
+        {
+         "id": 189,
+         "how": "Evolve Skiploom (Lv. 27)"
+        },
+        {
+         "id": 187,
+         "how": "Evolve Jumpluff (Breed)"
+        },
+        {
+         "id": 307,
+         "how": "Mirage Tower and Sandstrewn Ruins"
+        },
+        {
+         "id": 308,
+         "how": "Evolve Meditite (Lv. 37)"
+        },
+        {
+         "id": 146,
+         "how": "The Legend of Ember Path"
+        }
+       ]
+      }
+     ],
+     "notes": [
+      "Level Cap: 100"
+     ]
+    },
+    {
+     "title": "Pre Badge #6 (Mossdeep Gym)",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 648,
+         "how": "See the guide"
+        },
+        {
+         "id": 39,
+         "how": "Hoenn Surfing Tour"
+        },
+        {
+         "id": 40,
+         "how": "Evolve Jigglypuff (Moon Stone)"
+        },
+        {
+         "id": 174,
+         "how": "Evolve Wigglytuff (Breed)"
+        },
+        {
+         "id": 114,
+         "how": "Hoenn Surfing Tour"
+        },
+        {
+         "id": 465,
+         "how": "Evolve Tangela (Level up knowing Ancient Power)"
+        },
+        {
+         "id": 458,
+         "how": "Hoenn Surfing Tour"
+        },
+        {
+         "id": 226,
+         "how": "Evolve Mantyke (Level up with Remoraid in the party)"
+        },
+        {
+         "id": 781,
+         "how": "Hoenn Surfing Tour"
+        },
+        {
+         "id": 777,
+         "how": "Hoenn Surfing Tour"
+        },
+        {
+         "id": 239,
+         "how": "Hoenn Surfing Tour"
+        },
+        {
+         "id": 125,
+         "how": "Evolve Elekid (Lv. 30)"
+        },
+        {
+         "id": 466,
+         "how": "Evolve Electabuzz (Level up holding an Electirizer)"
+        },
+        {
+         "id": 101,
+         "how": "Hoenn Surfing Tour"
+        },
+        {
+         "id": 100,
+         "how": "Evolve Electrode (Breed)"
+        },
+        {
+         "id": 599,
+         "how": "Hoenn Surfing Tour"
+        },
+        {
+         "id": 600,
+         "how": "Evolve Klink (Lv. 28)"
+        },
+        {
+         "id": 601,
+         "how": "Evolve Klang (Lv. 39)"
+        },
+        {
+         "id": 462,
+         "how": "Evolve Magneton (Level up in New Mauville)"
+        },
+        {
+         "id": 738,
+         "how": "Evolve Charjabug (Level up in New Mauville)"
+        },
+        {
+         "id": 479,
+         "how": "Hoenn Surfing Tour"
+        },
+        {
+         "id": 145,
+         "how": "Hoenn Surfing Tour"
+        },
+        {
+         "id": 132,
+         "how": "Hoenn Surfing Tour"
+        },
+        {
+         "id": 352,
+         "how": "Route 118"
+        },
+        {
+         "id": 108,
+         "how": "Route 118"
+        },
+        {
+         "id": 463,
+         "how": "Evolve Lickitung (Level up knowing Rollout)"
+        },
+        {
+         "id": 455,
+         "how": "Route 118"
+        },
+        {
+         "id": 702,
+         "how": "Route 118"
+        },
+        {
+         "id": 442,
+         "how": "Route 118"
+        },
+        {
+         "id": 706,
+         "how": "Evolve Sliggoo (Lv. 50 during the rain)"
+        },
+        {
+         "id": 591,
+         "how": "Route 119"
+        },
+        {
+         "id": 590,
+         "how": "Evolve Amoonguss (Breed)"
+        },
+        {
+         "id": 765,
+         "how": "Route 119"
+        },
+        {
+         "id": 766,
+         "how": "Route 119"
+        },
+        {
+         "id": 764,
+         "how": "Route 119"
+        },
+        {
+         "id": 351,
+         "how": "Route 119"
+        },
+        {
+         "id": 474,
+         "how": "Evolve Porygon2 (Level up holding a Dubious Disc)"
+        },
+        {
+         "id": 359,
+         "how": "Fortree City and Route 119"
+        },
+        {
+         "id": 710,
+         "how": "Fortree City and Route 119"
+        },
+        {
+         "id": 711,
+         "how": "Evolve Pumpkaboo (Dusk Stone)"
+        },
+        {
+         "id": 355,
+         "how": "Route 121"
+        },
+        {
+         "id": 356,
+         "how": "Evolve Duskull (Lv. 37)"
+        },
+        {
+         "id": 97,
+         "how": "Route 121"
+        },
+        {
+         "id": 96,
+         "how": "Evolve Hypno (Breed)"
+        },
+        {
+         "id": 676,
+         "how": "Route 121"
+        },
+        {
+         "id": 775,
+         "how": "Route 121"
+        },
+        {
+         "id": 605,
+         "how": "Route 121"
+        },
+        {
+         "id": 606,
+         "how": "Evolve Elgyem (Lv. 42)"
+        },
+        {
+         "id": 234,
+         "how": "Mt Pyre"
+        },
+        {
+         "id": 778,
+         "how": "Mt Pyre"
+        },
+        {
+         "id": 426,
+         "how": "Mt Pyre"
+        },
+        {
+         "id": 425,
+         "how": "Evolve Drifblim (Breed)"
+        },
+        {
+         "id": 235,
+         "how": "The Safari Zone"
+        },
+        {
+         "id": 115,
+         "how": "The Safari Zone"
+        },
+        {
+         "id": 128,
+         "how": "The Safari Zone"
+        },
+        {
+         "id": 241,
+         "how": "The Safari Zone"
+        },
+        {
+         "id": 485,
+         "how": "Taking out the Evil Teams"
+        },
+        {
+         "id": 131,
+         "how": "Across The Sea"
+        },
+        {
+         "id": 144,
+         "how": "Across The Sea"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge #7 (Sootopolis Gym)",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 366,
+         "how": "See the guide"
+        },
+        {
+         "id": 367,
+         "how": "Evolve Clamperl (Level up holding a Deep Sea Tooth)"
+        },
+        {
+         "id": 368,
+         "how": "Evolve Clamperl (Level up holding a Deep Sea Scale)"
+        },
+        {
+         "id": 377,
+         "how": "The Regis"
+        },
+        {
+         "id": 378,
+         "how": "The Regis"
+        },
+        {
+         "id": 379,
+         "how": "The Regis"
+        },
+        {
+         "id": 486,
+         "how": "The Regis"
+        },
+        {
+         "id": 384,
+         "how": "Sky Pillar"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre Badge #8 (Fortree Gym) and Pre Elite Four",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 719,
+         "how": "See the guide"
+        },
+        {
+         "id": 385,
+         "how": "Meteor Falls"
+        },
+        {
+         "id": 780,
+         "how": "Meteor Falls"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Post Game",
+     "groups": [
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 789,
+         "how": "/"
+        },
+        {
+         "id": 790,
+         "how": "Evolve Cosmog (Lv. 43)"
+        },
+        {
+         "id": 380,
+         "how": "The Eon Twins"
+        },
+        {
+         "id": 381,
+         "how": "The Eon Twins"
+        },
+        {
+         "id": 801,
+         "how": "Gift Pokemon"
+        },
+        {
+         "id": 808,
+         "how": "Gift Pokemon"
+        },
+        {
+         "id": 809,
+         "how": "Evolve Meltan (Level up holding a Metal Coat)"
+        },
+        {
+         "id": 383,
+         "how": "Extra box legendaries"
+        },
+        {
+         "id": 382,
+         "how": "Extra box legendaries"
+        },
+        {
+         "id": 151,
+         "how": "More Tickets"
+        },
+        {
+         "id": 249,
+         "how": "More Tickets"
+        },
+        {
+         "id": 250,
+         "how": "More Tickets"
+        },
+        {
+         "id": 386,
+         "how": "More Tickets"
+        },
+        {
+         "id": 150,
+         "how": "The Ultimate Pokemon"
+        }
+       ]
+      },
+      {
+       "kind": "all",
+       "species": [
+        {
+         "id": 791,
+         "how": "Evolve Cosmoem (Lv. 53)",
+         "note": "Added from the game's evolution data"
+        },
+        {
+         "id": 792,
+         "how": "Evolve Cosmoem (Lv. 53)",
+         "note": "Added from the game's evolution data"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

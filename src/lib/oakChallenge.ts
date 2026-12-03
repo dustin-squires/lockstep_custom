@@ -1,6 +1,7 @@
 // The Professor Oak Challenge: before each badge the game forces on you,
 // catch and evolve every Pokémon you can reach. The lists are Mewlax's
-// (r/ProfessorOak), imported verbatim from their spreadsheets into
+// (r/ProfessorOak), imported from their spreadsheets (ROM hacks: their
+// guides' text) into
 // data/games/<pack>/oak.json by scripts/import-oak-sheets.py and used with
 // their permission on the condition of credit (THIRD_PARTY_NOTICES.md).
 // Pure and client-safe; tested in oakChallenge.test.ts.
@@ -43,6 +44,9 @@ export type OakEdition = {
   // Mewlax's written guide for the game, and the spreadsheet the list is from
   guide: string;
   sheet: string;
+  // ROM hacks: read from the guide's text (its section tables are pictures),
+  // so sections and counts can differ a little from the guide's
+  approximate?: boolean;
   sections: OakSectionData[];
 };
 

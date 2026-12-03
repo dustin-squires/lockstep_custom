@@ -30,12 +30,18 @@ function cumulative(id: string, key: string): number[] {
 }
 
 describe("Oak Challenge lists (data/games/*/oak.json)", () => {
-  it("exist for the official games Mewlax has lists for, never for a ROM hack", () => {
-    expect(packs.length).toBe(27);
+  it("exist for the games Mewlax has guides for; a ROM hack's list is marked approximate", () => {
+    expect(packs.length).toBe(30);
     for (const id of packs) {
       const game = JSON.parse(fs.readFileSync(path.join(GAMES, id, "game.json"), "utf8")) as { kind?: string };
-      expect(game.kind ?? "official", id).toBe("official");
+      const official = (game.kind ?? "official") === "official";
+      for (const edition of plan(id).editions) expect(Boolean(edition.approximate), id).toBe(!official);
     }
+    expect(packs.filter((id) => plan(id).editions[0].approximate).sort()).toEqual([
+      "emerald-kaizo",
+      "inclement-emerald",
+      "radical-red",
+    ]);
   });
 
   it.each(packs)("%s: every species exists, every choice is split into its options", (id) => {
@@ -72,6 +78,11 @@ describe("Oak Challenge lists (data/games/*/oak.json)", () => {
     // Eevee (2) and Tyrogue (1) evolutions its own post-game lists
     expect(cumulative("firered", "firered")).toEqual([19, 51, 103, 117, 119, 121, 173]);
     expect(cumulative("platinum", "platinum").slice(0, 4)).toEqual([36, 76, 90, 139]);
+    // ROM hacks, read from the guides' text: the guides' "Caught" lines are
+    // 212 240 260 293 306 322 344 349 359 386 (Emerald Kaizo) and, from part
+    // 5 on, 894 895 916 936 949 990 (Radical Red)
+    expect(cumulative("emerald-kaizo", "emerald-kaizo")).toEqual([212, 240, 260, 293, 308, 324, 344, 349, 359, 386]);
+    expect(cumulative("radical-red", "radical-red").slice(4)).toEqual([894, 895, 916, 936, 949, 989]);
   });
 });
 

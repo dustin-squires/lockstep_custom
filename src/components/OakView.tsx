@@ -117,6 +117,7 @@ export function OakView({
           {/* The credit Mewlax asked for: their name, linked to the master
               guides post (THIRD_PARTY_NOTICES.md) */}
           <ExternalLink href={credit}>Mewlax</ExternalLink>. {t.englishOnly}
+          {edition.approximate && ` ${t.approximate}`}
         </p>
       </Card>
 
