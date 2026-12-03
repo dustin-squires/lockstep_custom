@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { IS_PUBLIC_INSTANCE } from "@/lib/instance";
+import { pageRobots } from "@/lib/indexing";
 import { getLang } from "@/lib/i18n/getLang";
 import { translations } from "@/lib/i18n/dictionary";
 import { localizeName } from "@/lib/i18n/localize";
@@ -14,7 +15,10 @@ import { DemoStartButton } from "@/components/DemoStartButton";
 export const dynamic = "force-dynamic";
 
 export async function generateMetadata(): Promise<Metadata> {
-  return { title: translations[await getLang()].demo.title };
+  return {
+    title: translations[await getLang()].demo.title,
+    robots: pageRobots("demo", { isPublic: IS_PUBLIC_INSTANCE, hasQuery: false }),
+  };
 }
 
 // The public instance's demo: three example runs (an official game, a ROM

@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { APP_TITLE, NO_INDEX } from "@/lib/indexing";
 import { Suspense } from "react";
 import { Familjen_Grotesk, Red_Hat_Mono } from "next/font/google";
 import { ThemeProvider } from "next-themes";
@@ -56,7 +57,7 @@ const redHatMono = Red_Hat_Mono({
 export const metadata: Metadata = {
   // Each tab sets its own title (src/lib/pageMetadata.ts); the template adds
   // the app name, the default covers pages that set none.
-  title: { template: "%s · Lockstep", default: "Lockstep – SoulLink & Nuzlocke tracker" },
+  title: { template: "%s · Lockstep", default: APP_TITLE },
   description: "Pokémon SoulLink and Nuzlocke tracker",
   applicationName: "Lockstep",
   // Home-screen label on iOS; it truncates around 12 characters, so the full
@@ -66,6 +67,9 @@ export const metadata: Metadata = {
   // Safari auto-links digit runs as phone numbers - blue, underlined, and
   // they hijack the tap.
   formatDetection: { telephone: false },
+  // No page of a run belongs in a search index; the public start page and
+  // demo opt back in (src/lib/indexing.ts).
+  robots: NO_INDEX,
 };
 
 export const viewport: Viewport = {
