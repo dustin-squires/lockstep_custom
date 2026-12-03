@@ -55,6 +55,17 @@
     "type": "static"
   },
   {
+    "id": 112,
+    "names": {
+      "de": "Ranch Egg, Floccesy Ranch",
+      "en": "Ranch Egg, Floccesy Ranch",
+      "fr": "Ranch Egg, Floccesy Ranch",
+      "es": "Ranch Egg, Floccesy Ranch",
+      "it": "Ranch Egg, Floccesy Ranch"
+    },
+    "type": "static"
+  },
+  {
     "id": 8,
     "names": {
       "de": "Virbank Complex",
@@ -77,13 +88,35 @@
     "type": "route"
   },
   {
-    "id": 108,
+    "id": 115,
     "names": {
-      "de": "Rotom, Castelia Gardens",
-      "en": "Rotom, Castelia Gardens",
-      "fr": "Rotom, Castelia Gardens",
-      "es": "Rotom, Castelia Gardens",
-      "it": "Rotom, Castelia Gardens"
+      "de": "Eevee, Castelia City",
+      "en": "Eevee, Castelia City",
+      "fr": "Eevee, Castelia City",
+      "es": "Eevee, Castelia City",
+      "it": "Eevee, Castelia City"
+    },
+    "type": "static"
+  },
+  {
+    "id": 116,
+    "names": {
+      "de": "Johto Starter, Castelia City",
+      "en": "Johto Starter, Castelia City",
+      "fr": "Johto Starter, Castelia City",
+      "es": "Johto Starter, Castelia City",
+      "it": "Johto Starter, Castelia City"
+    },
+    "type": "static"
+  },
+  {
+    "id": 117,
+    "names": {
+      "de": "Battle Company Egg, Castelia City",
+      "en": "Battle Company Egg, Castelia City",
+      "fr": "Battle Company Egg, Castelia City",
+      "es": "Battle Company Egg, Castelia City",
+      "it": "Battle Company Egg, Castelia City"
     },
     "type": "static"
   },
@@ -198,6 +231,17 @@
     "type": "static"
   },
   {
+    "id": 118,
+    "names": {
+      "de": "Fossil, Relic Castle",
+      "en": "Fossil, Relic Castle",
+      "fr": "Fossil, Relic Castle",
+      "es": "Fossil, Relic Castle",
+      "it": "Fossil, Relic Castle"
+    },
+    "type": "static"
+  },
+  {
     "id": 16,
     "names": {
       "de": "Route 5",
@@ -207,6 +251,17 @@
       "it": "Route 5"
     },
     "type": "route"
+  },
+  {
+    "id": 119,
+    "names": {
+      "de": "Stantler, Route 5",
+      "en": "Stantler, Route 5",
+      "fr": "Stantler, Route 5",
+      "es": "Stantler, Route 5",
+      "it": "Stantler, Route 5"
+    },
+    "type": "static"
   },
   {
     "id": 17,
@@ -264,6 +319,39 @@
     "type": "route"
   },
   {
+    "id": 120,
+    "names": {
+      "de": "Zorua, Driftveil City",
+      "en": "Zorua, Driftveil City",
+      "fr": "Zorua, Driftveil City",
+      "es": "Zorua, Driftveil City",
+      "it": "Zorua, Driftveil City"
+    },
+    "type": "static"
+  },
+  {
+    "id": 121,
+    "names": {
+      "de": "Sinnoh Starter, Driftveil City",
+      "en": "Sinnoh Starter, Driftveil City",
+      "fr": "Sinnoh Starter, Driftveil City",
+      "es": "Sinnoh Starter, Driftveil City",
+      "it": "Sinnoh Starter, Driftveil City"
+    },
+    "type": "static"
+  },
+  {
+    "id": 122,
+    "names": {
+      "de": "Hoenn Starter, Anville Town",
+      "en": "Hoenn Starter, Anville Town",
+      "fr": "Hoenn Starter, Anville Town",
+      "es": "Hoenn Starter, Anville Town",
+      "it": "Hoenn Starter, Anville Town"
+    },
+    "type": "static"
+  },
+  {
     "id": 21,
     "names": {
       "de": "Route 6",
@@ -282,6 +370,17 @@
       "fr": "Tornadus, Route 6",
       "es": "Tornadus, Route 6",
       "it": "Tornadus, Route 6"
+    },
+    "type": "static"
+  },
+  {
+    "id": 123,
+    "names": {
+      "de": "Corsola, Route 6",
+      "en": "Corsola, Route 6",
+      "fr": "Corsola, Route 6",
+      "es": "Corsola, Route 6",
+      "it": "Corsola, Route 6"
     },
     "type": "static"
   },
@@ -306,6 +405,28 @@
       "it": "Virbank City"
     },
     "type": "route"
+  },
+  {
+    "id": 113,
+    "names": {
+      "de": "Kanto Starter, Virbank City",
+      "en": "Kanto Starter, Virbank City",
+      "fr": "Kanto Starter, Virbank City",
+      "es": "Kanto Starter, Virbank City",
+      "it": "Kanto Starter, Virbank City"
+    },
+    "type": "static"
+  },
+  {
+    "id": 114,
+    "names": {
+      "de": "Meditite Egg, Virbank City",
+      "en": "Meditite Egg, Virbank City",
+      "fr": "Meditite Egg, Virbank City",
+      "es": "Meditite Egg, Virbank City",
+      "it": "Meditite Egg, Virbank City"
+    },
+    "type": "static"
   },
   {
     "id": 22,
@@ -695,6 +816,17 @@
       "it": "Route 9"
     },
     "type": "route"
+  },
+  {
+    "id": 108,
+    "names": {
+      "de": "Rotom, Shopping Mall Nine",
+      "en": "Rotom, Shopping Mall Nine",
+      "fr": "Rotom, Shopping Mall Nine",
+      "es": "Rotom, Shopping Mall Nine",
+      "it": "Rotom, Shopping Mall Nine"
+    },
+    "type": "static"
   },
   {
     "id": 86,
