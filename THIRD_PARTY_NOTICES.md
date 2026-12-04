@@ -117,6 +117,12 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 - **Source:** [github.com/resetes12/pokeemerald](https://github.com/resetes12/pokeemerald).
 - **License:** none stated. The hack belongs to its authors; they do not endorse this project.
 
+### ROM hack source code (Heart & Soul)
+
+- **What:** the Heart & Soul pack (`data/games/heart-and-soul`, `data/shared/heart-and-soul-species.json`) was read from the hack's public source code at tag `Release-v2.0.6` (commit `167aa6d`) with its recommended settings: species stats, types and catch rates, moves, level-up moves, TMs, HMs and move tutors (the TM and tutor lists made by the hack's own build helpers), evolutions, places, wild encounters, gifts and static encounters, trainer teams and the level caps. Only facts were taken; no code is part of this project.
+- **Source:** [github.com/PokemonHnS-Development/pokehns-expansion](https://github.com/PokemonHnS-Development/pokehns-expansion).
+- **License:** none stated. The hack belongs to its authors; they do not endorse this project.
+
 ### Platinum Kaizo documentation (SinisterHoodedFigure and Mr. Keating)
 
 - **What:** the order and names of the places in the Platinum Kaizo pack (`data/games/platinum-kaizo/routes.json`) follow the hack authors' own nuzlocke list (the "Encounter Tracker" sheet of their public Encounter Document); their public Mastersheet and Trainer Docs were used to check the boss order and the values read from the game data (stats, moves, evolutions, teams). Only facts are taken, no text.

@@ -1,0 +1,23 @@
+{
+  "id": "heart-and-soul",
+  "sort": 39,
+  "kind": "romhack",
+  "generation": 3,
+  "dataGeneration": 9,
+  "dexLimit": 982,
+  "species": true,
+  "spriteSet": "heartgold-soulsilver",
+  "versionGroup": "modern",
+  "speciesData": "heart-and-soul",
+  "catchEngine": "expansion",
+  "trainerSet": "heartgold-soulsilver",
+  "regionalForms": true,
+  "names": {
+    "de": "Heart & Soul",
+    "en": "Heart & Soul",
+    "fr": "Heart & Soul",
+    "es": "Heart & Soul",
+    "it": "Heart & Soul"
+  },
+  "source": "game data: Heart & Soul 2.0.6 (recommended settings: modern moves, Fairy type, physical/special split; species, moves, learnsets, evolutions, places, encounters, trainers, level caps) from PokemonHnS-Development/pokehns-expansion@167aa6d"
+}

@@ -1,0 +1,250 @@
+{
+  "source": "game data: Heart & Soul 2.0.6",
+  "sourceVersion": "game-data",
+  "species": [
+    {
+      "id": 384,
+      "name": "Rayquaza",
+      "types": [
+        "dragon",
+        "flying"
+      ],
+      "stats": {
+        "KP": 105,
+        "Ang.": 150,
+        "Vert.": 90,
+        "Sp.-A.": 150,
+        "Sp.-V.": 90,
+        "Init.": 95,
+        "Summe": 680
+      },
+      "catchRate": 3,
+      "weight": 206.5
+    },
+    {
+      "id": 789,
+      "name": "Cosmog",
+      "types": [
+        "psychic"
+      ],
+      "stats": {
+        "KP": 43,
+        "Ang.": 29,
+        "Vert.": 31,
+        "Sp.-A.": 29,
+        "Sp.-V.": 31,
+        "Init.": 37,
+        "Summe": 200
+      },
+      "catchRate": 3,
+      "weight": 0.1
+    },
+    {
+      "id": 790,
+      "name": "Cosmoem",
+      "types": [
+        "psychic"
+      ],
+      "stats": {
+        "KP": 43,
+        "Ang.": 29,
+        "Vert.": 131,
+        "Sp.-A.": 29,
+        "Sp.-V.": 131,
+        "Init.": 37,
+        "Summe": 400
+      },
+      "catchRate": 3,
+      "weight": 999.9
+    },
+    {
+      "id": 791,
+      "name": "Solgaleo",
+      "types": [
+        "psychic",
+        "steel"
+      ],
+      "stats": {
+        "KP": 137,
+        "Ang.": 137,
+        "Vert.": 107,
+        "Sp.-A.": 113,
+        "Sp.-V.": 89,
+        "Init.": 97,
+        "Summe": 680
+      },
+      "catchRate": 3,
+      "weight": 230
+    },
+    {
+      "id": 792,
+      "name": "Lunala",
+      "types": [
+        "psychic",
+        "ghost"
+      ],
+      "stats": {
+        "KP": 137,
+        "Ang.": 113,
+        "Vert.": 89,
+        "Sp.-A.": 137,
+        "Sp.-V.": 107,
+        "Init.": 97,
+        "Summe": 680
+      },
+      "catchRate": 3,
+      "weight": 120
+    },
+    {
+      "id": 800,
+      "name": "Necrozma",
+      "types": [
+        "psychic"
+      ],
+      "stats": {
+        "KP": 97,
+        "Ang.": 107,
+        "Vert.": 101,
+        "Sp.-A.": 127,
+        "Sp.-V.": 89,
+        "Init.": 79,
+        "Summe": 600
+      },
+      "catchRate": 3,
+      "weight": 230
+    },
+    {
+      "id": 899,
+      "name": "Wyrdeer",
+      "types": [
+        "normal",
+        "psychic"
+      ],
+      "stats": {
+        "KP": 103,
+        "Ang.": 105,
+        "Vert.": 72,
+        "Sp.-A.": 105,
+        "Sp.-V.": 75,
+        "Init.": 65,
+        "Summe": 525
+      },
+      "catchRate": 45,
+      "weight": 95.1
+    },
+    {
+      "id": 900,
+      "name": "Kleavor",
+      "types": [
+        "bug",
+        "rock"
+      ],
+      "stats": {
+        "KP": 70,
+        "Ang.": 135,
+        "Vert.": 95,
+        "Sp.-A.": 45,
+        "Sp.-V.": 70,
+        "Init.": 85,
+        "Summe": 500
+      },
+      "catchRate": 15,
+      "weight": 89
+    },
+    {
+      "id": 901,
+      "name": "Ursaluna",
+      "types": [
+        "ground",
+        "normal"
+      ],
+      "stats": {
+        "KP": 130,
+        "Ang.": 140,
+        "Vert.": 105,
+        "Sp.-A.": 45,
+        "Sp.-V.": 80,
+        "Init.": 50,
+        "Summe": 550
+      },
+      "catchRate": 20,
+      "weight": 290
+    },
+    {
+      "id": 903,
+      "name": "Sneasler",
+      "types": [
+        "fighting",
+        "poison"
+      ],
+      "stats": {
+        "KP": 80,
+        "Ang.": 130,
+        "Vert.": 60,
+        "Sp.-A.": 40,
+        "Sp.-V.": 80,
+        "Init.": 120,
+        "Summe": 510
+      },
+      "catchRate": 20,
+      "weight": 43
+    },
+    {
+      "id": 904,
+      "name": "Overqwil",
+      "types": [
+        "dark",
+        "poison"
+      ],
+      "stats": {
+        "KP": 85,
+        "Ang.": 115,
+        "Vert.": 95,
+        "Sp.-A.": 65,
+        "Sp.-V.": 65,
+        "Init.": 85,
+        "Summe": 510
+      },
+      "catchRate": 45,
+      "weight": 60.5
+    },
+    {
+      "id": 10241,
+      "name": "Sliggoo",
+      "types": [
+        "dragon",
+        "steel"
+      ],
+      "stats": {
+        "KP": 58,
+        "Ang.": 75,
+        "Vert.": 83,
+        "Sp.-A.": 83,
+        "Sp.-V.": 113,
+        "Init.": 40,
+        "Summe": 452
+      },
+      "catchRate": 45,
+      "weight": 68.5
+    },
+    {
+      "id": 10242,
+      "name": "Goodra",
+      "types": [
+        "dragon",
+        "steel"
+      ],
+      "stats": {
+        "KP": 80,
+        "Ang.": 100,
+        "Vert.": 100,
+        "Sp.-A.": 110,
+        "Sp.-V.": 150,
+        "Init.": 60,
+        "Summe": 600
+      },
+      "catchRate": 45,
+      "weight": 334.1
+    }
+  ]
+}
