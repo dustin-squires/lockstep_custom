@@ -7,7 +7,9 @@ import { describe, it, expect } from "vitest";
 //   (scripts/localize-places.mjs, from PokéWiki) - a re-import with
 //   import-nuzlocke-app.mjs that skips localize-places would put English back;
 // - ROM hacks exist in English only, so their places, bosses and badges are
-//   English in every language, as the player reads them in the game.
+//   English in every language, as the player reads them in the game - except
+//   a translated hack (game.json textLanguage), whose own language's key
+//   carries the translation's names.
 
 type Names = Record<"de" | "en" | "fr" | "es" | "it", string>;
 const root = process.cwd();
@@ -26,7 +28,7 @@ const packs = readdirSync(path.join(root, "data", "games"), { withFileTypes: tru
     };
     return {
       id: entry.name,
-      game: read<{ kind?: string }>("game.json", {}),
+      game: read<{ kind?: string; textLanguage?: string }>("game.json", {}),
       routes: read<{ names: Names }[]>("routes.json", []),
       caps: read<{ names: Names; location: Names; badge: Names | null }[]>("levelcaps.json", []),
     };
@@ -55,7 +57,10 @@ describe("place names", () => {
         ...pack.caps.flatMap((c) => [c.names, c.location, ...(c.badge ? [c.badge] : [])]),
       ];
       for (const names of all) {
-        for (const lang of LANGS) expect(names[lang], `${pack.id}: ${names.en} (${lang})`).toBe(names.en);
+        for (const lang of LANGS) {
+          if (lang === pack.game.textLanguage) expect(names[lang], `${pack.id}: ${names.en} (${lang})`).toBeTruthy();
+          else expect(names[lang], `${pack.id}: ${names.en} (${lang})`).toBe(names.en);
+        }
       }
     }
   });

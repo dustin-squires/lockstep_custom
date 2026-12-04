@@ -32,6 +32,9 @@ export type RunSettings = {
   evolutionOverridesImpossible: boolean;
   evolutionOverridesEasier: boolean;
   evolutionOverridesTimeBased: boolean;
+  // Category "noTrade": the game's own option to evolve trade evolutions by
+  // level-up (a hack's menu switch). Only offered for packs that have it.
+  evolutionOverridesNoTrade: boolean;
   // Show static locations (gifts, fossils, legendaries) on the Encounter tab.
   statics: boolean;
   // Statics don't count towards / trigger the Species Clause (today's fixed
@@ -123,6 +126,7 @@ export const DEFAULT_RUN_SETTINGS: RunSettings = {
   evolutionOverridesImpossible: true,
   evolutionOverridesEasier: true,
   evolutionOverridesTimeBased: true,
+  evolutionOverridesNoTrade: true,
   statics: true,
   staticsExemptFromClause: true,
   blindflug: false,
@@ -261,9 +265,15 @@ export function serializePresetSettings(settings: RunSettings): string {
   return JSON.stringify(out);
 }
 
-// Which categories of the game pack's evolution overrides the run's three
-// randomizer rules switch on - the argument of getEvolutions/getEvolutionById.
-export type EvolutionRuleOptions = { gameId: string; impossible: boolean; easier: boolean; timeBased: boolean };
+// Which categories of the game pack's evolution overrides the run's evolution
+// rules switch on - the argument of getEvolutions/getEvolutionById.
+export type EvolutionRuleOptions = {
+  gameId: string;
+  impossible: boolean;
+  easier: boolean;
+  timeBased: boolean;
+  noTrade: boolean;
+};
 
 export function evolutionOptions(gameId: string, settings: RunSettings): EvolutionRuleOptions {
   return {
@@ -271,5 +281,6 @@ export function evolutionOptions(gameId: string, settings: RunSettings): Evoluti
     impossible: settings.evolutionOverridesImpossible,
     easier: settings.evolutionOverridesEasier,
     timeBased: settings.evolutionOverridesTimeBased,
+    noTrade: settings.evolutionOverridesNoTrade,
   };
 }

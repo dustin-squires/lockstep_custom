@@ -54,6 +54,7 @@ There are two ways to add a game:
 | `versionGroup` | Which move and TM data the app uses: one of the main games (`red-blue`, `crystal`, `ruby-sapphire`, `emerald`, `firered-leafgreen`, `diamond-pearl`, `platinum`, `heartgold-soulsilver`, `black-white`, `black-2-white-2`, `x-y`, `omega-ruby-alpha-sapphire`, `sun-moon`, `ultra-sun-ultra-moon`, `sword-shield`, `brilliant-diamond-and-shining-pearl`, `scarlet-violet`), or `modern` (each Pokémon's moves from the newest game that has them, for hacks on current data). |
 | `regionalForms` | Optional. `true` when Alolan, Galarian, Hisuian or Paldean forms are caught on routes: they are then listed beside the species when you enter a catch. Without it they can still be switched into on the Team tab, as long as `dataGeneration` is new enough. |
 | `missingBalls` | Optional. Balls of the generation's (or engine's) list that this game does not have, as ball ids, e.g. `["sport"]`. The catch calculator leaves them out. |
+| `textLanguage` | Optional, ROM hacks only. The language of a hack translated from English (`de`, `fr`, `es` or `it`): its places, bosses and badges carry the translation's names under that language's key, every other key keeps the English ones. |
 | `trainerSet` | Optional. The folder under `public/trainers/` for trainer pictures (default: the id). |
 | `names` | The game's name. `de` and `en` are required; `fr`, `es` and `it` are optional and fall back to English. |
 
@@ -111,7 +112,7 @@ Evolutions a hack or randomizer changes, e.g. trade evolutions turned into level
 ]
 ```
 
-- **`category`:** one of `impossible` (trade evolutions replaced), `easier` (lowered levels) or `timeBased` (day/night conditions dropped). Each has a switch in the Rules tab, shown only when the pack has changes in that category.
+- **`category`:** one of `impossible` (trade evolutions replaced), `easier` (lowered levels), `timeBased` (day/night conditions dropped) or `noTrade` (the game's own option to evolve trade evolutions without trading, such as the German Modern Emerald translation's "Ohne Tausch"). Each has a switch in the Rules tab, shown only when the pack has changes in that category.
 - **`category: "game"`:** how the game itself evolves the Pokémon, e.g. a ROM hack that turned Kadabra's trade into level 36. These always apply and have no switch. An entry for an evolution the shared table lacks adds it (a hack that gives a Pokémon a new evolution, or a new pre-evolution); `from` and `to` must belong to the same evolution family. The randomizer categories apply on top of them.
 - For Gen 1-7 games, `node scripts/generate-randomizer-evolutions.mjs <gameId> --write` writes the list the Universal Pokemon Randomizer ZX's three evolution options produce; without `--write` it compares with the existing file.
 - **`method.kind`:** `level` (`level`), `item` (`item`), `levelHeld` (`item`), `levelWith` (`name`), `levelMove` (`move`), `levelParty` (`species`), `levelLocation` (`location`), `happiness`, `trade`, `shed`, `beauty` or `other`. The field in brackets is required for that kind.

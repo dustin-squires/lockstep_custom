@@ -20,18 +20,20 @@ describe("failedRouteIdsOf", () => {
 });
 
 describe("evolutionOptions", () => {
-  it("maps the three randomizer rules onto the override categories", () => {
+  it("maps the evolution rules onto the override categories", () => {
     const settings = {
       ...DEFAULT_RUN_SETTINGS,
       evolutionOverridesImpossible: true,
       evolutionOverridesEasier: false,
       evolutionOverridesTimeBased: true,
+      evolutionOverridesNoTrade: false,
     };
     expect(evolutionOptions("firered", settings)).toEqual({
       gameId: "firered",
       impossible: true,
       easier: false,
       timeBased: true,
+      noTrade: false,
     });
   });
 });

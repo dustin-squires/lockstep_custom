@@ -28,7 +28,7 @@ const ROUTE_TYPES = ["route", "static"];
 const REGIONS = ["kanto"];
 // What a fight is to the rule "level caps only for gyms and the League".
 const CAP_KINDS: readonly string[] = ["gym", "league", "other"];
-const OVERRIDE_CATEGORIES = ["impossible", "easier", "timeBased", "game"];
+const OVERRIDE_CATEGORIES = ["impossible", "easier", "timeBased", "noTrade", "game"];
 // Evolution-override method kinds and the fields each one needs.
 const METHOD_FIELDS: Record<string, Record<string, "number" | "string">> = {
   level: { level: "number" },
@@ -70,6 +70,8 @@ const GAME_KEYS = new Set([
   "catchEngine",
   // Balls the game lacks (GameInfo.missingBalls).
   "missingBalls",
+  // The language of a translated ROM hack (GameInfo.textLanguage).
+  "textLanguage",
 ]);
 const BUILT_IN_ONLY_GAME_KEYS = new Set([
   "species",
@@ -221,6 +223,9 @@ function checkGame(c: Collector, game: unknown, ctx: PackContext) {
   }
   if (game.regionalForms !== undefined && typeof game.regionalForms !== "boolean") {
     c.error("game", "regionalForms", "must be true or false");
+  }
+  if (game.textLanguage !== undefined && !["de", "fr", "es", "it"].includes(game.textLanguage as string)) {
+    c.error("game", "textLanguage", "must be one of de, fr, es, it (a hack translated from English)");
   }
   if (game.catchEngine !== undefined && game.catchEngine !== "cfru" && game.catchEngine !== "expansion") {
     c.error("game", "catchEngine", "must be \"cfru\" or \"expansion\"");

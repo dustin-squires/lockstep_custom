@@ -50,7 +50,7 @@ export default async function TrackerPage({
       names[id] = pokemon ? pokemonName(pokemon, lang) : `#${id}`;
     }
     const evolvesFrom = new Map(
-      getEvolutions({ gameId, impossible: false, easier: false, timeBased: false }).map((e) => [e.id, e.evolvesFrom]),
+      getEvolutions({ gameId, impossible: false, easier: false, timeBased: false, noTrade: false }).map((e) => [e.id, e.evolvesFrom]),
     );
     // The forms between a catch and what it is now (Charmander -> Charizard
     // passes Charmeleon)

@@ -126,6 +126,8 @@ const GROUPS: [GroupId, BooleanSettingKey[]][] = [
       "statics",
       // HeartGold/SoulSilver only: whether Kanto is part of the run.
       "includeKanto",
+      // Only packs whose game has a no-trade option (see EVOLUTION_TOGGLES).
+      "evolutionOverridesNoTrade",
       // Infinite Fusion only - filtered out for every other pack, where
       // there is nothing to fuse.
       "wildFusionSplit",
@@ -163,12 +165,14 @@ const FUSION_ONLY_TOGGLES = new Set<BooleanSettingKey>([
   "randomizerFuseEverything",
 ]);
 
-// The randomizer's evolution rules, each shown only when the game pack has
-// changes for it (evolution-overrides.json) - elsewhere they would do nothing.
+// The evolution rules (the randomizer's three, the game's own no-trade
+// option), each shown only when the game pack has changes for it
+// (evolution-overrides.json) - elsewhere they would do nothing.
 const EVOLUTION_TOGGLES: Partial<Record<BooleanSettingKey, EvolutionOverrideCategory>> = {
   evolutionOverridesImpossible: "impossible",
   evolutionOverridesEasier: "easier",
   evolutionOverridesTimeBased: "timeBased",
+  evolutionOverridesNoTrade: "noTrade",
 };
 
 // Toggles that only mean something in a game with a second region.

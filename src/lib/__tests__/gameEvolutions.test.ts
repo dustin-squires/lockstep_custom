@@ -14,7 +14,7 @@ import { formatEvolutionMethod } from "@/lib/evolutionMethods";
 // (a ROM hack's own changes, read from its game data). They always apply, have no
 // rule switch, and may add an edge the shared table lacks.
 const root = path.join(__dirname, "..", "..", "..");
-const allOff = { impossible: false, easier: false, timeBased: false };
+const allOff = { impossible: false, easier: false, timeBased: false, noTrade: false };
 
 describe("game evolutions", () => {
   it("apply in their pack whatever the randomizer switches say", () => {
@@ -69,5 +69,25 @@ describe("game evolutions", () => {
       }
     }
     expect([...new Set(missing)]).toEqual([]);
+  });
+});
+
+// A game's own option to evolve trade evolutions without trading (the German
+// Modern Emerald translation's "Ohne Tausch"): its own rule switch, offered
+// only where a pack has it.
+describe("no-trade evolutions", () => {
+  it("apply while the switch is on and leave the trade otherwise", () => {
+    for (const gameId of ["modern-emerald-de", "modern-emerald-hard-de"]) {
+      expect(getEvolutionById(65, { gameId, ...allOff, noTrade: true })?.method).toEqual({ kind: "level", level: 37 });
+      expect(getEvolutionById(208, { gameId, ...allOff, noTrade: true })?.method).toEqual({ kind: "levelHeld", item: "metal-coat" });
+      expect(getEvolutionById(65, { gameId, ...allOff })?.method).toEqual({ kind: "trade" });
+    }
+    // the English packs have no such option
+    expect(getEvolutionById(65, { gameId: "modern-emerald", noTrade: true })?.method).toEqual({ kind: "trade" });
+  });
+
+  it("show up as a switch only in the packs that have them", () => {
+    expect(getEvolutionOverrideCategories("modern-emerald-de")).toEqual(["noTrade"]);
+    expect(getEvolutionOverrideCategories("modern-emerald")).toEqual([]);
   });
 });

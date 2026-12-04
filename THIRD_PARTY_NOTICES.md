@@ -117,6 +117,12 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 - **Source:** [github.com/resetes12/pokeemerald](https://github.com/resetes12/pokeemerald).
 - **License:** none stated. The hack belongs to its authors; they do not endorse this project.
 
+### ROM hack source code (Modern Emerald, German translation)
+
+- **What:** the German Modern Emerald packs (`data/games/modern-emerald-de`, `data/games/modern-emerald-hard-de`) are the Modern Emerald packs with the German texts of a fan translation, read from its source code at commit `18906cd`: place names (map sections), trainer names, level-cap names and badges, and its "Ohne Tausch" option (trade evolutions on level-up). Only facts were taken; no code is part of this project.
+- **Source:** [github.com/smiei/modern-emerald-german](https://github.com/smiei/modern-emerald-german), a translation of Modern Emerald by this project's maintainer.
+- **License:** none stated, as for the hack itself.
+
 ### ROM hack source code (Heart & Soul)
 
 - **What:** the Heart & Soul pack (`data/games/heart-and-soul`, `data/shared/heart-and-soul-species.json`) was read from the hack's public source code at tag `Release-v2.0.6` (commit `167aa6d`) with its recommended settings: species stats, types and catch rates, moves, level-up moves, TMs, HMs and move tutors (the TM and tutor lists made by the hack's own build helpers), evolutions, places, wild encounters, gifts and static encounters, trainer teams and the level caps. Only facts were taken; no code is part of this project.

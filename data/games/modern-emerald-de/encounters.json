@@ -1,0 +1,7640 @@
+{
+  "1": [
+    {
+      "method": "gift",
+      "pokemonId": 252,
+      "minLevel": 5,
+      "maxLevel": 5
+    },
+    {
+      "method": "gift",
+      "pokemonId": 255,
+      "minLevel": 5,
+      "maxLevel": 5
+    },
+    {
+      "method": "gift",
+      "pokemonId": 258,
+      "minLevel": 5,
+      "maxLevel": 5
+    }
+  ],
+  "3": [
+    {
+      "method": "walk",
+      "pokemonId": 265,
+      "minLevel": 2,
+      "maxLevel": 3,
+      "chance": 40,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 265,
+      "minLevel": 3,
+      "maxLevel": 3,
+      "chance": 15,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 261,
+      "minLevel": 2,
+      "maxLevel": 3,
+      "chance": 40,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 261,
+      "minLevel": 2,
+      "maxLevel": 3,
+      "chance": 60,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 10,
+      "minLevel": 3,
+      "maxLevel": 3,
+      "chance": 5,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 10,
+      "minLevel": 2,
+      "maxLevel": 2,
+      "chance": 4,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 13,
+      "minLevel": 3,
+      "maxLevel": 3,
+      "chance": 5,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 13,
+      "minLevel": 2,
+      "maxLevel": 2,
+      "chance": 4,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 263,
+      "minLevel": 2,
+      "maxLevel": 3,
+      "chance": 9,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 263,
+      "minLevel": 3,
+      "maxLevel": 3,
+      "chance": 15,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 133,
+      "minLevel": 3,
+      "maxLevel": 3,
+      "chance": 1,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 133,
+      "minLevel": 3,
+      "maxLevel": 3,
+      "chance": 2,
+      "time": "night"
+    }
+  ],
+  "5": [
+    {
+      "method": "walk",
+      "pokemonId": 261,
+      "minLevel": 2,
+      "maxLevel": 4,
+      "chance": 50,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 261,
+      "minLevel": 2,
+      "maxLevel": 4,
+      "chance": 45,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 161,
+      "minLevel": 3,
+      "maxLevel": 3,
+      "chance": 10,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 161,
+      "minLevel": 2,
+      "maxLevel": 4,
+      "chance": 12,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 278,
+      "minLevel": 2,
+      "maxLevel": 4,
+      "chance": 20,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 278,
+      "minLevel": 3,
+      "maxLevel": 3,
+      "chance": 8,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 263,
+      "minLevel": 3,
+      "maxLevel": 3,
+      "chance": 10,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 263,
+      "minLevel": 3,
+      "maxLevel": 3,
+      "chance": 15,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 10,
+      "minLevel": 3,
+      "maxLevel": 3,
+      "chance": 5,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 10,
+      "minLevel": 4,
+      "maxLevel": 4,
+      "chance": 10,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 13,
+      "minLevel": 4,
+      "maxLevel": 4,
+      "chance": 5,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 13,
+      "minLevel": 2,
+      "maxLevel": 2,
+      "chance": 10,
+      "time": "night"
+    },
+    {
+      "method": "surf",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 35,
+      "chance": 60
+    },
+    {
+      "method": "surf",
+      "pokemonId": 278,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 35
+    },
+    {
+      "method": "surf",
+      "pokemonId": 279,
+      "minLevel": 25,
+      "maxLevel": 30,
+      "chance": 5
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 70
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 30
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 98,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 60
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 72,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 320,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 319,
+      "minLevel": 30,
+      "maxLevel": 35,
+      "chance": 40
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 320,
+      "minLevel": 25,
+      "maxLevel": 35,
+      "chance": 55
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 99,
+      "minLevel": 35,
+      "maxLevel": 45,
+      "chance": 5
+    }
+  ],
+  "4": [
+    {
+      "method": "walk",
+      "pokemonId": 261,
+      "minLevel": 3,
+      "maxLevel": 3,
+      "chance": 20,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 261,
+      "minLevel": 3,
+      "maxLevel": 4,
+      "chance": 30,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 265,
+      "minLevel": 3,
+      "maxLevel": 3,
+      "chance": 20,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 265,
+      "minLevel": 4,
+      "maxLevel": 4,
+      "chance": 10,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 161,
+      "minLevel": 4,
+      "maxLevel": 4,
+      "chance": 10,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 161,
+      "minLevel": 3,
+      "maxLevel": 3,
+      "chance": 5,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 21,
+      "minLevel": 4,
+      "maxLevel": 4,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 270,
+      "minLevel": 3,
+      "maxLevel": 4,
+      "chance": 20,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 270,
+      "minLevel": 3,
+      "maxLevel": 3,
+      "chance": 10,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 263,
+      "minLevel": 3,
+      "maxLevel": 4,
+      "chance": 14,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 263,
+      "minLevel": 3,
+      "maxLevel": 3,
+      "chance": 20,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 280,
+      "minLevel": 4,
+      "maxLevel": 4,
+      "chance": 4,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 280,
+      "minLevel": 3,
+      "maxLevel": 4,
+      "chance": 9,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 439,
+      "minLevel": 4,
+      "maxLevel": 4,
+      "chance": 1,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 439,
+      "minLevel": 4,
+      "maxLevel": 4,
+      "chance": 5,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 273,
+      "minLevel": 3,
+      "maxLevel": 3,
+      "chance": 1
+    },
+    {
+      "method": "surf",
+      "pokemonId": 183,
+      "minLevel": 5,
+      "maxLevel": 30,
+      "chance": 64
+    },
+    {
+      "method": "surf",
+      "pokemonId": 283,
+      "minLevel": 10,
+      "maxLevel": 35,
+      "chance": 35
+    },
+    {
+      "method": "surf",
+      "pokemonId": 118,
+      "minLevel": 20,
+      "maxLevel": 30,
+      "chance": 1
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 70
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 118,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 30
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 60,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 60
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 118,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 341,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 341,
+      "minLevel": 25,
+      "maxLevel": 45,
+      "chance": 85
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 61,
+      "minLevel": 20,
+      "maxLevel": 25,
+      "chance": 15
+    }
+  ],
+  "7": [
+    {
+      "method": "walk",
+      "pokemonId": 261,
+      "minLevel": 4,
+      "maxLevel": 4,
+      "chance": 20
+    },
+    {
+      "method": "walk",
+      "pokemonId": 265,
+      "minLevel": 4,
+      "maxLevel": 4,
+      "chance": 20
+    },
+    {
+      "method": "walk",
+      "pokemonId": 16,
+      "minLevel": 5,
+      "maxLevel": 5,
+      "chance": 20,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 16,
+      "minLevel": 4,
+      "maxLevel": 5,
+      "chance": 25,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 183,
+      "minLevel": 4,
+      "maxLevel": 5,
+      "chance": 20
+    },
+    {
+      "method": "walk",
+      "pokemonId": 276,
+      "minLevel": 4,
+      "maxLevel": 5,
+      "chance": 10,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 276,
+      "minLevel": 5,
+      "maxLevel": 5,
+      "chance": 5,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 278,
+      "minLevel": 4,
+      "maxLevel": 4,
+      "chance": 8,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 278,
+      "minLevel": 4,
+      "maxLevel": 5,
+      "chance": 9,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 175,
+      "minLevel": 3,
+      "maxLevel": 5,
+      "chance": 2,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 175,
+      "minLevel": 3,
+      "maxLevel": 3,
+      "chance": 1,
+      "time": "night"
+    },
+    {
+      "method": "surf",
+      "pokemonId": 278,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 95
+    },
+    {
+      "method": "surf",
+      "pokemonId": 279,
+      "minLevel": 25,
+      "maxLevel": 30,
+      "chance": 5
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 70
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 60,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 30
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 129,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 60
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 60,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 98,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 129,
+      "minLevel": 20,
+      "maxLevel": 45,
+      "chance": 100
+    }
+  ],
+  "8": [
+    {
+      "method": "walk",
+      "pokemonId": 261,
+      "minLevel": 5,
+      "maxLevel": 5,
+      "chance": 20
+    },
+    {
+      "method": "walk",
+      "pokemonId": 265,
+      "minLevel": 5,
+      "maxLevel": 5,
+      "chance": 20
+    },
+    {
+      "method": "walk",
+      "pokemonId": 285,
+      "minLevel": 5,
+      "maxLevel": 6,
+      "chance": 15
+    },
+    {
+      "method": "walk",
+      "pokemonId": 46,
+      "minLevel": 5,
+      "maxLevel": 6,
+      "chance": 14
+    },
+    {
+      "method": "walk",
+      "pokemonId": 266,
+      "minLevel": 5,
+      "maxLevel": 5,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 268,
+      "minLevel": 5,
+      "maxLevel": 5,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 48,
+      "minLevel": 6,
+      "maxLevel": 6,
+      "chance": 5
+    },
+    {
+      "method": "walk",
+      "pokemonId": 287,
+      "minLevel": 5,
+      "maxLevel": 6,
+      "chance": 5
+    },
+    {
+      "method": "walk",
+      "pokemonId": 276,
+      "minLevel": 6,
+      "maxLevel": 6,
+      "chance": 1
+    }
+  ],
+  "24": [
+    {
+      "method": "walk",
+      "pokemonId": 261,
+      "minLevel": 6,
+      "maxLevel": 6,
+      "chance": 20
+    },
+    {
+      "method": "walk",
+      "pokemonId": 293,
+      "minLevel": 6,
+      "maxLevel": 6,
+      "chance": 20,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 293,
+      "minLevel": 7,
+      "maxLevel": 7,
+      "chance": 5,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 290,
+      "minLevel": 6,
+      "maxLevel": 7,
+      "chance": 20,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 290,
+      "minLevel": 6,
+      "maxLevel": 6,
+      "chance": 20,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 63,
+      "minLevel": 7,
+      "maxLevel": 7,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 16,
+      "minLevel": 6,
+      "maxLevel": 6,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 276,
+      "minLevel": 7,
+      "maxLevel": 7,
+      "chance": 5,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 276,
+      "minLevel": 7,
+      "maxLevel": 8,
+      "chance": 8,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 23,
+      "minLevel": 8,
+      "maxLevel": 8,
+      "chance": 5,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 23,
+      "minLevel": 7,
+      "maxLevel": 8,
+      "chance": 6,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 29,
+      "minLevel": 7,
+      "maxLevel": 7,
+      "chance": 4,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 29,
+      "minLevel": 6,
+      "maxLevel": 6,
+      "chance": 10,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 32,
+      "minLevel": 8,
+      "maxLevel": 8,
+      "chance": 4,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 32,
+      "minLevel": 7,
+      "maxLevel": 7,
+      "chance": 10,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 300,
+      "minLevel": 7,
+      "maxLevel": 8,
+      "chance": 2,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 300,
+      "minLevel": 8,
+      "maxLevel": 8,
+      "chance": 1,
+      "time": "night"
+    }
+  ],
+  "47": [
+    {
+      "method": "walk",
+      "pokemonId": 293,
+      "minLevel": 5,
+      "maxLevel": 8,
+      "chance": 99
+    },
+    {
+      "method": "walk",
+      "pokemonId": 246,
+      "minLevel": 8,
+      "maxLevel": 8,
+      "chance": 1
+    },
+    {
+      "method": "rock-smash",
+      "pokemonId": 74,
+      "minLevel": 10,
+      "maxLevel": 12,
+      "chance": 90
+    },
+    {
+      "method": "rock-smash",
+      "pokemonId": 299,
+      "minLevel": 12,
+      "maxLevel": 12,
+      "chance": 5
+    },
+    {
+      "method": "rock-smash",
+      "pokemonId": 95,
+      "minLevel": 15,
+      "maxLevel": 15,
+      "chance": 5
+    }
+  ],
+  "48": [
+    {
+      "method": "surf",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 35,
+      "chance": 60
+    },
+    {
+      "method": "surf",
+      "pokemonId": 278,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 35
+    },
+    {
+      "method": "surf",
+      "pokemonId": 279,
+      "minLevel": 25,
+      "maxLevel": 30,
+      "chance": 5
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 70
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 30
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 98,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 60
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 72,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 320,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 320,
+      "minLevel": 20,
+      "maxLevel": 35,
+      "chance": 95
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 99,
+      "minLevel": 35,
+      "maxLevel": 45,
+      "chance": 5
+    }
+  ],
+  "6": [
+    {
+      "method": "surf",
+      "pokemonId": 183,
+      "minLevel": 5,
+      "maxLevel": 35,
+      "chance": 100
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 70
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 60,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 30
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 129,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 60
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 118,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 98,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 341,
+      "minLevel": 20,
+      "maxLevel": 45,
+      "chance": 100
+    }
+  ],
+  "11": [
+    {
+      "method": "surf",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 35,
+      "chance": 60
+    },
+    {
+      "method": "surf",
+      "pokemonId": 278,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 35
+    },
+    {
+      "method": "surf",
+      "pokemonId": 279,
+      "minLevel": 25,
+      "maxLevel": 30,
+      "chance": 5
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 70
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 30
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 98,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 60
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 72,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 320,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 320,
+      "minLevel": 20,
+      "maxLevel": 35,
+      "chance": 95
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 99,
+      "minLevel": 35,
+      "maxLevel": 45,
+      "chance": 5
+    }
+  ],
+  "12": [
+    {
+      "method": "static",
+      "pokemonId": 378,
+      "minLevel": 40,
+      "maxLevel": 40
+    }
+  ],
+  "13": [
+    {
+      "method": "surf",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 35,
+      "chance": 60
+    },
+    {
+      "method": "surf",
+      "pokemonId": 278,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 35
+    },
+    {
+      "method": "surf",
+      "pokemonId": 279,
+      "minLevel": 25,
+      "maxLevel": 30,
+      "chance": 5
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 70
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 30
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 98,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 60
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 72,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 320,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 320,
+      "minLevel": 20,
+      "maxLevel": 35,
+      "chance": 95
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 99,
+      "minLevel": 35,
+      "maxLevel": 45,
+      "chance": 5
+    }
+  ],
+  "49": [
+    {
+      "method": "walk",
+      "pokemonId": 41,
+      "minLevel": 7,
+      "maxLevel": 11,
+      "chance": 30
+    },
+    {
+      "method": "walk",
+      "pokemonId": 296,
+      "minLevel": 7,
+      "maxLevel": 10,
+      "chance": 45
+    },
+    {
+      "method": "walk",
+      "pokemonId": 63,
+      "minLevel": 8,
+      "maxLevel": 10,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 236,
+      "minLevel": 6,
+      "maxLevel": 11,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 74,
+      "minLevel": 6,
+      "maxLevel": 9,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 304,
+      "minLevel": 7,
+      "maxLevel": 11,
+      "chance": 40
+    },
+    {
+      "method": "walk",
+      "pokemonId": 302,
+      "minLevel": 9,
+      "maxLevel": 12,
+      "chance": 20
+    },
+    {
+      "method": "walk",
+      "pokemonId": 96,
+      "minLevel": 12,
+      "maxLevel": 12,
+      "chance": 10
+    },
+    {
+      "method": "rock-smash",
+      "pokemonId": 74,
+      "minLevel": 5,
+      "maxLevel": 20,
+      "chance": 70
+    },
+    {
+      "method": "rock-smash",
+      "pokemonId": 299,
+      "minLevel": 10,
+      "maxLevel": 20,
+      "chance": 30
+    },
+    {
+      "method": "walk",
+      "pokemonId": 246,
+      "minLevel": 8,
+      "maxLevel": 8,
+      "chance": 1
+    }
+  ],
+  "14": [
+    {
+      "method": "surf",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 35,
+      "chance": 60
+    },
+    {
+      "method": "surf",
+      "pokemonId": 278,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 35
+    },
+    {
+      "method": "surf",
+      "pokemonId": 279,
+      "minLevel": 25,
+      "maxLevel": 30,
+      "chance": 5
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 70
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 30
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 98,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 60
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 72,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 320,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 320,
+      "minLevel": 20,
+      "maxLevel": 35,
+      "chance": 95
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 99,
+      "minLevel": 35,
+      "maxLevel": 45,
+      "chance": 5
+    }
+  ],
+  "16": [
+    {
+      "method": "surf",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 35,
+      "chance": 60
+    },
+    {
+      "method": "surf",
+      "pokemonId": 278,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 35
+    },
+    {
+      "method": "surf",
+      "pokemonId": 279,
+      "minLevel": 25,
+      "maxLevel": 30,
+      "chance": 5
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 70
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 30
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 98,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 60
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 72,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 320,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 320,
+      "minLevel": 20,
+      "maxLevel": 35,
+      "chance": 95
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 99,
+      "minLevel": 35,
+      "maxLevel": 45,
+      "chance": 5
+    }
+  ],
+  "50": [
+    {
+      "method": "surf",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 35,
+      "chance": 60
+    },
+    {
+      "method": "surf",
+      "pokemonId": 278,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 35
+    },
+    {
+      "method": "surf",
+      "pokemonId": 279,
+      "minLevel": 25,
+      "maxLevel": 30,
+      "chance": 5
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 70
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 30
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 98,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 60
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 72,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 320,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 320,
+      "minLevel": 20,
+      "maxLevel": 35,
+      "chance": 95
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 99,
+      "minLevel": 35,
+      "maxLevel": 45,
+      "chance": 5
+    }
+  ],
+  "17": [
+    {
+      "method": "walk",
+      "pokemonId": 69,
+      "minLevel": 12,
+      "maxLevel": 12,
+      "chance": 20,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 69,
+      "minLevel": 12,
+      "maxLevel": 12,
+      "chance": 4,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 309,
+      "minLevel": 12,
+      "maxLevel": 12,
+      "chance": 20
+    },
+    {
+      "method": "walk",
+      "pokemonId": 316,
+      "minLevel": 12,
+      "maxLevel": 13,
+      "chance": 15,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 316,
+      "minLevel": 12,
+      "maxLevel": 13,
+      "chance": 20,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 102,
+      "minLevel": 13,
+      "maxLevel": 13,
+      "chance": 10,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 102,
+      "minLevel": 13,
+      "maxLevel": 13,
+      "chance": 5,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 311,
+      "minLevel": 13,
+      "maxLevel": 13,
+      "chance": 15,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 311,
+      "minLevel": 12,
+      "maxLevel": 13,
+      "chance": 2,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 43,
+      "minLevel": 13,
+      "maxLevel": 13,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 261,
+      "minLevel": 12,
+      "maxLevel": 12,
+      "chance": 4,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 261,
+      "minLevel": 12,
+      "maxLevel": 12,
+      "chance": 20,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 278,
+      "minLevel": 12,
+      "maxLevel": 12,
+      "chance": 4
+    },
+    {
+      "method": "walk",
+      "pokemonId": 312,
+      "minLevel": 12,
+      "maxLevel": 13,
+      "chance": 2,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 312,
+      "minLevel": 13,
+      "maxLevel": 13,
+      "chance": 15,
+      "time": "night"
+    },
+    {
+      "method": "surf",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 35,
+      "chance": 60
+    },
+    {
+      "method": "surf",
+      "pokemonId": 278,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 35
+    },
+    {
+      "method": "surf",
+      "pokemonId": 279,
+      "minLevel": 25,
+      "maxLevel": 30,
+      "chance": 5
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 70
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 30
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 98,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 60
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 72,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 320,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 320,
+      "minLevel": 20,
+      "maxLevel": 35,
+      "chance": 95
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 99,
+      "minLevel": 35,
+      "maxLevel": 45,
+      "chance": 5
+    }
+  ],
+  "91": [
+    {
+      "method": "walk",
+      "pokemonId": 27,
+      "minLevel": 20,
+      "maxLevel": 25,
+      "chance": 34
+    },
+    {
+      "method": "walk",
+      "pokemonId": 104,
+      "minLevel": 20,
+      "maxLevel": 23,
+      "chance": 20
+    },
+    {
+      "method": "walk",
+      "pokemonId": 278,
+      "minLevel": 20,
+      "maxLevel": 25,
+      "chance": 15
+    },
+    {
+      "method": "walk",
+      "pokemonId": 328,
+      "minLevel": 20,
+      "maxLevel": 24,
+      "chance": 20
+    },
+    {
+      "method": "walk",
+      "pokemonId": 98,
+      "minLevel": 20,
+      "maxLevel": 25,
+      "chance": 5
+    },
+    {
+      "method": "walk",
+      "pokemonId": 120,
+      "minLevel": 20,
+      "maxLevel": 23,
+      "chance": 6
+    },
+    {
+      "method": "surf",
+      "pokemonId": 278,
+      "minLevel": 22,
+      "maxLevel": 29,
+      "chance": 60
+    },
+    {
+      "method": "surf",
+      "pokemonId": 72,
+      "minLevel": 22,
+      "maxLevel": 28,
+      "chance": 30
+    },
+    {
+      "method": "surf",
+      "pokemonId": 279,
+      "minLevel": 22,
+      "maxLevel": 30,
+      "chance": 10
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 6,
+      "chance": 100
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 118,
+      "minLevel": 5,
+      "maxLevel": 15,
+      "chance": 80
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 15,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 72,
+      "minLevel": 15,
+      "maxLevel": 25,
+      "chance": 40
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 118,
+      "minLevel": 15,
+      "maxLevel": 25,
+      "chance": 40
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 320,
+      "minLevel": 15,
+      "maxLevel": 25,
+      "chance": 15
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 99,
+      "minLevel": 15,
+      "maxLevel": 35,
+      "chance": 5
+    }
+  ],
+  "92": [
+    {
+      "method": "static",
+      "pokemonId": 894,
+      "minLevel": 40,
+      "maxLevel": 40
+    }
+  ],
+  "59": [
+    {
+      "method": "walk",
+      "pokemonId": 100,
+      "minLevel": 22,
+      "maxLevel": 25,
+      "chance": 44
+    },
+    {
+      "method": "walk",
+      "pokemonId": 81,
+      "minLevel": 23,
+      "maxLevel": 26,
+      "chance": 45
+    },
+    {
+      "method": "walk",
+      "pokemonId": 239,
+      "minLevel": 26,
+      "maxLevel": 26,
+      "chance": 5
+    },
+    {
+      "method": "walk",
+      "pokemonId": 101,
+      "minLevel": 22,
+      "maxLevel": 22,
+      "chance": 4
+    },
+    {
+      "method": "walk",
+      "pokemonId": 125,
+      "minLevel": 26,
+      "maxLevel": 26,
+      "chance": 1
+    },
+    {
+      "method": "walk",
+      "pokemonId": 82,
+      "minLevel": 26,
+      "maxLevel": 26,
+      "chance": 1
+    },
+    {
+      "method": "walk",
+      "pokemonId": 43,
+      "minLevel": 25,
+      "maxLevel": 27,
+      "chance": 40
+    },
+    {
+      "method": "walk",
+      "pokemonId": 203,
+      "minLevel": 25,
+      "maxLevel": 27,
+      "chance": 20
+    },
+    {
+      "method": "walk",
+      "pokemonId": 177,
+      "minLevel": 25,
+      "maxLevel": 25,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 84,
+      "minLevel": 27,
+      "maxLevel": 27,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 44,
+      "minLevel": 25,
+      "maxLevel": 25,
+      "chance": 5
+    },
+    {
+      "method": "walk",
+      "pokemonId": 202,
+      "minLevel": 27,
+      "maxLevel": 29,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 25,
+      "minLevel": 25,
+      "maxLevel": 27,
+      "chance": 5
+    },
+    {
+      "method": "surf",
+      "pokemonId": 54,
+      "minLevel": 20,
+      "maxLevel": 35,
+      "chance": 100
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 70
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 118,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 30
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 129,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 60
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 118,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 40
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 118,
+      "minLevel": 25,
+      "maxLevel": 35,
+      "chance": 80
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 119,
+      "minLevel": 25,
+      "maxLevel": 40,
+      "chance": 20
+    }
+  ],
+  "60": [
+    {
+      "method": "static",
+      "pokemonId": 100,
+      "minLevel": 25,
+      "maxLevel": 25
+    }
+  ],
+  "25": [
+    {
+      "method": "walk",
+      "pokemonId": 261,
+      "minLevel": 13,
+      "maxLevel": 14,
+      "chance": 30,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 261,
+      "minLevel": 13,
+      "maxLevel": 14,
+      "chance": 40,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 43,
+      "minLevel": 13,
+      "maxLevel": 14,
+      "chance": 35,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 43,
+      "minLevel": 13,
+      "maxLevel": 14,
+      "chance": 30,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 183,
+      "minLevel": 13,
+      "maxLevel": 13,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 406,
+      "minLevel": 13,
+      "maxLevel": 13,
+      "chance": 10,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 406,
+      "minLevel": 13,
+      "maxLevel": 13,
+      "chance": 5,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 83,
+      "minLevel": 13,
+      "maxLevel": 13,
+      "chance": 5
+    },
+    {
+      "method": "walk",
+      "pokemonId": 314,
+      "minLevel": 14,
+      "maxLevel": 14,
+      "chance": 8,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 314,
+      "minLevel": 14,
+      "maxLevel": 14,
+      "chance": 4,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 313,
+      "minLevel": 13,
+      "maxLevel": 13,
+      "chance": 1,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 313,
+      "minLevel": 13,
+      "maxLevel": 14,
+      "chance": 5,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 273,
+      "minLevel": 13,
+      "maxLevel": 13,
+      "chance": 1
+    },
+    {
+      "method": "surf",
+      "pokemonId": 183,
+      "minLevel": 5,
+      "maxLevel": 30,
+      "chance": 64
+    },
+    {
+      "method": "surf",
+      "pokemonId": 283,
+      "minLevel": 10,
+      "maxLevel": 35,
+      "chance": 35
+    },
+    {
+      "method": "surf",
+      "pokemonId": 118,
+      "minLevel": 20,
+      "maxLevel": 30,
+      "chance": 1
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 70
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 118,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 30
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 60,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 60
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 118,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 341,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 341,
+      "minLevel": 25,
+      "maxLevel": 45,
+      "chance": 85
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 61,
+      "minLevel": 20,
+      "maxLevel": 25,
+      "chance": 15
+    }
+  ],
+  "20": [
+    {
+      "method": "walk",
+      "pokemonId": 322,
+      "minLevel": 14,
+      "maxLevel": 16,
+      "chance": 68
+    },
+    {
+      "method": "walk",
+      "pokemonId": 183,
+      "minLevel": 14,
+      "maxLevel": 16,
+      "chance": 25,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 183,
+      "minLevel": 15,
+      "maxLevel": 16,
+      "chance": 15,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 240,
+      "minLevel": 16,
+      "maxLevel": 16,
+      "chance": 7,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 240,
+      "minLevel": 14,
+      "maxLevel": 16,
+      "chance": 17,
+      "time": "night"
+    }
+  ],
+  "21": [
+    {
+      "method": "walk",
+      "pokemonId": 327,
+      "minLevel": 14,
+      "maxLevel": 16,
+      "chance": 60,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 327,
+      "minLevel": 14,
+      "maxLevel": 16,
+      "chance": 56,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 218,
+      "minLevel": 14,
+      "maxLevel": 16,
+      "chance": 25
+    },
+    {
+      "method": "walk",
+      "pokemonId": 77,
+      "minLevel": 14,
+      "maxLevel": 14,
+      "chance": 10,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 77,
+      "minLevel": 14,
+      "maxLevel": 16,
+      "chance": 14,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 227,
+      "minLevel": 16,
+      "maxLevel": 16,
+      "chance": 5
+    }
+  ],
+  "22": [
+    {
+      "method": "walk",
+      "pokemonId": 333,
+      "minLevel": 15,
+      "maxLevel": 17,
+      "chance": 40,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 333,
+      "minLevel": 18,
+      "maxLevel": 18,
+      "chance": 5,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 270,
+      "minLevel": 16,
+      "maxLevel": 16,
+      "chance": 20,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 270,
+      "minLevel": 15,
+      "maxLevel": 16,
+      "chance": 30,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 198,
+      "minLevel": 15,
+      "maxLevel": 15,
+      "chance": 10,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 198,
+      "minLevel": 15,
+      "maxLevel": 17,
+      "chance": 40,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 271,
+      "minLevel": 16,
+      "maxLevel": 18,
+      "chance": 20,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 271,
+      "minLevel": 16,
+      "maxLevel": 16,
+      "chance": 15,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 335,
+      "minLevel": 17,
+      "maxLevel": 17,
+      "chance": 4
+    },
+    {
+      "method": "walk",
+      "pokemonId": 336,
+      "minLevel": 15,
+      "maxLevel": 15,
+      "chance": 4
+    },
+    {
+      "method": "walk",
+      "pokemonId": 108,
+      "minLevel": 17,
+      "maxLevel": 17,
+      "chance": 1
+    },
+    {
+      "method": "walk",
+      "pokemonId": 274,
+      "minLevel": 15,
+      "maxLevel": 15,
+      "chance": 1
+    },
+    {
+      "method": "surf",
+      "pokemonId": 183,
+      "minLevel": 5,
+      "maxLevel": 30,
+      "chance": 64
+    },
+    {
+      "method": "surf",
+      "pokemonId": 283,
+      "minLevel": 10,
+      "maxLevel": 35,
+      "chance": 35
+    },
+    {
+      "method": "surf",
+      "pokemonId": 118,
+      "minLevel": 20,
+      "maxLevel": 30,
+      "chance": 1
+    },
+    {
+      "method": "rock-smash",
+      "pokemonId": 74,
+      "minLevel": 5,
+      "maxLevel": 20,
+      "chance": 100
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 70
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 118,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 30
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 129,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 60
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 118,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 339,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 339,
+      "minLevel": 20,
+      "maxLevel": 45,
+      "chance": 100
+    }
+  ],
+  "52": [
+    {
+      "method": "walk",
+      "pokemonId": 42,
+      "minLevel": 33,
+      "maxLevel": 40,
+      "chance": 54
+    },
+    {
+      "method": "walk",
+      "pokemonId": 371,
+      "minLevel": 25,
+      "maxLevel": 35,
+      "chance": 25
+    },
+    {
+      "method": "walk",
+      "pokemonId": 338,
+      "minLevel": 16,
+      "maxLevel": 39,
+      "chance": 25
+    },
+    {
+      "method": "walk",
+      "pokemonId": 337,
+      "minLevel": 14,
+      "maxLevel": 39,
+      "chance": 20
+    },
+    {
+      "method": "walk",
+      "pokemonId": 35,
+      "minLevel": 20,
+      "maxLevel": 40,
+      "chance": 6
+    },
+    {
+      "method": "surf",
+      "pokemonId": 42,
+      "minLevel": 30,
+      "maxLevel": 35,
+      "chance": 90
+    },
+    {
+      "method": "surf",
+      "pokemonId": 338,
+      "minLevel": 5,
+      "maxLevel": 35,
+      "chance": 10
+    },
+    {
+      "method": "surf",
+      "pokemonId": 147,
+      "minLevel": 5,
+      "maxLevel": 25,
+      "chance": 5
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 70
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 118,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 30
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 129,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 60
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 118,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 339,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 339,
+      "minLevel": 20,
+      "maxLevel": 45,
+      "chance": 100
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 340,
+      "minLevel": 30,
+      "maxLevel": 45,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 211,
+      "minLevel": 35,
+      "maxLevel": 45,
+      "chance": 5
+    },
+    {
+      "method": "walk",
+      "pokemonId": 41,
+      "minLevel": 14,
+      "maxLevel": 20,
+      "chance": 59
+    },
+    {
+      "method": "walk",
+      "pokemonId": 30,
+      "minLevel": 18,
+      "maxLevel": 38,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 33,
+      "minLevel": 15,
+      "maxLevel": 38,
+      "chance": 10
+    },
+    {
+      "method": "surf",
+      "pokemonId": 41,
+      "minLevel": 5,
+      "maxLevel": 35,
+      "chance": 90
+    }
+  ],
+  "23": [
+    {
+      "method": "walk",
+      "pokemonId": 333,
+      "minLevel": 23,
+      "maxLevel": 23,
+      "chance": 20
+    },
+    {
+      "method": "walk",
+      "pokemonId": 56,
+      "minLevel": 23,
+      "maxLevel": 24,
+      "chance": 30
+    },
+    {
+      "method": "walk",
+      "pokemonId": 21,
+      "minLevel": 25,
+      "maxLevel": 25,
+      "chance": 10,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 21,
+      "minLevel": 24,
+      "maxLevel": 24,
+      "chance": 4,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 276,
+      "minLevel": 25,
+      "maxLevel": 25,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 277,
+      "minLevel": 25,
+      "maxLevel": 25,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 39,
+      "minLevel": 24,
+      "maxLevel": 25,
+      "chance": 10,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 39,
+      "minLevel": 24,
+      "maxLevel": 25,
+      "chance": 20,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 278,
+      "minLevel": 24,
+      "maxLevel": 24,
+      "chance": 8,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 278,
+      "minLevel": 24,
+      "maxLevel": 24,
+      "chance": 4,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 22,
+      "minLevel": 25,
+      "maxLevel": 26,
+      "chance": 2
+    },
+    {
+      "method": "surf",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 35,
+      "chance": 60
+    },
+    {
+      "method": "surf",
+      "pokemonId": 278,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 35
+    },
+    {
+      "method": "surf",
+      "pokemonId": 279,
+      "minLevel": 25,
+      "maxLevel": 30,
+      "chance": 5
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 70
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 30
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 98,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 60
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 72,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 320,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 320,
+      "minLevel": 20,
+      "maxLevel": 35,
+      "chance": 95
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 99,
+      "minLevel": 35,
+      "maxLevel": 45,
+      "chance": 5
+    }
+  ],
+  "53": [
+    {
+      "method": "walk",
+      "pokemonId": 322,
+      "minLevel": 21,
+      "maxLevel": 21,
+      "chance": 40
+    },
+    {
+      "method": "walk",
+      "pokemonId": 66,
+      "minLevel": 21,
+      "maxLevel": 22,
+      "chance": 15
+    },
+    {
+      "method": "walk",
+      "pokemonId": 58,
+      "minLevel": 20,
+      "maxLevel": 20,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 325,
+      "minLevel": 20,
+      "maxLevel": 22,
+      "chance": 20
+    },
+    {
+      "method": "walk",
+      "pokemonId": 236,
+      "minLevel": 20,
+      "maxLevel": 20,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 77,
+      "minLevel": 22,
+      "maxLevel": 22,
+      "chance": 5
+    }
+  ],
+  "55": [
+    {
+      "method": "egg",
+      "pokemonId": 360,
+      "minLevel": 5,
+      "maxLevel": 5
+    }
+  ],
+  "56": [
+    {
+      "method": "walk",
+      "pokemonId": 322,
+      "minLevel": 15,
+      "maxLevel": 16,
+      "chance": 30
+    },
+    {
+      "method": "walk",
+      "pokemonId": 109,
+      "minLevel": 15,
+      "maxLevel": 16,
+      "chance": 25
+    },
+    {
+      "method": "walk",
+      "pokemonId": 66,
+      "minLevel": 15,
+      "maxLevel": 15,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 324,
+      "minLevel": 14,
+      "maxLevel": 16,
+      "chance": 18
+    },
+    {
+      "method": "walk",
+      "pokemonId": 218,
+      "minLevel": 15,
+      "maxLevel": 15,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 58,
+      "minLevel": 16,
+      "maxLevel": 16,
+      "chance": 5
+    },
+    {
+      "method": "walk",
+      "pokemonId": 88,
+      "minLevel": 14,
+      "maxLevel": 14,
+      "chance": 2
+    }
+  ],
+  "18": [
+    {
+      "method": "walk",
+      "pokemonId": 27,
+      "minLevel": 20,
+      "maxLevel": 21,
+      "chance": 30
+    },
+    {
+      "method": "walk",
+      "pokemonId": 328,
+      "minLevel": 20,
+      "maxLevel": 21,
+      "chance": 30,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 328,
+      "minLevel": 19,
+      "maxLevel": 21,
+      "chance": 35,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 343,
+      "minLevel": 19,
+      "maxLevel": 21,
+      "chance": 24,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 343,
+      "minLevel": 19,
+      "maxLevel": 21,
+      "chance": 20,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 104,
+      "minLevel": 19,
+      "maxLevel": 19,
+      "chance": 10,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 104,
+      "minLevel": 20,
+      "maxLevel": 22,
+      "chance": 5,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 331,
+      "minLevel": 20,
+      "maxLevel": 22,
+      "chance": 6,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 331,
+      "minLevel": 19,
+      "maxLevel": 22,
+      "chance": 10,
+      "time": "night"
+    },
+    {
+      "method": "surf",
+      "pokemonId": 183,
+      "minLevel": 5,
+      "maxLevel": 30,
+      "chance": 64
+    },
+    {
+      "method": "surf",
+      "pokemonId": 283,
+      "minLevel": 10,
+      "maxLevel": 35,
+      "chance": 35
+    },
+    {
+      "method": "surf",
+      "pokemonId": 118,
+      "minLevel": 20,
+      "maxLevel": 30,
+      "chance": 1
+    },
+    {
+      "method": "rock-smash",
+      "pokemonId": 74,
+      "minLevel": 5,
+      "maxLevel": 20,
+      "chance": 100
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 70
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 118,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 30
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 60,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 60
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 118,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 339,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 339,
+      "minLevel": 25,
+      "maxLevel": 45,
+      "chance": 85
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 61,
+      "minLevel": 20,
+      "maxLevel": 25,
+      "chance": 15
+    }
+  ],
+  "19": [
+    {
+      "method": "static",
+      "pokemonId": 377,
+      "minLevel": 40,
+      "maxLevel": 40
+    }
+  ],
+  "57": [
+    {
+      "method": "walk",
+      "pokemonId": 27,
+      "minLevel": 20,
+      "maxLevel": 24,
+      "chance": 35
+    },
+    {
+      "method": "walk",
+      "pokemonId": 328,
+      "minLevel": 20,
+      "maxLevel": 24,
+      "chance": 35
+    },
+    {
+      "method": "walk",
+      "pokemonId": 50,
+      "minLevel": 20,
+      "maxLevel": 22,
+      "chance": 15
+    },
+    {
+      "method": "walk",
+      "pokemonId": 104,
+      "minLevel": 20,
+      "maxLevel": 22,
+      "chance": 15
+    }
+  ],
+  "58": [
+    {
+      "method": "gift",
+      "pokemonId": 345,
+      "minLevel": 20,
+      "maxLevel": 20
+    },
+    {
+      "method": "gift",
+      "pokemonId": 347,
+      "minLevel": 20,
+      "maxLevel": 20
+    }
+  ],
+  "10": [
+    {
+      "method": "gift",
+      "pokemonId": 345,
+      "minLevel": 20,
+      "maxLevel": 20
+    },
+    {
+      "method": "gift",
+      "pokemonId": 347,
+      "minLevel": 20,
+      "maxLevel": 20
+    }
+  ],
+  "26": [
+    {
+      "method": "walk",
+      "pokemonId": 263,
+      "minLevel": 24,
+      "maxLevel": 24,
+      "chance": 20,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 263,
+      "minLevel": 26,
+      "maxLevel": 26,
+      "chance": 10,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 309,
+      "minLevel": 24,
+      "maxLevel": 26,
+      "chance": 30
+    },
+    {
+      "method": "walk",
+      "pokemonId": 19,
+      "minLevel": 26,
+      "maxLevel": 26,
+      "chance": 10,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 19,
+      "minLevel": 24,
+      "maxLevel": 24,
+      "chance": 20,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 264,
+      "minLevel": 26,
+      "maxLevel": 26,
+      "chance": 10,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 264,
+      "minLevel": 25,
+      "maxLevel": 25,
+      "chance": 5,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 310,
+      "minLevel": 26,
+      "maxLevel": 26,
+      "chance": 10,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 310,
+      "minLevel": 26,
+      "maxLevel": 27,
+      "chance": 11,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 20,
+      "minLevel": 25,
+      "maxLevel": 25,
+      "chance": 5,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 20,
+      "minLevel": 26,
+      "maxLevel": 26,
+      "chance": 10,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 278,
+      "minLevel": 25,
+      "maxLevel": 27,
+      "chance": 14,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 278,
+      "minLevel": 25,
+      "maxLevel": 26,
+      "chance": 13,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 352,
+      "minLevel": 25,
+      "maxLevel": 25,
+      "chance": 1
+    },
+    {
+      "method": "surf",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 35,
+      "chance": 60
+    },
+    {
+      "method": "surf",
+      "pokemonId": 278,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 35
+    },
+    {
+      "method": "surf",
+      "pokemonId": 279,
+      "minLevel": 25,
+      "maxLevel": 30,
+      "chance": 5
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 70
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 30
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 129,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 60
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 72,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 318,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 319,
+      "minLevel": 30,
+      "maxLevel": 35,
+      "chance": 40
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 318,
+      "minLevel": 20,
+      "maxLevel": 45,
+      "chance": 60
+    }
+  ],
+  "27": [
+    {
+      "method": "walk",
+      "pokemonId": 263,
+      "minLevel": 25,
+      "maxLevel": 25,
+      "chance": 20,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 263,
+      "minLevel": 27,
+      "maxLevel": 27,
+      "chance": 10,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 264,
+      "minLevel": 25,
+      "maxLevel": 25,
+      "chance": 20,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 264,
+      "minLevel": 27,
+      "maxLevel": 27,
+      "chance": 10,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 19,
+      "minLevel": 27,
+      "maxLevel": 27,
+      "chance": 10,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 19,
+      "minLevel": 25,
+      "maxLevel": 25,
+      "chance": 20,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 43,
+      "minLevel": 24,
+      "maxLevel": 27,
+      "chance": 30
+    },
+    {
+      "method": "walk",
+      "pokemonId": 20,
+      "minLevel": 27,
+      "maxLevel": 27,
+      "chance": 10,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 20,
+      "minLevel": 25,
+      "maxLevel": 25,
+      "chance": 20,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 357,
+      "minLevel": 25,
+      "maxLevel": 27,
+      "chance": 9,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 357,
+      "minLevel": 25,
+      "maxLevel": 26,
+      "chance": 8,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 352,
+      "minLevel": 25,
+      "maxLevel": 25,
+      "chance": 1,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 352,
+      "minLevel": 25,
+      "maxLevel": 27,
+      "chance": 2,
+      "time": "night"
+    },
+    {
+      "method": "surf",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 35,
+      "chance": 60
+    },
+    {
+      "method": "surf",
+      "pokemonId": 278,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 35
+    },
+    {
+      "method": "surf",
+      "pokemonId": 279,
+      "minLevel": 25,
+      "maxLevel": 30,
+      "chance": 5
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 70
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 30
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 129,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 60
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 72,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 318,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 318,
+      "minLevel": 20,
+      "maxLevel": 45,
+      "chance": 100
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 349,
+      "minLevel": 20,
+      "maxLevel": 25,
+      "chance": 50,
+      "area": {
+        "en": "Feebas tiles",
+        "de": "Barschwa-Felder"
+      }
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 349,
+      "minLevel": 20,
+      "maxLevel": 25,
+      "chance": 50,
+      "area": {
+        "en": "Feebas tiles",
+        "de": "Barschwa-Felder"
+      }
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 349,
+      "minLevel": 20,
+      "maxLevel": 25,
+      "chance": 50,
+      "area": {
+        "en": "Feebas tiles",
+        "de": "Barschwa-Felder"
+      }
+    }
+  ],
+  "28": [
+    {
+      "method": "gift",
+      "pokemonId": 351,
+      "minLevel": 25,
+      "maxLevel": 25
+    }
+  ],
+  "29": [
+    {
+      "method": "static",
+      "pokemonId": 352,
+      "minLevel": 29,
+      "maxLevel": 29
+    }
+  ],
+  "30": [
+    {
+      "method": "walk",
+      "pokemonId": 261,
+      "minLevel": 25,
+      "maxLevel": 25,
+      "chance": 20
+    },
+    {
+      "method": "walk",
+      "pokemonId": 262,
+      "minLevel": 25,
+      "maxLevel": 27,
+      "chance": 30
+    },
+    {
+      "method": "walk",
+      "pokemonId": 19,
+      "minLevel": 25,
+      "maxLevel": 25,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 183,
+      "minLevel": 25,
+      "maxLevel": 27,
+      "chance": 15
+    },
+    {
+      "method": "walk",
+      "pokemonId": 43,
+      "minLevel": 26,
+      "maxLevel": 26,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 20,
+      "minLevel": 27,
+      "maxLevel": 27,
+      "chance": 5
+    },
+    {
+      "method": "walk",
+      "pokemonId": 359,
+      "minLevel": 25,
+      "maxLevel": 27,
+      "chance": 8
+    },
+    {
+      "method": "walk",
+      "pokemonId": 352,
+      "minLevel": 25,
+      "maxLevel": 25,
+      "chance": 1
+    },
+    {
+      "method": "walk",
+      "pokemonId": 273,
+      "minLevel": 25,
+      "maxLevel": 25,
+      "chance": 1
+    },
+    {
+      "method": "surf",
+      "pokemonId": 183,
+      "minLevel": 5,
+      "maxLevel": 30,
+      "chance": 64
+    },
+    {
+      "method": "surf",
+      "pokemonId": 283,
+      "minLevel": 10,
+      "maxLevel": 35,
+      "chance": 35
+    },
+    {
+      "method": "surf",
+      "pokemonId": 118,
+      "minLevel": 20,
+      "maxLevel": 30,
+      "chance": 1
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 70
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 118,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 30
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 60,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 60
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 118,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 339,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 339,
+      "minLevel": 25,
+      "maxLevel": 35,
+      "chance": 80
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 61,
+      "minLevel": 20,
+      "maxLevel": 45,
+      "chance": 20
+    }
+  ],
+  "31": [
+    {
+      "method": "static",
+      "pokemonId": 352,
+      "minLevel": 30,
+      "maxLevel": 30
+    }
+  ],
+  "32": [
+    {
+      "method": "static",
+      "pokemonId": 379,
+      "minLevel": 40,
+      "maxLevel": 40
+    }
+  ],
+  "33": [
+    {
+      "method": "walk",
+      "pokemonId": 261,
+      "minLevel": 26,
+      "maxLevel": 26,
+      "chance": 40,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 261,
+      "minLevel": 26,
+      "maxLevel": 26,
+      "chance": 20,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 262,
+      "minLevel": 26,
+      "maxLevel": 26,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 19,
+      "minLevel": 28,
+      "maxLevel": 28,
+      "chance": 20,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 19,
+      "minLevel": 28,
+      "maxLevel": 28,
+      "chance": 10,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 43,
+      "minLevel": 26,
+      "maxLevel": 26,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 20,
+      "minLevel": 28,
+      "maxLevel": 28,
+      "chance": 5
+    },
+    {
+      "method": "walk",
+      "pokemonId": 44,
+      "minLevel": 28,
+      "maxLevel": 28,
+      "chance": 5
+    },
+    {
+      "method": "walk",
+      "pokemonId": 353,
+      "minLevel": 26,
+      "maxLevel": 26,
+      "chance": 4,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 353,
+      "minLevel": 26,
+      "maxLevel": 28,
+      "chance": 30,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 278,
+      "minLevel": 27,
+      "maxLevel": 28,
+      "chance": 5,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 278,
+      "minLevel": 26,
+      "maxLevel": 28,
+      "chance": 9,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 352,
+      "minLevel": 25,
+      "maxLevel": 25,
+      "chance": 1
+    },
+    {
+      "method": "surf",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 35,
+      "chance": 60
+    },
+    {
+      "method": "surf",
+      "pokemonId": 278,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 35
+    },
+    {
+      "method": "surf",
+      "pokemonId": 279,
+      "minLevel": 25,
+      "maxLevel": 30,
+      "chance": 5
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 70
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 30
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 98,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 60
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 72,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 320,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 320,
+      "minLevel": 20,
+      "maxLevel": 35,
+      "chance": 95
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 99,
+      "minLevel": 35,
+      "maxLevel": 45,
+      "chance": 5
+    }
+  ],
+  "62": [
+    {
+      "method": "walk",
+      "pokemonId": 43,
+      "minLevel": 25,
+      "maxLevel": 29,
+      "chance": 40
+    },
+    {
+      "method": "walk",
+      "pokemonId": 203,
+      "minLevel": 25,
+      "maxLevel": 27,
+      "chance": 20
+    },
+    {
+      "method": "walk",
+      "pokemonId": 177,
+      "minLevel": 22,
+      "maxLevel": 35,
+      "chance": 30
+    },
+    {
+      "method": "walk",
+      "pokemonId": 84,
+      "minLevel": 25,
+      "maxLevel": 27,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 44,
+      "minLevel": 25,
+      "maxLevel": 31,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 202,
+      "minLevel": 27,
+      "maxLevel": 27,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 25,
+      "minLevel": 25,
+      "maxLevel": 27,
+      "chance": 5
+    },
+    {
+      "method": "walk",
+      "pokemonId": 128,
+      "minLevel": 27,
+      "maxLevel": 27,
+      "chance": 4
+    },
+    {
+      "method": "walk",
+      "pokemonId": 123,
+      "minLevel": 27,
+      "maxLevel": 29,
+      "chance": 2
+    },
+    {
+      "method": "walk",
+      "pokemonId": 440,
+      "minLevel": 27,
+      "maxLevel": 27,
+      "chance": 4
+    },
+    {
+      "method": "walk",
+      "pokemonId": 113,
+      "minLevel": 27,
+      "maxLevel": 27,
+      "chance": 1
+    },
+    {
+      "method": "walk",
+      "pokemonId": 8,
+      "minLevel": 29,
+      "maxLevel": 29,
+      "chance": 1
+    },
+    {
+      "method": "surf",
+      "pokemonId": 54,
+      "minLevel": 20,
+      "maxLevel": 35,
+      "chance": 100
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 30,
+      "chance": 70
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 118,
+      "minLevel": 5,
+      "maxLevel": 30,
+      "chance": 30
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 129,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 60
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 118,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 40
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 118,
+      "minLevel": 25,
+      "maxLevel": 35,
+      "chance": 80
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 119,
+      "minLevel": 25,
+      "maxLevel": 40,
+      "chance": 20
+    },
+    {
+      "method": "walk",
+      "pokemonId": 231,
+      "minLevel": 27,
+      "maxLevel": 29,
+      "chance": 30
+    },
+    {
+      "method": "walk",
+      "pokemonId": 214,
+      "minLevel": 31,
+      "maxLevel": 31,
+      "chance": 5
+    },
+    {
+      "method": "walk",
+      "pokemonId": 178,
+      "minLevel": 29,
+      "maxLevel": 29,
+      "chance": 4
+    },
+    {
+      "method": "walk",
+      "pokemonId": 115,
+      "minLevel": 27,
+      "maxLevel": 27,
+      "chance": 4,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 115,
+      "minLevel": 27,
+      "maxLevel": 29,
+      "chance": 5,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 5,
+      "minLevel": 29,
+      "maxLevel": 31,
+      "chance": 2,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 5,
+      "minLevel": 31,
+      "maxLevel": 31,
+      "chance": 1,
+      "time": "night"
+    },
+    {
+      "method": "rock-smash",
+      "pokemonId": 95,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 65
+    },
+    {
+      "method": "rock-smash",
+      "pokemonId": 74,
+      "minLevel": 5,
+      "maxLevel": 20,
+      "chance": 35
+    },
+    {
+      "method": "walk",
+      "pokemonId": 111,
+      "minLevel": 27,
+      "maxLevel": 29,
+      "chance": 30
+    },
+    {
+      "method": "walk",
+      "pokemonId": 114,
+      "minLevel": 29,
+      "maxLevel": 29,
+      "chance": 15
+    },
+    {
+      "method": "walk",
+      "pokemonId": 85,
+      "minLevel": 29,
+      "maxLevel": 29,
+      "chance": 4
+    },
+    {
+      "method": "walk",
+      "pokemonId": 127,
+      "minLevel": 27,
+      "maxLevel": 29,
+      "chance": 5,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 127,
+      "minLevel": 27,
+      "maxLevel": 27,
+      "chance": 4,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 2,
+      "minLevel": 31,
+      "maxLevel": 31,
+      "chance": 1,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 2,
+      "minLevel": 29,
+      "maxLevel": 31,
+      "chance": 2,
+      "time": "night"
+    },
+    {
+      "method": "surf",
+      "pokemonId": 55,
+      "minLevel": 25,
+      "maxLevel": 40,
+      "chance": 5
+    },
+    {
+      "method": "walk",
+      "pokemonId": 191,
+      "minLevel": 22,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "walk",
+      "pokemonId": 179,
+      "minLevel": 21,
+      "maxLevel": 35,
+      "chance": 20
+    },
+    {
+      "method": "walk",
+      "pokemonId": 187,
+      "minLevel": 20,
+      "maxLevel": 30,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 206,
+      "minLevel": 22,
+      "maxLevel": 30,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 190,
+      "minLevel": 21,
+      "maxLevel": 30,
+      "chance": 30
+    },
+    {
+      "method": "walk",
+      "pokemonId": 167,
+      "minLevel": 22,
+      "maxLevel": 30,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 163,
+      "minLevel": 25,
+      "maxLevel": 30,
+      "chance": 5
+    },
+    {
+      "method": "walk",
+      "pokemonId": 209,
+      "minLevel": 24,
+      "maxLevel": 30,
+      "chance": 5
+    },
+    {
+      "method": "walk",
+      "pokemonId": 234,
+      "minLevel": 22,
+      "maxLevel": 30,
+      "chance": 5
+    },
+    {
+      "method": "walk",
+      "pokemonId": 207,
+      "minLevel": 25,
+      "maxLevel": 30,
+      "chance": 5
+    },
+    {
+      "method": "surf",
+      "pokemonId": 194,
+      "minLevel": 25,
+      "maxLevel": 30,
+      "chance": 60
+    },
+    {
+      "method": "surf",
+      "pokemonId": 183,
+      "minLevel": 25,
+      "maxLevel": 30,
+      "chance": 30
+    },
+    {
+      "method": "surf",
+      "pokemonId": 458,
+      "minLevel": 25,
+      "maxLevel": 35,
+      "chance": 9
+    },
+    {
+      "method": "surf",
+      "pokemonId": 195,
+      "minLevel": 35,
+      "maxLevel": 40,
+      "chance": 1
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 223,
+      "minLevel": 30,
+      "maxLevel": 35,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 223,
+      "minLevel": 25,
+      "maxLevel": 35,
+      "chance": 59
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 224,
+      "minLevel": 35,
+      "maxLevel": 36,
+      "chance": 1
+    },
+    {
+      "method": "walk",
+      "pokemonId": 216,
+      "minLevel": 23,
+      "maxLevel": 30,
+      "chance": 30
+    },
+    {
+      "method": "walk",
+      "pokemonId": 193,
+      "minLevel": 25,
+      "maxLevel": 30,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 165,
+      "minLevel": 23,
+      "maxLevel": 30,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 204,
+      "minLevel": 23,
+      "maxLevel": 38,
+      "chance": 14
+    },
+    {
+      "method": "walk",
+      "pokemonId": 228,
+      "minLevel": 23,
+      "maxLevel": 31,
+      "chance": 20
+    },
+    {
+      "method": "walk",
+      "pokemonId": 241,
+      "minLevel": 25,
+      "maxLevel": 34,
+      "chance": 5
+    },
+    {
+      "method": "rock-smash",
+      "pokemonId": 213,
+      "minLevel": 20,
+      "maxLevel": 40,
+      "chance": 100
+    },
+    {
+      "method": "walk",
+      "pokemonId": 255,
+      "minLevel": 25,
+      "maxLevel": 36,
+      "chance": 5
+    },
+    {
+      "method": "walk",
+      "pokemonId": 252,
+      "minLevel": 26,
+      "maxLevel": 35,
+      "chance": 5
+    },
+    {
+      "method": "walk",
+      "pokemonId": 258,
+      "minLevel": 27,
+      "maxLevel": 36,
+      "chance": 5
+    }
+  ],
+  "34": [
+    {
+      "method": "surf",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 35,
+      "chance": 60
+    },
+    {
+      "method": "surf",
+      "pokemonId": 278,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 35
+    },
+    {
+      "method": "surf",
+      "pokemonId": 279,
+      "minLevel": 25,
+      "maxLevel": 30,
+      "chance": 5
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 70
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 30
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 98,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 60
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 72,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 320,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 319,
+      "minLevel": 30,
+      "maxLevel": 35,
+      "chance": 40
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 320,
+      "minLevel": 30,
+      "maxLevel": 35,
+      "chance": 40
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 211,
+      "minLevel": 25,
+      "maxLevel": 30,
+      "chance": 15
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 99,
+      "minLevel": 35,
+      "maxLevel": 45,
+      "chance": 5
+    }
+  ],
+  "63": [
+    {
+      "method": "walk",
+      "pokemonId": 353,
+      "minLevel": 22,
+      "maxLevel": 30,
+      "chance": 70
+    },
+    {
+      "method": "walk",
+      "pokemonId": 92,
+      "minLevel": 24,
+      "maxLevel": 29,
+      "chance": 30
+    },
+    {
+      "method": "walk",
+      "pokemonId": 355,
+      "minLevel": 25,
+      "maxLevel": 30,
+      "chance": 13
+    },
+    {
+      "method": "walk",
+      "pokemonId": 200,
+      "minLevel": 22,
+      "maxLevel": 22,
+      "chance": 5
+    },
+    {
+      "method": "walk",
+      "pokemonId": 307,
+      "minLevel": 28,
+      "maxLevel": 29,
+      "chance": 20
+    },
+    {
+      "method": "walk",
+      "pokemonId": 37,
+      "minLevel": 25,
+      "maxLevel": 29,
+      "chance": 30
+    },
+    {
+      "method": "walk",
+      "pokemonId": 278,
+      "minLevel": 28,
+      "maxLevel": 28,
+      "chance": 1
+    },
+    {
+      "method": "walk",
+      "pokemonId": 433,
+      "minLevel": 24,
+      "maxLevel": 24,
+      "chance": 5
+    },
+    {
+      "method": "walk",
+      "pokemonId": 358,
+      "minLevel": 28,
+      "maxLevel": 28,
+      "chance": 2
+    }
+  ],
+  "64": [
+    {
+      "method": "walk",
+      "pokemonId": 74,
+      "minLevel": 27,
+      "maxLevel": 30,
+      "chance": 55
+    },
+    {
+      "method": "walk",
+      "pokemonId": 324,
+      "minLevel": 28,
+      "maxLevel": 30,
+      "chance": 30
+    },
+    {
+      "method": "walk",
+      "pokemonId": 126,
+      "minLevel": 30,
+      "maxLevel": 30,
+      "chance": 5
+    },
+    {
+      "method": "walk",
+      "pokemonId": 75,
+      "minLevel": 30,
+      "maxLevel": 33,
+      "chance": 10
+    }
+  ],
+  "35": [
+    {
+      "method": "walk",
+      "pokemonId": 261,
+      "minLevel": 26,
+      "maxLevel": 26,
+      "chance": 20
+    },
+    {
+      "method": "walk",
+      "pokemonId": 19,
+      "minLevel": 26,
+      "maxLevel": 26,
+      "chance": 20,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 19,
+      "minLevel": 28,
+      "maxLevel": 28,
+      "chance": 10,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 262,
+      "minLevel": 26,
+      "maxLevel": 26,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 43,
+      "minLevel": 28,
+      "maxLevel": 28,
+      "chance": 10,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 43,
+      "minLevel": 28,
+      "maxLevel": 28,
+      "chance": 5,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 22,
+      "minLevel": 28,
+      "maxLevel": 28,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 20,
+      "minLevel": 26,
+      "maxLevel": 26,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 353,
+      "minLevel": 28,
+      "maxLevel": 28,
+      "chance": 5,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 353,
+      "minLevel": 26,
+      "maxLevel": 26,
+      "chance": 20,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 44,
+      "minLevel": 28,
+      "maxLevel": 28,
+      "chance": 5
+    },
+    {
+      "method": "walk",
+      "pokemonId": 278,
+      "minLevel": 26,
+      "maxLevel": 27,
+      "chance": 8,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 278,
+      "minLevel": 26,
+      "maxLevel": 26,
+      "chance": 4,
+      "time": "night"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 446,
+      "minLevel": 28,
+      "maxLevel": 28,
+      "chance": 1
+    },
+    {
+      "method": "walk",
+      "pokemonId": 352,
+      "minLevel": 25,
+      "maxLevel": 25,
+      "chance": 1,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 352,
+      "minLevel": 25,
+      "maxLevel": 27,
+      "chance": 5,
+      "time": "night"
+    },
+    {
+      "method": "surf",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 35,
+      "chance": 60
+    },
+    {
+      "method": "surf",
+      "pokemonId": 278,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 35
+    },
+    {
+      "method": "surf",
+      "pokemonId": 279,
+      "minLevel": 25,
+      "maxLevel": 30,
+      "chance": 5
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 70
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 30
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 60,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 60
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 72,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 320,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 320,
+      "minLevel": 25,
+      "maxLevel": 30,
+      "chance": 40
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 61,
+      "minLevel": 20,
+      "maxLevel": 45,
+      "chance": 60
+    }
+  ],
+  "67": [
+    {
+      "method": "surf",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 35,
+      "chance": 60
+    },
+    {
+      "method": "surf",
+      "pokemonId": 278,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 35
+    },
+    {
+      "method": "surf",
+      "pokemonId": 279,
+      "minLevel": 25,
+      "maxLevel": 30,
+      "chance": 5
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 70
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 30
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 98,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 60
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 72,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 320,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 320,
+      "minLevel": 25,
+      "maxLevel": 35,
+      "chance": 80
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 120,
+      "minLevel": 25,
+      "maxLevel": 30,
+      "chance": 15
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 99,
+      "minLevel": 35,
+      "maxLevel": 45,
+      "chance": 5
+    }
+  ],
+  "66": [
+    {
+      "method": "static",
+      "pokemonId": 101,
+      "minLevel": 30,
+      "maxLevel": 30
+    }
+  ],
+  "36": [
+    {
+      "method": "surf",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 35,
+      "chance": 60
+    },
+    {
+      "method": "surf",
+      "pokemonId": 278,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 35
+    },
+    {
+      "method": "surf",
+      "pokemonId": 279,
+      "minLevel": 25,
+      "maxLevel": 30,
+      "chance": 5
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 70
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 30
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 98,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 60
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 72,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 320,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 319,
+      "minLevel": 30,
+      "maxLevel": 35,
+      "chance": 40
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 320,
+      "minLevel": 25,
+      "maxLevel": 35,
+      "chance": 55
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 99,
+      "minLevel": 35,
+      "maxLevel": 45,
+      "chance": 5
+    }
+  ],
+  "68": [
+    {
+      "method": "surf",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 35,
+      "chance": 60
+    },
+    {
+      "method": "surf",
+      "pokemonId": 278,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 35
+    },
+    {
+      "method": "surf",
+      "pokemonId": 279,
+      "minLevel": 25,
+      "maxLevel": 30,
+      "chance": 5
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 70
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 30
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 98,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 60
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 72,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 320,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 319,
+      "minLevel": 30,
+      "maxLevel": 35,
+      "chance": 40
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 320,
+      "minLevel": 25,
+      "maxLevel": 35,
+      "chance": 55
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 99,
+      "minLevel": 35,
+      "maxLevel": 45,
+      "chance": 5
+    }
+  ],
+  "89": [
+    {
+      "method": "surf",
+      "pokemonId": 366,
+      "minLevel": 20,
+      "maxLevel": 30,
+      "chance": 60
+    },
+    {
+      "method": "surf",
+      "pokemonId": 170,
+      "minLevel": 20,
+      "maxLevel": 35,
+      "chance": 30
+    },
+    {
+      "method": "surf",
+      "pokemonId": 90,
+      "minLevel": 20,
+      "maxLevel": 35,
+      "chance": 30
+    },
+    {
+      "method": "surf",
+      "pokemonId": 369,
+      "minLevel": 30,
+      "maxLevel": 35,
+      "chance": 5
+    }
+  ],
+  "37": [
+    {
+      "method": "surf",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 35,
+      "chance": 60
+    },
+    {
+      "method": "surf",
+      "pokemonId": 278,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 35
+    },
+    {
+      "method": "surf",
+      "pokemonId": 279,
+      "minLevel": 25,
+      "maxLevel": 30,
+      "chance": 5
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 70
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 30
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 98,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 60
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 72,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 320,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 319,
+      "minLevel": 30,
+      "maxLevel": 35,
+      "chance": 40
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 320,
+      "minLevel": 25,
+      "maxLevel": 35,
+      "chance": 55
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 99,
+      "minLevel": 35,
+      "maxLevel": 45,
+      "chance": 5
+    }
+  ],
+  "70": [
+    {
+      "method": "walk",
+      "pokemonId": 41,
+      "minLevel": 26,
+      "maxLevel": 32,
+      "chance": 45
+    },
+    {
+      "method": "walk",
+      "pokemonId": 363,
+      "minLevel": 26,
+      "maxLevel": 32,
+      "chance": 50
+    },
+    {
+      "method": "walk",
+      "pokemonId": 42,
+      "minLevel": 30,
+      "maxLevel": 32,
+      "chance": 5
+    },
+    {
+      "method": "surf",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 35,
+      "chance": 60
+    },
+    {
+      "method": "surf",
+      "pokemonId": 41,
+      "minLevel": 5,
+      "maxLevel": 35,
+      "chance": 30
+    },
+    {
+      "method": "surf",
+      "pokemonId": 363,
+      "minLevel": 25,
+      "maxLevel": 35,
+      "chance": 10
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 70
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 30
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 129,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 60
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 72,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 320,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 320,
+      "minLevel": 20,
+      "maxLevel": 45,
+      "chance": 100
+    },
+    {
+      "method": "surf",
+      "pokemonId": 86,
+      "minLevel": 5,
+      "maxLevel": 35,
+      "chance": 35
+    },
+    {
+      "method": "surf",
+      "pokemonId": 87,
+      "minLevel": 25,
+      "maxLevel": 35,
+      "chance": 5
+    },
+    {
+      "method": "surf",
+      "pokemonId": 131,
+      "minLevel": 25,
+      "maxLevel": 35,
+      "chance": 5
+    },
+    {
+      "method": "walk",
+      "pokemonId": 220,
+      "minLevel": 26,
+      "maxLevel": 26,
+      "chance": 20
+    },
+    {
+      "method": "walk",
+      "pokemonId": 238,
+      "minLevel": 30,
+      "maxLevel": 30,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 361,
+      "minLevel": 26,
+      "maxLevel": 28,
+      "chance": 9
+    },
+    {
+      "method": "walk",
+      "pokemonId": 215,
+      "minLevel": 32,
+      "maxLevel": 32,
+      "chance": 1
+    },
+    {
+      "method": "walk",
+      "pokemonId": 225,
+      "minLevel": 30,
+      "maxLevel": 30,
+      "chance": 1
+    }
+  ],
+  "39": [
+    {
+      "method": "surf",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 35,
+      "chance": 60
+    },
+    {
+      "method": "surf",
+      "pokemonId": 278,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 35
+    },
+    {
+      "method": "surf",
+      "pokemonId": 279,
+      "minLevel": 25,
+      "maxLevel": 30,
+      "chance": 5
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 70
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 30
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 98,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 60
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 72,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 320,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 319,
+      "minLevel": 30,
+      "maxLevel": 35,
+      "chance": 40
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 320,
+      "minLevel": 25,
+      "maxLevel": 35,
+      "chance": 55
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 99,
+      "minLevel": 35,
+      "maxLevel": 45,
+      "chance": 5
+    }
+  ],
+  "40": [
+    {
+      "method": "surf",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 35,
+      "chance": 60
+    },
+    {
+      "method": "surf",
+      "pokemonId": 278,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 35
+    },
+    {
+      "method": "surf",
+      "pokemonId": 279,
+      "minLevel": 25,
+      "maxLevel": 30,
+      "chance": 5
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 70
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 30
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 98,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 60
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 370,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 320,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 370,
+      "minLevel": 30,
+      "maxLevel": 35,
+      "chance": 40
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 320,
+      "minLevel": 30,
+      "maxLevel": 35,
+      "chance": 40
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 222,
+      "minLevel": 30,
+      "maxLevel": 35,
+      "chance": 15
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 99,
+      "minLevel": 35,
+      "maxLevel": 45,
+      "chance": 5
+    }
+  ],
+  "71": [
+    {
+      "method": "walk",
+      "pokemonId": 41,
+      "minLevel": 28,
+      "maxLevel": 35,
+      "chance": 90
+    },
+    {
+      "method": "walk",
+      "pokemonId": 42,
+      "minLevel": 33,
+      "maxLevel": 36,
+      "chance": 10
+    },
+    {
+      "method": "surf",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 35,
+      "chance": 60
+    },
+    {
+      "method": "surf",
+      "pokemonId": 41,
+      "minLevel": 5,
+      "maxLevel": 35,
+      "chance": 35
+    },
+    {
+      "method": "surf",
+      "pokemonId": 42,
+      "minLevel": 30,
+      "maxLevel": 35,
+      "chance": 5
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 70
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 30
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 129,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 60
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 72,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 320,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 320,
+      "minLevel": 20,
+      "maxLevel": 45,
+      "chance": 100
+    },
+    {
+      "method": "surf",
+      "pokemonId": 79,
+      "minLevel": 30,
+      "maxLevel": 35,
+      "chance": 9
+    }
+  ],
+  "38": [
+    {
+      "method": "surf",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 35,
+      "chance": 60
+    },
+    {
+      "method": "surf",
+      "pokemonId": 278,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 35
+    },
+    {
+      "method": "surf",
+      "pokemonId": 279,
+      "minLevel": 25,
+      "maxLevel": 30,
+      "chance": 5
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 70
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 30
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 98,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 60
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 72,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 320,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 319,
+      "minLevel": 30,
+      "maxLevel": 35,
+      "chance": 40
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 320,
+      "minLevel": 25,
+      "maxLevel": 35,
+      "chance": 55
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 99,
+      "minLevel": 35,
+      "maxLevel": 45,
+      "chance": 5
+    }
+  ],
+  "72": [
+    {
+      "method": "walk",
+      "pokemonId": 302,
+      "minLevel": 33,
+      "maxLevel": 34,
+      "chance": 30
+    },
+    {
+      "method": "walk",
+      "pokemonId": 42,
+      "minLevel": 34,
+      "maxLevel": 35,
+      "chance": 30
+    },
+    {
+      "method": "walk",
+      "pokemonId": 344,
+      "minLevel": 36,
+      "maxLevel": 38,
+      "chance": 25
+    },
+    {
+      "method": "walk",
+      "pokemonId": 354,
+      "minLevel": 37,
+      "maxLevel": 38,
+      "chance": 15
+    }
+  ],
+  "73": [
+    {
+      "method": "walk",
+      "pokemonId": 41,
+      "minLevel": 30,
+      "maxLevel": 34,
+      "chance": 60
+    },
+    {
+      "method": "walk",
+      "pokemonId": 302,
+      "minLevel": 30,
+      "maxLevel": 34,
+      "chance": 30
+    },
+    {
+      "method": "walk",
+      "pokemonId": 42,
+      "minLevel": 33,
+      "maxLevel": 36,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 27,
+      "minLevel": 20,
+      "maxLevel": 25,
+      "chance": 54
+    },
+    {
+      "method": "walk",
+      "pokemonId": 278,
+      "minLevel": 20,
+      "maxLevel": 25,
+      "chance": 20
+    },
+    {
+      "method": "walk",
+      "pokemonId": 328,
+      "minLevel": 20,
+      "maxLevel": 24,
+      "chance": 20
+    },
+    {
+      "method": "walk",
+      "pokemonId": 120,
+      "minLevel": 20,
+      "maxLevel": 23,
+      "chance": 6
+    },
+    {
+      "method": "surf",
+      "pokemonId": 278,
+      "minLevel": 22,
+      "maxLevel": 29,
+      "chance": 60
+    },
+    {
+      "method": "surf",
+      "pokemonId": 72,
+      "minLevel": 22,
+      "maxLevel": 28,
+      "chance": 30
+    },
+    {
+      "method": "surf",
+      "pokemonId": 279,
+      "minLevel": 22,
+      "maxLevel": 30,
+      "chance": 10
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 6,
+      "chance": 100
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 118,
+      "minLevel": 5,
+      "maxLevel": 15,
+      "chance": 80
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 15,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 72,
+      "minLevel": 15,
+      "maxLevel": 25,
+      "chance": 40
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 118,
+      "minLevel": 15,
+      "maxLevel": 25,
+      "chance": 40
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 320,
+      "minLevel": 15,
+      "maxLevel": 35,
+      "chance": 20
+    }
+  ],
+  "74": [
+    {
+      "method": "walk",
+      "pokemonId": 302,
+      "minLevel": 33,
+      "maxLevel": 34,
+      "chance": 30
+    },
+    {
+      "method": "walk",
+      "pokemonId": 42,
+      "minLevel": 34,
+      "maxLevel": 34,
+      "chance": 20
+    },
+    {
+      "method": "walk",
+      "pokemonId": 97,
+      "minLevel": 35,
+      "maxLevel": 35,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 344,
+      "minLevel": 36,
+      "maxLevel": 38,
+      "chance": 15
+    },
+    {
+      "method": "walk",
+      "pokemonId": 354,
+      "minLevel": 37,
+      "maxLevel": 38,
+      "chance": 15
+    },
+    {
+      "method": "walk",
+      "pokemonId": 24,
+      "minLevel": 34,
+      "maxLevel": 37,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 93,
+      "minLevel": 37,
+      "maxLevel": 38,
+      "chance": 5
+    },
+    {
+      "method": "walk",
+      "pokemonId": 334,
+      "minLevel": 38,
+      "maxLevel": 39,
+      "chance": 6
+    }
+  ],
+  "75": [
+    {
+      "method": "static",
+      "pokemonId": 384,
+      "minLevel": 70,
+      "maxLevel": 70
+    }
+  ],
+  "15": [
+    {
+      "method": "surf",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 35,
+      "chance": 60
+    },
+    {
+      "method": "surf",
+      "pokemonId": 278,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 30
+    },
+    {
+      "method": "surf",
+      "pokemonId": 98,
+      "minLevel": 15,
+      "maxLevel": 25,
+      "chance": 5
+    },
+    {
+      "method": "surf",
+      "pokemonId": 279,
+      "minLevel": 25,
+      "maxLevel": 30,
+      "chance": 5
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 70
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 30
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 129,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 60
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 72,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 320,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 320,
+      "minLevel": 20,
+      "maxLevel": 45,
+      "chance": 60
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 98,
+      "minLevel": 30,
+      "maxLevel": 35,
+      "chance": 40
+    }
+  ],
+  "78": [
+    {
+      "method": "walk",
+      "pokemonId": 41,
+      "minLevel": 10,
+      "maxLevel": 35,
+      "chance": 90
+    },
+    {
+      "method": "walk",
+      "pokemonId": 304,
+      "minLevel": 10,
+      "maxLevel": 12,
+      "chance": 40
+    },
+    {
+      "method": "walk",
+      "pokemonId": 63,
+      "minLevel": 10,
+      "maxLevel": 10,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 302,
+      "minLevel": 10,
+      "maxLevel": 12,
+      "chance": 20
+    },
+    {
+      "method": "rock-smash",
+      "pokemonId": 74,
+      "minLevel": 5,
+      "maxLevel": 20,
+      "chance": 70
+    },
+    {
+      "method": "rock-smash",
+      "pokemonId": 299,
+      "minLevel": 10,
+      "maxLevel": 20,
+      "chance": 30
+    },
+    {
+      "method": "walk",
+      "pokemonId": 42,
+      "minLevel": 33,
+      "maxLevel": 36,
+      "chance": 10
+    }
+  ],
+  "41": [
+    {
+      "method": "surf",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 35,
+      "chance": 60
+    },
+    {
+      "method": "surf",
+      "pokemonId": 278,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 35
+    },
+    {
+      "method": "surf",
+      "pokemonId": 279,
+      "minLevel": 25,
+      "maxLevel": 30,
+      "chance": 4
+    },
+    {
+      "method": "surf",
+      "pokemonId": 321,
+      "minLevel": 25,
+      "maxLevel": 30,
+      "chance": 1
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 70
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 30
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 98,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 60
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 72,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 320,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 319,
+      "minLevel": 30,
+      "maxLevel": 35,
+      "chance": 40
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 320,
+      "minLevel": 25,
+      "maxLevel": 35,
+      "chance": 55
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 99,
+      "minLevel": 35,
+      "maxLevel": 45,
+      "chance": 5
+    }
+  ],
+  "42": [
+    {
+      "method": "walk",
+      "pokemonId": 360,
+      "minLevel": 5,
+      "maxLevel": 50,
+      "chance": 100
+    },
+    {
+      "method": "surf",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 35,
+      "chance": 60
+    },
+    {
+      "method": "surf",
+      "pokemonId": 278,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 35
+    },
+    {
+      "method": "surf",
+      "pokemonId": 279,
+      "minLevel": 25,
+      "maxLevel": 30,
+      "chance": 5
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 70
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 30
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 98,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 60
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 72,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 320,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 319,
+      "minLevel": 30,
+      "maxLevel": 35,
+      "chance": 40
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 320,
+      "minLevel": 25,
+      "maxLevel": 35,
+      "chance": 55
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 99,
+      "minLevel": 35,
+      "maxLevel": 45,
+      "chance": 5
+    }
+  ],
+  "43": [
+    {
+      "method": "surf",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 35,
+      "chance": 60
+    },
+    {
+      "method": "surf",
+      "pokemonId": 278,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 35
+    },
+    {
+      "method": "surf",
+      "pokemonId": 279,
+      "minLevel": 25,
+      "maxLevel": 30,
+      "chance": 5
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 70
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 30
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 98,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 60
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 72,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 320,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 319,
+      "minLevel": 30,
+      "maxLevel": 35,
+      "chance": 40
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 320,
+      "minLevel": 25,
+      "maxLevel": 35,
+      "chance": 55
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 99,
+      "minLevel": 35,
+      "maxLevel": 45,
+      "chance": 5
+    }
+  ],
+  "76": [
+    {
+      "method": "surf",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 35,
+      "chance": 60
+    },
+    {
+      "method": "surf",
+      "pokemonId": 278,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 35
+    },
+    {
+      "method": "surf",
+      "pokemonId": 279,
+      "minLevel": 25,
+      "maxLevel": 30,
+      "chance": 5
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 70
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 30
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 98,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 60
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 72,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 320,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 319,
+      "minLevel": 30,
+      "maxLevel": 35,
+      "chance": 40
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 320,
+      "minLevel": 25,
+      "maxLevel": 35,
+      "chance": 55
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 99,
+      "minLevel": 35,
+      "maxLevel": 45,
+      "chance": 5
+    }
+  ],
+  "44": [
+    {
+      "method": "surf",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 35,
+      "chance": 60
+    },
+    {
+      "method": "surf",
+      "pokemonId": 278,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 35
+    },
+    {
+      "method": "surf",
+      "pokemonId": 279,
+      "minLevel": 25,
+      "maxLevel": 30,
+      "chance": 5
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 70
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 30
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 98,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 60
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 72,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 320,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 319,
+      "minLevel": 30,
+      "maxLevel": 35,
+      "chance": 40
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 320,
+      "minLevel": 30,
+      "maxLevel": 35,
+      "chance": 40
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 116,
+      "minLevel": 25,
+      "maxLevel": 30,
+      "chance": 15
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 99,
+      "minLevel": 35,
+      "maxLevel": 45,
+      "chance": 5
+    }
+  ],
+  "93": [
+    {
+      "method": "surf",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 35,
+      "chance": 60
+    },
+    {
+      "method": "surf",
+      "pokemonId": 278,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 35
+    },
+    {
+      "method": "surf",
+      "pokemonId": 279,
+      "minLevel": 25,
+      "maxLevel": 35,
+      "chance": 5
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 5,
+      "chance": 100
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 98,
+      "minLevel": 15,
+      "maxLevel": 25,
+      "chance": 60
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 320,
+      "minLevel": 15,
+      "maxLevel": 25,
+      "chance": 20
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 72,
+      "minLevel": 15,
+      "maxLevel": 25,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 319,
+      "minLevel": 25,
+      "maxLevel": 35,
+      "chance": 40
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 320,
+      "minLevel": 25,
+      "maxLevel": 30,
+      "chance": 40
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 211,
+      "minLevel": 25,
+      "maxLevel": 35,
+      "chance": 15
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 99,
+      "minLevel": 40,
+      "maxLevel": 40,
+      "chance": 4
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 321,
+      "minLevel": 45,
+      "maxLevel": 45,
+      "chance": 1
+    }
+  ],
+  "94": [
+    {
+      "method": "static",
+      "pokemonId": 895,
+      "minLevel": 40,
+      "maxLevel": 40
+    }
+  ],
+  "95": [
+    {
+      "method": "static",
+      "pokemonId": 477,
+      "minLevel": 65,
+      "maxLevel": 65
+    }
+  ],
+  "45": [
+    {
+      "method": "surf",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 35,
+      "chance": 60
+    },
+    {
+      "method": "surf",
+      "pokemonId": 278,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 35
+    },
+    {
+      "method": "surf",
+      "pokemonId": 279,
+      "minLevel": 25,
+      "maxLevel": 30,
+      "chance": 5
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 70
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 30
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 98,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 60
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 72,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 320,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 319,
+      "minLevel": 30,
+      "maxLevel": 35,
+      "chance": 40
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 320,
+      "minLevel": 30,
+      "maxLevel": 35,
+      "chance": 40
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 116,
+      "minLevel": 25,
+      "maxLevel": 30,
+      "chance": 15
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 99,
+      "minLevel": 35,
+      "maxLevel": 45,
+      "chance": 5
+    }
+  ],
+  "46": [
+    {
+      "method": "surf",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 35,
+      "chance": 60
+    },
+    {
+      "method": "surf",
+      "pokemonId": 278,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 35
+    },
+    {
+      "method": "surf",
+      "pokemonId": 279,
+      "minLevel": 25,
+      "maxLevel": 30,
+      "chance": 5
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 70
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 30
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 98,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 60
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 72,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 320,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 319,
+      "minLevel": 30,
+      "maxLevel": 35,
+      "chance": 40
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 320,
+      "minLevel": 30,
+      "maxLevel": 35,
+      "chance": 40
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 116,
+      "minLevel": 25,
+      "maxLevel": 30,
+      "chance": 15
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 99,
+      "minLevel": 35,
+      "maxLevel": 45,
+      "chance": 5
+    }
+  ],
+  "79": [
+    {
+      "method": "surf",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 35,
+      "chance": 60
+    },
+    {
+      "method": "surf",
+      "pokemonId": 278,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 35
+    },
+    {
+      "method": "surf",
+      "pokemonId": 279,
+      "minLevel": 25,
+      "maxLevel": 30,
+      "chance": 5
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 70
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 72,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 30
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 98,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 60
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 370,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 320,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 370,
+      "minLevel": 30,
+      "maxLevel": 35,
+      "chance": 40
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 320,
+      "minLevel": 30,
+      "maxLevel": 35,
+      "chance": 40
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 222,
+      "minLevel": 30,
+      "maxLevel": 35,
+      "chance": 15
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 99,
+      "minLevel": 35,
+      "maxLevel": 45,
+      "chance": 5
+    }
+  ],
+  "80": [
+    {
+      "method": "walk",
+      "pokemonId": 42,
+      "minLevel": 38,
+      "maxLevel": 44,
+      "chance": 35
+    },
+    {
+      "method": "walk",
+      "pokemonId": 297,
+      "minLevel": 38,
+      "maxLevel": 42,
+      "chance": 35
+    },
+    {
+      "method": "walk",
+      "pokemonId": 305,
+      "minLevel": 40,
+      "maxLevel": 42,
+      "chance": 14
+    },
+    {
+      "method": "walk",
+      "pokemonId": 294,
+      "minLevel": 40,
+      "maxLevel": 40,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 41,
+      "minLevel": 36,
+      "maxLevel": 36,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 296,
+      "minLevel": 36,
+      "maxLevel": 36,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 304,
+      "minLevel": 36,
+      "maxLevel": 36,
+      "chance": 4
+    },
+    {
+      "method": "walk",
+      "pokemonId": 307,
+      "minLevel": 36,
+      "maxLevel": 36,
+      "chance": 4
+    },
+    {
+      "method": "walk",
+      "pokemonId": 246,
+      "minLevel": 36,
+      "maxLevel": 38,
+      "chance": 1
+    },
+    {
+      "method": "walk",
+      "pokemonId": 293,
+      "minLevel": 36,
+      "maxLevel": 36,
+      "chance": 1
+    },
+    {
+      "method": "walk",
+      "pokemonId": 308,
+      "minLevel": 40,
+      "maxLevel": 44,
+      "chance": 14
+    },
+    {
+      "method": "walk",
+      "pokemonId": 303,
+      "minLevel": 38,
+      "maxLevel": 42,
+      "chance": 4
+    },
+    {
+      "method": "rock-smash",
+      "pokemonId": 75,
+      "minLevel": 30,
+      "maxLevel": 40,
+      "chance": 70
+    },
+    {
+      "method": "rock-smash",
+      "pokemonId": 74,
+      "minLevel": 30,
+      "maxLevel": 40,
+      "chance": 30
+    },
+    {
+      "method": "walk",
+      "pokemonId": 302,
+      "minLevel": 40,
+      "maxLevel": 44,
+      "chance": 35
+    },
+    {
+      "method": "walk",
+      "pokemonId": 247,
+      "minLevel": 44,
+      "maxLevel": 44,
+      "chance": 1
+    },
+    {
+      "method": "surf",
+      "pokemonId": 42,
+      "minLevel": 25,
+      "maxLevel": 35,
+      "chance": 90
+    },
+    {
+      "method": "surf",
+      "pokemonId": 147,
+      "minLevel": 35,
+      "maxLevel": 40,
+      "chance": 5
+    },
+    {
+      "method": "surf",
+      "pokemonId": 148,
+      "minLevel": 35,
+      "maxLevel": 40,
+      "chance": 5
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 70
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 118,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 30
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 129,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 60
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 118,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 339,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 339,
+      "minLevel": 25,
+      "maxLevel": 35,
+      "chance": 80
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 340,
+      "minLevel": 30,
+      "maxLevel": 45,
+      "chance": 20
+    }
+  ],
+  "69": [
+    {
+      "method": "gift",
+      "pokemonId": 374,
+      "minLevel": 5,
+      "maxLevel": 5
+    }
+  ],
+  "90": [
+    {
+      "method": "gift",
+      "pokemonId": 152,
+      "minLevel": 5,
+      "maxLevel": 5
+    },
+    {
+      "method": "gift",
+      "pokemonId": 155,
+      "minLevel": 5,
+      "maxLevel": 5
+    },
+    {
+      "method": "gift",
+      "pokemonId": 158,
+      "minLevel": 5,
+      "maxLevel": 5
+    }
+  ],
+  "51": [
+    {
+      "method": "walk",
+      "pokemonId": 179,
+      "minLevel": 3,
+      "maxLevel": 13,
+      "chance": 100,
+      "time": "day"
+    },
+    {
+      "method": "walk",
+      "pokemonId": 204,
+      "minLevel": 19,
+      "maxLevel": 29,
+      "chance": 100,
+      "time": "night"
+    }
+  ],
+  "85": [
+    {
+      "method": "walk",
+      "pokemonId": 132,
+      "minLevel": 38,
+      "maxLevel": 45,
+      "chance": 50
+    },
+    {
+      "method": "walk",
+      "pokemonId": 50,
+      "minLevel": 35,
+      "maxLevel": 35,
+      "chance": 20
+    },
+    {
+      "method": "walk",
+      "pokemonId": 294,
+      "minLevel": 38,
+      "maxLevel": 44,
+      "chance": 16
+    },
+    {
+      "method": "walk",
+      "pokemonId": 293,
+      "minLevel": 36,
+      "maxLevel": 36,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 51,
+      "minLevel": 38,
+      "maxLevel": 38,
+      "chance": 4
+    }
+  ],
+  "84": [
+    {
+      "method": "walk",
+      "pokemonId": 235,
+      "minLevel": 40,
+      "maxLevel": 50,
+      "chance": 99
+    },
+    {
+      "method": "walk",
+      "pokemonId": 137,
+      "minLevel": 50,
+      "maxLevel": 50,
+      "chance": 1
+    }
+  ],
+  "83": [
+    {
+      "method": "static",
+      "pokemonId": 185,
+      "minLevel": 40,
+      "maxLevel": 40
+    }
+  ],
+  "86": [
+    {
+      "method": "static",
+      "pokemonId": 383,
+      "minLevel": 70,
+      "maxLevel": 70
+    }
+  ],
+  "87": [
+    {
+      "method": "static",
+      "pokemonId": 382,
+      "minLevel": 70,
+      "maxLevel": 70
+    }
+  ],
+  "88": [
+    {
+      "method": "roaming",
+      "pokemonId": 380,
+      "minLevel": 40,
+      "maxLevel": 40
+    },
+    {
+      "method": "roaming",
+      "pokemonId": 381,
+      "minLevel": 40,
+      "maxLevel": 40
+    }
+  ],
+  "96": [
+    {
+      "method": "static",
+      "pokemonId": 251,
+      "minLevel": 45,
+      "maxLevel": 45
+    }
+  ],
+  "97": [
+    {
+      "method": "static",
+      "pokemonId": 385,
+      "minLevel": 50,
+      "maxLevel": 50
+    }
+  ],
+  "98": [
+    {
+      "method": "static",
+      "pokemonId": 380,
+      "minLevel": 60,
+      "maxLevel": 60
+    },
+    {
+      "method": "static",
+      "pokemonId": 381,
+      "minLevel": 60,
+      "maxLevel": 60
+    }
+  ],
+  "99": [
+    {
+      "method": "static",
+      "pokemonId": 386,
+      "minLevel": 70,
+      "maxLevel": 70
+    }
+  ],
+  "100": [
+    {
+      "method": "static",
+      "pokemonId": 151,
+      "minLevel": 50,
+      "maxLevel": 50
+    }
+  ],
+  "101": [
+    {
+      "method": "walk",
+      "pokemonId": 201,
+      "minLevel": 5,
+      "maxLevel": 5,
+      "chance": 100
+    },
+    {
+      "method": "walk",
+      "pokemonId": 177,
+      "minLevel": 22,
+      "maxLevel": 35,
+      "chance": 30
+    },
+    {
+      "method": "walk",
+      "pokemonId": 228,
+      "minLevel": 23,
+      "maxLevel": 31,
+      "chance": 20
+    },
+    {
+      "method": "walk",
+      "pokemonId": 190,
+      "minLevel": 21,
+      "maxLevel": 33,
+      "chance": 14
+    },
+    {
+      "method": "walk",
+      "pokemonId": 204,
+      "minLevel": 23,
+      "maxLevel": 38,
+      "chance": 15
+    },
+    {
+      "method": "walk",
+      "pokemonId": 179,
+      "minLevel": 23,
+      "maxLevel": 36,
+      "chance": 15
+    },
+    {
+      "method": "walk",
+      "pokemonId": 167,
+      "minLevel": 26,
+      "maxLevel": 35,
+      "chance": 5
+    },
+    {
+      "method": "walk",
+      "pokemonId": 241,
+      "minLevel": 28,
+      "maxLevel": 34,
+      "chance": 1
+    },
+    {
+      "method": "walk",
+      "pokemonId": 41,
+      "minLevel": 20,
+      "maxLevel": 53,
+      "chance": 39
+    },
+    {
+      "method": "walk",
+      "pokemonId": 74,
+      "minLevel": 20,
+      "maxLevel": 55,
+      "chance": 49
+    },
+    {
+      "method": "walk",
+      "pokemonId": 302,
+      "minLevel": 30,
+      "maxLevel": 60,
+      "chance": 20
+    },
+    {
+      "method": "walk",
+      "pokemonId": 42,
+      "minLevel": 26,
+      "maxLevel": 58,
+      "chance": 20
+    },
+    {
+      "method": "walk",
+      "pokemonId": 75,
+      "minLevel": 24,
+      "maxLevel": 57,
+      "chance": 20
+    },
+    {
+      "method": "walk",
+      "pokemonId": 92,
+      "minLevel": 20,
+      "maxLevel": 55,
+      "chance": 20
+    },
+    {
+      "method": "walk",
+      "pokemonId": 95,
+      "minLevel": 26,
+      "maxLevel": 62,
+      "chance": 5
+    },
+    {
+      "method": "walk",
+      "pokemonId": 93,
+      "minLevel": 27,
+      "maxLevel": 60,
+      "chance": 20
+    },
+    {
+      "method": "walk",
+      "pokemonId": 169,
+      "minLevel": 50,
+      "maxLevel": 70,
+      "chance": 5
+    },
+    {
+      "method": "walk",
+      "pokemonId": 76,
+      "minLevel": 50,
+      "maxLevel": 70,
+      "chance": 5
+    },
+    {
+      "method": "walk",
+      "pokemonId": 94,
+      "minLevel": 56,
+      "maxLevel": 61,
+      "chance": 5
+    }
+  ],
+  "102": [
+    {
+      "method": "static",
+      "pokemonId": 249,
+      "minLevel": 70,
+      "maxLevel": 70
+    }
+  ],
+  "103": [
+    {
+      "method": "static",
+      "pokemonId": 250,
+      "minLevel": 70,
+      "maxLevel": 70
+    }
+  ],
+  "104": [
+    {
+      "method": "static",
+      "pokemonId": 493,
+      "minLevel": 80,
+      "maxLevel": 80
+    }
+  ],
+  "105": [
+    {
+      "method": "walk",
+      "pokemonId": 42,
+      "minLevel": 33,
+      "maxLevel": 35,
+      "chance": 40
+    },
+    {
+      "method": "walk",
+      "pokemonId": 371,
+      "minLevel": 25,
+      "maxLevel": 35,
+      "chance": 25
+    },
+    {
+      "method": "walk",
+      "pokemonId": 338,
+      "minLevel": 35,
+      "maxLevel": 39,
+      "chance": 15
+    },
+    {
+      "method": "walk",
+      "pokemonId": 337,
+      "minLevel": 37,
+      "maxLevel": 38,
+      "chance": 15
+    },
+    {
+      "method": "walk",
+      "pokemonId": 35,
+      "minLevel": 40,
+      "maxLevel": 40,
+      "chance": 5
+    },
+    {
+      "method": "surf",
+      "pokemonId": 42,
+      "minLevel": 30,
+      "maxLevel": 35,
+      "chance": 90
+    },
+    {
+      "method": "surf",
+      "pokemonId": 338,
+      "minLevel": 25,
+      "maxLevel": 35,
+      "chance": 5
+    },
+    {
+      "method": "surf",
+      "pokemonId": 147,
+      "minLevel": 5,
+      "maxLevel": 25,
+      "chance": 5
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 70
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 118,
+      "minLevel": 5,
+      "maxLevel": 10,
+      "chance": 30
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 129,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 60
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 118,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 339,
+      "minLevel": 10,
+      "maxLevel": 30,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 339,
+      "minLevel": 25,
+      "maxLevel": 35,
+      "chance": 80
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 340,
+      "minLevel": 30,
+      "maxLevel": 35,
+      "chance": 15
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 211,
+      "minLevel": 35,
+      "maxLevel": 45,
+      "chance": 5
+    }
+  ],
+  "106": [
+    {
+      "method": "static",
+      "pokemonId": 144,
+      "minLevel": 70,
+      "maxLevel": 70
+    }
+  ],
+  "107": [
+    {
+      "method": "walk",
+      "pokemonId": 42,
+      "minLevel": 40,
+      "maxLevel": 44,
+      "chance": 35
+    },
+    {
+      "method": "walk",
+      "pokemonId": 302,
+      "minLevel": 40,
+      "maxLevel": 44,
+      "chance": 35
+    },
+    {
+      "method": "walk",
+      "pokemonId": 308,
+      "minLevel": 40,
+      "maxLevel": 44,
+      "chance": 11
+    },
+    {
+      "method": "walk",
+      "pokemonId": 305,
+      "minLevel": 40,
+      "maxLevel": 40,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 247,
+      "minLevel": 42,
+      "maxLevel": 42,
+      "chance": 4
+    },
+    {
+      "method": "walk",
+      "pokemonId": 303,
+      "minLevel": 42,
+      "maxLevel": 44,
+      "chance": 5
+    }
+  ],
+  "108": [
+    {
+      "method": "static",
+      "pokemonId": 146,
+      "minLevel": 70,
+      "maxLevel": 70
+    }
+  ],
+  "109": [],
+  "110": [
+    {
+      "method": "static",
+      "pokemonId": 145,
+      "minLevel": 70,
+      "maxLevel": 70
+    }
+  ],
+  "111": [
+    {
+      "method": "walk",
+      "pokemonId": 100,
+      "minLevel": 22,
+      "maxLevel": 25,
+      "chance": 44
+    },
+    {
+      "method": "walk",
+      "pokemonId": 81,
+      "minLevel": 23,
+      "maxLevel": 25,
+      "chance": 40
+    },
+    {
+      "method": "walk",
+      "pokemonId": 239,
+      "minLevel": 26,
+      "maxLevel": 26,
+      "chance": 5
+    },
+    {
+      "method": "walk",
+      "pokemonId": 125,
+      "minLevel": 26,
+      "maxLevel": 26,
+      "chance": 5
+    },
+    {
+      "method": "walk",
+      "pokemonId": 101,
+      "minLevel": 22,
+      "maxLevel": 22,
+      "chance": 4
+    },
+    {
+      "method": "walk",
+      "pokemonId": 82,
+      "minLevel": 26,
+      "maxLevel": 26,
+      "chance": 1
+    },
+    {
+      "method": "walk",
+      "pokemonId": 466,
+      "minLevel": 26,
+      "maxLevel": 26,
+      "chance": 1
+    }
+  ],
+  "112": [
+    {
+      "method": "static",
+      "pokemonId": 243,
+      "minLevel": 70,
+      "maxLevel": 70
+    }
+  ],
+  "113": [
+    {
+      "method": "walk",
+      "pokemonId": 74,
+      "minLevel": 27,
+      "maxLevel": 30,
+      "chance": 55
+    },
+    {
+      "method": "walk",
+      "pokemonId": 324,
+      "minLevel": 28,
+      "maxLevel": 30,
+      "chance": 30
+    },
+    {
+      "method": "walk",
+      "pokemonId": 126,
+      "minLevel": 30,
+      "maxLevel": 30,
+      "chance": 5
+    },
+    {
+      "method": "walk",
+      "pokemonId": 75,
+      "minLevel": 30,
+      "maxLevel": 32,
+      "chance": 9
+    },
+    {
+      "method": "walk",
+      "pokemonId": 467,
+      "minLevel": 33,
+      "maxLevel": 33,
+      "chance": 1
+    }
+  ],
+  "114": [
+    {
+      "method": "static",
+      "pokemonId": 244,
+      "minLevel": 70,
+      "maxLevel": 70
+    }
+  ],
+  "115": [
+    {
+      "method": "walk",
+      "pokemonId": 363,
+      "minLevel": 25,
+      "maxLevel": 40,
+      "chance": 25
+    },
+    {
+      "method": "walk",
+      "pokemonId": 361,
+      "minLevel": 21,
+      "maxLevel": 40,
+      "chance": 30
+    },
+    {
+      "method": "walk",
+      "pokemonId": 220,
+      "minLevel": 20,
+      "maxLevel": 40,
+      "chance": 20
+    },
+    {
+      "method": "walk",
+      "pokemonId": 41,
+      "minLevel": 25,
+      "maxLevel": 40,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 221,
+      "minLevel": 22,
+      "maxLevel": 40,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 42,
+      "minLevel": 23,
+      "maxLevel": 40,
+      "chance": 4
+    },
+    {
+      "method": "walk",
+      "pokemonId": 124,
+      "minLevel": 20,
+      "maxLevel": 40,
+      "chance": 1
+    },
+    {
+      "method": "surf",
+      "pokemonId": 86,
+      "minLevel": 20,
+      "maxLevel": 35,
+      "chance": 60
+    },
+    {
+      "method": "surf",
+      "pokemonId": 87,
+      "minLevel": 25,
+      "maxLevel": 35,
+      "chance": 30
+    },
+    {
+      "method": "surf",
+      "pokemonId": 131,
+      "minLevel": 25,
+      "maxLevel": 35,
+      "chance": 10
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 5,
+      "chance": 100
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 129,
+      "minLevel": 15,
+      "maxLevel": 25,
+      "chance": 60
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 72,
+      "minLevel": 15,
+      "maxLevel": 25,
+      "chance": 20
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 90,
+      "minLevel": 20,
+      "maxLevel": 25,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 320,
+      "minLevel": 30,
+      "maxLevel": 40,
+      "chance": 80
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 91,
+      "minLevel": 32,
+      "maxLevel": 40,
+      "chance": 19
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 321,
+      "minLevel": 45,
+      "maxLevel": 45,
+      "chance": 1
+    }
+  ],
+  "116": [
+    {
+      "method": "static",
+      "pokemonId": 245,
+      "minLevel": 70,
+      "maxLevel": 70
+    }
+  ],
+  "117": [
+    {
+      "method": "walk",
+      "pokemonId": 47,
+      "minLevel": 49,
+      "maxLevel": 66,
+      "chance": 25
+    },
+    {
+      "method": "walk",
+      "pokemonId": 82,
+      "minLevel": 49,
+      "maxLevel": 55,
+      "chance": 20
+    },
+    {
+      "method": "walk",
+      "pokemonId": 42,
+      "minLevel": 46,
+      "maxLevel": 61,
+      "chance": 25
+    },
+    {
+      "method": "walk",
+      "pokemonId": 67,
+      "minLevel": 46,
+      "maxLevel": 50,
+      "chance": 20
+    },
+    {
+      "method": "walk",
+      "pokemonId": 57,
+      "minLevel": 52,
+      "maxLevel": 55,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 132,
+      "minLevel": 52,
+      "maxLevel": 67,
+      "chance": 25
+    },
+    {
+      "method": "walk",
+      "pokemonId": 101,
+      "minLevel": 58,
+      "maxLevel": 64,
+      "chance": 5
+    },
+    {
+      "method": "walk",
+      "pokemonId": 202,
+      "minLevel": 52,
+      "maxLevel": 58,
+      "chance": 10
+    },
+    {
+      "method": "walk",
+      "pokemonId": 68,
+      "minLevel": 60,
+      "maxLevel": 61,
+      "chance": 1
+    },
+    {
+      "method": "walk",
+      "pokemonId": 979,
+      "minLevel": 60,
+      "maxLevel": 61,
+      "chance": 1
+    },
+    {
+      "method": "surf",
+      "pokemonId": 54,
+      "minLevel": 30,
+      "maxLevel": 60,
+      "chance": 60
+    },
+    {
+      "method": "surf",
+      "pokemonId": 79,
+      "minLevel": 40,
+      "maxLevel": 60,
+      "chance": 60
+    },
+    {
+      "method": "surf",
+      "pokemonId": 55,
+      "minLevel": 40,
+      "maxLevel": 65,
+      "chance": 5
+    },
+    {
+      "method": "surf",
+      "pokemonId": 80,
+      "minLevel": 40,
+      "maxLevel": 65,
+      "chance": 5
+    },
+    {
+      "method": "rock-smash",
+      "pokemonId": 74,
+      "minLevel": 30,
+      "maxLevel": 50,
+      "chance": 90
+    },
+    {
+      "method": "rock-smash",
+      "pokemonId": 75,
+      "minLevel": 40,
+      "maxLevel": 55,
+      "chance": 10
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 5,
+      "chance": 100
+    },
+    {
+      "method": "old-rod",
+      "pokemonId": 60,
+      "minLevel": 5,
+      "maxLevel": 15,
+      "chance": 30
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 118,
+      "minLevel": 5,
+      "maxLevel": 15,
+      "chance": 80
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 129,
+      "minLevel": 5,
+      "maxLevel": 15,
+      "chance": 20
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 61,
+      "minLevel": 15,
+      "maxLevel": 30,
+      "chance": 40
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 119,
+      "minLevel": 15,
+      "maxLevel": 30,
+      "chance": 40
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 130,
+      "minLevel": 15,
+      "maxLevel": 35,
+      "chance": 15
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 54,
+      "minLevel": 15,
+      "maxLevel": 35,
+      "chance": 4
+    },
+    {
+      "method": "super-rod",
+      "pokemonId": 79,
+      "minLevel": 15,
+      "maxLevel": 35,
+      "chance": 1
+    },
+    {
+      "method": "walk",
+      "pokemonId": 64,
+      "minLevel": 55,
+      "maxLevel": 67,
+      "chance": 25
+    },
+    {
+      "method": "walk",
+      "pokemonId": 76,
+      "minLevel": 55,
+      "maxLevel": 64,
+      "chance": 1
+    },
+    {
+      "method": "walk",
+      "pokemonId": 65,
+      "minLevel": 55,
+      "maxLevel": 65,
+      "chance": 1
+    },
+    {
+      "method": "walk",
+      "pokemonId": 169,
+      "minLevel": 58,
+      "maxLevel": 61,
+      "chance": 1
+    },
+    {
+      "method": "walk",
+      "pokemonId": 462,
+      "minLevel": 61,
+      "maxLevel": 61,
+      "chance": 1
+    },
+    {
+      "method": "good-rod",
+      "pokemonId": 60,
+      "minLevel": 5,
+      "maxLevel": 15,
+      "chance": 60
+    }
+  ],
+  "118": [
+    {
+      "method": "static",
+      "pokemonId": 150,
+      "minLevel": 70,
+      "maxLevel": 70
+    }
+  ],
+  "119": [
+    {
+      "method": "gift",
+      "pokemonId": 138,
+      "minLevel": 20,
+      "maxLevel": 20
+    },
+    {
+      "method": "gift",
+      "pokemonId": 140,
+      "minLevel": 20,
+      "maxLevel": 20
+    },
+    {
+      "method": "gift",
+      "pokemonId": 142,
+      "minLevel": 20,
+      "maxLevel": 20
+    }
+  ],
+  "120": [
+    {
+      "method": "static",
+      "pokemonId": 486,
+      "minLevel": 70,
+      "maxLevel": 70
+    }
+  ],
+  "121": [
+    {
+      "method": "egg",
+      "pokemonId": 493,
+      "minLevel": 5,
+      "maxLevel": 5
+    }
+  ]
+}

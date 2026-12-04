@@ -928,6 +928,11 @@ const de = {
         description:
           "Tageszeit-Bedingungen entfernt (Evoli → Psiana/Nachtara per Sonnen-/Mondstein, Glücklichkeits- und Item-Entwicklungen ohne Tag/Nacht). Aus = Original-Bedingungen.",
       },
+      evolutionOverridesNoTrade: {
+        label: "Spieloption: Tauschentwicklungen ohne Tausch",
+        description:
+          "Die Option „Ohne Tausch“ des Spiels ist an: Tauschentwicklungen klappen per Level-up (Kadabra → Simsala ab Level 37, Onix → Stahlos mit getragenem Metallmantel). Aus = Entwicklung nur per Tausch.",
+      },
       statics: {
         label: "Static-Encounter",
         description:
@@ -2310,6 +2315,11 @@ const en: Dictionary = {
         description:
           "Day/night conditions dropped (Eevee → Espeon/Umbreon via Sun/Moon Stone, happiness and held-item evolutions without a time window). Off = original conditions.",
       },
+      evolutionOverridesNoTrade: {
+        label: "Game option: trade evolutions without trading",
+        description:
+          "The game's no-trade option is on: trade evolutions happen on level-up (Kadabra → Alakazam from level 37, Onix → Steelix holding a Metal Coat). Off = trade only.",
+      },
       statics: {
         label: "Static encounters",
         description:
@@ -3687,6 +3697,11 @@ const fr: Dictionary = {
         label: "Randomizer : évolutions temporelles supprimées",
         description:
           "Conditions jour/nuit retirées (Évoli → Mentali/Noctali via Pierre Soleil/Lune). Désactivé = conditions d'origine.",
+      },
+      evolutionOverridesNoTrade: {
+        label: "Option du jeu : évolutions par échange sans échange",
+        description:
+          "L'option sans échange du jeu est activée : les évolutions par échange se font en montant de niveau (Kadabra → Alakazam dès le niveau 37, Onix → Steelix en tenant un Peau Métal). Désactivé = échange uniquement.",
       },
       statics: {
         label: "Rencontres statiques",
@@ -5067,6 +5082,11 @@ const es: Dictionary = {
         description:
           "Condiciones de día/noche eliminadas (Eevee → Espeon/Umbreon con Piedra Solar/Lunar). Desactivado = condiciones originales.",
       },
+      evolutionOverridesNoTrade: {
+        label: "Opción del juego: evoluciones por intercambio sin intercambio",
+        description:
+          "La opción sin intercambio del juego está activada: las evoluciones por intercambio ocurren al subir de nivel (Kadabra → Alakazam desde el nivel 37, Onix → Steelix con Revestimiento Metálico equipado). Desactivado = solo por intercambio.",
+      },
       statics: {
         label: "Encuentros estáticos",
         description:
@@ -6445,6 +6465,11 @@ const it: Dictionary = {
         label: "Randomizer: evoluzioni a tempo rimosse",
         description:
           "Condizioni giorno/notte rimosse (Eevee → Espeon/Umbreon con Pietrasolare/Pietralunare). Disattivato = condizioni originali.",
+      },
+      evolutionOverridesNoTrade: {
+        label: "Opzione del gioco: evoluzioni per scambio senza scambio",
+        description:
+          "L'opzione senza scambio del gioco è attiva: le evoluzioni per scambio avvengono salendo di livello (Kadabra → Alakazam dal livello 37, Onix → Steelix tenendo un Metalcoperta). Disattivato = solo con lo scambio.",
       },
       statics: {
         label: "Incontri statici",

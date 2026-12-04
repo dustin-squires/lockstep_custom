@@ -1,0 +1,22 @@
+{
+  "id": "modern-emerald-hard-de",
+  "sort": 38,
+  "kind": "romhack",
+  "generation": 3,
+  "dataGeneration": 9,
+  "dexLimit": 982,
+  "species": true,
+  "spriteSet": "emerald",
+  "versionGroup": "modern",
+  "trainerSet": "emerald",
+  "speciesData": "modern-emerald-hard",
+  "names": {
+    "de": "Modern Emerald (Hard, Deutsch)",
+    "en": "Modern Emerald (Hard, German)",
+    "fr": "Modern Emerald (Hard, allemand)",
+    "es": "Modern Emerald (Hard, alemán)",
+    "it": "Modern Emerald (Hard, tedesco)"
+  },
+  "source": "game data: Modern Emerald 3.6 German translation (Modern preset, Hard difficulty; German places, trainer names, level caps and badges, the translation's no-trade option) from smiei/modern-emerald-german@18906cd; everything else as the Modern Emerald (Hard) pack",
+  "textLanguage": "de"
+}
