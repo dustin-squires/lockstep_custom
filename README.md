@@ -5,7 +5,7 @@
 ### SoulLink &amp; Nuzlocke tracker
 
 A Nuzlocke tracker built around SoulLink: 2–4 players, linked deaths, the rules of your generation.<br>
-Free, self-hosted, and live on every device at the table. Every main game from Red/Blue to Scarlet/Violet, 20 ROM hacks and Pokémon Infinite Fusion.
+Free, self-hosted, and live on every device at the table. Every main game from Red/Blue to Scarlet/Violet, 22 ROM hack packs and Pokémon Infinite Fusion.
 
 <br>
 
@@ -252,7 +252,7 @@ Each with its own stats, types and moves, Pokémon up to Gen 9 and regional form
 
 | Console | Games |
 | --- | --- |
-| GBA | Emerald Kaizo, Inclement Emerald, Blazed Glazed, Glazed, New Generations, Radical Red, Unbound, Run & Bun, Blazing Emerald v1.5.1, Blazing Emerald v1.6 |
+| GBA | Emerald Kaizo, Inclement Emerald, Blazed Glazed, Glazed, New Generations, Radical Red, Unbound, Run & Bun, Blazing Emerald v1.5.1, Blazing Emerald v1.6, Modern Emerald, Modern Emerald (Hard) |
 | DS | Platinum Kaizo, Renegade Platinum, Sacred Gold, Storm Silver, Blaze Black, Volt White, Blaze Black 2 / Volt White 2 Redux, Blaze Black 2 / Volt White 2 Redux v1.4.1 |
 | 3DS | Rising Ruby, Sinking Sapphire |
 

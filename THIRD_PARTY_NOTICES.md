@@ -111,6 +111,12 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 - **Source:** [github.com/pret](https://github.com/pret).
 - **License:** the projects state none for their data; the games' content belongs to its owners (see the top of this file).
 
+### ROM hack source code (Modern Emerald)
+
+- **What:** the Modern Emerald packs (`data/games/modern-emerald`, `data/games/modern-emerald-hard`, `data/shared/modern-emerald*-species.json`) were read from the hack's public source code at commit `ec1088c` (Release 3.6) with its "Modern" preset: species stats, types and catch rates (the Hard difficulty's own catch rates included), moves, level-up moves, TMs, HMs and move tutors, evolutions, the type chart, wild encounters, gifts and static encounters, trainer teams and the level caps (the Hard pack adds the difficulty's level scaling). Only facts were taken; no code is part of this project.
+- **Source:** [github.com/resetes12/pokeemerald](https://github.com/resetes12/pokeemerald).
+- **License:** none stated. The hack belongs to its authors; they do not endorse this project.
+
 ### Platinum Kaizo documentation (SinisterHoodedFigure and Mr. Keating)
 
 - **What:** the order and names of the places in the Platinum Kaizo pack (`data/games/platinum-kaizo/routes.json`) follow the hack authors' own nuzlocke list (the "Encounter Tracker" sheet of their public Encounter Document); their public Mastersheet and Trainer Docs were used to check the boss order and the values read from the game data (stats, moves, evolutions, teams). Only facts are taken, no text.

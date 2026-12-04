@@ -280,6 +280,20 @@ describe("ROM-hack extras (move-overrides.json, speciesData)", () => {
         }
       });
     }
+    const typeChart = path.join(dir, "type-chart.json");
+    if (existsSync(typeChart)) {
+      it(`${id}: its own type chart covers every type with real multipliers`, () => {
+        const types = Object.keys(read(path.join(root, "data", "effectiveness-gen6.json")));
+        const chart = read(typeChart) as Record<string, Record<string, number>>;
+        expect(Object.keys(chart).sort()).toEqual([...types].sort());
+        for (const [defender, row] of Object.entries(chart)) {
+          for (const [attacker, value] of Object.entries(row)) {
+            expect(types, `${attacker} -> ${defender}`).toContain(attacker);
+            expect([0, 0.5, 2], `${attacker} -> ${defender}`).toContain(value);
+          }
+        }
+      });
+    }
     if (game.speciesData) {
       it(`${id}: species data exists and covers known Pokemon`, () => {
         const file = path.join(root, "data", "shared", `${game.speciesData}-species.json`);

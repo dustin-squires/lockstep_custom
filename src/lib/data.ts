@@ -806,6 +806,15 @@ export function getEffectiveness(generation = 3): EffectivenessTable {
   return readJson<EffectivenessTable>("effectiveness.json");
 }
 
+// A ROM hack's own type chart (data/games/<id>/type-chart.json, the same
+// format as effectiveness*.json: defender -> { attacker: multiplier }), for a
+// hack whose chart is none of the official ones (Modern Emerald's "Modern"
+// chart). Missing file = the chart of the pack's data generation.
+export function getPackTypeChart(gameId: string): EffectivenessTable | null {
+  const file = path.join(gameDir(gameId), "type-chart.json");
+  return fs.existsSync(file) ? (parseFileCached(file) as EffectivenessTable) : null;
+}
+
 export type CatchRateEntry = {
   id: number;
   catch_rate: number;

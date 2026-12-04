@@ -14,6 +14,7 @@ import {
   getPokemonById,
   getPokemonForms,
   getEffectiveness,
+  getPackTypeChart,
   getCatchRates,
   getMoves,
   getMoveOverrides,
@@ -181,8 +182,9 @@ export function getPokemonFormsForGame(game: GameInfo): Pokemon[] {
   return game.nameLang || game.speciesData ? forms.map((p) => forGame(game, p)) : forms;
 }
 
+// A hack's own chart (type-chart.json) wins over its data generation's.
 export function getEffectivenessForGame(game: GameInfo): EffectivenessTable {
-  return getEffectiveness(dataGeneration(game));
+  return getPackTypeChart(game.id) ?? getEffectiveness(dataGeneration(game));
 }
 
 export function getCatchRatesForGame(game: GameInfo): CatchRateEntry[] {

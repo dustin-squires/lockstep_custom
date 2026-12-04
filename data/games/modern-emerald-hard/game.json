@@ -1,0 +1,21 @@
+{
+  "id": "modern-emerald-hard",
+  "sort": 38,
+  "kind": "romhack",
+  "generation": 3,
+  "dataGeneration": 9,
+  "dexLimit": 982,
+  "species": true,
+  "spriteSet": "emerald",
+  "versionGroup": "modern",
+  "trainerSet": "emerald",
+  "speciesData": "modern-emerald-hard",
+  "names": {
+    "de": "Modern Emerald (Hard)",
+    "en": "Modern Emerald (Hard)",
+    "fr": "Modern Emerald (Hard)",
+    "es": "Modern Emerald (Hard)",
+    "it": "Modern Emerald (Hard)"
+  },
+  "source": "game data: Modern Emerald 3.6 (Modern preset, Hard difficulty; species, moves, learnsets, evolutions, type chart, places, encounters, trainers, level caps) from resetes12/pokeemerald@ec1088c"
+}

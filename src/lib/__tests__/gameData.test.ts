@@ -89,6 +89,17 @@ describe("gameData: dataGeneration overrides generation for era-sensitive data o
     expect(getPokemonByIdForGame(gen1WithModernData, 468)).toEqual(getPokemonById(468, 3));
   });
 
+  it("a pack's own type chart wins over its data generation's (Modern Emerald)", () => {
+    const modernEmerald = JSON.parse(
+      readFileSync(path.join(process.cwd(), "data", "games", "modern-emerald", "game.json"), "utf-8"),
+    ) as GameInfo;
+    const table = getEffectivenessForGame(modernEmerald);
+    expect(table).not.toEqual(getEffectiveness(9));
+    expect(table.Gestein.Gestein).toBe(0.5); // Rock resists Rock
+    expect(table.Gestein.Boden).toBeUndefined(); // Ground no longer hits Rock hard
+    expect(table.Kampf.Fee).toBe(2); // Fairy still in the chart (hits Fighting)
+  });
+
   it("a game without dataGeneration still falls back to generation", () => {
     expect(getEffectivenessForGame(fireRed)).toEqual(getEffectiveness(fireRed.generation));
   });
