@@ -155,11 +155,11 @@
   {
     "id": 8,
     "names": {
-      "de": "Archie",
+      "de": "Adrian",
       "en": "Archie",
       "fr": "Arthur",
       "es": "Aquiles",
-      "it": "Archie"
+      "it": "Ivan"
     },
     "location": {
       "de": "Schlotberg",
@@ -169,7 +169,8 @@
       "it": "Monte Camino"
     },
     "badge": null,
-    "max_level": 25
+    "max_level": 25,
+    "sprite": "Archie"
   },
   {
     "id": 9,
@@ -371,11 +372,11 @@
   {
     "id": 18,
     "names": {
-      "de": "Archie",
+      "de": "Adrian",
       "en": "Archie",
       "fr": "Arthur",
       "es": "Aquiles",
-      "it": "Archie"
+      "it": "Ivan"
     },
     "location": {
       "de": "Tiefseehöhle",
@@ -385,7 +386,8 @@
       "it": "Antro Abissale"
     },
     "badge": null,
-    "max_level": 43
+    "max_level": 43,
+    "sprite": "Archie"
   },
   {
     "id": 19,

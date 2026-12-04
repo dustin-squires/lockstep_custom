@@ -175,11 +175,11 @@
   {
     "id": 30,
     "names": {
-      "de": "Maxie",
+      "de": "Marc",
       "en": "Maxie",
       "fr": "Max",
       "es": "Magno",
-      "it": "Maxie"
+      "it": "Max"
     },
     "location": {
       "de": "Schlotberg",
@@ -189,7 +189,8 @@
       "it": "Monte Camino"
     },
     "badge": null,
-    "max_level": 25
+    "max_level": 25,
+    "sprite": "Maxie"
   },
   {
     "id": 7,
@@ -347,11 +348,11 @@
   {
     "id": 12,
     "names": {
-      "de": "Maxie",
+      "de": "Marc",
       "en": "Maxie",
       "fr": "Max",
       "es": "Magno",
-      "it": "Maxie"
+      "it": "Max"
     },
     "location": {
       "de": "Team Magmas Versteck",
@@ -361,7 +362,8 @@
       "it": "Rifugio Magma"
     },
     "badge": null,
-    "max_level": 39
+    "max_level": 39,
+    "sprite": "Maxie"
   },
   {
     "id": 26,
@@ -410,11 +412,11 @@
   {
     "id": 27,
     "names": {
-      "de": "Maxie & Kalle",
+      "de": "Marc & Kalle",
       "en": "Maxie & Tabitha",
-      "fr": "Maxie & Tabitha",
-      "es": "Maxie & Tabitha",
-      "it": "Maxie & Tabitha"
+      "fr": "Max & Kelvin",
+      "es": "Magno & Tatiano",
+      "it": "Max & Ottavio"
     },
     "location": {
       "de": "Moosbach City Raumfahrtzentrum",
@@ -424,7 +426,8 @@
       "it": "Centro Spaziale di Verdeazzupoli"
     },
     "badge": null,
-    "max_level": 44
+    "max_level": 44,
+    "sprite": "Maxie & Kalle"
   },
   {
     "id": 28,
@@ -448,11 +451,11 @@
   {
     "id": 14,
     "names": {
-      "de": "Archie",
+      "de": "Adrian",
       "en": "Archie",
       "fr": "Arthur",
       "es": "Aquiles",
-      "it": "Archie"
+      "it": "Ivan"
     },
     "location": {
       "de": "Tiefseehöhle",
@@ -462,7 +465,8 @@
       "it": "Antro Abissale"
     },
     "badge": null,
-    "max_level": 43
+    "max_level": 43,
+    "sprite": "Archie"
   },
   {
     "id": 15,

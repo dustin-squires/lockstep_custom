@@ -37,10 +37,10 @@ trainerSet SUBFOLDERS (one per base game; ROM hacks share their base game's
 folder, so a picture there serves all of them):
   red-blue/               Red / Blue, Yellow
   gold-silver/            Gold, Silver, Crystal
-  emerald/                Ruby, Sapphire, Emerald, Emerald Kaizo, Inclement Emerald, Blazed Glazed, Glazed, Run & Bun, Blazing Emerald v1.5.1, Blazing Emerald v1.6
+  emerald/                Ruby, Sapphire, Emerald, Emerald Kaizo, Inclement Emerald, Blazed Glazed, Glazed, Run & Bun, Blazing Emerald v1.5.1, Blazing Emerald v1.6, Modern Emerald, Modern Emerald (German), Modern Emerald (Hard), Modern Emerald (Hard, German)
   firered/                FireRed / LeafGreen, New Generations, Radical Red
   platinum/               Diamond / Pearl, Platinum, Platinum Kaizo, Renegade Platinum
-  heartgold-soulsilver/   HeartGold, SoulSilver, Sacred Gold, Storm Silver
+  heartgold-soulsilver/   HeartGold, SoulSilver, Heart & Soul, Sacred Gold, Storm Silver
   black-white/            Black, White, Blaze Black, Volt White, Blaze Black 2 / Volt White 2 Redux, Blaze Black 2 / Volt White 2 Redux v1.4.1
   black-2-white-2/        Black 2 / White 2
   x-y/                    X / Y
@@ -106,7 +106,7 @@ A name listed under several folders can live once in the root instead.
     blau.png                    Blau (Blue)
     rot.png                     Rot (Red)
 
-  Ruby, Sapphire, Emerald, Emerald Kaizo, Inclement Emerald, Blazed Glazed, Glazed, Run & Bun, Blazing Emerald v1.5.1, Blazing Emerald v1.6  ->  emerald/   (93)
+  Ruby, Sapphire, Emerald, Emerald Kaizo, Inclement Emerald, Blazed Glazed, Glazed, Run & Bun, Blazing Emerald v1.5.1, Blazing Emerald v1.6, Modern Emerald, Modern Emerald (German), Modern Emerald (Hard), Modern Emerald (Hard, German)  ->  emerald/   (93)
     brix.png                    Rivale (Rival)
     maike.png                   Rivale (Rival)
     felizia.png                 Felizia (Roxanne)
@@ -114,7 +114,7 @@ A name listed under several folders can live once in the root instead.
     heiko.png                   Heiko (Wally)
     walter.png                  Walter (Wattson)
     kalle.png                   Kalle (Tabitha)
-    maxie.png                   Maxie
+    maxie.png                   Marc (Maxie)
     flavia.png                  Flavia (Flannery)
     norman.png                  Norman
     jordis.png                  Jördis (Courtney)
@@ -127,9 +127,9 @@ A name listed under several folders can live once in the root instead.
     dragan.png                  Dragan (Drake)
     troy-trumm.png              Troy Trumm (Steven)
     wolfgang.png                Wolfgang (Matt)
-    archie.png                  Archie
+    archie.png                  Adrian (Archie)
     kordula.png                 Kordula (Shelly)
-    maxie-kalle.png             Maxie & Kalle (Maxie & Tabitha)
+    maxie-kalle.png             Marc & Kalle (Maxie & Tabitha)
     juan.png                    Juan
     red.png                     Red
     brendan-optional.png        Brendan (optional)
@@ -313,7 +313,7 @@ A name listed under several folders can live once in the root instead.
     cynthia-team-c.png          Cynthia (Team C)
     cynthia-team-d.png          Cynthia (Team D)
 
-  HeartGold, SoulSilver, Sacred Gold, Storm Silver  ->  heartgold-soulsilver/   (35)
+  HeartGold, SoulSilver, Heart & Soul, Sacred Gold, Storm Silver  ->  heartgold-soulsilver/   (35)
     rivale.png                  Rivale (Rival)
     weise-li.png                Weise Li (Elder Li)
     falk.png                    Falk (Falkner)
@@ -455,7 +455,7 @@ A name listed under several folders can live once in the root instead.
     walter.png                  Walter (Wattson)
     kalle-rupel.png             Kalle & Rüpel (Tabitha & Grunt)
     kalle.png                   Kalle (Tabitha)
-    maxie.png                   Maxie
+    maxie.png                   Marc (Maxie)
     flavia.png                  Flavia (Flannery)
     norman.png                  Norman
     jordis-rupel.png            Jördis & Rüpel (Courtney & Grunt)
@@ -471,7 +471,7 @@ A name listed under several folders can live once in the root instead.
     troy-trumm.png              Troy Trumm (Steven)
     kordula-rupel.png           Kordula & Rüpel (Shelly & Grunt)
     kordula.png                 Kordula (Shelly)
-    archie.png                  Archie
+    archie.png                  Adrian (Archie)
     wolfgang-rupel.png          Wolfgang & Rüpel (Matt & Grunt)
     wolfgang.png                Wolfgang (Matt)
     tabitha-grunt.png           Tabitha & Grunt

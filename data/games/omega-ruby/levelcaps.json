@@ -174,11 +174,11 @@
   {
     "id": 9,
     "names": {
-      "de": "Maxie",
+      "de": "Marc",
       "en": "Maxie",
       "fr": "Max",
       "es": "Magno",
-      "it": "Maxie"
+      "it": "Max"
     },
     "location": {
       "de": "Schlotberg",
@@ -188,7 +188,8 @@
       "it": "Monte Camino"
     },
     "badge": null,
-    "max_level": 27
+    "max_level": 27,
+    "sprite": "Maxie"
   },
   {
     "id": 10,
@@ -428,11 +429,11 @@
   {
     "id": 21,
     "names": {
-      "de": "Maxie",
+      "de": "Marc",
       "en": "Maxie",
       "fr": "Max",
       "es": "Magno",
-      "it": "Maxie"
+      "it": "Max"
     },
     "location": {
       "de": "Tiefseehöhle",
@@ -442,7 +443,8 @@
       "it": "Antro Abissale"
     },
     "badge": null,
-    "max_level": 43
+    "max_level": 43,
+    "sprite": "Maxie"
   },
   {
     "id": 22,
