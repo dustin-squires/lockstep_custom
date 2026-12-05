@@ -1,7 +1,7 @@
 // Encoders for the auto-tracking tests: build a Pokémon's bytes the way a
 // Generation 3 or 4 game stores them, so the tests never need real game data.
 import { encodeGen3, encodeGen4 } from "@/lib/sync/charmaps";
-import { GEN3_PARTY_SIZE, GEN4_BOX_SIZE, GEN4_PARTY_SIZE, gen4Crypt } from "@/lib/sync/gameMon";
+import { GEN3_PARTY_SIZE, GEN4_BOX_SIZE, GEN4_PARTY_SIZE, gen4Crypt, type RawStats } from "@/lib/sync/gameMon";
 
 const GEN3_ORDER = [
   "GAEM", "GAME", "GEAM", "GEMA", "GMAE", "GMEA", "AGEM", "AGME", "AEGM", "AEMG", "AMGE", "AMEG",
@@ -25,7 +25,25 @@ export type MonSpec = {
   form?: number;
   level?: number;
   hp?: number;
+  // Battle set fields (gameMon.ts RawBattle), game numbers
+  moves?: number[];
+  item?: number;
+  ability?: number; // Gen 4
+  abilitySlot?: number; // Gen 3
+  ivs?: RawStats;
+  evs?: RawStats;
 };
+
+// The IV word: five bits per stat in storage order (HP, Atk, Def, Spe, SpA, SpD)
+function ivWord(ivs: RawStats | undefined): number {
+  if (!ivs) return 0;
+  return (ivs.hp | (ivs.atk << 5) | (ivs.def << 10) | (ivs.spe << 15) | (ivs.spa << 20) | (ivs.spd << 25)) >>> 0;
+}
+
+function putEvs(bytes: Uint8Array, at: number, evs: RawStats | undefined): void {
+  if (!evs) return;
+  bytes.set([evs.hp, evs.atk, evs.def, evs.spe, evs.spa, evs.spd], at);
+}
 
 export function encodeGen3Mon(spec: MonSpec): Uint8Array {
   const mon = new Uint8Array(GEN3_PARTY_SIZE);
@@ -40,8 +58,11 @@ export function encodeGen3Mon(spec: MonSpec): Uint8Array {
   const blocks = new Uint8Array(48);
   const b = new DataView(blocks.buffer);
   b.setUint16(0, spec.species, true);
+  b.setUint16(2, spec.item ?? 0, true);
+  (spec.moves ?? []).forEach((m, i) => b.setUint16(12 + i * 2, m, true));
+  putEvs(blocks, 24, spec.evs);
   blocks[36 + 1] = spec.metLocation ?? 0;
-  b.setUint32(36 + 4, spec.isEgg ? 1 << 30 : 0, true);
+  b.setUint32(36 + 4, (ivWord(spec.ivs) | (spec.isEgg ? 1 << 30 : 0) | ((spec.abilitySlot ?? 0) << 31)) >>> 0, true);
   let sum = 0;
   for (let i = 0; i < 48; i += 2) sum = (sum + b.getUint16(i, true)) & 0xffff;
   v.setUint16(0x1c, sum, true);
@@ -68,7 +89,11 @@ export function encodeGen4Mon(spec: MonSpec): Uint8Array {
   b.setUint16(0x00, spec.species, true);
   b.setUint16(0x04, spec.tid, true);
   b.setUint16(0x06, spec.sid, true);
-  b.setUint32(0x20 + 0x10, ((spec.isEgg ? 1 << 30 : 0) | (spec.nickname ? 1 << 31 : 0)) >>> 0, true);
+  b.setUint16(0x02, spec.item ?? 0, true);
+  blocks[0x0d] = spec.ability ?? 0;
+  putEvs(blocks, 0x10, spec.evs);
+  (spec.moves ?? []).forEach((m, i) => b.setUint16(0x20 + i * 2, m, true));
+  b.setUint32(0x20 + 0x10, (ivWord(spec.ivs) | (spec.isEgg ? 1 << 30 : 0) | (spec.nickname ? 1 << 31 : 0)) >>> 0, true);
   blocks[0x20 + 0x18] = (spec.form ?? 0) << 3;
   b.setUint16(0x20 + 0x1e, spec.metLocation ?? 0, true);
   encodeGen4(spec.nickname ?? "NAME", 11).forEach((w, i) => b.setUint16(0x40 + i * 2, w, true));

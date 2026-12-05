@@ -16,6 +16,7 @@ import { redirect } from "next/navigation";
 import { createDemoRun, isDemoGame } from "@/lib/demo";
 import { isSyncToken } from "@/lib/sync/server/token";
 import type { Step } from "@/lib/sync/reconcile";
+import { mergeGameSet, parseBattleSet, serializeBattleSet, type BattleSet } from "@/lib/battleSet";
 import {
   DEFAULT_GAME_ID,
   getGameById,
@@ -2280,6 +2281,36 @@ export async function applySyncSteps(
 
 // The shared team follows the games once every connected player agrees
 // (teamTarget): links in the target fill free slots, links outside it leave.
+// The team's battle sets as the game shows them (src/lib/sync/battleRead.ts),
+// onto the encounters with the same game identity. A manual correction stays
+// until the game shows something new (battleSet.ts mergeGameSet); nothing is
+// written when nothing changed.
+export async function applySyncBattleSets(
+  token: string,
+  runId: number,
+  player: Player,
+  generation: number,
+  sets: { gameKey: string; set: BattleSet }[],
+): Promise<boolean> {
+  if (!isSyncToken(token) || sets.length === 0) return false;
+  const rows = await prisma.encounter.findMany({
+    where: { runId, player, gameKey: { in: sets.map((s) => s.gameKey) } },
+    select: { id: true, gameKey: true, battleJson: true },
+  });
+  let changed = false;
+  for (const row of rows) {
+    const reading = sets.find((s) => s.gameKey === row.gameKey)?.set;
+    if (!reading) continue;
+    const stored = row.battleJson ? parseBattleSet(row.battleJson, generation) : null;
+    const next = serializeBattleSet(mergeGameSet(stored, reading));
+    if (next === row.battleJson) continue;
+    await prisma.encounter.update({ where: { id: row.id }, data: { battleJson: next } });
+    changed = true;
+  }
+  if (changed) await markRunChanged(runId);
+  return changed;
+}
+
 export async function applySyncTeam(token: string, runId: number, linkIds: number[]): Promise<boolean> {
   if (!isSyncToken(token)) return false;
   const links = await prisma.soulLink.findMany({ where: { runId }, select: { id: true, teamPosition: true, status: true } });

@@ -2,6 +2,8 @@ import { describe, expect, it } from "vitest";
 import { decodeGen3Mon, decodeGen4Mon, gen3National, GEN3_BOX_SIZE, GEN4_BOX_SIZE } from "@/lib/sync/gameMon";
 import { decodeGen3, decodeGen4, encodeGen3, encodeGen4 } from "@/lib/sync/charmaps";
 import { encodeGen3Mon, encodeGen4Mon } from "./syncFixtures";
+import { battleSetFromGame } from "@/lib/sync/battleRead";
+import { NATURE_ORDER } from "@/lib/battleSet";
 
 describe("character tables", () => {
   it("round-trip Western names, accents included", () => {
@@ -76,5 +78,48 @@ describe("Gen 4 Pokémon", () => {
     expect(decodeGen4Mon(bad)).toBeNull();
     expect(decodeGen4Mon(encodeGen4Mon({ pid: 5, tid: 1, sid: 1, species: 600 }))).toBeNull();
     expect(decodeGen4Mon(new Uint8Array(GEN4_BOX_SIZE))).toBeNull();
+  });
+});
+
+describe("battle sets from the game", () => {
+  const ivs = { hp: 31, atk: 30, def: 29, spe: 28, spa: 27, spd: 26 };
+  const evs = { hp: 4, atk: 252, def: 0, spe: 252, spa: 0, spd: 0 };
+  const named = { hp: 31, atk: 30, def: 29, spa: 27, spd: 26, spe: 28 };
+  const namedEvs = { hp: 4, atk: 252, def: 0, spa: 0, spd: 0, spe: 252 };
+
+  it("reads a Gen 3 set in every block order, the ability by its slot", () => {
+    for (let order = 0; order < 24; order++) {
+      const pid = 0x1000 * 24 + order * 1201; // varies both the block order (pid % 24) and the nature (pid % 25)
+      const mon = decodeGen3Mon(
+        encodeGen3Mon({ pid, tid: 1, sid: 2, species: 81, level: 30, moves: [89, 85, 0, 0], item: 200, abilitySlot: 1, ivs, evs }),
+      )!;
+      const set = battleSetFromGame(mon, 3);
+      expect(set).toMatchObject({ level: 30, item: "leftovers", ability: "sturdy", moves: ["earthquake", "thunderbolt"], ivs: named, evs: namedEvs });
+      expect(set.nature).toBe(NATURE_ORDER[pid % 25]);
+    }
+  });
+
+  it("reads a Gen 4 set in every block order, the ability by its number", () => {
+    for (let order = 0; order < 24; order++) {
+      const pid = (order << 13) | 0x55;
+      const mon = decodeGen4Mon(
+        encodeGen4Mon({ pid, tid: 1, sid: 2, species: 392, level: 41, moves: [394, 370, 7, 0], item: 234, ability: 66, ivs, evs }),
+      )!;
+      expect(battleSetFromGame(mon, 4)).toMatchObject({
+        level: 41,
+        nature: NATURE_ORDER[pid % 25],
+        ability: "blaze",
+        item: "leftovers",
+        moves: ["flare-blitz", "close-combat", "fire-punch"],
+        ivs: named,
+        evs: namedEvs,
+        source: "game",
+      });
+    }
+  });
+
+  it("leaves out numbers it does not know", () => {
+    const mon = decodeGen4Mon(encodeGen4Mon({ pid: 9, tid: 1, sid: 2, species: 25, moves: [900, 85], item: 9999, ability: 250 }))!;
+    expect(battleSetFromGame(mon, 4)).toMatchObject({ moves: ["thunderbolt"], item: null, ability: null });
   });
 });

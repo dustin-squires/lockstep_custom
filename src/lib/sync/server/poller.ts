@@ -8,7 +8,8 @@ import { Player, LinkStatus } from "@/generated/prisma/client";
 import { getFakemon, getGameOrDefault, getLevelCaps, getPackLocations, getPokemonList } from "@/lib/data";
 import { getEncountersForGame, getTrainersForGame, isInDex } from "@/lib/gameData";
 import { getRoutesForRun } from "@/lib/runRoutes";
-import { applySyncSteps, applySyncTeam } from "@/lib/actions";
+import { applySyncBattleSets, applySyncSteps, applySyncTeam } from "@/lib/actions";
+import { battleSetFromGame } from "@/lib/sync/battleRead";
 import { RetroArchClient } from "@/lib/sync/server/retroarch";
 import { BridgeClient, DEFAULT_BRIDGE_PORT, startBridge } from "@/lib/sync/server/bridge";
 import { syncToken } from "@/lib/sync/server/token";
@@ -260,6 +261,12 @@ async function poll(source: { runId: number; player: Player; stateJson: string; 
   });
   if (!stable) return party;
 
+  // The team's battle sets (damage-calc export), after the steps below have
+  // entered any new catch: a catch gets its set on the next round
+  const battleSets = party
+    .filter((m) => !m.isEgg)
+    .map((m) => ({ gameKey: m.gameKey, set: battleSetFromGame(m, profile.generation) }));
+
   const steps = await stepsFor(run, source.player, party, [...l.box.values()], badges, wonTrainers, source.stateJson);
   if (steps.length > 0) {
     const { nicknames } = await applySyncSteps(syncToken(), run.id, source.player, steps);
@@ -272,6 +279,7 @@ async function poll(source: { runId: number; player: Player; stateJson: string; 
       });
     }
   }
+  await applySyncBattleSets(syncToken(), run.id, source.player, profile.generation, battleSets);
   return party;
 }
 

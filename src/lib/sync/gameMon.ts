@@ -22,7 +22,37 @@ export type GameMon = {
   // Party only (null for a box Pokémon)
   level: number | null;
   hp: number | null;
+  // The battle set as the game's numbers (src/lib/sync/battleRead.ts names them)
+  battle: RawBattle;
 };
+
+// Stats in the games' storage order of IVs and EVs: HP, Atk, Def, Spe, SpA, SpD
+export type RawStats = { hp: number; atk: number; def: number; spe: number; spa: number; spd: number };
+
+export type RawBattle = {
+  // Move numbers, 0 = empty slot
+  moves: number[];
+  // The generation's item index, 0 = none
+  item: number;
+  // Gen 4/5: the ability number. Gen 3: null, see abilitySlot.
+  ability: number | null;
+  // Gen 3: which of the species' two abilities (0 or 1)
+  abilitySlot: number | null;
+  // 0-24 in the games' nature order (battleSet.ts NATURE_ORDER)
+  nature: number;
+  ivs: RawStats;
+  evs: RawStats;
+};
+
+// The IV word: five bits per stat in storage order
+function ivsOf(word: number): RawStats {
+  const at = (i: number) => (word >>> (i * 5)) & 31;
+  return { hp: at(0), atk: at(1), def: at(2), spe: at(3), spa: at(4), spd: at(5) };
+}
+
+function evsOf(bytes: Uint8Array, from: number): RawStats {
+  return { hp: bytes[from], atk: bytes[from + 1], def: bytes[from + 2], spe: bytes[from + 3], spa: bytes[from + 4], spd: bytes[from + 5] };
+}
 
 export const GEN3_BOX_SIZE = 80;
 export const GEN3_PARTY_SIZE = 100;
@@ -93,6 +123,15 @@ export function decodeGen3Mon(mon: Uint8Array): GameMon | null {
     form: 0,
     level: party ? mon[0x54] : null,
     hp: party ? view.getUint16(0x56, true) : null,
+    battle: {
+      moves: [0, 1, 2, 3].map((i) => b.getUint16(12 + i * 2, true)),
+      item: b.getUint16(2, true),
+      ability: null,
+      abilitySlot: ivWord >>> 31,
+      nature: pid % 25,
+      ivs: ivsOf(ivWord),
+      evs: evsOf(blocks, 24),
+    },
   };
 }
 
@@ -168,5 +207,14 @@ export function decodeGen4Mon(mon: Uint8Array): GameMon | null {
     form: blocks[0x20 + 0x18] >>> 3,
     level,
     hp,
+    battle: {
+      moves: [0, 1, 2, 3].map((i) => b.getUint16(0x20 + i * 2, true)),
+      item: b.getUint16(0x02, true),
+      ability: blocks[0x0d],
+      abilitySlot: null,
+      nature: pid % 25,
+      ivs: ivsOf(ivWord),
+      evs: evsOf(blocks, 0x10),
+    },
   };
 }

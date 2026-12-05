@@ -7,7 +7,8 @@ import type { GameMon } from "@/lib/sync/gameMon";
 const FAMILY: Record<number, number> = { 1: 1, 2: 1, 3: 1, 16: 16, 17: 16, 18: 16, 19: 19, 20: 19, 25: 25, 243: 243 };
 
 function mon(over: Partial<GameMon> & { gameKey: string; species: number }): GameMon {
-  return { nickname: null, isEgg: false, metLocation: 0, shiny: false, form: 0, level: 5, hp: 20, ...over };
+  const battle = { moves: [], item: 0, ability: null, abilitySlot: 0, nature: 0, ivs: { hp: 0, atk: 0, def: 0, spe: 0, spa: 0, spd: 0 }, evs: { hp: 0, atk: 0, def: 0, spe: 0, spa: 0, spd: 0 } };
+  return { nickname: null, isEgg: false, metLocation: 0, shiny: false, form: 0, level: 5, hp: 20, battle, ...over };
 }
 
 function ctx(over: Partial<ReconcileContext> = {}): ReconcileContext {
