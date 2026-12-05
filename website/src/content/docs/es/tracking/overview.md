@@ -13,7 +13,7 @@ Para el equipo lee además los **datos de combate** de cada Pokémon (movimiento
 
 - **Generación 3:** Rubí, Zafiro, Esmeralda, Rojo Fuego, Verde Hoja.
 - **Generación 4:** Diamante, Perla, Platino, Oro HeartGold, Plata SoulSilver, Renegade Platinum, Sacred Gold, Storm Silver.
-- **Generación 5** (aún sin comprobar con un juego real): Negro, Blanco, Negro 2, Blanco 2, Blaze Black, Volt White, Blaze Black 2 / Volt White 2 Redux.
+- **Generación 5** (comprobada con Blanco en RetroArch; Negro 2, Blanco 2 y los hacks aún no): Negro, Blanco, Negro 2, Blanco 2, Blaze Black, Volt White, Blaze Black 2 / Volt White 2 Redux.
 
 Sirve cualquier edición occidental: Lockstep localiza el equipo por sus sumas de comprobación en lugar de direcciones fijas.
 

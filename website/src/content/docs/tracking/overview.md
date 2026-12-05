@@ -13,7 +13,7 @@ For the team it also reads each Pokémon's **battle set** (moves, held item, nat
 
 - **Generation 3:** Ruby, Sapphire, Emerald, FireRed, LeafGreen.
 - **Generation 4:** Diamond, Pearl, Platinum, HeartGold, SoulSilver, Renegade Platinum, Sacred Gold, Storm Silver.
-- **Generation 5** (not yet checked with a real game): Black, White, Black 2, White 2, Blaze Black, Volt White, Blaze Black 2 / Volt White 2 Redux.
+- **Generation 5** (checked with White in RetroArch; Black 2, White 2 and the hacks not yet): Black, White, Black 2, White 2, Blaze Black, Volt White, Blaze Black 2 / Volt White 2 Redux.
 
 Every Western language version works: Lockstep finds the team by its checksums instead of fixed addresses.
 

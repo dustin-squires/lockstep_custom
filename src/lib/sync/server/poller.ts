@@ -102,6 +102,8 @@ type Live = {
   cursor: { region: number; offset: number };
   lastHash: string | null;
   failures: number;
+  // Rounds in a row the team's place read empty
+  emptyReads: number;
   nextTryAt: number;
   busy: boolean;
 };
@@ -185,6 +187,7 @@ function fresh(target: string, client: MemoryClient): Live {
     cursor: { region: 0, offset: 0 },
     lastHash: null,
     failures: 0,
+    emptyReads: 0,
     nextTryAt: 0,
     busy: false,
   };
@@ -245,9 +248,16 @@ async function poll(source: { runId: number; player: Player; stateJson: string; 
     else break;
   }
   if (party.length === 0) {
-    l.partyAddress = null; // moved (Gen 4 heap) or a new game: search again next round
+    // Moved (Gen 4 heap) or a new game: search again. Not after a single empty
+    // read: the game rewrites the team for a moment (a fight starting, Gen 5),
+    // and a search of the whole memory takes a while.
+    if (++l.emptyReads >= EMPTY_READS_BEFORE_SEARCH) {
+      l.partyAddress = null;
+      l.emptyReads = 0;
+    }
     return null;
   }
+  l.emptyReads = 0;
   await readBoxSlice(l);
   // The fight going on
   if (profile.generation === 3) await readFight(l, source);
@@ -549,6 +559,7 @@ async function readFight(l: Live, source: { runId: number; player: Player }): Pr
 // where both games had them, so a first fight shows within about ten seconds
 // and an array somewhere else is still found.
 const GEN4_BATTLE_RETRY_MS = 5_000;
+const EMPTY_READS_BEFORE_SEARCH = 3;
 const GEN4_BATTLE_PIECE = 0x40000;
 const GEN4_BATTLE_HINT = 0x022c0000;
 // How far behind the battle copies the opponent's team is looked for

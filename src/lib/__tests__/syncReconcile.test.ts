@@ -88,6 +88,22 @@ describe("reconcile: catches", () => {
     ).toMatchObject([{ kind: "proposeCatch" }]);
   });
 
+  it("finds the starter by species when it does not lead the party", () => {
+    // Switched on mid-game: a Rattata leads, the Venusaur from the hometown is the starter
+    const steps = reconcile(
+      {
+        party: [mon({ gameKey: "r", species: 20, metLocation: 102 }), mon({ gameKey: "v", species: 3, metLocation: 88 })],
+        box: [],
+        badges: null,
+      },
+      ctx({ starterRouteId: 1 }),
+    );
+    expect(steps).toMatchObject([
+      { kind: "catch", gameKey: "r", routeId: 20 },
+      { kind: "catch", gameKey: "v", routeId: 1 },
+    ]);
+  });
+
   it("gives an entry made before switching on its game key instead of a twin", () => {
     const steps = reconcile(
       { party: [mon({ gameKey: "c", species: 17, metLocation: 100 })], box: [], badges: null },

@@ -13,7 +13,7 @@ Pour l'équipe, elle lit aussi les **valeurs de combat** de chaque Pokémon (cap
 
 - **Génération 3 :** Rubis, Saphir, Émeraude, Rouge Feu, Vert Feuille.
 - **Génération 4 :** Diamant, Perle, Platine, Or HeartGold, Argent SoulSilver, Renegade Platinum, Sacred Gold, Storm Silver.
-- **Génération 5** (pas encore vérifiée avec un vrai jeu) : Noire, Blanche, Noire 2, Blanche 2, Blaze Black, Volt White, Blaze Black 2 / Volt White 2 Redux.
+- **Génération 5** (vérifiée avec Blanche dans RetroArch ; Noire 2, Blanche 2 et les hacks pas encore) : Noire, Blanche, Noire 2, Blanche 2, Blaze Black, Volt White, Blaze Black 2 / Volt White 2 Redux.
 
 Toutes les versions occidentales fonctionnent : Lockstep repère l’équipe grâce à ses sommes de contrôle plutôt qu’à des adresses fixes.
 

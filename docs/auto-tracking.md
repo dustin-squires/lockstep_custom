@@ -12,13 +12,13 @@ It works on a self-hosted Lockstep (Windows app, Docker, Pinokio, Node.js), neve
 |---|---|---|---|
 | 3 | Ruby, Sapphire, Emerald, FireRed, LeafGreen | mGBA | mGBA 0.10+, BizHawk 2.9+ |
 | 4 | Diamond, Pearl, Platinum, HeartGold, SoulSilver, and the hacks Renegade Platinum, Sacred Gold, Storm Silver | melonDS DS | BizHawk 2.9+, DeSmuME (Windows, with LuaSocket; experimental) |
-| 5 | Black, White, Black 2, White 2, and the hacks Blaze Black, Volt White, Blaze Black 2 / Volt White 2 Redux (**not yet checked with a real game**) | melonDS DS | BizHawk 2.9+, DeSmuME (Windows, with LuaSocket; experimental) |
+| 5 | Black, White, Black 2, White 2, and the hacks Blaze Black, Volt White, Blaze Black 2 / Volt White 2 Redux (checked with White in RetroArch; Black 2, White 2 and the hacks not yet) | melonDS DS | BizHawk 2.9+, DeSmuME (Windows, with LuaSocket; experimental) |
 
 Every Western language version works (English, German, French, Italian, Spanish): Lockstep finds the team in the game's memory by structure, not by addresses that differ per language.
 
 For the team it also reads each Pokémon's battle set (moves, held item, nature, ability, IVs, EVs and level) for the Team tab's damage-calc export. A set corrected by hand stays until the game shows new values.
 
-**Checked with real games** (2026-11-30): FireRed (English), Emerald, HeartGold (also randomized, in a SoulLink) and Platinum (German), through RetroArch, mGBA and BizHawk. The other games share the code with these but have not been played through yet, notably the badges of Ruby/Sapphire/Emerald, Diamond/Pearl, the hacks and DeSmuME. Gen 5 is built from the documented save structure (PKHeX) and has not been checked with a running game by us yet. Its layout in memory (the whole save image in file order, which the badges depend on) matches what PokeDaisy reads from the retail games. Gen 5 also reads the fight going on (the Battle & Catch tab's opponent, without its status condition), from the battle structures PokeDaisy describes, found by structure like Gen 4's.
+**Checked with real games** (2026-11-30): FireRed (English), Emerald, HeartGold (also randomized, in a SoulLink) and Platinum (German), through RetroArch, mGBA and BizHawk. The other games share the code with these but have not been played through yet, notably the badges of Ruby/Sapphire/Emerald, Diamond/Pearl, the hacks and DeSmuME. Gen 5 is built from the documented save structure (PKHeX) and was checked on 2026-12-05 with White (German) in RetroArch with melonDS DS: team, battle sets, catches, badges and the fight going on (wild and trainer; the Battle & Catch tab's opponent, without its status condition). Black 2, White 2, the hacks, BizHawk and DeSmuME share the code but have not been played yet. Its layout in memory matches what PokeDaisy reads from the retail games.
 
 ## Setting it up with RetroArch
 

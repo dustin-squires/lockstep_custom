@@ -53,7 +53,7 @@ export type ReconcileContext = {
   // 119" -> Route 119): of several static places for one species, the one at
   // the place the game names wins
   staticPlaces?: ReadonlyMap<number, number>;
-  // The pack's starter route: a player's very first Pokémon, when no place fits, is their starter
+  // The pack's starter route: where the player's starter goes (see reconcile)
   starterRouteId: number | null;
   // Which species a route's encounter table names (encounters.json), as family ids
   routeFamilies: (routeId: number) => ReadonlySet<number>;
@@ -113,8 +113,17 @@ export function reconcile(input: ReconcileInput, ctx: ReconcileContext): Step[] 
   const runRoutes = new Set(ctx.routeIds);
   const linkedNow = new Set<number>(); // encounters given a key in this round
   const seen = new Set<string>();
+  const mons = policy.catches === "off" ? [] : [...input.party, ...input.box].filter((mon) => !mon.isEgg);
+  // The starter, while the player has nothing entered yet: a Pokémon of the
+  // starter route's families (switched on mid-game, the starter need not lead
+  // the party), else the very first one (a randomized starter)
+  let starterKey: string | null = null;
+  if (ctx.encounters.length === 0 && ctx.starterRouteId !== null) {
+    const families = ctx.routeFamilies(ctx.starterRouteId);
+    starterKey = (mons.find((mon) => families.has(ctx.familyOf(mon.species))) ?? mons[0])?.gameKey ?? null;
+  }
 
-  for (const mon of policy.catches === "off" ? [] : [...input.party, ...input.box]) {
+  for (const mon of mons) {
     if (mon.isEgg || seen.has(mon.gameKey)) continue;
     seen.add(mon.gameKey);
     const known = byKey.get(mon.gameKey);
@@ -170,9 +179,9 @@ export function reconcile(input: ReconcileInput, ctx: ReconcileContext): Step[] 
       (e) => !e.gameKey && !linkedNow.has(e.id) && ctx.familyOf(e.currentPokemonId) === family,
     );
 
-    // A player's very first Pokémon is their starter in every supported game
-    // (some packs list the starters as gifts of the hometown, not the starter route)
-    if (ctx.encounters.length === 0 && ctx.starterRouteId !== null && !usedRoutes.has(ctx.starterRouteId)) {
+    // The starter goes to the starter route in every supported game (some packs
+    // list the starters as gifts of the hometown, not the starter route)
+    if (mon.gameKey === starterKey && ctx.starterRouteId !== null && !usedRoutes.has(ctx.starterRouteId)) {
       usedRoutes.add(ctx.starterRouteId);
       enter(ctx.starterRouteId, mon, nickname);
       continue;

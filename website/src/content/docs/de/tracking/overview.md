@@ -13,7 +13,7 @@ Fürs Team liest sie außerdem die **Kampfwerte** jedes Pokémon (Attacken, Item
 
 - **Generation 3:** Rubin, Saphir, Smaragd, Feuerrot, Blattgrün.
 - **Generation 4:** Diamant, Perl, Platin, HeartGold, SoulSilver, Renegade Platinum, Sacred Gold, Storm Silver.
-- **Generation 5** (noch nicht mit einem echten Spiel geprüft): Schwarz, Weiß, Schwarz 2, Weiß 2, Blaze Black, Volt White, Blaze Black 2 / Volt White 2 Redux.
+- **Generation 5** (geprüft mit Weiß in RetroArch; Schwarz 2, Weiß 2 und die Hacks noch nicht): Schwarz, Weiß, Schwarz 2, Weiß 2, Blaze Black, Volt White, Blaze Black 2 / Volt White 2 Redux.
 
 Jede westliche Sprachfassung funktioniert, Lockstep sucht das Team über seine Prüfsummen statt über feste Adressen.
 

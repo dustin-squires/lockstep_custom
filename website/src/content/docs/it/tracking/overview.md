@@ -13,7 +13,7 @@ Per la squadra legge anche i **dati di lotta** di ogni Pokémon (mosse, strument
 
 - **Generazione 3:** Rubino, Zaffiro, Smeraldo, Rosso Fuoco, Verde Foglia.
 - **Generazione 4:** Diamante, Perla, Platino, Oro HeartGold, Argento SoulSilver, Renegade Platinum, Sacred Gold, Storm Silver.
-- **Generazione 5** (non ancora verificata con un gioco reale): Nero, Bianco, Nero 2, Bianco 2, Blaze Black, Volt White, Blaze Black 2 / Volt White 2 Redux.
+- **Generazione 5** (verificata con Bianco in RetroArch; Nero 2, Bianco 2 e gli hack non ancora): Nero, Bianco, Nero 2, Bianco 2, Blaze Black, Volt White, Blaze Black 2 / Volt White 2 Redux.
 
 Funziona ogni versione occidentale: Lockstep individua la squadra tramite i suoi checksum anziché con indirizzi fissi.
 

@@ -81,6 +81,29 @@ describe("RetroArch client", () => {
     }
   });
 
+  it("ignores a late reply to an earlier read and keeps its chunk size", async () => {
+    // Each read is answered twice: first a stale reply for another address, then the real one
+    const slow = createSocket("udp4");
+    slow.on("message", (msg, from) => {
+      const [command, a, b] = msg.toString().trim().split(/\s+/);
+      if (command !== "READ_CORE_MEMORY") return;
+      const at = parseInt(a, 16) - BASE;
+      const bytes = (n: number) => [...memory.subarray(n, n + Number(b))].map((x) => x.toString(16).padStart(2, "0")).join(" ");
+      slow.send(`READ_CORE_MEMORY ${(parseInt(a, 16) + 0x1000).toString(16)} ${bytes(at + 0x1000)}\n`, from.port, from.address);
+      slow.send(`READ_CORE_MEMORY ${a} ${bytes(at)}\n`, from.port, from.address);
+    });
+    await new Promise<void>((resolve) => slow.bind(0, "127.0.0.1", resolve));
+    const client = new RetroArchClient("127.0.0.1", (slow.address() as AddressInfo).port);
+    try {
+      const bytes = await client.read(BASE, 0x1000);
+      expect([...bytes!.subarray(0, 8)]).toEqual([...memory.subarray(0, 8)]);
+      expect((client as unknown as { chunk: number }).chunk).toBe(0);
+    } finally {
+      client.close();
+      slow.close();
+    }
+  });
+
   it("gives up quietly on an address nobody answers", async () => {
     const client = new RetroArchClient("127.0.0.1", 1);
     try {

@@ -18,11 +18,15 @@ const TIMEOUT_MS = 800;
 // A reply carries every byte as two hex digits plus a space: 4 KB of memory is
 // a 12 KB datagram. Smaller reads after a timeout, for links with small packets.
 const CHUNKS = [4096, 1024, 256];
+// Reads in a row that must succeed before a shrunk chunk grows again: a timeout
+// may be a busy moment (a loading screen, another tool asking), not a small link
+const GROW_AFTER = 32;
 
 export class RetroArchClient {
   private socket: Socket | null = null;
-  private waiting: { prefix: string; resolve: (line: string | null) => void } | null = null;
+  private waiting: { accept: (line: string) => boolean; resolve: (line: string | null) => void } | null = null;
   private chunk = 0;
+  private chunkStreak = 0;
   // Set once the core answers that it has no memory map
   private ramMode = false;
   private content: string | null = null;
@@ -60,7 +64,7 @@ export class RetroArchClient {
     socket.on("message", (msg, rinfo) => {
       if (rinfo.address !== target.address || rinfo.port !== this.port) return;
       const line = msg.toString("utf8").trim();
-      if (this.waiting && line.startsWith(this.waiting.prefix)) {
+      if (this.waiting && this.waiting.accept(line)) {
         const { resolve } = this.waiting;
         this.waiting = null;
         resolve(line);
@@ -82,8 +86,17 @@ export class RetroArchClient {
   }
 
   // One command, one reply line starting with `prefix`; null on timeout. A
-  // second try covers a single lost datagram.
+  // second try covers a single lost datagram. A read's reply must name the
+  // address asked for: a late reply to an earlier read is not this one's.
   async command(text: string, prefix: string): Promise<string | null> {
+    const [word, address] = text.split(" ");
+    const isRead = word === "READ_CORE_MEMORY" || word === "READ_CORE_RAM";
+    const accept = (line: string) => {
+      if (!line.startsWith(prefix)) return false;
+      if (!isRead) return true;
+      const named = line.split(/\s+/)[1] ?? "";
+      return parseInt(named.replace(/^0x/i, ""), 16) === parseInt(address, 16);
+    };
     const target = await this.resolve();
     if (!target) return null;
     for (let attempt = 0; attempt < 2; attempt++) {
@@ -97,7 +110,7 @@ export class RetroArchClient {
           clearTimeout(timer);
           resolve(line);
         };
-        this.waiting = { prefix, resolve: done };
+        this.waiting = { accept, resolve: done };
         socket.send(text + "\n", this.port, target.address, (error) => {
           if (error) done(null);
         });
@@ -154,9 +167,14 @@ export class RetroArchClient {
         if (this.ramMode && ramOffset(address + done) === null) return null;
         if (this.chunk < CHUNKS.length - 1) {
           this.chunk++;
+          this.chunkStreak = 0;
           continue;
         }
         return null;
+      }
+      if (this.chunk > 0 && ++this.chunkStreak >= GROW_AFTER) {
+        this.chunk--;
+        this.chunkStreak = 0;
       }
       out.set(part, done);
       done += part.length;
