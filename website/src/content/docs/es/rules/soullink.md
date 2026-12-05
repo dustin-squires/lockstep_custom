@@ -30,7 +30,7 @@ Todos los Pokémon del vínculo pasan a estar muertos. El **Cementerio** de las 
 
 ## Reglas de la casa habituales en SoulLink
 
-- **Regla de tipos:** dos vínculos del equipo no pueden compartir tipo primario. No se impone, pero la cobertura del equipo del Resumen muestra los solapamientos.
+- **Regla de tipos:** dos vínculos del equipo no pueden compartir tipo primario. Activa la [regla del tipo primario](../switches/) y la pestaña Equipo marca los choques; como toda regla, avisa y nunca bloquea.
 - **Species Clause vinculada:** una vez formado un vínculo, sus familias quedan bloqueadas para todos, no solo para quien las capturó. Es una [variante de cláusula](../clauses/) en Lockstep.
 
 ## En directo en todos los dispositivos

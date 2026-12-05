@@ -30,7 +30,7 @@ Alle Pokémon des Links sind ab dann tot. Der **Friedhof** in den Tabs Team und 
 
 ## Übliche SoulLink-Hausregeln
 
-- **Typ-Regel:** Keine zwei Links im Team dürfen denselben Haupttyp haben. Nicht erzwungen, aber die Team-Abdeckung in der Übersicht zeigt Überschneidungen.
+- **Typ-Regel:** Keine zwei Links im Team dürfen denselben Haupttyp haben. Schalte die [Primärtyp-Regel](../switches/) ein, dann markiert der Team-Tab Verstöße; wie jede Regel warnt sie und sperrt nie.
 - **Verbundene Species Clause:** Sobald ein Link entstanden ist, sind seine Familien für alle gesperrt, nicht nur für den Spieler, der sie gefangen hat. In Lockstep ist das eine [Variante der Clause](../clauses/).
 
 ## Live auf jedem Gerät

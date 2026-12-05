@@ -35,4 +35,4 @@ Avec le [suivi automatique](../../tracking/overview/) activé, une ligne au-dess
 - **Mes propres changements arrêtent le suivi** (activé par défaut) : dès que tu modifies la carte toi-même, le jeu ne l’écrase plus.
 - En **SoulLink**, chaque appareil prend en charge le combat d’un joueur : dès qu’un appareil le suit, la ligne disparaît sur les autres.
 
-Génération 3 et 4. L’overlay de stream n’affiche jamais l’adversaire.
+Générations 3 à 5 (la 5 sans le statut). L’overlay de stream n’affiche jamais l’adversaire.

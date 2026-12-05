@@ -187,7 +187,7 @@
       {
         "key": "battle",
         "title": "Know the fight before it starts",
-        "text": "Battle & Catch works out the chance for every throw with your generation's own formula and balls, and lays an opponent's types and moves against each player's team.",
+        "text": "Battle & Catch works out the chance for every throw with your generation's own formula and balls, and lays an opponent's types and moves against each player's team. One click hands the team to the Showdown damage calc.",
         "checks": [
           "Catch chance per ball, status and HP",
           "Weaknesses and the matchup against every team",
@@ -259,7 +259,7 @@
       {
         "key": "game",
         "title": "Straight from the game, onto the stream",
-        "text": "Connect RetroArch, mGBA, BizHawk or DeSmuME and Lockstep reads your Generation 3 or 4 game: catches, the team, badges and the fight going on arrive by themselves. An OBS overlay shows the run to your viewers.",
+        "text": "Connect RetroArch, mGBA, BizHawk or DeSmuME and Lockstep reads your Generation 3, 4 or 5 game: catches, the team, badges and the fight going on arrive by themselves. An OBS overlay shows the run to your viewers.",
         "checks": [
           "Catches, evolutions, team and badges from the emulator",
           "The opponent in Battle & Catch, live during the fight",

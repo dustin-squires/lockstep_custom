@@ -35,4 +35,4 @@ Con il [tracciamento automatico](../../tracking/overview/) attivo, una riga sopr
 - **Le mie modifiche interrompono il seguimento** (attivo di default): appena scrivi tu nella scheda, il gioco non la sovrascrive più.
 - In un **SoulLink** ogni dispositivo prende la lotta di un giocatore: appena un dispositivo la segue, la riga sparisce dagli altri.
 
-Generazione 3 e 4. L'overlay per lo stream non mostra mai l'avversario.
+Generazioni da 3 a 5 (la 5 senza lo stato). L'overlay per lo stream non mostra mai l'avversario.

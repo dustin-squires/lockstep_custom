@@ -30,7 +30,7 @@ Da quel momento tutti i Pokémon del link sono morti. Il **Cimitero** nelle sche
 
 ## Regole della casa comuni nei SoulLink
 
-- **Regola dei tipi:** due link in squadra non possono condividere il tipo primario. Non è imposta, ma la copertura della squadra nella Panoramica mostra le sovrapposizioni.
+- **Regola dei tipi:** due link in squadra non possono condividere il tipo primario. Attiva la [regola del tipo primario](../switches/) e la scheda Squadra segnala i conflitti; come ogni regola avvisa e non blocca mai.
 - **Species Clause collegata:** appena si forma un link, le sue famiglie sono bloccate per tutti, non solo per chi le ha catturate. È una [variante della clausola](../clauses/) in Lockstep.
 
 ## In diretta su ogni dispositivo

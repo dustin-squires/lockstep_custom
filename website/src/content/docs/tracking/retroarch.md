@@ -12,7 +12,7 @@ RetroArch needs no script: Lockstep reads the game's memory through its **networ
 In RetroArch: **Main Menu → Online Updater → Core Downloader**, then
 
 - **Nintendo - Game Boy Advance (mGBA)** for Ruby, Sapphire, Emerald, FireRed and LeafGreen,
-- **Nintendo - DS (melonDS DS)** for Diamond, Pearl, Platinum, HeartGold, SoulSilver and their hacks.
+- **Nintendo - DS (melonDS DS)** for Diamond, Pearl, Platinum, HeartGold, SoulSilver, Black, White, Black 2, White 2 and their hacks. Run it in DS mode (core option *Console Mode*: DS), not DSi, also for a game file marked "NDSi Enhanced".
 
 ## 2. Turn on network commands
 
@@ -32,7 +32,7 @@ Further up in the same menu is a **Netplay TCP/UDP Port** (`55435`). That one is
 
 1. In Lockstep open the run, then **Settings → Auto-tracking from the game**.
 2. Choose **RetroArch** for your player.
-3. Enter the address of the device running RetroArch: `127.0.0.1` if it is the same computer as Lockstep, otherwise its address in your home network (for example `192.168.1.30`) or on Tailscale. Port `55355`.
+3. Enter the address of the device running RetroArch: `127.0.0.1` if it is the same computer as Lockstep, otherwise its address in your home network (for example `192.168.1.30`) or on Tailscale. Port `55355`. Lockstep in Docker on the same computer: `host.docker.internal` instead of `127.0.0.1`, which would be the container itself.
 4. Press **Test connection**. The answer names your game, for example "FireRed/LeafGreen (EN)". It already works on the title screen.
 5. **Save**. The line below shows when the game was last read.
 

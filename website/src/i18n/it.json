@@ -187,7 +187,7 @@
       {
         "key": "battle",
         "title": "Conosci la lotta prima che inizi",
-        "text": "Lotta e cattura calcola la probabilità di ogni lancio con la formula e le Ball della tua generazione, e confronta i tipi e le mosse di un avversario con la squadra di ogni giocatore.",
+        "text": "Lotta e cattura calcola la probabilità di ogni lancio con la formula e le Ball della tua generazione, e confronta i tipi e le mosse di un avversario con la squadra di ogni giocatore. Un clic passa la squadra al calcolatore di danni di Showdown.",
         "checks": [
           "Probabilità di cattura per Ball, stato e PS",
           "Debolezze e confronto contro ogni squadra",
@@ -259,7 +259,7 @@
       {
         "key": "game",
         "title": "Direttamente dal gioco allo stream",
-        "text": "Collega RetroArch, mGBA, BizHawk o DeSmuME e Lockstep legge il tuo gioco di generazione 3 o 4: catture, squadra, medaglie e la lotta in corso arrivano da soli. Un overlay per OBS mostra la run ai tuoi spettatori.",
+        "text": "Collega RetroArch, mGBA, BizHawk o DeSmuME e Lockstep legge il tuo gioco di generazione 3, 4 o 5: catture, squadra, medaglie e la lotta in corso arrivano da soli. Un overlay per OBS mostra la run ai tuoi spettatori.",
         "checks": [
           "Catture, evoluzioni, squadra e medaglie dall'emulatore",
           "L'avversario in Lotta e cattura, in diretta durante lo scontro",

@@ -35,4 +35,4 @@ With [auto-tracking](../../tracking/overview/) on, a line above the cards shows 
 - **My own changes stop following** (on by default): as soon as you type on the card yourself, the game no longer overwrites it.
 - In a **SoulLink** each device takes one player's fight: once a device follows it, the line disappears on the others.
 
-Generation 3 and 4. The stream overlay never shows the opponent.
+Generation 3 to 5 (Gen 5 without the status condition). The stream overlay never shows the opponent.

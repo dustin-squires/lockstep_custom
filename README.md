@@ -45,7 +45,7 @@ A **Nuzlocke** lets you catch only the first Pokémon in each area, and a fainte
 You know the rules. This is what the tracker handles so you don't have to.
 
 - **SoulLink the way you play it:** 2–4 players or solo. A link forms only once every player has caught on the route, and marking it dead takes all of its Pokémon, with who lost theirs and how.
-- **Plays along with your game:** auto-tracking from RetroArch, mGBA, BizHawk or DeSmuME enters catches, evolutions, the team and badges for every Generation 3 and 4 game. A stream overlay puts the run into OBS.
+- **Plays along with your game:** auto-tracking from RetroArch, mGBA, BizHawk or DeSmuME enters catches, evolutions, the team, battle sets and badges for every Generation 3, 4 and 5 game. A stream overlay puts the run into OBS.
 - **Accurate to your generation:** the type chart, stats, catch rates, catch formula and balls your game actually had, and the clauses (Species, Shiny) in the variants groups really play.
 - **Planning the next fight:** wild Pokémon and trainers per route, the next opponent's team, level caps on a Journey drawn as a route, battle scout and team coverage.
 - **Yours:** runs on your PC or home server, no cloud, accounts optional. An installable phone app in English, German, French, Spanish and Italian.
@@ -72,6 +72,7 @@ You know the rules. This is what the tracker handles so you don't have to.
 - **Shiny Clause:** a shiny never locks its family
 - The clauses warn, they never block: your group's house rules win
 - **Rule presets** carry a ruleset, written rules included, from one run to the next
+- **Primary Type Rule:** no primary type twice on the team, across all players
 - **Free-team mode** for runs that aren't Nuzlockes, and **blind flight**, which hides every calculated hint
 - **Professor Oak Challenge:** catch and evolve everything before each badge, with Mewlax's lists for every official game and three ROM hacks
 
@@ -87,7 +88,7 @@ You know the rules. This is what the tracker handles so you don't have to.
 
 #### Plays along with your game
 
-- **Auto-tracking:** catches, evolutions, nicknames, the team and badges, read from RetroArch or a small Lua script in mGBA, BizHawk or DeSmuME; every Generation 3 and 4 game, any Western language
+- **Auto-tracking:** catches, evolutions, nicknames, the team, its battle sets and badges, read from RetroArch or a small Lua script in mGBA, BizHawk or DeSmuME; every Generation 3, 4 and 5 game, any Western language
 - **Your choice per run:** catches, badges and deaths each automatically, only as a suggestion, or not at all
 - **The fight in your game** shows up in Battle & Catch, ready to scout or to work out the catch chance
 - **Stream overlay for OBS:** team, graveyard with a death counter per player, badges and the next fight
@@ -96,6 +97,8 @@ You know the rules. This is what the tracker handles so you don't have to.
 
 - **What's on each route:** wild Pokémon with method, levels, chance and time of day, and the trainers with their teams, moves and items, ticked off once beaten ([which games list what](docs/known-limitations.md#which-games-list-what))
 - **Level caps** for every gym leader, rival and Elite Four member on the Journey, with the opponent's team under the next fight
+- **Damage calc export:** each player's team in Showdown's format, with moves, nature, ability, item, IVs and EVs from the game or typed in, and a link to the calc in your generation
+- **Team score** from 0 to 100, and how the team stands against the next boss
 - **Battle scout**, **team coverage** judged at your last level cap, base-stat totals now and fully evolved, and the evolution items each player still needs
 
 #### Your run in numbers

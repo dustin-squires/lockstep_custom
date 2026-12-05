@@ -75,7 +75,7 @@ Enter a Pokémon once per card, then switch between **Wild** and **Trainer**. A 
 - a team-matchup table: how well each of your Pokémon takes that opponent's attacks (under blind flight it gives way to your team as a row of pictures, each opening that Pokémon's info card);
 - a ⚠ warning for Self-Destruct and Explosion learners.
 
-**The fight in your game** (with [auto-tracking](auto-tracking.md), Generation 3 and 4): while you fight, a line at the top shows the opponent's species, level, HP and status. **Use** puts it on a card (wild: the catch calculator, trainer: the scout), and the card follows the game for this Pokémon, this fight or always, until you change it yourself or press **Stop**. In a SoulLink each device takes one player's fight.
+**The fight in your game** (with [auto-tracking](auto-tracking.md), Generation 3 to 5; Gen 5 without the status condition): while you fight, a line at the top shows the opponent's species, level, HP and status. **Use** puts it on a card (wild: the catch calculator, trainer: the scout), and the card follows the game for this Pokémon, this fight or always, until you change it yourself or press **Stop**. In a SoulLink each device takes one player's fight.
 
 ## TMs
 
@@ -177,7 +177,7 @@ On top of the toggles:
 
 ## Auto-tracking from the game
 
-- **From the emulator:** RetroArch (mGBA and melonDS DS cores), or a Lua script in mGBA, BizHawk or DeSmuME; Generation 3 and 4, every Western language version: catches, evolutions, nicknames, the team and badges are entered from the running game; deaths and catches it cannot place come as notes to confirm.
+- **From the emulator:** RetroArch (mGBA and melonDS DS cores), or a Lua script in mGBA, BizHawk or DeSmuME; Generation 3 to 5, every Western language version: catches, evolutions, nicknames, the team and badges are entered from the running game; deaths and catches it cannot place come as notes to confirm.
 - **Your choice per run:** catches, badges and deaths each automatically, only as a suggestion, or not at all. Scripts download filled in; BizHawk gets a starter file. Switching on mid-run matches what you entered by hand.
 - **Only reads**, on a self-hosted Lockstep only; addresses limited to this computer, the home network and Tailscale. Details: [auto-tracking](auto-tracking.md).
 

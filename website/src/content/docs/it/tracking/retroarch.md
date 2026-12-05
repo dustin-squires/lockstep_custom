@@ -12,7 +12,7 @@ RetroArch non ha bisogno di alcuno script: Lockstep legge la memoria del gioco t
 In RetroArch: **Menu principale → Aggiornamento online → Scaricatore di core**, poi
 
 - **Nintendo - Game Boy Advance (mGBA)** per Rubino, Zaffiro, Smeraldo, Rosso Fuoco e Verde Foglia,
-- **Nintendo - DS (melonDS DS)** per Diamante, Perla, Platino, Oro HeartGold, Argento SoulSilver e i loro hack.
+- **Nintendo - DS (melonDS DS)** per Diamante, Perla, Platino, Oro HeartGold, Argento SoulSilver, Nero, Bianco, Nero 2, Bianco 2 e i loro hack. Avvialo in modalità DS (opzione del core *Console Mode*: DS), non DSi, anche per un file di gioco con la dicitura «NDSi Enhanced».
 
 ## 2. Attiva i comandi di rete
 
@@ -32,7 +32,7 @@ Più in alto nello stesso menu c'è una **Porta TCP/UDP Netplay** (`55435`). Que
 
 1. In Lockstep apri la run, poi **Impostazioni → Tracciamento automatico dal gioco**.
 2. Scegli **RetroArch** per il tuo giocatore.
-3. Inserisci l'indirizzo del dispositivo che esegue RetroArch: `127.0.0.1` se è lo stesso computer di Lockstep, altrimenti il suo indirizzo nella rete locale (per esempio `192.168.1.30`) o su Tailscale. Porta `55355`.
+3. Inserisci l'indirizzo del dispositivo che esegue RetroArch: `127.0.0.1` se è lo stesso computer di Lockstep, altrimenti il suo indirizzo nella rete locale (per esempio `192.168.1.30`) o su Tailscale. Porta `55355`. Lockstep in Docker sullo stesso computer: `host.docker.internal` invece di `127.0.0.1`, che sarebbe il container stesso.
 4. Premi **Prova connessione**. La risposta indica il tuo gioco, ad esempio «FireRed/LeafGreen (EN)». Funziona già nella schermata del titolo.
 5. **Salva**. La riga sotto mostra quando il gioco è stato letto l'ultima volta.
 

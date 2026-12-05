@@ -23,7 +23,7 @@ For the team it also reads each Pokémon's battle set (moves, held item, nature,
 ## Setting it up with RetroArch
 
 1. **RetroArch:** Settings → User Interface → Show Advanced Settings, then Settings → Network, far down below the netplay settings: turn on **Network Commands** (port 55355). Not the netplay port (55435). Restart RetroArch.
-2. Load the game with the core from the table.
+2. Load the game with the core from the table. melonDS DS must run in DS mode (core option *Console Mode*: DS), not DSi, also for a game file marked "NDSi Enhanced".
 3. **Lockstep:** open the run, **Settings → Auto-tracking from the game**. Enter the address of the device running RetroArch for each player (for example `192.168.1.30`, or `127.0.0.1` if it is the same computer) and press **Test connection**.
 4. Save. The status line shows which game was recognised and when it was last read.
 

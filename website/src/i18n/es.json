@@ -187,7 +187,7 @@
       {
         "key": "battle",
         "title": "Conoce el combate antes de que empiece",
-        "text": "Combate y captura calcula la probabilidad de cada lanzamiento con la fórmula y las Balls de tu generación, y compara los tipos y movimientos de un rival con el equipo de cada jugador.",
+        "text": "Combate y captura calcula la probabilidad de cada lanzamiento con la fórmula y las Balls de tu generación, y compara los tipos y movimientos de un rival con el equipo de cada jugador. Un clic pasa el equipo a la calculadora de daño de Showdown.",
         "checks": [
           "Probabilidad de captura por Ball, estado y PS",
           "Debilidades y el emparejamiento contra cada equipo",
@@ -259,7 +259,7 @@
       {
         "key": "game",
         "title": "Directo del juego al stream",
-        "text": "Conecta RetroArch, mGBA, BizHawk o DeSmuME y Lockstep lee tu juego de 3.ª o 4.ª generación: las capturas, el equipo, las medallas y el combate en curso llegan solos. Un overlay de OBS muestra el run a tus espectadores.",
+        "text": "Conecta RetroArch, mGBA, BizHawk o DeSmuME y Lockstep lee tu juego de 3.ª, 4.ª o 5.ª generación: las capturas, el equipo, las medallas y el combate en curso llegan solos. Un overlay de OBS muestra el run a tus espectadores.",
         "checks": [
           "Capturas, evoluciones, equipo y medallas desde el emulador",
           "El rival en Combate y captura, en directo durante el combate",

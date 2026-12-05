@@ -35,4 +35,4 @@ Mit eingeschalteter [Übernahme aus dem Spiel](../../tracking/overview/) zeigt e
 - **Eigene Änderungen beenden das Folgen** (standardmäßig an): sobald du selbst auf der Karte tippst, überschreibt das Spiel sie nicht mehr.
 - Im **SoulLink** übernimmt jedes Gerät den Kampf eines Spielers: folgt ein Gerät ihm, verschwindet die Zeile auf den anderen.
 
-Generation 3 und 4. Das Stream-Overlay zeigt den Gegner nie.
+Generation 3 bis 5 (Gen 5 ohne den Status). Das Stream-Overlay zeigt den Gegner nie.

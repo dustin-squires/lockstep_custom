@@ -30,7 +30,7 @@ Tous les Pokémon du lien sont alors morts. Le **Cimetière** des onglets Équip
 
 ## Règles maison courantes en SoulLink
 
-- **Règle des types :** deux liens dans l’équipe ne peuvent pas partager le même type principal. Non imposée, mais la couverture d’équipe de l’Aperçu montre les recoupements.
+- **Règle des types :** deux liens dans l’équipe ne peuvent pas partager le même type principal. Active la [règle du type principal](../switches/) et l’onglet Équipe signale les conflits ; comme toute règle, elle avertit sans jamais bloquer.
 - **Species Clause liée :** une fois un lien formé, ses familles sont bloquées pour tout le monde, pas seulement pour le joueur qui les a capturées. C’est une [variante de clause](../clauses/) dans Lockstep.
 
 ## En direct sur chaque appareil

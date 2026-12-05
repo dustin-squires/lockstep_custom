@@ -30,7 +30,7 @@ Every Pokémon of the link is dead from then on. The **Memorial** on the Team an
 
 ## Common SoulLink house rules
 
-- **Type rule:** no two links on the team may share a primary type. Not enforced, but the Overview's team coverage shows overlaps.
+- **Type rule:** no two links on the team may share a primary type. Switch on the [Primary Type Rule](../switches/) and the Team tab marks a clash; like every rule it warns and never blocks.
 - **Linked Species Clause:** once a link formed, its families are locked for everybody, not just for the player who caught them. That is a [clause variant](../clauses/) in Lockstep.
 
 ## Live on every device

@@ -35,4 +35,4 @@ Con el [seguimiento automático](../../tracking/overview/) activado, una línea 
 - **Mis propios cambios detienen el seguimiento** (activado por defecto): en cuanto escribes tú mismo en la tarjeta, el juego deja de sobrescribirla.
 - En un **SoulLink**, cada dispositivo sigue el combate de un jugador: en cuanto un dispositivo lo sigue, la línea desaparece en los demás.
 
-Generaciones 3 y 4. El overlay para stream nunca muestra al rival.
+Generaciones 3 a 5 (la 5 sin el estado). El overlay para stream nunca muestra al rival.

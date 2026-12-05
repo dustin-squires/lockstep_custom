@@ -187,7 +187,7 @@
       {
         "key": "battle",
         "title": "Den Kampf kennen, bevor er beginnt",
-        "text": "Kampf & Fang rechnet die Chance jedes Wurfs mit der Formel und den Bällen deiner Generation aus und legt Typen und Attacken eines Gegners gegen das Team jedes Spielers.",
+        "text": "Kampf & Fang rechnet die Chance jedes Wurfs mit der Formel und den Bällen deiner Generation aus und legt Typen und Attacken eines Gegners gegen das Team jedes Spielers. Ein Klick gibt das Team an den Showdown-Damage-Calc.",
         "checks": [
           "Fangchance je Ball, Status und KP",
           "Schwächen und das Matchup gegen jedes Team",
@@ -259,7 +259,7 @@
       {
         "key": "game",
         "title": "Direkt aus dem Spiel, direkt in den Stream",
-        "text": "Verbinde RetroArch, mGBA, BizHawk oder DeSmuME, und Lockstep liest dein Spiel der Generation 3 oder 4: Fänge, Team, Orden und der laufende Kampf kommen von selbst. Ein OBS-Overlay zeigt den Run deinen Zuschauern.",
+        "text": "Verbinde RetroArch, mGBA, BizHawk oder DeSmuME, und Lockstep liest dein Spiel der Generation 3, 4 oder 5: Fänge, Team, Orden und der laufende Kampf kommen von selbst. Ein OBS-Overlay zeigt den Run deinen Zuschauern.",
         "checks": [
           "Fänge, Entwicklungen, Team und Orden aus dem Emulator",
           "Der Gegner in Kampf & Fang, live während des Kampfes",
