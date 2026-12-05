@@ -121,6 +121,7 @@ function runToBackupRun(run: RunWithRelations): BackupRun {
       fusedInto: e.fusedIntoId !== null ? routeAndPlayerByEncounterId.get(e.fusedIntoId) ?? null : null,
       isFusionBody: e.isFusionBody,
       gameKey: e.gameKey,
+      battleJson: e.battleJson,
       createdAt: e.createdAt.toISOString(),
       updatedAt: e.updatedAt.toISOString(),
     })),
@@ -313,6 +314,7 @@ export async function applyBackup(backup: BackupFile): Promise<string[]> {
                   : null,
               isFusionBody: e.isFusionBody,
               gameKey: e.gameKey,
+              battleJson: e.battleJson,
               createdAt: new Date(e.createdAt),
             },
           });

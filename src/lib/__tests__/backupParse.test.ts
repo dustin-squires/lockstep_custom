@@ -181,8 +181,8 @@ describe("rulePresets (v6)", () => {
     expect(withPresets([])?.rulePresets).toBeUndefined();
   });
 
-  it("is version 10", () => {
-    expect(BACKUP_VERSION).toBe(10);
+  it("is version 11", () => {
+    expect(BACKUP_VERSION).toBe(11);
   });
 });
 
@@ -269,6 +269,25 @@ describe("Oak Challenge ticks (v10)", () => {
       parseBackup(run({ oakChecks: [{ player: "PLAYER9", pokemonId: 25 }, { player: "PLAYER1", pokemonId: -1 }, { player: "PLAYER1", pokemonId: 1.5 }] }))
         ?.runs[0].oakChecks,
     ).toEqual([]);
+  });
+});
+
+describe("battle sets (v11)", () => {
+  const enc = (extra: Record<string, unknown>) => ({ routeId: 3, player: "PLAYER1", pokemonId: 25, familyId: 25, ...extra });
+  const run = (e: Record<string, unknown>) =>
+    envelope([{ name: "Sets", mode: "CLASSIC", gameId: "platinum", rulesMarkdown: "", soulLinks: [], encounters: [enc(e)] }]);
+
+  it("keeps a stored battle set as its text", () => {
+    const text = JSON.stringify({ level: 30, moves: ["thunderbolt"], source: "manual" });
+    expect(parseBackup(run({ battleJson: text }))?.runs[0].encounters[0].battleJson).toBe(text);
+  });
+
+  it("defaults to none for older files and drops what is not a JSON object", () => {
+    expect(parseBackup(run({}))?.runs[0].encounters[0].battleJson).toBeNull();
+    expect(parseBackup(run({ battleJson: "[1,2]" }))?.runs[0].encounters[0].battleJson).toBeNull();
+    expect(parseBackup(run({ battleJson: "{" }))?.runs[0].encounters[0].battleJson).toBeNull();
+    expect(parseBackup(run({ battleJson: { level: 3 } }))?.runs[0].encounters[0].battleJson).toBeNull();
+    expect(parseBackup(run({ battleJson: `{"x":"${"a".repeat(3000)}"}` }))?.runs[0].encounters[0].battleJson).toBeNull();
   });
 });
 

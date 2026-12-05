@@ -199,6 +199,11 @@ model Encounter {
   // trainer ids as hex), so evolutions and renames in the game find this row.
   // Null for everything entered by hand. Travels in backups (version 9).
   gameKey          String?
+  // The battle set (level, nature, ability, item, moves, IVs/EVs) for the
+  // damage-calculator export, as JSON (src/lib/battleSet.ts): read from the
+  // game by the auto-tracking or entered on the Team tab. Null = none.
+  // Travels in backups (version 10).
+  battleJson       String?
   fusedInto        Encounter?      @relation("EncounterFusion", fields: [fusedIntoId], references: [id], onDelete: SetNull)
   fusionDonor      Encounter?      @relation("EncounterFusion")
   run              Run             @relation(fields: [runId], references: [id], onDelete: Cascade)

@@ -43,7 +43,24 @@ export const BACKUP_FORMAT = "nuzlocke-tracker-backup";
 // missing = null.
 // 10 added `oakChecks`: the species each player ticked on the Professor Oak
 // Challenge list (settings.oakEdition); missing = none ticked.
-export const BACKUP_VERSION = 10;
+// 11 added `battleJson` on encounters: the battle set for the damage-calc
+// export (src/lib/battleSet.ts); missing = null, none.
+export const BACKUP_VERSION = 11;
+
+// A stored battle set is small; anything longer is not one.
+const BATTLE_JSON_MAX = 2000;
+
+// Kept as the text it was stored as (the app reads it tolerantly, knowing the
+// game's generation); only something that is not a JSON object is dropped.
+function battleJsonOf(raw: unknown): string | null {
+  if (typeof raw !== "string" || raw.length > BATTLE_JSON_MAX) return null;
+  try {
+    const value: unknown = JSON.parse(raw);
+    return typeof value === "object" && value !== null && !Array.isArray(value) ? raw : null;
+  } catch {
+    return null;
+  }
+}
 
 export type BackupRulePreset = {
   name: string;
@@ -98,6 +115,8 @@ export type BackupEncounter = {
   // Added in v9: the auto-tracking's identity of the Pokémon in the game
   // (src/lib/sync); null for entries made by hand and in older files.
   gameKey: string | null;
+  // Added in v11: the battle set (Encounter.battleJson); null in older files.
+  battleJson: string | null;
   createdAt: string;
   updatedAt: string;
 };
@@ -302,6 +321,7 @@ export function parseBackup(json: string): BackupFile | null {
             fusedInto: fusedIntoRef(e.fusedInto),
             isFusionBody: e.isFusionBody === true,
             gameKey: typeof e.gameKey === "string" && /^[0-9a-f]{8}-[0-9a-f]{8}$/.test(e.gameKey) ? e.gameKey : null,
+            battleJson: battleJsonOf(e.battleJson),
             createdAt: isoString(e.createdAt),
             updatedAt: isoString(e.updatedAt),
           }))
