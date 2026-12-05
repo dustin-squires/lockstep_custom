@@ -17,6 +17,7 @@ La scheda **Regole** raccoglie le regole della run, raggruppate per tema. Un'eti
 | Clausola Shiny | attivo | Uno shiny è esente dalla Species Clause. |
 | Statici esenti dalla Species Clause | attivo | Nessun avviso della clausola su regali, fossili e leggendari. |
 | Soprannomi | attivo | Campo soprannome nella scheda Incontri, soprannomi mostrati ovunque. |
+| Regola del tipo primario | disattivo | Nessun tipo primario (il primo tipo di un Pokémon) due volte nella squadra, contando tutti i giocatori; una coppia può condividerlo. La scheda Squadra segnala i conflitti. |
 
 ## Level cap
 

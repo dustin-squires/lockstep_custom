@@ -22,6 +22,7 @@ import { FuseDialog } from "@/components/FuseDialog";
 import { PokemonInfoButton } from "@/components/PokemonDetailProvider";
 import { TeamBar } from "@/components/TeamBar";
 import { TypeBadge } from "@/components/TypeBadge";
+import { teamTypeClashes, typesTakenByTeam } from "@/lib/primaryTypeRule";
 import { Badge } from "@/components/ui/Badge";
 import { useHideTypes } from "@/components/BlindflugProvider";
 import { usePlayerLabel } from "@/components/PlayerNamesProvider";
@@ -50,6 +51,7 @@ export function LinksView({
   fusionEnabled = false,
   fusableEncounters = [],
   customSpritesOnly = false,
+  primaryTypeRule = false,
 }: {
   runKey: string;
   // Free-team run: the Team tab is the way in, not the Encounter tab.
@@ -64,6 +66,8 @@ export function LinksView({
   fusionEnabled?: boolean;
   fusableEncounters?: FusableEncounter[];
   customSpritesOnly?: boolean;
+  // The run's Primary Type Rule (src/lib/primaryTypeRule.ts): mark clashes.
+  primaryTypeRule?: boolean;
 }) {
   const router = useRouter();
   const toast = useToast();
@@ -123,6 +127,10 @@ export function LinksView({
   const teamLinks = soulLinks.filter(
     (l) => l.teamPosition !== null && l.status !== LinkStatus.DEAD,
   );
+  // The Primary Type Rule's marks; none while Blind flight hides the types.
+  const checkTypes = primaryTypeRule && !hideTypes;
+  const typeClashes = checkTypes ? teamTypeClashes(teamLinks) : new Map<number, string[]>();
+  const typeNames = (types: string[]) => types.map((type) => TYPE_LABELS[lang][type] ?? type).join(", ");
 
   // Dead links always sink to the end; within alive/dead groups the chosen
   // sort applies (server order already has dead last for the default sort).
@@ -457,11 +465,19 @@ export function LinksView({
               {t.links.revive}
             </Button>
           ) : onTeam ? (
-            <Badge tone="success">
-              {t.links.onTeamTag} · {t.links.labelSlot((link.teamPosition ?? 0) + 1)}
-            </Badge>
+            <>
+              <Badge tone="success">
+                {t.links.onTeamTag} · {t.links.labelSlot((link.teamPosition ?? 0) + 1)}
+              </Badge>
+              {typeClashes.has(link.id) && (
+                <Badge tone="warning">{t.links.typeClash(typeNames(typeClashes.get(link.id)!))}</Badge>
+              )}
+            </>
           ) : (
             <>
+              {checkTypes && typesTakenByTeam(teamLinks, link).length > 0 && (
+                <Badge tone="warning">{t.links.typeTaken(typeNames(typesTakenByTeam(teamLinks, link)))}</Badge>
+              )}
               <AddToTeamButton runKey={runKey} lang={lang} linkId={link.id} teamLinks={teamLinks} />
               <Button
                 size="sm"
@@ -525,6 +541,7 @@ export function LinksView({
           renderControls={(e) => encounterControls(e, false, true, true)}
           actions={addButton}
           compareLinks={compareLinks}
+          typeClashes={typeClashes}
         />
 
         <aside className="min-w-0">

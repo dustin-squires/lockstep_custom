@@ -110,11 +110,12 @@ A per-run dashboard. In a SoulLink run every number also breaks down per player.
    - the next level cap, big, with the fight's name and place, the team level and the last cap reached;
    - progress bars for routes and the journey, and the badges earned so far;
    - a table per player: catches, deaths, team BST and bank BST (everything caught and alive but off the team), each now and once fully evolved.
-2. **Team coverage:**
-   - defensive weaknesses;
+2. **Team score:** per player 0–100 from strength (base stat total per team slot, empty slots count 0), defence (types someone resists, shared weaknesses) and offence (the damaging move types the team can have at the last cap reached). Where the pack has the next level-cap fight's team and the run plays unrandomized, a second score rates the team against it and names the opponents nobody hits super-effectively. Hidden under Blindflug.
+3. **Team coverage:**
+   - defensive weaknesses (a table per player, folded until opened);
    - offensive gaps: types nobody on the team hits super-effectively, judged against the last level cap you reached.
-3. **Memorial:** every fallen Pokémon by nickname, with who lost it, the cause, and the fight that was next on the journey when it died.
-4. **Evolution items:** per player, every item (stones, held and trade items) the living Pokémon on the team and in the box still need for the rest of their evolution line, grouped by item. Branches (Eevee, Gloom) are marked as one option. Each entry jumps to the Pokémon on the Team tab.
+4. **Memorial:** every fallen Pokémon by nickname, with who lost it, the cause, and the fight that was next on the journey when it died.
+5. **Evolution items:** per player, every item (stones, held and trade items) the living Pokémon on the team and in the box still need for the rest of their evolution line, grouped by item. Branches (Eevee, Gloom) are marked as one option. Each entry jumps to the Pokémon on the Team tab.
 
 A **Statistics** page (button in the Overview's header) reads like the screen after a match: a banner with the verdict (victory, defeat or still on the road, since when) and the fights won; per player a scorecard with catches, missed encounters (fled or defeated) and deaths in large figures, the catch rate as a bar and a curve of the catches along the journey with every death as a red dot; in SoulLink **awards** for the most catches, the fewest deaths and the best catch rate; and a **hall of fame** with every fight, the team it was won with and what each player caught, missed and lost on the stretch up to it. Teams are recorded from 6.0 on; fights won before that show their date only.
 
@@ -123,6 +124,7 @@ A **Statistics** page (button in the Overview's header) reads like the screen af
 Per-run rule toggles, grouped by theme (catching and clauses, level caps, Blindflug, randomizer, run and game) under a label that lists the rules in force. They are informational: they drive warnings and visibility, and never block a save. Available rules:
 - **Species Clause.** In SoulLink it can apply per player, optionally with "caught links lock for everyone".
 - **Shiny Clause** and **nicknames.**
+- **Primary Type Rule** (off by default): no primary type twice on the team, across all players; the Pokémon of one pair may share it. The Team tab marks a clash on the team and on Box cards that would cause one.
 - **Randomizer evolution options** (PokeRandoZX's "impossible evolutions changed", "evolutions made easier" and "time-based evolutions removed"), for every official Gen 1–7 game and generated from the randomizer's own code; a game without such a list (the Switch games, ROM hacks) does not show them. Off for a run that has nothing to copy its rules from (the first run of a fresh install); a new run otherwise takes the rules of the run it was created from.
 - **A ROM hack's own evolutions** (Kadabra at level 36 in Renegade Platinum, Poliwhirl to Politoed with King's Rock in Blaze Black, ...) come from the hack's own game data and always apply in its pack; the evolve button and the Pokédex show the hack's method.
 - **Static encounters** and their clause exemption.

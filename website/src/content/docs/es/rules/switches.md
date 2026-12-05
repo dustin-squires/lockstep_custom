@@ -17,6 +17,7 @@ La pestaña **Reglas** reúne las normas del run, agrupadas por tema. Una etique
 | Cláusula Shiny | activado | Un shiny queda exento de la Species Clause. |
 | Estáticos exentos de la Species Clause | activado | Sin aviso de cláusula en regalos, fósiles y legendarios. |
 | Motes | activado | Campo de mote en la pestaña Encuentros; los motes se muestran en todas partes. |
+| Regla del tipo principal | desactivado | Ningún tipo principal (el primer tipo de un Pokémon) dos veces en el equipo, contando a todos los jugadores; una pareja puede compartirlo. La pestaña Equipo marca los conflictos. |
 
 ## Límites de nivel
 

@@ -234,10 +234,22 @@ export function TeamWeaknessesView({
   const hasAnyMembers = teams.some((team) => team.members.length > 0);
 
   return (
-    <div>
+    // Folded by default: the table is long and the offensive gaps below it
+    // are what most visits look for. Native <details>, nothing stored.
+    <details className="group">
       {/* h3, not the page-title-sized h2 it used to be: this block sits
           inside the Overview's "Team coverage" section. */}
-      <h3 className="mb-4 text-sm font-semibold text-ink">{t.weaknesses.heading}</h3>
+      <summary className="cursor-pointer list-none text-sm font-semibold text-ink hover:text-ink-muted [&::-webkit-details-marker]:hidden">
+        <svg
+          aria-hidden="true"
+          viewBox="0 0 16 16"
+          className="mr-1.5 inline-block h-3 w-3 align-[-1px] transition-transform group-open:rotate-90 motion-reduce:transition-none"
+        >
+          <path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+        </svg>
+        <h3 className="inline">{t.weaknesses.heading}</h3>
+      </summary>
+      <div className="mt-4">
       {!hasAnyMembers ? (
         <p className="text-sm text-ink-muted">{t.weaknesses.empty}</p>
       ) : (
@@ -267,6 +279,7 @@ export function TeamWeaknessesView({
           </p>
         </>
       )}
-    </div>
+      </div>
+    </details>
   );
 }

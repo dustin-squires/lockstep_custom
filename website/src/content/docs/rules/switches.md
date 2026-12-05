@@ -17,6 +17,7 @@ The **Rules** tab holds the run's rules, grouped by theme. A label at the top su
 | Shiny Clause | on | A shiny is exempt from the Species Clause. |
 | Statics exempt from the Species Clause | on | No clause warning on gifts, fossils and legendaries. |
 | Nicknames | on | A nickname field on the Encounter tab, nicknames shown everywhere. |
+| Primary Type Rule | off | No primary type (a Pokémon’s first type) twice on the team, across all players; a pair may share one. The Team tab marks a clash. |
 
 ## Level caps
 

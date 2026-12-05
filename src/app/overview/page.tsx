@@ -10,15 +10,21 @@ import {
   getPokemonListForGame,
   getAttackTypesForGame,
   getLearnsetForGame,
+  getMovesForGame,
+  getTrainersForGame,
   isInDex,
 } from "@/lib/gameData";
+import { computeBossScore, computeTeamScore, type BossMon } from "@/lib/teamScore";
+import { visibleTrainers } from "@/lib/battleKnowledge";
+import { runStarters } from "@/lib/knowledgeData";
+import { displayNameWithForm } from "@/lib/forms";
 import { evolutionItemSteps } from "@/lib/evolutionItems";
 import { itemLabel } from "@/lib/evolutionMethods";
 import { teamOffensiveCoverage } from "@/lib/effectiveness";
 import { attackTypesAtLevel } from "@/lib/learnset";
 import { resolveEncounterMon } from "@/lib/encounterMon";
 import { failedRouteIdsOf, formedLinks, groupSoulLinks, isFoldedDonor, teamLinkIds } from "@/lib/fusionGroups";
-import { evolutionOptions } from "@/lib/runSettings";
+import { evolutionOptions, showsGameKnowledge } from "@/lib/runSettings";
 import { donorsByHost, encounterMonDepsFor, getDefeatedCapIds, movepoolResolver, teamsOf } from "@/lib/runPage";
 import { computeLevelCapProgress, computeRouteProgress, eliteFourIndex } from "@/lib/progress";
 import { applyRegionRule, levelCapsInRun } from "@/lib/regions";
@@ -40,6 +46,7 @@ import {
   type OverviewEvolutionItems,
   type OverviewMemorialEntry,
   type OverviewStats,
+  type OverviewTeamScore,
 } from "@/components/OverviewView";
 
 export const dynamic = "force-dynamic";
@@ -158,6 +165,7 @@ export default async function OverviewPage({
   const table = getEffectivenessForGame(game);
   const defenderTypes = getAttackTypesForGame(game);
   const coverageLevel = capCurrent ?? FALLBACK_LEVEL;
+  const attackTypesOf = new Map<Player, string[]>();
   const offensiveGaps = teams.map(({ player, members }) => {
     const atkTypes = new Set<string>();
     for (const m of members) {
@@ -167,6 +175,7 @@ export default async function OverviewPage({
         for (const a of attackTypesAtLevel(learnset, speciesId, coverageLevel)) atkTypes.add(a.type);
       }
     }
+    attackTypesOf.set(player, [...atkTypes]);
     return { player, gaps: teamOffensiveCoverage(table, [...atkTypes], defenderTypes).gaps };
   });
 
@@ -393,6 +402,62 @@ export default async function OverviewPage({
     nextCap: nextCapEntry ? { names: nextCapEntry.names, location: nextCapEntry.location } : null,
   };
 
+  // --- Team score per player (src/lib/teamScore.ts), and against the next
+  // level-cap fight where the pack knows its team and the run may see it.
+  const hasMoveData = Object.keys(learnset).length > 0;
+  const nextBosses = (() => {
+    if (!nextCapEntry || !showsGameKnowledge(settings)) return [];
+    return Object.values(getTrainersForGame(game) ?? {})
+      .flat()
+      .filter((trainer) => trainer.levelCapId === nextCapEntry.id && trainer.team.length > 0);
+  })();
+  const starters = nextBosses.length > 0 ? await runStarters(runId, game, players) : new Map();
+  const shownBosses = visibleTrainers(nextBosses, starters);
+  const moveTable = nextBosses.length > 0 ? getMovesForGame(game, lang) : {};
+  const teamScores: OverviewTeamScore[] = teams
+    .filter(({ members }) => members.length > 0)
+    .map(({ player, members }) => {
+      const attackTypes = hasMoveData ? (attackTypesOf.get(player) ?? []) : null;
+      const score = computeTeamScore(
+        table,
+        members,
+        teamSummePlayer.get(player) ?? 0,
+        attackTypes,
+        defenderTypes,
+      );
+      // The player's own variant of a starter-dependent team, else the first.
+      const trainer =
+        shownBosses.find((b) => b.forPlayers?.includes(player)) ??
+        shownBosses.find((b) => !b.forPlayers || b.forPlayers.length === 0) ??
+        null;
+      const bossMons: BossMon[] = (trainer?.team ?? []).map((mon) => ({
+        pokemonId: mon.pokemonId,
+        types: getPokemonByIdForGame(game, mon.pokemonId)?.types ?? [],
+        moveTypes: [
+          ...new Set(
+            (mon.moves ?? []).flatMap((slug) => (moveTable[slug]?.damaging ? [moveTable[slug].type] : [])),
+          ),
+        ],
+      }));
+      const boss = trainer && attackTypes ? computeBossScore(table, members, attackTypes, bossMons) : null;
+      return {
+        player,
+        ...score,
+        boss:
+          trainer && boss
+            ? {
+                // The cap's own name: curated in every language.
+                name: nextCapEntry ? localizeName(nextCapEntry.names, lang) : (trainer.name[lang] ?? trainer.name.en),
+                score: boss.score,
+                hardMons: boss.hardMonIds.map((id) => {
+                  const p = getPokemonByIdForGame(game, id);
+                  return { id, name: p ? displayNameWithForm(p, lang) : `#${id}` };
+                }),
+              }
+            : null,
+      };
+    });
+
   const pokemonList = getPokemonListForGame(game);
 
   return (
@@ -405,7 +470,8 @@ export default async function OverviewPage({
         attackTypes={defenderTypes}
         offensiveGaps={offensiveGaps}
         coverageLevel={coverageLevel}
-        hasMoveData={Object.keys(learnset).length > 0}
+        hasMoveData={hasMoveData}
+        teamScores={teamScores}
         stats={stats}
         deathTally={deathTally}
         memorial={memorial}

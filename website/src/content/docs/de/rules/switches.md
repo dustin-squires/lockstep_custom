@@ -17,6 +17,7 @@ Der Tab **Regeln** enthält die Regeln des Runs, nach Themen gruppiert. Ein Etik
 | Shiny Clause | an | Ein Shiny ist von der Species Clause ausgenommen. |
 | Statics von der Species Clause ausgenommen | an | Keine Clause-Warnung bei Geschenken, Fossilien und Legendären. |
 | Spitznamen | an | Ein Spitznamenfeld im Tab Encounter, Spitznamen überall sichtbar. |
+| Primärtyp-Regel | aus | Kein Primärtyp (der erste Typ eines Pokémon) zweimal im Team, über alle Spieler hinweg; ein Paar darf ihn teilen. Der Team-Tab markiert Verstöße. |
 
 ## Level-Caps
 

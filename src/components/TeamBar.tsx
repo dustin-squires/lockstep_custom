@@ -14,6 +14,7 @@ import { clearTeam, markDead, setTeamSlot } from "@/lib/actions";
 import { formatActionError } from "@/lib/actionErrors";
 import { useDialog } from "@/components/DialogProvider";
 import type { Lang } from "@/lib/i18n/dictionary";
+import { TYPE_LABELS } from "@/lib/pokemonTypes";
 import { translations } from "@/lib/i18n/dictionary";
 import { EncounterTile } from "@/components/EncounterTile";
 import { PokemonSprite } from "@/components/PokemonSprite";
@@ -149,6 +150,7 @@ export function TeamBar({
   renderControls,
   actions,
   compareLinks,
+  typeClashes,
 }: {
   runKey: string;
   mode: RunMode;
@@ -161,6 +163,8 @@ export function TeamBar({
   // The Box's current sort (default / BST / max BST), so a slot's picker
   // lists the links in the order the player sees them below.
   compareLinks?: (a: SoulLinkView, b: SoulLinkView) => number;
+  // Primary Type Rule clashes per card (LinksView; empty while the rule is off).
+  typeClashes?: Map<number, string[]>;
 }) {
   const router = useRouter();
   const toast = useToast();
@@ -307,6 +311,13 @@ export function TeamBar({
                       }
                     />
                   </SpecimenLabel>
+                  {typeClashes?.has(link.id) && (
+                    <p className="mt-2 text-xs font-medium text-warning">
+                      {t.links.typeClash(
+                        typeClashes.get(link.id)!.map((type) => TYPE_LABELS[lang][type] ?? type).join(", "),
+                      )}
+                    </p>
+                  )}
                   </div>
 
                   {/* Mark-dead menu: optional cause + (SoulLink) who lost theirs. */}

@@ -332,6 +332,7 @@ export default async function LinksPage({
           fusionEnabled={Boolean(game.fusion)}
           fusableEncounters={fusableEncounters}
           customSpritesOnly={settings.customSpritesOnly}
+          primaryTypeRule={settings.primaryTypeRule}
         />
       </div>
     </RunProviders>

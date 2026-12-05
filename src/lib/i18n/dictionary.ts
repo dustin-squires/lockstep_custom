@@ -251,7 +251,7 @@ const de = {
       welcome: "Eine kurze Runde durch die App: wo du Fänge einträgst, dein Team führst und den nächsten Level-Cap siehst. Dauert eine Minute.",
       runTitle: "Dein Run",
       run: "Hier steht der geöffnete Run. Ein Klick wechselt zwischen deinen Runs, „Neuer Run“ legt den nächsten an, auf Wunsch als Professor Oak Challenge (unter „Mehr“).",
-      overview: "Der Stand des Runs auf einen Blick: Fortschritt, Orden, Team-Abdeckung und die Gefallenen.",
+      overview: "Der Stand des Runs auf einen Blick: Fortschritt, Orden, Team-Score, Team-Abdeckung und die Gefallenen.",
       tracker: "Pro Route ein Fang. Trag ein, was jeder Spieler getroffen hat und ob es gefangen, geflohen oder besiegt wurde. Im SoulLink werden die Fänge einer Route zu einem Paar.",
       links: "Dein Team und die Box. Hier setzt du Fänge ins Team, entwickelst sie und markierst einen Tod. Im SoulLink fällt der Partner mit.",
       typen: "Vor dem Kampf: die Fangchance mit jedem Ball ausrechnen oder einen Gegner gegen dein Team prüfen. Mit der Übernahme aus dem Spiel steht der laufende Kampf schon oben bereit.",
@@ -655,6 +655,8 @@ const de = {
     slotTakenBy: (routes: string) => `Belegt von ${routes}`,
     slotTakenHint:
       "Diese Gruppe braucht einen weiteren Platz, solange ein Spieler mehr einzelne Pokémon darin hat als der andere.",
+    typeClash: (types: string) => `Primärtyp doppelt im Team: ${types}`,
+    typeTaken: (types: string) => `Primärtyp schon im Team: ${types}`,
     sortLabel: "Sortierung",
     sortDefault: "Encounter-Reihenfolge",
     sortSumme: "BST",
@@ -912,6 +914,11 @@ const de = {
         label: "Spitznamen",
         description:
           "Eingabefeld im Encounter-Tab; Karten im Pokémon-Tab zeigen den Spitznamen an.",
+      },
+      primaryTypeRule: {
+        label: "Primärtyp-Regel",
+        description:
+          "Kein Primärtyp (der erste Typ eines Pokémon) darf zweimal im Team stehen, über alle Spieler hinweg. Die Pokémon eines Paars dürfen ihn teilen. Der Team-Tab markiert Verstöße.",
       },
       evolutionOverridesImpossible: {
         label: "Randomizer: Unmögliche Entwicklungen geändert",
@@ -1279,6 +1286,19 @@ const de = {
       `Berücksichtigt werden nur Angriffstypen, die das Team bis zum zuletzt erreichten Level-Cap (Level ${level}) tatsächlich erlernt hat.`,
     noGaps: "Keine Lücken – das Team trifft jeden Typ sehr effektiv.",
     offensiveGapsInfoToggle: "Erklärung anzeigen",
+    teamScore: {
+      heading: "Team-Score",
+      info:
+        "Eine grobe Einschätzung aus Basiswerten und Typen, keine Kampfsimulation. Stärke: Basiswert-Summe pro Team-Platz (leere Plätze zählen 0). Abwehr: Wie viele Angriffstypen das Team resistiert und wie wenige es gemeinsam schwächen. Angriff: Wie gut die Attacken, die das Team bis zum aktuellen Level-Cap lernen kann, jeden Typ treffen. Gegen den nächsten Boss: Ob das Team jedes seiner Pokémon sehr effektiv trifft und wie viele Team-Mitglieder seinen Attacken standhalten.",
+      infoToggle: "Erklärung anzeigen",
+      strength: "Stärke",
+      defense: "Abwehr",
+      offense: "Angriff",
+      noMoveData: "keine Attackendaten",
+      vsBoss: (name: string) => `Gegen ${name}`,
+      hardMons: "Kein sehr effektiver Treffer gegen",
+      sharedWeaknesses: "Gemeinsame Schwächen",
+    },
     offensiveHint: "Typen, die kein Team-Mitglied sehr effektiv trifft.",
     memorial: "Friedhof",
     // The run sheet at the top of the tab.
@@ -1644,7 +1664,7 @@ const en: Dictionary = {
       welcome: "A short walk through the app: where you log catches, manage your team and see the next level cap. It takes a minute.",
       runTitle: "Your run",
       run: "This is the open run. A click switches between your runs, and “New Run” starts the next one, as a Professor Oak Challenge if you like (under “More”).",
-      overview: "The state of the run at a glance: progress, badges, team coverage and the fallen.",
+      overview: "The state of the run at a glance: progress, badges, team score, team coverage and the fallen.",
       tracker: "One catch per route. Log what each player met and whether it was caught, fled or was defeated. In a SoulLink the catches of a route become a pair.",
       links: "Your team and the box. Put catches on the team, evolve them and mark a death here. In a SoulLink the partner falls with it.",
       typen: "Before a battle: work out the catch chance with every ball, or check an opponent against your team. With auto-tracking, the fight going on is already waiting at the top.",
@@ -2044,6 +2064,8 @@ const en: Dictionary = {
     slotTakenBy: (routes: string) => `Taken by ${routes}`,
     slotTakenHint:
       "This group needs another slot while one player has more separate Pokémon in it than the other.",
+    typeClash: (types: string) => `Primary type twice on the team: ${types}`,
+    typeTaken: (types: string) => `Primary type already on the team: ${types}`,
     sortLabel: "Sort",
     sortDefault: "Encounter order",
     sortSumme: "BST",
@@ -2299,6 +2321,11 @@ const en: Dictionary = {
         label: "Nicknames",
         description:
           "Input field on the Encounter tab; cards on the Pokémon tab show the nickname.",
+      },
+      primaryTypeRule: {
+        label: "Primary Type Rule",
+        description:
+          "No primary type (a Pokémon’s first type) may appear twice on the team, across all players. The Pokémon of one pair may share it. The Team tab marks a clash.",
       },
       evolutionOverridesImpossible: {
         label: "Randomizer: impossible evolutions changed",
@@ -2660,6 +2687,19 @@ const en: Dictionary = {
       `Only counts attack types the team has actually learned by the last cleared level cap (level ${level}).`,
     noGaps: "No gaps – the team hits every type super-effectively.",
     offensiveGapsInfoToggle: "Show explanation",
+    teamScore: {
+      heading: "Team score",
+      info:
+        "A rough guide from base stats and types, not a battle simulation. Strength: base stat total per team slot (empty slots count 0). Defence: how many attacking types the team resists and how few weaken it together. Offence: how well the moves the team can learn by the current level cap hit every type. Against the next boss: whether the team hits each of its Pokémon super-effectively and how many team members stand up to its moves.",
+      infoToggle: "Show explanation",
+      strength: "Strength",
+      defense: "Defence",
+      offense: "Offence",
+      noMoveData: "no move data",
+      vsBoss: (name: string) => `Against ${name}`,
+      hardMons: "No super-effective hit against",
+      sharedWeaknesses: "Shared weaknesses",
+    },
     offensiveHint: "Types no team member hits super-effectively.",
     memorial: "Memorial",
     // The run sheet at the top of the tab.
@@ -3023,7 +3063,7 @@ const fr: Dictionary = {
       welcome: "Un petit tour de l’application : où noter tes captures, gérer ton équipe et voir le prochain level cap. Une minute suffit.",
       runTitle: "Ta run",
       run: "Voici la run ouverte. Un clic passe d’une run à l’autre, et « Nouvelle run » lance la suivante, si tu veux en Professor Oak Challenge (sous « Plus »).",
-      overview: "L’état de la run en un coup d’œil : progression, badges, couverture de l’équipe et les disparus.",
+      overview: "L’état de la run en un coup d’œil : progression, badges, score d’équipe, couverture de l’équipe et les disparus.",
       tracker: "Une capture par route. Note ce que chaque joueur a rencontré et s’il a été capturé, s’il a fui ou a été battu. En SoulLink, les captures d’une route forment une paire.",
       links: "Ton équipe et la boîte. Ici tu places les captures dans l’équipe, tu les fais évoluer et tu notes une mort. En SoulLink, le partenaire tombe avec.",
       typen: "Avant un combat : calcule la chance de capture avec chaque Ball ou compare un adversaire à ton équipe. Avec le suivi automatique, le combat en cours t'attend déjà en haut.",
@@ -3426,6 +3466,8 @@ const fr: Dictionary = {
     slotTakenBy: (routes: string) => `Occupé par ${routes}`,
     slotTakenHint:
       "Ce groupe a besoin d'une place de plus tant qu'un joueur y a plus de Pokémon séparés que l'autre.",
+    typeClash: (types: string) => `Type principal en double dans l'équipe : ${types}`,
+    typeTaken: (types: string) => `Type principal déjà dans l'équipe : ${types}`,
     sortLabel: "Tri",
     sortDefault: "Ordre des rencontres",
     sortSumme: "BST",
@@ -3682,6 +3724,11 @@ const fr: Dictionary = {
         label: "Surnoms",
         description:
           "Champ de saisie dans l'onglet Rencontres ; les cartes de l'onglet Pokémon affichent le surnom.",
+      },
+      primaryTypeRule: {
+        label: "Règle du type principal",
+        description:
+          "Aucun type principal (le premier type d’un Pokémon) ne peut apparaître deux fois dans l’équipe, tous joueurs confondus. Les Pokémon d’une même paire peuvent le partager. L’onglet Équipe signale les conflits.",
       },
       evolutionOverridesImpossible: {
         label: "Randomizer : évolutions impossibles modifiées",
@@ -4043,6 +4090,19 @@ const fr: Dictionary = {
       `Seuls les types d'attaque que l'équipe a réellement appris jusqu'au dernier plafond de niveau franchi (niveau ${level}) sont pris en compte.`,
     noGaps: "Aucune lacune – l'équipe touche chaque type super-efficacement.",
     offensiveGapsInfoToggle: "Afficher l'explication",
+    teamScore: {
+      heading: "Score d'équipe",
+      info:
+        "Une estimation grossière à partir des statistiques de base et des types, pas une simulation de combat. Force : total des statistiques de base par place d'équipe (une place vide compte 0). Défense : combien de types d'attaque l'équipe résiste et combien peu l'affaiblissent ensemble. Attaque : à quel point les capacités que l'équipe peut apprendre d'ici le level cap actuel touchent chaque type. Contre le prochain boss : si l'équipe touche chacun de ses Pokémon super-efficacement et combien de membres résistent à ses attaques.",
+      infoToggle: "Afficher l'explication",
+      strength: "Force",
+      defense: "Défense",
+      offense: "Attaque",
+      noMoveData: "pas de données d'attaques",
+      vsBoss: (name: string) => `Contre ${name}`,
+      hardMons: "Aucun coup super efficace contre",
+      sharedWeaknesses: "Faiblesses communes",
+    },
     offensiveHint: "Types qu'aucun membre ne touche super-efficacement.",
     memorial: "Cimetière",
     // The run sheet at the top of the tab.
@@ -4407,7 +4467,7 @@ const es: Dictionary = {
       welcome: "Una vuelta rápida por la aplicación: dónde apuntas las capturas, llevas tu equipo y ves el próximo level cap. Dura un minuto.",
       runTitle: "Tu run",
       run: "Aquí está la run abierta. Un clic cambia entre tus runs y «Nueva run» crea la siguiente, si quieres como Professor Oak Challenge (en «Más»).",
-      overview: "El estado de la run de un vistazo: progreso, medallas, cobertura del equipo y los caídos.",
+      overview: "El estado de la run de un vistazo: progreso, medallas, puntuación del equipo, cobertura del equipo y los caídos.",
       tracker: "Una captura por ruta. Apunta lo que encontró cada jugador y si fue capturado, huyó o fue derrotado. En un SoulLink, las capturas de una ruta forman una pareja.",
       links: "Tu equipo y la caja. Aquí pones capturas en el equipo, las evolucionas y marcas una muerte. En un SoulLink, el compañero cae con ella.",
       typen: "Antes de un combate: calcula la probabilidad de captura con cada Ball o compara un rival con tu equipo. Con el seguimiento automático, el combate en curso ya te espera arriba.",
@@ -4810,6 +4870,8 @@ const es: Dictionary = {
     slotTakenBy: (routes: string) => `Ocupado por ${routes}`,
     slotTakenHint:
       "Este grupo necesita otro puesto mientras un jugador tenga en él más Pokémon separados que el otro.",
+    typeClash: (types: string) => `Tipo principal repetido en el equipo: ${types}`,
+    typeTaken: (types: string) => `Tipo principal ya en el equipo: ${types}`,
     sortLabel: "Orden",
     sortDefault: "Orden de encuentro",
     sortSumme: "BST",
@@ -5066,6 +5128,11 @@ const es: Dictionary = {
         label: "Motes",
         description:
           "Campo de texto en la pestaña Encuentros; las tarjetas de la pestaña Pokémon muestran el mote.",
+      },
+      primaryTypeRule: {
+        label: "Regla del tipo principal",
+        description:
+          "Ningún tipo principal (el primer tipo de un Pokémon) puede aparecer dos veces en el equipo, contando a todos los jugadores. Los Pokémon de una misma pareja pueden compartirlo. La pestaña Equipo marca los conflictos.",
       },
       evolutionOverridesImpossible: {
         label: "Randomizer: evoluciones imposibles cambiadas",
@@ -5427,6 +5494,19 @@ const es: Dictionary = {
       `Solo cuentan los tipos de ataque que el equipo ha aprendido realmente hasta el último tope de nivel superado (nivel ${level}).`,
     noGaps: "Sin huecos: el equipo golpea a cada tipo de forma súper eficaz.",
     offensiveGapsInfoToggle: "Mostrar explicación",
+    teamScore: {
+      heading: "Puntuación del equipo",
+      info:
+        "Una estimación aproximada a partir de estadísticas base y tipos, no una simulación de combate. Fuerza: suma de estadísticas base por puesto del equipo (un puesto vacío cuenta 0). Defensa: cuántos tipos de ataque resiste el equipo y cuán pocos lo debilitan a la vez. Ataque: lo bien que los movimientos que el equipo puede aprender hasta el level cap actual golpean cada tipo. Contra el próximo jefe: si el equipo golpea a cada uno de sus Pokémon de forma súper eficaz y cuántos miembros aguantan sus ataques.",
+      infoToggle: "Mostrar explicación",
+      strength: "Fuerza",
+      defense: "Defensa",
+      offense: "Ataque",
+      noMoveData: "sin datos de movimientos",
+      vsBoss: (name: string) => `Contra ${name}`,
+      hardMons: "Sin golpe súper eficaz contra",
+      sharedWeaknesses: "Debilidades compartidas",
+    },
     offensiveHint: "Tipos que ningún miembro golpea de forma súper eficaz.",
     memorial: "Cementerio",
     // The run sheet at the top of the tab.
@@ -5791,7 +5871,7 @@ const it: Dictionary = {
       welcome: "Un giro veloce nell’app: dove registri le catture, gestisci la squadra e vedi il prossimo level cap. Dura un minuto.",
       runTitle: "La tua run",
       run: "Qui c’è la run aperta. Un clic passa da una run all’altra e «Nuova run» crea la prossima, se vuoi come Professor Oak Challenge (sotto «Altro»).",
-      overview: "Lo stato della run a colpo d’occhio: progressi, medaglie, copertura della squadra e i caduti.",
+      overview: "Lo stato della run a colpo d’occhio: progressi, medaglie, punteggio squadra, copertura della squadra e i caduti.",
       tracker: "Una cattura per percorso. Registra cosa ha incontrato ogni giocatore e se è stato catturato, è fuggito o è stato sconfitto. In un SoulLink le catture di un percorso formano una coppia.",
       links: "La tua squadra e il box. Qui metti le catture in squadra, le fai evolvere e segni una morte. In un SoulLink il compagno cade con lei.",
       typen: "Prima di una lotta: calcola la probabilità di cattura con ogni Ball o confronta un avversario con la tua squadra. Con il tracciamento automatico, la lotta in corso ti aspetta già in alto.",
@@ -6194,6 +6274,8 @@ const it: Dictionary = {
     slotTakenBy: (routes: string) => `Occupato da ${routes}`,
     slotTakenHint:
       "Questo gruppo richiede un altro posto finché un giocatore vi ha più Pokémon separati dell'altro.",
+    typeClash: (types: string) => `Tipo primario doppio nella squadra: ${types}`,
+    typeTaken: (types: string) => `Tipo primario già nella squadra: ${types}`,
     sortLabel: "Ordinamento",
     sortDefault: "Ordine di incontro",
     sortSumme: "BST",
@@ -6450,6 +6532,11 @@ const it: Dictionary = {
         label: "Soprannomi",
         description:
           "Campo di testo nella scheda Incontri; le carte della scheda Pokémon mostrano il soprannome.",
+      },
+      primaryTypeRule: {
+        label: "Regola del tipo primario",
+        description:
+          "Nessun tipo primario (il primo tipo di un Pokémon) può comparire due volte nella squadra, contando tutti i giocatori. I Pokémon di una stessa coppia possono condividerlo. La scheda Squadra segnala i conflitti.",
       },
       evolutionOverridesImpossible: {
         label: "Randomizer: evoluzioni impossibili modificate",
@@ -6811,6 +6898,19 @@ const it: Dictionary = {
       `Contano solo i tipi d'attacco che la squadra ha effettivamente imparato entro l'ultimo tetto di livello superato (livello ${level}).`,
     noGaps: "Nessuna lacuna: la squadra colpisce ogni tipo in modo super efficace.",
     offensiveGapsInfoToggle: "Mostra spiegazione",
+    teamScore: {
+      heading: "Punteggio squadra",
+      info:
+        "Una stima approssimativa da statistiche base e tipi, non una simulazione di lotta. Forza: somma delle statistiche base per posto in squadra (un posto vuoto conta 0). Difesa: quanti tipi d'attacco la squadra resiste e quanto pochi la indeboliscono insieme. Attacco: quanto bene le mosse che la squadra può imparare entro il level cap attuale colpiscono ogni tipo. Contro il prossimo boss: se la squadra colpisce ognuno dei suoi Pokémon in modo super efficace e quanti membri reggono le sue mosse.",
+      infoToggle: "Mostra spiegazione",
+      strength: "Forza",
+      defense: "Difesa",
+      offense: "Attacco",
+      noMoveData: "nessun dato sulle mosse",
+      vsBoss: (name: string) => `Contro ${name}`,
+      hardMons: "Nessun colpo super efficace contro",
+      sharedWeaknesses: "Debolezze comuni",
+    },
     offensiveHint: "Tipi che nessun membro colpisce in modo super efficace.",
     memorial: "Cimitero",
     // The run sheet at the top of the tab.

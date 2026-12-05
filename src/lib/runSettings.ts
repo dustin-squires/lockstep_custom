@@ -25,6 +25,9 @@ export type RunSettings = {
   // Show nickname inputs and render nicknames on cards. Data is kept when
   // toggled off, so flipping the rule is lossless.
   nicknames: boolean;
+  // Primary Type Rule: no two cards on the team share a primary type, across
+  // every player (src/lib/primaryTypeRule.ts). The Team tab marks a clash.
+  primaryTypeRule: boolean;
   // The game pack's evolution-overrides.json mirrors PokeRandoZX's two
   // separate randomizer options, so they toggle separately: entries tagged
   // category "impossible" ("Change Impossible Evolutions" - trade & co.
@@ -123,6 +126,7 @@ export const DEFAULT_RUN_SETTINGS: RunSettings = {
   speciesClauseLinkedLocksAll: false,
   shinyClause: true,
   nicknames: true,
+  primaryTypeRule: false,
   evolutionOverridesImpossible: true,
   evolutionOverridesEasier: true,
   evolutionOverridesTimeBased: true,

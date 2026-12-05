@@ -104,6 +104,7 @@ const GROUPS: [GroupId, BooleanSettingKey[]][] = [
       "fusionLocksBothFamilies",
       "shinyClause",
       "nicknames",
+      "primaryTypeRule",
     ],
   ],
   // Followed by the capTeamOffset row (see the group's render below).

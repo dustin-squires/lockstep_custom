@@ -10,6 +10,9 @@ import type { LocalizedNames } from "@/lib/i18n/localize";
 import { localizeName } from "@/lib/i18n/localize";
 import type { ProgressStats } from "@/lib/progress";
 import { TeamWeaknessesView, type TeamMember } from "@/components/TeamWeaknessesView";
+import { TeamScoreView, type OverviewTeamScore } from "@/components/TeamScoreView";
+
+export type { OverviewTeamScore };
 import { BlindflugNotice, useBlindflug } from "@/components/BlindflugProvider";
 import { TypeBadge } from "@/components/TypeBadge";
 import { PokemonSprite } from "@/components/PokemonSprite";
@@ -158,6 +161,7 @@ export function OverviewView({
   deathPointOptions,
   evolutionItems,
   hasMoveData = true,
+  teamScores = [],
   game,
 }: {
   runKey: string;
@@ -182,6 +186,8 @@ export function OverviewView({
   // False for a game pack without learnset data (Infinite Fusion): every
   // type would otherwise read as an offensive gap.
   hasMoveData?: boolean;
+  // Per player with a team (src/lib/teamScore.ts).
+  teamScores?: OverviewTeamScore[];
 }) {
   const t = translations[lang].overview;
   const blindflug = useBlindflug();
@@ -408,6 +414,11 @@ export function OverviewView({
         <EmptyState title={t.emptyRun} hint={t.emptyRunHint} />
       ) : (
         <>
+          {teamScores.length > 0 && (
+            <Section title={t.teamScore.heading}>
+              {blindflug ? <BlindflugNotice /> : <TeamScoreView scores={teamScores} mode={mode} lang={lang} />}
+            </Section>
+          )}
           {/* Team coverage: defensive (reused) + offensive gaps. The
               heading stays under Blindflug so the tab does not silently
               lose a section - only its contents go. */}

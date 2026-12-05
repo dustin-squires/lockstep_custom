@@ -17,6 +17,7 @@ L’onglet **Règles** rassemble les règles du run, regroupées par thème. Une
 | Clause Chromatique | activé | Un chromatique est exempté de la Species Clause. |
 | Statiques exemptés de la Species Clause | activé | Aucun avertissement de clause sur les cadeaux, fossiles et légendaires. |
 | Surnoms | activé | Champ de surnom dans l’onglet Rencontres, surnoms affichés partout. |
+| Règle du type principal | désactivé | Aucun type principal (le premier type d’un Pokémon) deux fois dans l’équipe, tous joueurs confondus ; une paire peut le partager. L’onglet Équipe signale les conflits. |
 
 ## Level caps
 
