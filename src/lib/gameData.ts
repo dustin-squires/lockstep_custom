@@ -371,6 +371,21 @@ export type BattleSetOptions = {
   natures: BattleOption[];
 };
 
+// English names as Showdown's dex has them (the damage-calc export): today's
+// move names, not the era's (getMoves without a generation), the pack's own
+// moves and items by their English name. A slug nothing knows stays a slug.
+export function getShowdownNames(game: GameInfo) {
+  const moves = getMoves("en");
+  const own = getPackMoves(game.id) ?? {};
+  const named = getBattleNamesForGame(game);
+  return {
+    move: (slug: string) => moves[slug]?.names.en ?? own[slug]?.names.en ?? slug,
+    item: (slug: string) => named.items[slug]?.names.en ?? slug,
+    ability: (slug: string) => named.abilities[slug]?.names.en ?? slug,
+    nature: (slug: string) => named.natures[slug]?.names.en ?? slug,
+  };
+}
+
 const LAST_MOVE = [0, 165, 251, 354, 467, 559];
 const LAST_ABILITY = [0, 0, 0, 76, 123, 164];
 

@@ -7,6 +7,8 @@ sidebar:
 
 Sur un Lockstep auto-hébergé, l’application peut lire le jeu auquel tu joues dans **RetroArch**, **mGBA**, **BizHawk** ou **DeSmuME** et inscrire d’elle-même ce qui se passe : captures, évolutions, surnoms, équipe, badges et, si tu le veux, les morts. Tu choisis par run ce qu’elle inscrit automatiquement et ce qu’elle ne fait que suggérer.
 
+Pour l'équipe, elle lit aussi les **valeurs de combat** de chaque Pokémon (capacités, objet tenu, nature, talent, IV et EV, Gen 3/4), qu'utilise l'export vers le calculateur de dégâts de l'onglet Équipe.
+
 ## Jeux
 
 - **Génération 3 :** Rubis, Saphir, Émeraude, Rouge Feu, Vert Feuille.

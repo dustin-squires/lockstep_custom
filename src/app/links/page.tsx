@@ -2,12 +2,14 @@ import {
   getGameOrDefault,
   getEvolutionById,
   getLevelCaps,
+  getShowdownFormes,
 } from "@/lib/data";
 import {
   getPokemonByIdForGame,
   getPokemonListForGame,
   getPokemonFormsForGame,
   isInDex,
+  getShowdownNames,
 } from "@/lib/gameData";
 import { getRoutesForRun } from "@/lib/runRoutes";
 import { routeNumbers } from "@/lib/routeNumbers";
@@ -19,6 +21,7 @@ import { computePokemonRanks, rankForSumme } from "@/lib/ranking";
 import { displayNameWithForm, formLabel, formsOfSpecies } from "@/lib/forms";
 import { applyCapRule, teamLevel } from "@/lib/levelCapRule";
 import { parseBattleSet } from "@/lib/battleSet";
+import { calcUrl, showdownSpecies, showdownTeam, type ShowdownMon } from "@/lib/showdownExport";
 import { prisma } from "@/lib/prisma";
 import { resolveRunId } from "@/lib/runs";
 import { comparePlayers } from "@/lib/players";
@@ -312,6 +315,37 @@ export default async function LinksPage({
         )
     : [];
 
+  // The damage-calc export: each player's team (the drawer's order) as
+  // Showdown text. A fusion goes as its head, the calc knows no fusions.
+  const showdownNames = getShowdownNames(game);
+  const showdownFormes = getShowdownFormes();
+  const teamViews = views
+    .filter((v) => v.status !== LinkStatus.DEAD && v.teamPosition !== null)
+    .sort((a, b) => a.teamPosition! - b.teamPosition!);
+  const showdownTeams = players
+    .map((player) => {
+      const mons: ShowdownMon[] = teamViews
+        .flatMap((v) => v.encounters.filter((e) => e.player === player))
+        .map((e) => {
+          const pokemon = getPokemonByIdForGame(game, e.pokemonId);
+          const set = e.battleSet;
+          return {
+            species: pokemon ? showdownSpecies(pokemon, showdownFormes) : e.pokemonName,
+            nickname: e.nickname,
+            level: set?.level ?? battleDefaultLevel,
+            item: set?.item ? showdownNames.item(set.item) : null,
+            ability: set?.ability ? showdownNames.ability(set.ability) : null,
+            nature: set?.nature ? showdownNames.nature(set.nature) : null,
+            moves: (set?.moves ?? []).map(showdownNames.move),
+            ivs: set?.ivs ?? null,
+            evs: set?.evs ?? null,
+          };
+        });
+      return { player, text: mons.length > 0 ? showdownTeam(mons, game.generation) : "" };
+    })
+    .filter((team) => team.text !== "");
+  const teamHasFusions = teamViews.some((v) => v.encounters.some((e) => e.body !== null));
+
   const heading = translations[lang].nav.links;
 
   return (
@@ -341,7 +375,10 @@ export default async function LinksPage({
           fusableEncounters={fusableEncounters}
           customSpritesOnly={settings.customSpritesOnly}
           primaryTypeRule={settings.primaryTypeRule}
-      battleDefaultLevel={battleDefaultLevel}
+          battleDefaultLevel={battleDefaultLevel}
+          showdownTeams={showdownTeams}
+          calcUrl={calcUrl(game.generation)}
+          teamHasFusions={teamHasFusions}
         />
       </div>
     </RunProviders>

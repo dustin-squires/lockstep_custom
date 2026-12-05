@@ -48,6 +48,10 @@ A drawer of six team slots, and below it the **Box** (alive, off the team) and t
 - **Filling the team:** new links and solo catches join a free team slot automatically while the team is not full.
 - **Broken pairs** (one player caught, the other fled or killed) never appear here, because that link never formed. The surviving catch stays on the Encounter tab.
 - **Free team mode** turns the tab into a plain team builder for runs that are not a Nuzlocke at all.
+- **Battle sets and the damage calc:**
+  - every Pokémon gets a "Battle set" button: level, nature, ability, held item, four moves, IVs and EVs, limited to what the game's generation has (DVs and no natures before Gen 3);
+  - the auto-tracking fills them in from the game (Gen 3/4); a correction by hand stays until the game shows new values;
+  - "Damage calc" next to the team heading shows each player's team in Showdown's text format, copies it and links to calc.pokemonshowdown.com in the game's generation. Pokémon without a set go with species and the next level cap; a fusion goes as its head.
 
 ## Battle & Catch
 

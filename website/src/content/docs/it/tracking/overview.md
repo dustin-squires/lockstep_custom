@@ -7,6 +7,8 @@ sidebar:
 
 Su un Lockstep ospitato da te l'app può leggere il gioco che stai eseguendo in **RetroArch**, **mGBA**, **BizHawk** o **DeSmuME** e registrare da sola ciò che accade: catture, evoluzioni, soprannomi, squadra, medaglie e, se vuoi, morti. Cosa registra in automatico e cosa propone solo come suggerimento lo scegli per ogni run.
 
+Per la squadra legge anche i **dati di lotta** di ogni Pokémon (mosse, strumento tenuto, natura, abilità, IV ed EV, Gen 3/4), che l'esportazione verso il calcolatore di danni della scheda Squadra usa.
+
 ## Giochi
 
 - **Generazione 3:** Rubino, Zaffiro, Smeraldo, Rosso Fuoco, Verde Foglia.

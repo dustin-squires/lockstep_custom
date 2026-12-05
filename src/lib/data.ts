@@ -320,6 +320,12 @@ export function getPackMoveset(gameId: string): Moveset | null {
 // entry, English names only, values from the game's own data. getMovesForGame adds
 // them to the shared table, so the pack's movesets.json/tm-compat.json can
 // name them. `flavor` is the game's English description, `{ en }` on disk.
+// Showdown's spelling of the alternate formes (damage-calc export,
+// scripts/generate-showdown-formes.mjs)
+export function getShowdownFormes(): Record<string, string> {
+  return readJson<{ formes: Record<string, string> }>("showdown-formes.json").formes;
+}
+
 export function getPackMoves(gameId: string): Record<string, MoveInfo> | null {
   const file = path.join(gameDir(gameId), "custom-moves.json");
   return fs.existsSync(file) ? (parseFileCached(file) as Record<string, MoveInfo>) : null;

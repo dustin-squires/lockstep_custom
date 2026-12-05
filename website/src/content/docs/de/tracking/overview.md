@@ -7,6 +7,8 @@ sidebar:
 
 Bei einem selbst gehosteten Lockstep kann die App das Spiel lesen, das du in **RetroArch**, **mGBA**, **BizHawk** oder **DeSmuME** spielst, und selbst eintragen, was passiert: Fänge, Entwicklungen, Spitznamen, das Team, die Orden und auf Wunsch Tode. Was sie selbst einträgt und was sie nur vorschlägt, stellst du pro Run ein.
 
+Fürs Team liest sie außerdem die **Kampfwerte** jedes Pokémon (Attacken, Item, Wesen, Fähigkeit, IVs und EVs, Gen 3/4), die der Damage-Calc-Export im Team-Tab nutzt.
+
 ## Spiele
 
 - **Generation 3:** Rubin, Saphir, Smaragd, Feuerrot, Blattgrün.

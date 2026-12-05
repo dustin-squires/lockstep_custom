@@ -7,6 +7,8 @@ sidebar:
 
 On a self-hosted Lockstep the app can read the game you play in **RetroArch**, **mGBA**, **BizHawk** or **DeSmuME** and enter what happens itself: catches, evolutions, nicknames, the team, badges and, if you want, deaths. What it enters itself and what it only suggests, you choose per run.
 
+For the team it also reads each Pokémon's **battle set** (moves, held item, nature, ability, IVs and EVs, Gen 3/4), which the Team tab's damage-calc export uses.
+
 ## Games
 
 - **Generation 3:** Ruby, Sapphire, Emerald, FireRed, LeafGreen.

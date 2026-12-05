@@ -10,6 +10,7 @@ import { LinkStatus, Player, RunMode } from "@/generated/prisma/enums";
 import { markDead, markAlive, unfuseEncounter, swapFusion, loadBattleSetOptions } from "@/lib/actions";
 import type { BattleSetOptions } from "@/lib/gameData";
 import { BattleSetDialog } from "@/components/BattleSetDialog";
+import { ShowdownExportDialog, type ShowdownTeamText } from "@/components/ShowdownExportDialog";
 import { formatActionError } from "@/lib/actionErrors";
 import { useDialog } from "@/components/DialogProvider";
 import { GEN3_TYPES } from "@/lib/effectiveness";
@@ -55,6 +56,9 @@ export function LinksView({
   customSpritesOnly = false,
   primaryTypeRule = false,
   battleDefaultLevel = 50,
+  showdownTeams = [],
+  calcUrl = "",
+  teamHasFusions = false,
 }: {
   runKey: string;
   // Free-team run: the Team tab is the way in, not the Encounter tab.
@@ -73,6 +77,10 @@ export function LinksView({
   primaryTypeRule?: boolean;
   // Where a new battle set starts (the next open level cap)
   battleDefaultLevel?: number;
+  // The damage-calc export: each player's team as Showdown text
+  showdownTeams?: ShowdownTeamText[];
+  calcUrl?: string;
+  teamHasFusions?: boolean;
 }) {
   const router = useRouter();
   const toast = useToast();
@@ -91,6 +99,7 @@ export function LinksView({
   const [battleTarget, setBattleTarget] = useState<EncounterView | null>(null);
   const [battleOptions, setBattleOptions] = useState<BattleSetOptions | null>(null);
   const [battleLoadingId, setBattleLoadingId] = useState<number | null>(null);
+  const [exportOpen, setExportOpen] = useState(false);
   const [showTeam, setShowTeam] = usePersistentState<boolean>(SHOW_TEAM_KEY, false);
   // Blind flight's "hide Pokémon types too" takes the type filter with it.
   const hideTypes = useHideTypes();
@@ -250,6 +259,12 @@ export function LinksView({
       {t.links.free.add}
     </Button>
   ) : null;
+  const exportButton =
+    showdownTeams.length > 0 ? (
+      <Button size="sm" variant="ghost" onClick={() => setExportOpen(true)}>
+        {t.links.battle.exportOpen}
+      </Button>
+    ) : null;
   const freeDialog = freeTeam ? (
     <FreeTeamDialog
       open={freeOpen}
@@ -548,6 +563,15 @@ export function LinksView({
   return (
     <div>
       {freeDialog}
+      {exportOpen && showdownTeams.length > 0 && (
+        <ShowdownExportDialog
+          onClose={() => setExportOpen(false)}
+          lang={lang}
+          teams={showdownTeams}
+          calcUrl={calcUrl}
+          hasFusions={teamHasFusions}
+        />
+      )}
       {battleTarget && battleOptions && (
         <BattleSetDialog
           key={battleTarget.id}
@@ -586,7 +610,12 @@ export function LinksView({
           lang={lang}
           links={soulLinks}
           renderControls={(e) => encounterControls(e, false, true, true)}
-          actions={addButton}
+          actions={
+            <>
+              {exportButton}
+              {addButton}
+            </>
+          }
           compareLinks={compareLinks}
           typeClashes={typeClashes}
         />

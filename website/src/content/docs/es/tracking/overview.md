@@ -7,6 +7,8 @@ sidebar:
 
 En un Lockstep autoalojado, la app puede leer el juego que ejecutas en **RetroArch**, **mGBA**, **BizHawk** o **DeSmuME** y anotar por sí sola lo que ocurre: capturas, evoluciones, motes, el equipo, medallas y, si quieres, muertes. Qué anota sola y qué solo sugiere lo eliges por run.
 
+Para el equipo lee además los **datos de combate** de cada Pokémon (movimientos, objeto equipado, naturaleza, habilidad, IV y EV, Gen 3/4), que usa la exportación a la calculadora de daño de la pestaña Equipo.
+
 ## Juegos
 
 - **Generación 3:** Rubí, Zafiro, Esmeralda, Rojo Fuego, Verde Hoja.
