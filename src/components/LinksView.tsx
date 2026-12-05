@@ -7,7 +7,9 @@ import type { Pokemon } from "@/lib/data";
 import type { EncounterView, SoulLinkView, FusableEncounter } from "@/lib/types";
 import { formatCatalogueNumber } from "@/lib/routeNumbers";
 import { LinkStatus, Player, RunMode } from "@/generated/prisma/enums";
-import { markDead, markAlive, unfuseEncounter, swapFusion } from "@/lib/actions";
+import { markDead, markAlive, unfuseEncounter, swapFusion, loadBattleSetOptions } from "@/lib/actions";
+import type { BattleSetOptions } from "@/lib/gameData";
+import { BattleSetDialog } from "@/components/BattleSetDialog";
 import { formatActionError } from "@/lib/actionErrors";
 import { useDialog } from "@/components/DialogProvider";
 import { GEN3_TYPES } from "@/lib/effectiveness";
@@ -52,6 +54,7 @@ export function LinksView({
   fusableEncounters = [],
   customSpritesOnly = false,
   primaryTypeRule = false,
+  battleDefaultLevel = 50,
 }: {
   runKey: string;
   // Free-team run: the Team tab is the way in, not the Encounter tab.
@@ -68,6 +71,8 @@ export function LinksView({
   customSpritesOnly?: boolean;
   // The run's Primary Type Rule (src/lib/primaryTypeRule.ts): mark clashes.
   primaryTypeRule?: boolean;
+  // Where a new battle set starts (the next open level cap)
+  battleDefaultLevel?: number;
 }) {
   const router = useRouter();
   const toast = useToast();
@@ -81,6 +86,11 @@ export function LinksView({
     null,
   );
   const [evolvableOnly, setEvolvableOnly] = useState(false);
+  // The battle-set dialog: its Pokémon, and the pick lists, loaded once on
+  // first open (loadBattleSetOptions) and kept for the visit
+  const [battleTarget, setBattleTarget] = useState<EncounterView | null>(null);
+  const [battleOptions, setBattleOptions] = useState<BattleSetOptions | null>(null);
+  const [battleLoadingId, setBattleLoadingId] = useState<number | null>(null);
   const [showTeam, setShowTeam] = usePersistentState<boolean>(SHOW_TEAM_KEY, false);
   // Blind flight's "hide Pokémon types too" takes the type filter with it.
   const hideTypes = useHideTypes();
@@ -198,6 +208,22 @@ export function LinksView({
     });
   }
 
+  async function openBattleSet(e: EncounterView) {
+    if (battleOptions) {
+      setBattleTarget(e);
+      return;
+    }
+    setBattleLoadingId(e.id);
+    const result = await loadBattleSetOptions(runKey, lang);
+    setBattleLoadingId(null);
+    if (!result.success) {
+      toast.error(t.links.battle.loadFailed);
+      return;
+    }
+    setBattleOptions(result.options);
+    setBattleTarget(e);
+  }
+
   function handleSwap(hostEncounterId: number) {
     setPendingId(hostEncounterId);
     startTransition(async () => {
@@ -265,6 +291,14 @@ export function LinksView({
             {e.evolvesFrom && !inDrawer && (
               <RevertButton runKey={runKey} lang={lang} encounterId={e.id} compact={compact} />
             )}
+            <Button
+              size="sm"
+              loading={battleLoadingId === e.id}
+              aria-label={t.links.battle.openFor(e.nickname ?? e.pokemonName)}
+              onClick={() => openBattleSet(e)}
+            >
+              {e.battleSet?.level ? `${t.links.battle.open} · ${e.battleSet.level}` : t.links.battle.open}
+            </Button>
             {fusionEnabled && !e.body && (
               <Button
                 size="sm"
@@ -514,6 +548,19 @@ export function LinksView({
   return (
     <div>
       {freeDialog}
+      {battleTarget && battleOptions && (
+        <BattleSetDialog
+          key={battleTarget.id}
+          onClose={() => setBattleTarget(null)}
+          runKey={runKey}
+          lang={lang}
+          encounterId={battleTarget.id}
+          pokemonName={battleTarget.nickname ?? battleTarget.pokemonName}
+          set={battleTarget.battleSet}
+          defaultLevel={battleDefaultLevel}
+          options={battleOptions}
+        />
+      )}
       {fusionEnabled && (
         <FuseDialog
           open={fuseHost !== null}

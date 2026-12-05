@@ -1,3 +1,4 @@
+import type { BattleSet } from "@/lib/battleSet";
 import type { EncounterStatus, LinkStatus, Player, RunMode } from "@/generated/prisma/client";
 import type { LocalizedNames } from "@/lib/i18n/localize";
 
@@ -113,6 +114,9 @@ export type SoulLinkView = {
     status: EncounterStatus;
     isStatic: boolean;
     shiny: boolean;
+    // The damage-calc battle set (src/lib/battleSet.ts), null when none is
+    // stored. A fusion's set is the head's.
+    battleSet: BattleSet | null;
     // Infinite Fusion only: this encounter is a fusion HOST when set. The
     // donor keeps its own full evolution surface (it can evolve/revert/change
     // forme independently of the head) - see CLAUDE.md's Infinite Fusion

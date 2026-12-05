@@ -21,6 +21,7 @@ export type ActionError =
   | { key: "deadCannotRevert" }
   | { key: "invalidEvolutionTarget" }
   | { key: "invalidFormTarget" }
+  | { key: "invalidBattleSet" }
   | { key: "evolutionFamilyMismatch" }
   | { key: "noPreEvolution" }
   | { key: "unknownLevelCap"; id: number }
@@ -88,6 +89,8 @@ export function formatActionError(error: ActionError, lang: Lang): string {
       return t.invalidEvolutionTarget;
     case "invalidFormTarget":
       return t.invalidFormTarget;
+    case "invalidBattleSet":
+      return t.invalidBattleSet;
     case "evolutionFamilyMismatch":
       return t.evolutionFamilyMismatch;
     case "noPreEvolution":

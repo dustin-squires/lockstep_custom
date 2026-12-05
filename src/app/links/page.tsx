@@ -18,6 +18,7 @@ import { PageHeader } from "@/components/ui/Page";
 import { computePokemonRanks, rankForSumme } from "@/lib/ranking";
 import { displayNameWithForm, formLabel, formsOfSpecies } from "@/lib/forms";
 import { applyCapRule, teamLevel } from "@/lib/levelCapRule";
+import { parseBattleSet } from "@/lib/battleSet";
 import { prisma } from "@/lib/prisma";
 import { resolveRunId } from "@/lib/runs";
 import { comparePlayers } from "@/lib/players";
@@ -91,6 +92,12 @@ export default async function LinksPage({
     .at(-1);
   const allowedLevel =
     lastDefeatedCap?.max_level != null ? teamLevel(lastDefeatedCap.max_level, settings.capTeamOffset) : 0;
+  // Where a new battle set starts: the level of the next fight still open
+  const nextOpenCap = applyCapRule(getLevelCaps(gameId), settings).find(
+    (c) => c.max_level !== null && !defeatedIds.has(c.id),
+  );
+  const battleDefaultLevel =
+    nextOpenCap?.max_level != null ? teamLevel(nextOpenCap.max_level, settings.capTeamOffset) : allowedLevel || 50;
 
   // One lookup table for both the name and the sort below, and it resolves
   // the run's own added routes as well as the pack's.
@@ -248,6 +255,7 @@ export default async function LinksPage({
           status: e.status,
           isStatic: e.isStatic,
           shiny: e.shiny,
+          battleSet: e.battleJson ? parseBattleSet(e.battleJson, game.generation) : null,
           body: donor
             ? (() => {
                 const bodyPokemon = getPokemonByIdForGame(game, donor.currentPokemonId);
@@ -333,6 +341,7 @@ export default async function LinksPage({
           fusableEncounters={fusableEncounters}
           customSpritesOnly={settings.customSpritesOnly}
           primaryTypeRule={settings.primaryTypeRule}
+      battleDefaultLevel={battleDefaultLevel}
         />
       </div>
     </RunProviders>

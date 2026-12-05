@@ -44,7 +44,8 @@ import {
 import type { EncounterTable, TrainerTable } from "@/lib/battleData";
 import { getTypesForGeneration, type EffectivenessTable } from "@/lib/effectiveness";
 import { LANGS, type Lang } from "@/lib/i18n/dictionary";
-import type { LocalizedNames } from "@/lib/i18n/localize";
+import { localizeName, type LocalizedNames } from "@/lib/i18n/localize";
+import battleIndices from "../../data/sync/battle-indices.json";
 import {
   historicalMoveType,
   moveStatsForGeneration,
@@ -353,4 +354,68 @@ export function getFusionSpriteConfigForGame(game: GameInfo): FusionSpriteConfig
   const ifIdByOurId: Record<number, number> = {};
   for (const entry of getSpeciesList(game.id)) if (entry.ifId !== undefined) ifIdByOurId[entry.ourId] = entry.ifId;
   return { ...game.fusion, ifIdByOurId };
+}
+
+// What the battle-set dialog (Team tab) offers: the moves, held items and
+// abilities that exist in the run's game, localized and sorted, and the
+// natures. An official Gen 1-5 game gets what its generation had (the games'
+// own numbering in data/sync/battle-indices.json runs in order of
+// introduction); a hack with a modern engine (catchEngine) gets everything.
+// The pack's own moves and items always come along.
+export type BattleOption = { slug: string; name: string; type?: string };
+export type BattleSetOptions = {
+  generation: number;
+  moves: BattleOption[];
+  items: BattleOption[];
+  abilities: BattleOption[];
+  natures: BattleOption[];
+};
+
+const LAST_MOVE = [0, 165, 251, 354, 467, 559];
+const LAST_ABILITY = [0, 0, 0, 76, 123, 164];
+
+export function getBattleSetOptions(game: GameInfo, lang: Lang): BattleSetOptions {
+  const generation = game.generation;
+  const modern = game.catchEngine !== undefined || generation > 5;
+  const movesTable = getMovesForGame(game, lang);
+  const named = getBattleNamesForGame(game);
+  const indexed = Object.entries(battleIndices.moves);
+
+  const moveSlugs = new Set<string>(
+    modern ? Object.keys(movesTable) : indexed.filter(([id]) => Number(id) <= LAST_MOVE[generation]).map(([, slug]) => slug),
+  );
+  for (const slug of Object.keys(getTmCompatForGame(game))) moveSlugs.add(slug);
+  for (const list of Object.values(getMovesetForGame(game))) for (const [, slug] of list) moveSlugs.add(slug);
+
+  const itemSlugs: string[] =
+    !modern && generation >= 3
+      ? [...new Set(Object.values((battleIndices.items as Record<string, Record<string, string>>)[generation] ?? {}))]
+      : Object.keys(named.items);
+  const own = getPackItems(game.id);
+  const abilitySlugs = modern
+    ? Object.keys(named.abilities)
+    : Object.entries(battleIndices.abilities)
+        .filter(([id]) => Number(id) <= LAST_ABILITY[generation])
+        .map(([, slug]) => slug);
+
+  const byName = (a: BattleOption, b: BattleOption) => a.name.localeCompare(b.name, lang);
+  const nameOf = (names: LocalizedNames | undefined, slug: string) => (names ? localizeName(names, lang) : slug);
+  return {
+    generation,
+    moves: [...moveSlugs]
+      .filter((slug) => movesTable[slug])
+      .map((slug) => ({ slug, name: movesTable[slug].names[lang] ?? movesTable[slug].names.en ?? slug, type: movesTable[slug].type }))
+      .sort(byName),
+    items: generation < 2 ? [] : [...new Set([...itemSlugs, ...Object.keys(own ?? {})])]
+      .filter((slug) => named.items[slug])
+      .map((slug) => ({ slug, name: nameOf(named.items[slug].names, slug) }))
+      .sort(byName),
+    abilities: abilitySlugs
+      .filter((slug) => named.abilities[slug])
+      .map((slug) => ({ slug, name: nameOf(named.abilities[slug].names, slug) }))
+      .sort(byName),
+    natures: generation < 3 ? [] : Object.entries(named.natures)
+      .map(([slug, n]) => ({ slug, name: nameOf(n.names, slug) }))
+      .sort(byName),
+  };
 }

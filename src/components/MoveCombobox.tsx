@@ -8,20 +8,28 @@ import { useDropdown } from "@/lib/useDropdown";
 import { TypeBadge } from "@/components/TypeBadge";
 import { Input } from "@/components/ui/Input";
 
-export type MoveOption = { slug: string; name: string; type: string };
+// `type` draws the move's type chip; items and abilities leave it out.
+export type MoveOption = { slug: string; name: string; type?: string };
 
 // Searchable move picker (by localized name), same interaction as
-// PokemonCombobox. Selection is by slug; the caller localizes the list.
+// PokemonCombobox. Selection is by slug; the caller localizes the list. Also
+// picks items and abilities (the battle-set dialog): any slug-and-name list.
 export function MoveCombobox({
   lang,
   moves,
   selectedSlug,
   onSelect,
+  id,
+  label,
 }: {
   lang: Lang;
   moves: MoveOption[];
   selectedSlug: string | null;
   onSelect: (slug: string) => void;
+  // For a FieldLabel's htmlFor
+  id?: string;
+  // The field's accessible name; defaults to the search hint
+  label?: string;
 }) {
   const t = translations[lang].tms;
   const listId = useId();
@@ -70,15 +78,18 @@ export function MoveCombobox({
     } else if (event.key === "ArrowUp") {
       event.preventDefault();
       setActiveIndex(Math.max(active - 1, 0));
-    } else if (event.key === "Enter" && open && results[active]) {
+    } else if (event.key === "Enter" && open) {
+      // Never submits a surrounding form (the battle-set dialog): Enter in an
+      // open list picks, or does nothing when nothing matches
       event.preventDefault();
-      handlePick(results[active]);
+      if (results[active]) handlePick(results[active]);
     }
   }
 
   return (
     <div ref={containerRef} className="relative">
       <Input
+        id={id}
         type="text"
         role="combobox"
         aria-expanded={open}
@@ -94,7 +105,7 @@ export function MoveCombobox({
         }}
         onKeyDown={handleKeyDown}
         placeholder={t.searchPlaceholder}
-        aria-label={t.searchPlaceholder}
+        aria-label={id ? undefined : (label ?? t.searchPlaceholder)}
       />
       {open && (
         <ul
@@ -119,7 +130,7 @@ export function MoveCombobox({
                   i === active ? "bg-hover" : ""
                 } ${m.slug === selectedSlug ? "font-medium" : ""}`}
               >
-                <TypeBadge type={m.type} lang={lang} />
+                {m.type && <TypeBadge type={m.type} lang={lang} />}
                 <span className="flex-1">{m.name}</span>
               </button>
             </li>

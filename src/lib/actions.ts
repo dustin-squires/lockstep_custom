@@ -20,6 +20,7 @@ import { mergeGameSet, parseBattleSet, serializeBattleSet, type BattleSet } from
 import {
   DEFAULT_GAME_ID,
   getGameById,
+  getGameOrDefault,
   getOakPlan,
   getPokemonById,
   getEvolutionById,
@@ -53,12 +54,12 @@ import {
 } from "@/lib/runSettings";
 import { oakEditionOf, oakSpeciesIds } from "@/lib/oakChallenge";
 import { parseCapTeamOffset } from "@/lib/levelCapRule";
-import { getTrainersForGame } from "@/lib/gameData";
+import { getBattleNamesForGame, getBattleSetOptions, getMovesForGame, getTrainersForGame, type BattleSetOptions } from "@/lib/gameData";
 import { TRAINER_KEY_PATTERN, trainerKey } from "@/lib/battleKnowledge";
 import { levelCapsInRun } from "@/lib/regions";
 import { nextOpenCapId } from "@/lib/deathPoint";
 import { snapshotMembers, type TeamSnapshotMember } from "@/lib/runStats";
-import type { Lang } from "@/lib/i18n/dictionary";
+import { isLang, type Lang } from "@/lib/i18n/dictionary";
 import { getViewer, isLockedOut, joinRun, managesInstance, mayDeleteRun, visibleRunsWhere } from "@/lib/auth";
 
 // Every run-scoped action takes the run's access key, never its numeric id
@@ -1316,6 +1317,53 @@ export async function setTrainerBeaten(
     await prisma.trainerCheck.deleteMany({ where: { runId: run.id, routeId, trainerKey: key } });
   }
   revalidate("/tracker");
+  await markRunChanged(run.id);
+  return { success: true };
+}
+
+// The lists the battle-set dialog picks from, loaded when it opens: they are
+// large (hundreds of moves and items) and the Team tab should not carry them
+// on every render.
+export async function loadBattleSetOptions(
+  runKey: string,
+  lang: string,
+): Promise<{ success: true; options: BattleSetOptions } | { success: false; error: ActionError }> {
+  const run = await findRunByKey(runKey);
+  if (!run) return RUN_NOT_FOUND;
+  return { success: true, options: getBattleSetOptions(getGameOrDefault(run.gameId), isLang(lang) ? lang : "en") };
+}
+
+// The battle set of one Pokémon (damage-calc export), entered on the Team tab;
+// null clears it. Moves, item and ability must be ones the game knows (its
+// move list with the pack's own moves, the item and ability tables). The last
+// game reading's fingerprint stays, so the auto-tracking keeps the correction
+// until the game shows something new (battleSet.ts mergeGameSet).
+export async function saveBattleSet(runKey: string, encounterId: number, raw: unknown): Promise<ActionResult> {
+  const run = await findRunByKey(runKey);
+  if (!run) return RUN_NOT_FOUND;
+  const encounter = await prisma.encounter.findUnique({ where: { id: encounterId }, select: { runId: true, battleJson: true } });
+  if (!encounter || encounter.runId !== run.id) {
+    return { success: false, error: { key: "encounterNotFound", id: encounterId } };
+  }
+  const game = getGameOrDefault(run.gameId);
+  let battleJson: string | null = null;
+  if (raw !== null) {
+    const set = parseBattleSet(raw, game.generation);
+    if (!set) return { success: false, error: { key: "invalidBattleSet" } };
+    const moves = getMovesForGame(game, "en");
+    const named = getBattleNamesForGame(game);
+    if (
+      set.moves.some((m) => !moves[m]) ||
+      (set.item !== null && !named.items[set.item]) ||
+      (set.ability !== null && !named.abilities[set.ability])
+    ) {
+      return { success: false, error: { key: "invalidBattleSet" } };
+    }
+    const stored = encounter.battleJson ? parseBattleSet(encounter.battleJson, game.generation) : null;
+    battleJson = serializeBattleSet({ ...set, source: "manual", seen: stored?.seen ?? null });
+  }
+  await prisma.encounter.update({ where: { id: encounterId }, data: { battleJson } });
+  revalidate("/links");
   await markRunChanged(run.id);
   return { success: true };
 }
