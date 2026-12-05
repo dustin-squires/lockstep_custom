@@ -280,7 +280,7 @@ Every game lists the wild Pokémon per route. Trainers: every trainer on the rou
 
 ## Version history
 
-Docker tags follow `MAJOR.MINOR`: `latest` is always the newest release, and every version stays available under its own tag for rollbacks. The latest: **6.3** brings the Professor Oak Challenge with Mewlax's lists, and corrected data for many ROM hacks.
+Docker tags follow `MAJOR.MINOR`: `latest` is always the newest release, and every version stays available under its own tag for rollbacks. The latest: **6.4** brings battle sets with an export to the Showdown damage calc, auto-tracking for Generation 5, and the Primary Type Rule.
 
 <details>
 <summary>Every version</summary>
@@ -308,6 +308,7 @@ Docker tags follow `MAJOR.MINOR`: `latest` is always the newest release, and eve
 | `6.1` | Every route lists its wild Pokémon (method, levels, chance, time of day) and its trainers with their teams, read from the games' own data: wild Pokémon for every main game, the ROM hacks and Infinite Fusion; every trainer for Generations 1–7 and the GBA and DS hacks, only the level-cap fights for the Switch games, Rising Ruby, Sinking Sapphire and Infinite Fusion. Trainers can be ticked off as beaten, and a tap on a listed Pokémon enters it for the route. The Journey shows the next opponent's team. What the lists leave out is in the new known-limitations page. A new run is asked whether it plays with a randomizer, since the lists only fit an unrandomized game. Trainer classes in all five languages. New ROM hack: Platinum Kaizo. Two-game packs (Red/Blue, X/Y, ...) get a cover split diagonally between both games. Backup format v8. |
 | `6.2` | Auto-tracking: catches, evolutions, nicknames, the team and badges are entered from the game running in RetroArch, or with a Lua script in mGBA, BizHawk or DeSmuME, for every Generation 3 and 4 game in any Western language; per run you choose what is entered, only suggested or left alone. A stream overlay for OBS (team, graveyard, badges, counters, for one to three players). The Lockstep website with a guide in English, German, French, Spanish and Italian. Security hardening after an audit. A demo with FireRed, Radical Red and Infinite Fusion for the public instance. Backup format v9. |
 | `6.3` | The Professor Oak Challenge as a run option: before each badge, catch and evolve every Pokémon the game lets you get by then, with Mewlax's lists for every official game and for Emerald Kaizo, Inclement Emerald and Radical Red; ticks per player, synced live, catches from the run count by themselves. Inclement Emerald's opponent levels corrected; missing opponent teams, statics and gifts added for many ROM hacks. A Games page on the website shows what Lockstep supports per game. Backup format v10. |
+| `6.4` | Battle sets for every Pokémon (moves, nature, ability, item, IVs and EVs), read from the game or typed in on the Team tab, and an export of each player's team to the Showdown damage calc in the game's generation. Auto-tracking for Generation 5 (Black, White, Black 2, White 2 and their hacks), including the fight going on. The Primary Type Rule, a team score on the Overview, and the game packs Modern Emerald (Normal and Hard, also in German, with its trade-evolution option) and Heart & Soul. Backup format v11. |
 
 </details>
 
