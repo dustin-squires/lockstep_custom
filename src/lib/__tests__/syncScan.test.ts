@@ -1,10 +1,10 @@
 import { describe, expect, it } from "vitest";
 import { choosePlayerParty, findBoxMons, findBoxMonsPaced, findPartyWindows, findPartyWindowsPaced, isEmptySlot } from "@/lib/sync/scan";
-import { gen4Crypt } from "@/lib/sync/gameMon";
+import { decodeGen5Mon, gen4Crypt } from "@/lib/sync/gameMon";
 import { profileFor } from "@/lib/sync/profiles";
-import { gen3Badges, gen4Badges, gen4RecordBadges } from "@/lib/sync/badges";
-import { encodeGen4 } from "@/lib/sync/charmaps";
-import { encodeGen3Mon, encodeGen4Mon, type MonSpec } from "./syncFixtures";
+import { findGen5Record, gen3Badges, gen4Badges, gen4RecordBadges, gen5BadgeByte } from "@/lib/sync/badges";
+import { decodeGen5, encodeGen4, encodeGen5 } from "@/lib/sync/charmaps";
+import { encodeGen3Mon, encodeGen4Mon, encodeGen5Mon, type MonSpec } from "./syncFixtures";
 
 const PLAYER = { tid: 11111, sid: 22222 };
 const RIVAL = { tid: 33333, sid: 44444 };
@@ -200,5 +200,61 @@ describe("Gen 3 save blocks before the first save", () => {
     place(0x400, true);
     expect(findSaveBlocks(mem, 0x02000000, id, name, spec)).toEqual({ saveBlock1: 0x02000400 + 0xfa4, saveBlock2: 0x02000400 });
     expect(findSaveBlocks(mem, 0x02000000, 0x1234, name, spec)).toBeNull();
+  });
+});
+
+// Gen 5 from the documented structure (synthetic, see encodeGen5Mon): to be
+// replaced by real memory after the probe run
+describe("Gen 5 (synthetic, not yet from a real game)", () => {
+  const id = PLAYER.tid.toString(16).padStart(4, "0") + PLAYER.sid.toString(16).padStart(4, "0");
+
+  it("knows Black/White and Black 2/White 2 by their code", () => {
+    expect(profileFor("IRBD")).toMatchObject({ engine: "bw", generation: 5, language: "de" });
+    expect(profileFor("IREO")).toMatchObject({ engine: "b2w2", generation: 5 });
+  });
+
+  it("decodes a Gen 5 Pokémon in every block order", () => {
+    for (let order = 0; order < 24; order++) {
+      const pid = (order << 13) | 0x77;
+      const mon = decodeGen5Mon(
+        encodeGen5Mon({ pid, ...PLAYER, species: 635, nickname: "Hydreigon", metLocation: 37, level: 64, hp: 180, nature: 10, form: 0 }),
+      );
+      expect(mon).toMatchObject({ species: 635, nickname: "Hydreigon", metLocation: 37, level: 64, hp: 180 });
+      expect(mon?.battle.nature).toBe(10);
+    }
+  });
+
+  it("reads UTF-16 nicknames with Gen 5's gender signs, and rejects a bad checksum", () => {
+    const mon = decodeGen5Mon(encodeGen5Mon({ pid: 9, ...PLAYER, species: 29, nickname: "Nido♀" }));
+    expect(mon?.nickname).toBe("Nido♀");
+    expect(decodeGen5(encodeGen5("Éclair", 11))).toBe("Éclair");
+    const bad = encodeGen5Mon({ pid: 9, ...PLAYER, species: 29 });
+    bad[0x30] ^= 0x01;
+    expect(decodeGen5Mon(bad)).toBeNull();
+    expect(decodeGen5Mon(encodeGen5Mon({ pid: 9, ...PLAYER, species: 650 }))).toBeNull();
+  });
+
+  it("finds a Gen 5 team (220-byte slots) and treats empty slots like Gen 4", () => {
+    const mem = memory(0x10000, 11);
+    placeParty(mem, 0x5000, [{ pid: 0x0badcafe, ...PLAYER, species: 495 }, { pid: 0x12345678, ...PLAYER, species: 519 }], encodeGen5Mon, 220);
+    const windows = findPartyWindows(mem, 0x02000000, 5);
+    expect(windows).toHaveLength(1);
+    expect(choosePlayerParty(windows, profileFor("IRBO")!, () => false)?.mons.map((m) => m.species)).toEqual([495, 519]);
+    expect(isEmptySlot(mem, 0x5000 + 2 * 220, 5)).toBe(true);
+  });
+
+  it("finds the player's record by id and name and reads the badge byte behind it", () => {
+    const profile = profileFor("IRBD")!;
+    const distance = profile.gen5BadgesFromRecord!;
+    const mem = new Uint8Array(distance + 0x400);
+    const at = 0x100;
+    const view = new DataView(mem.buffer);
+    encodeGen5("Hilda", 8).forEach((w, i) => view.setUint16(at + 0x04 + i * 2, w, true));
+    view.setUint32(at + 0x14, ((PLAYER.sid << 16) | PLAYER.tid) >>> 0, true);
+    mem[at + distance] = 0b0001_0011;
+    const record = findGen5Record(mem, id);
+    expect(record).toBe(at);
+    expect(gen5BadgeByte(mem[record! + distance])).toEqual([true, true, false, false, true, false, false, false]);
+    expect(findGen5Record(mem, "ffffffff")).toBeNull();
   });
 });

@@ -40,6 +40,6 @@ With the rule **Free team (no Nuzlocke)** the tab gets an "add a Pokémon" butto
 ## Battle sets and the damage calc
 
 - **Battle set** on every Pokémon: level, nature, ability, held item, four moves, IVs and EVs. The dialog offers only what the game's generation has (Gen 1/2: DVs, no natures or abilities).
-- With [auto-tracking](../../tracking/overview/) the game fills them in (Gen 3/4). A correction by hand stays until the game shows new values.
+- With [auto-tracking](../../tracking/overview/) the game fills them in (Gen 3–5). A correction by hand stays until the game shows new values.
 - **Damage calc** next to the team heading shows each player's team in Showdown's text format. Copy it, open the calc (the link picks the game's generation) and paste it under "Import / Export".
 - Pokémon without a battle set go with species and the next level cap. A fusion goes as its head Pokémon: the calc knows no fusions.

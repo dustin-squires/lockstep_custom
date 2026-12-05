@@ -7,12 +7,13 @@ sidebar:
 
 Bei einem selbst gehosteten Lockstep kann die App das Spiel lesen, das du in **RetroArch**, **mGBA**, **BizHawk** oder **DeSmuME** spielst, und selbst eintragen, was passiert: Fänge, Entwicklungen, Spitznamen, das Team, die Orden und auf Wunsch Tode. Was sie selbst einträgt und was sie nur vorschlägt, stellst du pro Run ein.
 
-Fürs Team liest sie außerdem die **Kampfwerte** jedes Pokémon (Attacken, Item, Wesen, Fähigkeit, IVs und EVs, Gen 3/4), die der Damage-Calc-Export im Team-Tab nutzt.
+Fürs Team liest sie außerdem die **Kampfwerte** jedes Pokémon (Attacken, Item, Wesen, Fähigkeit, IVs und EVs, Gen 3–5), die der Damage-Calc-Export im Team-Tab nutzt.
 
 ## Spiele
 
 - **Generation 3:** Rubin, Saphir, Smaragd, Feuerrot, Blattgrün.
 - **Generation 4:** Diamant, Perl, Platin, HeartGold, SoulSilver, Renegade Platinum, Sacred Gold, Storm Silver.
+- **Generation 5** (noch nicht mit einem echten Spiel geprüft): Schwarz, Weiß, Schwarz 2, Weiß 2, Blaze Black, Volt White, Blaze Black 2 / Volt White 2 Redux.
 
 Jede westliche Sprachfassung funktioniert, Lockstep sucht das Team über seine Prüfsummen statt über feste Adressen.
 
@@ -24,10 +25,10 @@ Feuerrot (englisch), Smaragd, HeartGold (auch randomisiert) und Platin (deutsch)
 
 Wähle die Seite für deinen Emulator, jede dauert etwa fünf Minuten:
 
-- [RetroArch](../retroarch/): Gen 3 und 4, ohne Skript.
+- [RetroArch](../retroarch/): Gen 3 bis 5, ohne Skript.
 - [mGBA](../mgba/): Gen 3, mit dem Lua-Skript.
-- [BizHawk](../bizhawk/): Gen 3 und 4, mit dem Lua-Skript.
-- [DeSmuME](../desmume/): Gen 4 unter Windows, mit dem Lua-Skript und LuaSocket (experimentell).
+- [BizHawk](../bizhawk/): Gen 3 bis 5, mit dem Lua-Skript.
+- [DeSmuME](../desmume/): Gen 4 und 5 unter Windows, mit dem Lua-Skript und LuaSocket (experimentell).
 
 Wenn etwas nicht klappt: [Fehlersuche](../troubleshooting/).
 

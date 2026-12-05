@@ -40,6 +40,6 @@ Mit der Regel **Freies Team (keine Nuzlocke)** bekommt der Tab einen Knopf „Po
 ## Kampfwerte und der Damage Calc
 
 - **Kampfwerte** an jedem Pokémon: Level, Wesen, Fähigkeit, Item, vier Attacken, IVs und EVs. Der Dialog bietet nur an, was die Generation des Spiels kennt (Gen 1/2: DVs, keine Wesen und Fähigkeiten).
-- Mit der [Übernahme aus dem Spiel](../../tracking/overview/) trägt das Spiel sie selbst ein (Gen 3/4). Eine Korrektur von Hand bleibt, bis das Spiel neue Werte zeigt.
+- Mit der [Übernahme aus dem Spiel](../../tracking/overview/) trägt das Spiel sie selbst ein (Gen 3–5). Eine Korrektur von Hand bleibt, bis das Spiel neue Werte zeigt.
 - **Damage Calc** neben der Team-Überschrift zeigt das Team jedes Spielers im Showdown-Format. Kopiere es, öffne den Calc (der Link wählt die Generation des Spiels) und füge es dort unter „Import / Export“ ein.
 - Pokémon ohne Kampfwerte kommen mit Art und dem nächsten Level-Cap mit. Eine Fusion kommt als ihr Kopf-Pokémon mit, der Calc kennt keine Fusionen.

@@ -3,14 +3,13 @@
 // are valid Pokémon followed by empty ones. Works the same for every language
 // of a game. Client-safe and pure: it scans a buffer the caller has read.
 import {
-  decodeGen3Mon,
-  decodeGen4Mon,
-  GEN3_BOX_SIZE,
-  GEN3_PARTY_SIZE,
+  BOX_SIZE,
+  decodeMon,
   GEN4_BOX_SIZE,
-  GEN4_PARTY_SIZE,
   gen4Crypt,
+  PARTY_SIZE,
   type GameMon,
+  type Generation,
 } from "@/lib/sync/gameMon";
 import type { Profile } from "@/lib/sync/profiles";
 
@@ -22,10 +21,10 @@ export type PartyWindow = {
 const SLOTS = 6;
 
 // An empty team slot as the games leave it. Gen 3 clears it but marks "no
-// mail" (0xFF at 0x55); Gen 4 clears it and then encrypts the zeros like any
-// Pokémon (seed 0 for both parts, since PID and checksum are 0).
-export function isEmptySlot(mem: Uint8Array, at: number, generation: 3 | 4, kind: "party" | "box" = "party"): boolean {
-  const size = generation === 3 ? (kind === "party" ? GEN3_PARTY_SIZE : GEN3_BOX_SIZE) : kind === "party" ? GEN4_PARTY_SIZE : GEN4_BOX_SIZE;
+// mail" (0xFF at 0x55); Gen 4 and 5 clear it and then encrypt the zeros like
+// any Pokémon (seed 0 for both parts, since PID and checksum are 0).
+export function isEmptySlot(mem: Uint8Array, at: number, generation: Generation, kind: "party" | "box" = "party"): boolean {
+  const size = kind === "party" ? PARTY_SIZE[generation] : BOX_SIZE[generation];
   if (at < 0 || at + size > mem.length) return false;
   if (generation === 3) {
     for (let i = 0; i < size; i++) if (mem[at + i] !== 0 && !(kind === "party" && i === 0x55 && mem[at + i] === 0xff)) return false;
@@ -36,31 +35,30 @@ export function isEmptySlot(mem: Uint8Array, at: number, generation: 3 | 4, kind
   for (let i = 0; i < 8; i++) if (slot[i] !== 0) return false;
   const view = new DataView(slot.buffer);
   gen4Crypt(view, 0x08, GEN4_BOX_SIZE, 0);
-  if (kind === "party") gen4Crypt(new DataView(slot.buffer, GEN4_BOX_SIZE), 0, GEN4_PARTY_SIZE - GEN4_BOX_SIZE, 0);
+  if (kind === "party") gen4Crypt(new DataView(slot.buffer, GEN4_BOX_SIZE), 0, size - GEN4_BOX_SIZE, 0);
   return slot.every((b) => b === 0);
 }
 
 // Cheap checks before the full decode: most offsets are not a Pokémon at all
-function plausible(mem: Uint8Array, at: number, generation: 3 | 4): boolean {
+function plausible(mem: Uint8Array, at: number, generation: Generation): boolean {
   if (generation === 3) {
     const language = mem[at + 0x12];
     return language >= 1 && language <= 7 && (mem[at + 0x13] & 0x02) !== 0;
   }
-  // Gen 4: the flag word is zero in a stored Pokémon, the PID is not
+  // Gen 4/5: the flag word is zero in a stored Pokémon, the PID is not
   return mem[at + 4] === 0 && mem[at + 5] === 0 && (mem[at] | mem[at + 1] | mem[at + 2] | mem[at + 3]) !== 0;
 }
 
-function decodeAt(mem: Uint8Array, at: number, generation: 3 | 4): GameMon | null {
-  const size = generation === 3 ? GEN3_PARTY_SIZE : GEN4_PARTY_SIZE;
+function decodeAt(mem: Uint8Array, at: number, generation: Generation): GameMon | null {
+  const size = PARTY_SIZE[generation];
   if (at + size > mem.length || !plausible(mem, at, generation)) return null;
-  const slot = mem.subarray(at, at + size);
-  return generation === 3 ? decodeGen3Mon(slot) : decodeGen4Mon(slot);
+  return decodeMon(generation, mem.subarray(at, at + size));
 }
 
 // Every place in `mem` (which starts at address `base`) that holds a team:
 // one to six valid Pokémon, then only empty slots.
-export function findPartyWindows(mem: Uint8Array, base: number, generation: 3 | 4): PartyWindow[] {
-  const size = generation === 3 ? GEN3_PARTY_SIZE : GEN4_PARTY_SIZE;
+export function findPartyWindows(mem: Uint8Array, base: number, generation: Generation): PartyWindow[] {
+  const size = PARTY_SIZE[generation];
   const windows: PartyWindow[] = [];
   for (let at = 0; at + size <= mem.length; at += 4) {
     const first = decodeAt(mem, at, generation);
@@ -114,7 +112,7 @@ export function choosePlayerParty(
   isSaveCopy: (window: PartyWindow) => boolean = () => false,
 ): PartyWindow | null {
   if (windows.length === 0) return null;
-  const pairSpan = SLOTS * (profile.generation === 3 ? GEN3_PARTY_SIZE : GEN4_PARTY_SIZE);
+  const pairSpan = SLOTS * (PARTY_SIZE[profile.generation]);
   const partnerOf = (w: PartyWindow) => (profile.playerPartyFirst ? w.address + pairSpan : w.address - pairSpan);
   const live = windows.filter((w) => !isSaveCopy(w));
   const base = live.length > 0 ? live : windows;
@@ -134,9 +132,9 @@ export function choosePlayerParty(
 // player's trainer id) come its level and HP instead, which rules it out.
 // Only Pokémon starting before `limit` count: the caller reads two slots
 // more than that, so the neighbour is always there to check.
-export function findBoxMons(mem: Uint8Array, generation: 3 | 4, limit = mem.length): GameMon[] {
-  const size = generation === 3 ? GEN3_BOX_SIZE : GEN4_BOX_SIZE;
-  const decode = (at: number) => (plausible(mem, at, generation) ? (generation === 3 ? decodeGen3Mon : decodeGen4Mon)(mem.subarray(at, at + size)) : null);
+export function findBoxMons(mem: Uint8Array, generation: Generation, limit = mem.length): GameMon[] {
+  const size = BOX_SIZE[generation];
+  const decode = (at: number) => (plausible(mem, at, generation) ? decodeMon(generation, mem.subarray(at, at + size)) : null);
   const out: GameMon[] = [];
   for (let at = 0; at < limit && at + size <= mem.length; at += 4) {
     const mon = decode(at);
@@ -161,11 +159,11 @@ export const SCAN_PIECE = 0x40000;
 export async function findPartyWindowsPaced(
   mem: Uint8Array,
   base: number,
-  generation: 3 | 4,
+  generation: Generation,
   pause: () => Promise<void>,
   piece = SCAN_PIECE,
 ): Promise<PartyWindow[]> {
-  const span = SLOTS * (generation === 3 ? GEN3_PARTY_SIZE : GEN4_PARTY_SIZE);
+  const span = SLOTS * PARTY_SIZE[generation];
   const found = new Map<number, PartyWindow>();
   for (let start = 0; start < mem.length; start += piece) {
     const part = mem.subarray(start, Math.min(mem.length, start + piece + span));
@@ -177,12 +175,12 @@ export async function findPartyWindowsPaced(
 
 export async function findBoxMonsPaced(
   mem: Uint8Array,
-  generation: 3 | 4,
+  generation: Generation,
   pause: () => Promise<void>,
   limit = mem.length,
   piece = SCAN_PIECE,
 ): Promise<GameMon[]> {
-  const size = generation === 3 ? GEN3_BOX_SIZE : GEN4_BOX_SIZE;
+  const size = BOX_SIZE[generation];
   const found = new Map<string, GameMon>();
   for (let start = 0; start < limit; start += piece) {
     const part = mem.subarray(start, Math.min(mem.length, start + piece + 2 * size));

@@ -7,12 +7,13 @@ sidebar:
 
 Sur un Lockstep auto-hébergé, l’application peut lire le jeu auquel tu joues dans **RetroArch**, **mGBA**, **BizHawk** ou **DeSmuME** et inscrire d’elle-même ce qui se passe : captures, évolutions, surnoms, équipe, badges et, si tu le veux, les morts. Tu choisis par run ce qu’elle inscrit automatiquement et ce qu’elle ne fait que suggérer.
 
-Pour l'équipe, elle lit aussi les **valeurs de combat** de chaque Pokémon (capacités, objet tenu, nature, talent, IV et EV, Gen 3/4), qu'utilise l'export vers le calculateur de dégâts de l'onglet Équipe.
+Pour l'équipe, elle lit aussi les **valeurs de combat** de chaque Pokémon (capacités, objet tenu, nature, talent, IV et EV, Gen 3–5), qu'utilise l'export vers le calculateur de dégâts de l'onglet Équipe.
 
 ## Jeux
 
 - **Génération 3 :** Rubis, Saphir, Émeraude, Rouge Feu, Vert Feuille.
 - **Génération 4 :** Diamant, Perle, Platine, Or HeartGold, Argent SoulSilver, Renegade Platinum, Sacred Gold, Storm Silver.
+- **Génération 5** (pas encore vérifiée avec un vrai jeu) : Noire, Blanche, Noire 2, Blanche 2, Blaze Black, Volt White, Blaze Black 2 / Volt White 2 Redux.
 
 Toutes les versions occidentales fonctionnent : Lockstep repère l’équipe grâce à ses sommes de contrôle plutôt qu’à des adresses fixes.
 
@@ -24,10 +25,10 @@ Rouge Feu (anglais), Émeraude, Or HeartGold (aussi randomisé) et Platine (alle
 
 Choisis la page de ton émulateur ; chacune prend environ cinq minutes :
 
-- [RetroArch](../retroarch/) : Gén 3 et 4, sans script.
+- [RetroArch](../retroarch/) : Gén 3 à 5, sans script.
 - [mGBA](../mgba/) : Gén 3, avec le script Lua.
-- [BizHawk](../bizhawk/) : Gén 3 et 4, avec le script Lua.
-- [DeSmuME](../desmume/) : Gén 4 sous Windows, avec le script Lua et LuaSocket (expérimental).
+- [BizHawk](../bizhawk/) : Gén 3 à 5, avec le script Lua.
+- [DeSmuME](../desmume/) : Gén 4 et 5 sous Windows, avec le script Lua et LuaSocket (expérimental).
 
 Si quelque chose bloque : [Dépannage](../troubleshooting/).
 

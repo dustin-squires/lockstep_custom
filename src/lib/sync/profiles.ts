@@ -7,11 +7,11 @@
 // in every language, because they are offsets inside structures rather than
 // addresses. They are confirmed against running games in the probe run.
 
-export type Engine = "rs" | "e" | "frlg" | "dp" | "pt" | "hgss";
+export type Engine = "rs" | "e" | "frlg" | "dp" | "pt" | "hgss" | "bw" | "b2w2";
 
 export type Profile = {
   engine: Engine;
-  generation: 3 | 4;
+  generation: 3 | 4 | 5;
   // Memory regions to search, as [start address, length]
   regions: [number, number][];
   // Gen 3 keeps the player's and the opponent's team side by side (600 bytes
@@ -35,6 +35,12 @@ export type Profile = {
     flagsInSaveBlock1?: number;
     hasPokemonFlag?: number;
   };
+  // Gen 5: the badge byte sits in the save's misc block, this far behind the
+  // start of the player's record (PKHeX: record 0x19400; misc 0x21200 in
+  // Black/White, 0x21100 in Black 2/White 2; badges at misc + 4). Assumes
+  // the game keeps its save blocks in memory in file order: checked only in
+  // the probe run.
+  gen5BadgesFromRecord?: number;
 };
 
 const EWRAM: [number, number] = [0x02000000, 0x40000];
@@ -57,6 +63,12 @@ const PROFILES: Record<string, Profile> = {
   CPU: { engine: "pt", generation: 4, regions: [DS_MAIN], playerPartyFirst: true },
   IPK: { engine: "hgss", generation: 4, regions: [DS_MAIN], playerPartyFirst: true },
   IPG: { engine: "hgss", generation: 4, regions: [DS_MAIN], playerPartyFirst: true },
+  // Black/White and Black 2/White 2 (the Blaze Black / Volt White hacks and
+  // Redux keep these codes). Not yet checked with a real game.
+  IRB: { engine: "bw", generation: 5, regions: [DS_MAIN], playerPartyFirst: true, gen5BadgesFromRecord: 0x21200 - 0x19400 + 4 },
+  IRA: { engine: "bw", generation: 5, regions: [DS_MAIN], playerPartyFirst: true, gen5BadgesFromRecord: 0x21200 - 0x19400 + 4 },
+  IRE: { engine: "b2w2", generation: 5, regions: [DS_MAIN], playerPartyFirst: true, gen5BadgesFromRecord: 0x21100 - 0x19400 + 4 },
+  IRD: { engine: "b2w2", generation: 5, regions: [DS_MAIN], playerPartyFirst: true, gen5BadgesFromRecord: 0x21100 - 0x19400 + 4 },
 };
 
 export const LANGUAGES: Record<string, string> = { E: "en", D: "de", F: "fr", I: "it", S: "es", J: "ja", K: "ko", P: "en" };
@@ -71,7 +83,7 @@ export function profileFor(gameCode: string): (Profile & { language: string | nu
 
 // Where the cartridge's game code sits in memory: the GBA header in the
 // cartridge area, the DS header copy at the top of main memory
-export const GAME_CODE_ADDRESS = { 3: 0x080000ac, 4: 0x027ffe0c } as const;
+export const GAME_CODE_ADDRESS = { 3: 0x080000ac, 4: 0x027ffe0c, 5: 0x027ffe0c } as const;
 
 // Which packs a game belongs to (Lockstep's game ids), for "is this the run's game?"
 export const PACKS_BY_ENGINE: Record<Engine, string[]> = {
@@ -81,6 +93,8 @@ export const PACKS_BY_ENGINE: Record<Engine, string[]> = {
   dp: ["diamond-pearl"],
   pt: ["platinum", "renegade-platinum"],
   hgss: ["heartgold", "soulsilver", "sacred-gold", "storm-silver"],
+  bw: ["black", "white", "blaze-black", "volt-white"],
+  b2w2: ["black-2-white-2", "blaze-black-2-volt-white-2-redux", "blaze-black-2-volt-white-2-redux-v1-4-1"],
 };
 
 // "BPRD" -> "FireRed/LeafGreen (DE)", for the settings page's status line
@@ -91,6 +105,8 @@ const ENGINE_NAMES: Record<Engine, { de: string; en: string }> = {
   dp: { de: "Diamant/Perl", en: "Diamond/Pearl" },
   pt: { de: "Platin", en: "Platinum" },
   hgss: { de: "HeartGold/SoulSilver", en: "HeartGold/SoulSilver" },
+  bw: { de: "Schwarz/Weiß", en: "Black/White" },
+  b2w2: { de: "Schwarz 2/Weiß 2", en: "Black 2/White 2" },
 };
 
 export function gameLabel(gameCode: string, lang: string): string {

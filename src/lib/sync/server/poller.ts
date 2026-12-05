@@ -25,7 +25,7 @@ import {
   trainerOf,
   type PartyWindow,
 } from "@/lib/sync/scan";
-import { findSaveBlocks, flagSet, gen3Badges, gen4Badges, gen4RecordBadges } from "@/lib/sync/badges";
+import { findGen5Record, findSaveBlocks, flagSet, gen3Badges, gen4Badges, gen4RecordBadges, gen5BadgeByte } from "@/lib/sync/badges";
 import { parseSyncPolicy } from "@/lib/sync/policy";
 import {
   battleSpan,
@@ -40,7 +40,7 @@ import {
 } from "@/lib/sync/battle";
 import { setOpponent } from "@/lib/sync/server/opponents";
 import { publishChange } from "@/lib/liveBus";
-import { decodeGen3Mon, decodeGen4Mon, GEN3_BOX_SIZE, GEN3_PARTY_SIZE, GEN4_BOX_SIZE, GEN4_PARTY_SIZE, type GameMon } from "@/lib/sync/gameMon";
+import { BOX_SIZE, decodeGen3Mon, decodeMon, decodeGen4Mon, GEN3_PARTY_SIZE, GEN4_PARTY_SIZE, PARTY_SIZE, type GameMon } from "@/lib/sync/gameMon";
 import { reconcile, staticPlacesOf, teamTarget, type KnownEncounter, type Step } from "@/lib/sync/reconcile";
 import { isStarterRoute } from "@/lib/battleKnowledge";
 
@@ -48,7 +48,7 @@ const TICK_MS = 3000;
 const BACKOFF_MAX_MS = 60_000;
 // The boxes are read a slice per tick, so a catch that went straight to the
 // PC shows up within about a minute without slowing the team's reads
-const BOX_SLICE = { 3: 0x10000, 4: 0x20000 } as const;
+const BOX_SLICE = { 3: 0x10000, 4: 0x20000, 5: 0x20000 } as const;
 // Gen 3 without a known save block copy: how often to search for one
 const BADGE_RETRY_MS = 30_000;
 
@@ -216,16 +216,15 @@ async function poll(source: { runId: number; player: Player; stateJson: string; 
     l.gameCode = code;
   }
   const profile = l.profile;
-  const size = profile.generation === 3 ? GEN3_PARTY_SIZE : GEN4_PARTY_SIZE;
+  const size = PARTY_SIZE[profile.generation];
 
   if (l.partyAddress === null && !(await locate(l))) return fail(source, l, "teamNotFound");
 
   const raw = await l.client.read(l.partyAddress!, size * 6);
   if (!raw) return fail(source, l, "unreachable");
-  const decode = profile.generation === 3 ? decodeGen3Mon : decodeGen4Mon;
   const party: GameMon[] = [];
   for (let s = 0; s < 6; s++) {
-    const mon = decode(raw.subarray(s * size, s * size + size));
+    const mon = decodeMon(profile.generation, raw.subarray(s * size, s * size + size));
     if (mon) party.push(mon);
     else break;
   }
@@ -234,8 +233,9 @@ async function poll(source: { runId: number; player: Player; stateJson: string; 
     return null;
   }
   await readBoxSlice(l);
+  // The fight going on: Gen 3 and 4 (Gen 5's battle structures are not read)
   if (profile.generation === 3) await readFight(l, source);
-  else await readFight4(l, source, party);
+  else if (profile.generation === 4) await readFight4(l, source, party);
   // Gen 3 finds its badge flags through the save block's copy of the team,
   // which exists only after the first save: look again now and then
   if (profile.generation === 3 && !l.badgeRead && Date.now() >= l.badgeRetryAt) {
@@ -338,7 +338,7 @@ async function locateIn(l: Live, pause: () => Promise<void>, restart: () => void
     const windows = await findPartyWindowsPaced(mem, base, profile.generation, pause);
     const isTeamOrEmptyAt = (address: number) => {
       const at = address - base;
-      if (at < 0 || at + (profile.generation === 3 ? 600 : 1416) > mem.length) return false;
+      if (at < 0 || at + 6 * PARTY_SIZE[profile.generation] > mem.length) return false;
       return windows.some((w) => w.address === address) || isEmptySlot(mem, at, profile.generation);
     };
     const isSaveCopy = (w: { address: number; mons: unknown[] }) => {
@@ -351,6 +351,8 @@ async function locateIn(l: Live, pause: () => Promise<void>, restart: () => void
     l.playerId = likelyPlayerId(windows);
     if (profile.generation === 3) {
       anchorGen3Badges(l, mem, base, windows, player);
+    } else if (profile.generation === 5) {
+      anchorGen5Badges(l, mem, base, likelyPlayerId(windows) ?? trainerOf(player.mons[0]));
     } else {
       const id = likelyPlayerId(windows) ?? trainerOf(player.mons[0]);
       if (gen4Badges(mem, id)) {
@@ -383,6 +385,27 @@ async function locateIn(l: Live, pause: () => Promise<void>, restart: () => void
     return true;
   }
   return false;
+}
+
+// Gen 5: the player's record, found by their id and name, and the badge byte
+// a fixed distance behind it in the save's misc block (profiles.ts). Every
+// read checks that the record is still there; if not, both are looked for again.
+function anchorGen5Badges(l: Live, mem: Uint8Array, base: number, playerId: string): void {
+  const distance = l.profile!.gen5BadgesFromRecord;
+  const recordAt = findGen5Record(mem, playerId);
+  if (distance === undefined || recordAt === null || recordAt + distance >= mem.length) return;
+  const address = base + recordAt;
+  const wantId = new DataView(mem.buffer, mem.byteOffset + recordAt + 0x14, 4).getUint32(0, true) >>> 0;
+  l.badgeRead = async () => {
+    const record = await l.client.read(address, 0x18);
+    if (!record || new DataView(record.buffer, record.byteOffset).getUint32(0x14, true) >>> 0 !== wantId) {
+      l.badgeRead = null;
+      l.partyAddress = null;
+      return null;
+    }
+    const byte = await l.client.read(address + distance, 1);
+    return byte ? gen5BadgeByte(byte[0]) : null;
+  };
 }
 
 // Gen 3's badge flags sit a fixed distance behind the save block's copy of
@@ -580,7 +603,7 @@ async function readBoxSlice(l: Live): Promise<void> {
   const [base, length] = profile.regions[l.cursor.region % profile.regions.length];
   const slice = Math.min(BOX_SLICE[profile.generation], length - l.cursor.offset);
   // Two slots more than the slice, so a Pokémon at its end can be checked against its neighbour
-  const extra = Math.min(2 * (profile.generation === 3 ? GEN3_BOX_SIZE : GEN4_BOX_SIZE), length - l.cursor.offset - slice);
+  const extra = Math.min(2 * BOX_SIZE[profile.generation], length - l.cursor.offset - slice);
   const mem = await l.client.read(base + l.cursor.offset, slice + extra);
   if (mem) for (const mon of findBoxMons(mem, profile.generation, slice)) if (trainerOf(mon) === l.playerId) l.box.set(mon.gameKey, mon);
   l.cursor.offset += slice;

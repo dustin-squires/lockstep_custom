@@ -40,6 +40,6 @@ Con la regola **Squadra libera (senza Nuzlocke)** la scheda ottiene il pulsante 
 ## Dati di lotta e calcolatore di danni
 
 - **Dati di lotta** su ogni Pokémon: livello, natura, abilità, strumento tenuto, quattro mosse, IV ed EV. La finestra offre solo ciò che la generazione del gioco conosce (Gen 1/2: DV, niente nature né abilità).
-- Con la [lettura dal gioco](../../tracking/overview/) li compila il gioco stesso (Gen 3/4). Una correzione a mano resta finché il gioco non mostra valori nuovi.
+- Con la [lettura dal gioco](../../tracking/overview/) li compila il gioco stesso (Gen 3–5). Una correzione a mano resta finché il gioco non mostra valori nuovi.
 - **Calcolatore di danni**, accanto al titolo della squadra, mostra la squadra di ogni giocatore nel formato di Showdown. Copiala, apri il calcolatore (il link sceglie la generazione del gioco) e incollala in «Import / Export».
 - I Pokémon senza dati di lotta vanno con specie e prossimo level cap. Una fusione va come il suo Pokémon testa: il calcolatore non conosce le fusioni.

@@ -40,6 +40,6 @@ Con la regla **Equipo libre (sin Nuzlocke)**, la pestaña añade el botón «Añ
 ## Datos de combate y la calculadora de daño
 
 - **Datos de combate** en cada Pokémon: nivel, naturaleza, habilidad, objeto equipado, cuatro movimientos, IV y EV. El diálogo solo ofrece lo que conoce la generación del juego (Gen 1/2: DV, sin naturalezas ni habilidades).
-- Con la [lectura del juego](../../tracking/overview/), el juego los rellena solo (Gen 3/4). Una corrección a mano se mantiene hasta que el juego muestre valores nuevos.
+- Con la [lectura del juego](../../tracking/overview/), el juego los rellena solo (Gen 3–5). Una corrección a mano se mantiene hasta que el juego muestre valores nuevos.
 - **Calculadora de daño**, junto al título del equipo, muestra el equipo de cada jugador en formato Showdown. Cópialo, abre la calculadora (el enlace elige la generación del juego) y pégalo en «Import / Export».
 - Los Pokémon sin datos de combate van con su especie y el próximo level cap. Una fusión va como su Pokémon cabeza: la calculadora no conoce fusiones.

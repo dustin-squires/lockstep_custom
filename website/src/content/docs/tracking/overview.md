@@ -7,12 +7,13 @@ sidebar:
 
 On a self-hosted Lockstep the app can read the game you play in **RetroArch**, **mGBA**, **BizHawk** or **DeSmuME** and enter what happens itself: catches, evolutions, nicknames, the team, badges and, if you want, deaths. What it enters itself and what it only suggests, you choose per run.
 
-For the team it also reads each Pokémon's **battle set** (moves, held item, nature, ability, IVs and EVs, Gen 3/4), which the Team tab's damage-calc export uses.
+For the team it also reads each Pokémon's **battle set** (moves, held item, nature, ability, IVs and EVs, Gen 3–5), which the Team tab's damage-calc export uses.
 
 ## Games
 
 - **Generation 3:** Ruby, Sapphire, Emerald, FireRed, LeafGreen.
 - **Generation 4:** Diamond, Pearl, Platinum, HeartGold, SoulSilver, Renegade Platinum, Sacred Gold, Storm Silver.
+- **Generation 5** (not yet checked with a real game): Black, White, Black 2, White 2, Blaze Black, Volt White, Blaze Black 2 / Volt White 2 Redux.
 
 Every Western language version works: Lockstep finds the team by its checksums instead of fixed addresses.
 
@@ -24,10 +25,10 @@ FireRed (English), Emerald, HeartGold (also randomized) and Platinum (German), t
 
 Pick the page for your emulator; each takes about five minutes:
 
-- [RetroArch](../retroarch/): Gen 3 and 4, no script.
+- [RetroArch](../retroarch/): Gen 3 to 5, no script.
 - [mGBA](../mgba/): Gen 3, with the Lua script.
-- [BizHawk](../bizhawk/): Gen 3 and 4, with the Lua script.
-- [DeSmuME](../desmume/): Gen 4 on Windows, with the Lua script and LuaSocket (experimental).
+- [BizHawk](../bizhawk/): Gen 3 to 5, with the Lua script.
+- [DeSmuME](../desmume/): Gen 4 and 5 on Windows, with the Lua script and LuaSocket (experimental).
 
 If something does not work: [Troubleshooting](../troubleshooting/).
 

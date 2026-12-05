@@ -75,3 +75,29 @@ export function encodeGen4(text: string, length: number): number[] {
   [...text].slice(0, length - 1).forEach((c, i) => (out[i] = rev.get(c) ?? 0x01de));
   return out;
 }
+
+// Gen 5 stores text as UTF-16, ended by 0xFFFF (or 0). Only the gender signs
+// sit elsewhere, on two circled-number codes (PKHeX StringConverter4Util:
+// 0x246D is ♂, 0x246E is ♀).
+const GEN5_TERMINATOR = 0xffff;
+const GEN5_SPECIAL = new Map([
+  [0x246d, "♂"],
+  [0x246e, "♀"],
+]);
+
+export function decodeGen5(words: Uint16Array | number[]): string | null {
+  let out = "";
+  for (const w of words) {
+    if (w === GEN5_TERMINATOR || w === 0) break;
+    if (w >= 0xd800 && w <= 0xdfff) return null;
+    out += GEN5_SPECIAL.get(w) ?? String.fromCharCode(w);
+  }
+  return out;
+}
+
+export function encodeGen5(text: string, length: number): number[] {
+  const rev = new Map([...GEN5_SPECIAL].map(([k, v]) => [v, k]));
+  const out = new Array<number>(length).fill(GEN5_TERMINATOR);
+  [...text].slice(0, length - 1).forEach((c, i) => (out[i] = rev.get(c) ?? c.charCodeAt(0)));
+  return out;
+}

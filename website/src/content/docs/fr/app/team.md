@@ -40,6 +40,6 @@ Avec la règle **Équipe libre (sans Nuzlocke)**, l’onglet gagne un bouton « 
 ## Valeurs de combat et calculateur de dégâts
 
 - **Valeurs de combat** sur chaque Pokémon : niveau, nature, talent, objet tenu, quatre capacités, IV et EV. La fenêtre ne propose que ce que la génération du jeu connaît (Gen 1/2 : DV, ni natures ni talents).
-- Avec la [lecture du jeu](../../tracking/overview/), le jeu les remplit lui-même (Gen 3/4). Une correction à la main reste jusqu'à ce que le jeu montre de nouvelles valeurs.
+- Avec la [lecture du jeu](../../tracking/overview/), le jeu les remplit lui-même (Gen 3–5). Une correction à la main reste jusqu'à ce que le jeu montre de nouvelles valeurs.
 - **Calculateur de dégâts**, à côté du titre de l'équipe, montre l'équipe de chaque joueur au format Showdown. Copie-la, ouvre le calculateur (le lien choisit la génération du jeu) et colle-la sous « Import / Export ».
 - Les Pokémon sans valeurs de combat partent avec leur espèce et le prochain level cap. Une fusion part comme son Pokémon de tête : le calculateur ne connaît pas les fusions.

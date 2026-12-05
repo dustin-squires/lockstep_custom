@@ -2,7 +2,7 @@
 // Generation 3 or 4 game: what the auto-tracking needs, nothing more.
 // Client-safe and pure; the byte layouts are the games' own and the same in
 // every language.
-import { decodeGen3, decodeGen4 } from "@/lib/sync/charmaps";
+import { decodeGen3, decodeGen4, decodeGen5 } from "@/lib/sync/charmaps";
 import gen3Species from "../../../data/sync/gen3-species.json";
 
 export type GameMon = {
@@ -58,6 +58,14 @@ export const GEN3_BOX_SIZE = 80;
 export const GEN3_PARTY_SIZE = 100;
 export const GEN4_BOX_SIZE = 136;
 export const GEN4_PARTY_SIZE = 236;
+// Gen 5 keeps Gen 4's stored part (same encryption and block order) with a
+// shorter battle part (PKHeX PokeCrypto: 136 and 220 bytes)
+export const GEN5_BOX_SIZE = 136;
+export const GEN5_PARTY_SIZE = 220;
+
+export type Generation = 3 | 4 | 5;
+export const PARTY_SIZE: Record<Generation, number> = { 3: GEN3_PARTY_SIZE, 4: GEN4_PARTY_SIZE, 5: GEN5_PARTY_SIZE };
+export const BOX_SIZE: Record<Generation, number> = { 3: GEN3_BOX_SIZE, 4: GEN4_BOX_SIZE, 5: GEN5_BOX_SIZE };
 
 const hex = (n: number, width: number) => n.toString(16).padStart(width, "0");
 
@@ -167,6 +175,22 @@ export function gen4Blocks(mon: Uint8Array): Uint8Array {
 }
 
 export function decodeGen4Mon(mon: Uint8Array): GameMon | null {
+  return decodeNdsMon(mon, 4);
+}
+
+// Gen 5 differs from Gen 4 only in what the blocks hold: species up to 649,
+// the nickname in UTF-16, its own nature byte (block B +0x19, the PID no
+// longer decides it) and one met-location field (block D +0x18).
+export function decodeGen5Mon(mon: Uint8Array): GameMon | null {
+  return decodeNdsMon(mon, 5);
+}
+
+export function decodeMon(generation: Generation, mon: Uint8Array): GameMon | null {
+  return generation === 3 ? decodeGen3Mon(mon) : decodeNdsMon(mon, generation);
+}
+
+function decodeNdsMon(mon: Uint8Array, generation: 4 | 5): GameMon | null {
+  const partySize = PARTY_SIZE[generation];
   if (mon.length < GEN4_BOX_SIZE) return null;
   const view = new DataView(mon.buffer, mon.byteOffset, mon.byteLength);
   const pid = view.getUint32(0, true);
@@ -178,7 +202,7 @@ export function decodeGen4Mon(mon: Uint8Array): GameMon | null {
   for (let i = 0; i < 128; i += 2) sum = (sum + b.getUint16(i, true)) & 0xffff;
   if (sum !== checksum) return null;
   const species = b.getUint16(0x00, true);
-  if (species < 1 || species > 493) return null;
+  if (species < 1 || species > (generation === 4 ? 493 : 649)) return null;
   const tid = b.getUint16(0x04, true);
   const sid = b.getUint16(0x06, true);
   const ivWord = b.getUint32(0x20 + 0x10, true);
@@ -190,8 +214,8 @@ export function decodeGen4Mon(mon: Uint8Array): GameMon | null {
   const metDp = b.getUint16(0x60 + 0x18, true);
   let level: number | null = null;
   let hp: number | null = null;
-  if (mon.length >= GEN4_PARTY_SIZE) {
-    const party = new Uint8Array(mon.subarray(GEN4_BOX_SIZE, GEN4_PARTY_SIZE));
+  if (mon.length >= partySize) {
+    const party = new Uint8Array(mon.subarray(GEN4_BOX_SIZE, partySize));
     const pv = new DataView(party.buffer);
     gen4Crypt(pv, 0, party.length, pid);
     level = party[0x04];
@@ -200,9 +224,9 @@ export function decodeGen4Mon(mon: Uint8Array): GameMon | null {
   return {
     gameKey: `${hex(pid, 8)}-${hex(tid, 4)}${hex(sid, 4)}`,
     species,
-    nickname: nicknamed ? decodeGen4(nameWords) : null,
+    nickname: nicknamed ? (generation === 4 ? decodeGen4(nameWords) : decodeGen5(nameWords)) : null,
     isEgg: ((ivWord >>> 30) & 1) === 1,
-    metLocation: metPt || metDp,
+    metLocation: generation === 4 ? metPt || metDp : metDp,
     shiny: isShiny(pid, tid, sid),
     form: blocks[0x20 + 0x18] >>> 3,
     level,
@@ -212,7 +236,7 @@ export function decodeGen4Mon(mon: Uint8Array): GameMon | null {
       item: b.getUint16(0x02, true),
       ability: blocks[0x0d],
       abilitySlot: null,
-      nature: pid % 25,
+      nature: generation === 4 ? pid % 25 : blocks[0x20 + 0x19] % 25,
       ivs: ivsOf(ivWord),
       evs: evsOf(blocks, 0x10),
     },

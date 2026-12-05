@@ -1,6 +1,6 @@
 // Reading the player's badges from a running game, found the same way as the
 // team: by structure, not by a fixed address per language. Client-safe, pure.
-import { decodeGen4 } from "@/lib/sync/charmaps";
+import { decodeGen4, decodeGen5 } from "@/lib/sync/charmaps";
 import type { PartyWindow } from "@/lib/sync/scan";
 import type { Profile } from "@/lib/sync/profiles";
 
@@ -65,6 +65,28 @@ export function gen4RecordBadges(record: Uint8Array): boolean[] | null {
   if (record.length <= 0x1a) return null;
   const badges = record[0x1a];
   return Array.from({ length: 8 }, (_, i) => (badges & (1 << i)) !== 0);
+}
+
+// Gen 5: the player's record (PKHeX PlayerData5) holds the name (UTF-16,
+// up to seven characters) at +0x04 and the id at +0x14. Found like Gen 4's,
+// by the id every own catch carries; returns the record's offset in `mem`.
+export function findGen5Record(mem: Uint8Array, playerId: string | null): number | null {
+  if (!playerId || !/^[0-9a-f]{8}$/.test(playerId)) return null;
+  const id = ((parseInt(playerId.slice(4), 16) << 16) | parseInt(playerId.slice(0, 4), 16)) >>> 0;
+  const view = new DataView(mem.buffer, mem.byteOffset, mem.byteLength);
+  for (let at = 0x14; at + 4 <= mem.length; at += 4) {
+    if (view.getUint32(at, true) >>> 0 !== id) continue;
+    const words = Array.from({ length: 8 }, (_, i) => view.getUint16(at - 0x10 + i * 2, true));
+    const name = decodeGen5(words);
+    if (!name || name.length === 0 || name.length > 7 || !/^[\p{L}\p{N} .'♂♀-]+$/u.test(name)) continue;
+    return at - 0x14;
+  }
+  return null;
+}
+
+// The eight badges from Gen 5's badge byte (one bit per badge)
+export function gen5BadgeByte(value: number): boolean[] {
+  return Array.from({ length: 8 }, (_, i) => (value & (1 << i)) !== 0);
 }
 
 // Gen 3 without a save: SaveBlock2 starts with the player's name (7 bytes, as
