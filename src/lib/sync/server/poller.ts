@@ -31,10 +31,17 @@ import {
   battleSpan,
   findBattleMons,
   findGen4BattleMons,
+  findGen5Clients,
+  findGen5OwnParams,
   gen4OtId,
+  gen5ClientPointers,
+  gen5Param,
+  GEN5_CLIENTS_SPAN,
+  GEN5_PARAM_HEAD,
   GEN4_BATTLE_MON_SIZE,
   GEN4_BATTLE_SPAN,
   readGen4Opponent,
+  readGen5Opponent,
   readOpponent,
   type Opponent,
 } from "@/lib/sync/battle";
@@ -83,6 +90,11 @@ type Live = {
   enemyPartyAt: number | null;
   enemySearchedFor: number | null;
   battleScan: number;
+  // Gen 5: the player's battle objects seen so far (the list of battlers
+  // is looked for among the pointers to them), and the opponent's records
+  // read for the battle objects last listed (read again only when they change)
+  ownParams: Set<number>;
+  foeRecords: { key: string; records: { pid: number | null; trainer: string | null }[] } | null;
   // Gen 3: when to look for the save block's copy of the team again (the
   // badge flags' anchor), while none is known
   badgeRetryAt: number;
@@ -166,6 +178,8 @@ function fresh(target: string, client: MemoryClient): Live {
     enemyPartyAt: null,
     enemySearchedFor: null,
     battleScan: 0,
+    ownParams: new Set(),
+    foeRecords: null,
     badgeRetryAt: 0,
     box: new Map(),
     cursor: { region: 0, offset: 0 },
@@ -183,6 +197,8 @@ async function fail(source: { runId: number; player: Player }, l: Live, error: s
   l.partyAddress = null;
   l.battleAt = null;
   l.enemyPartyAt = null;
+  l.ownParams.clear();
+  l.foeRecords = null;
   await prisma.syncSource
     .update({ where: { runId_player: { runId: source.runId, player: source.player } }, data: { lastError: error } })
     .catch(() => {});
@@ -233,9 +249,10 @@ async function poll(source: { runId: number; player: Player; stateJson: string; 
     return null;
   }
   await readBoxSlice(l);
-  // The fight going on: Gen 3 and 4 (Gen 5's battle structures are not read)
+  // The fight going on
   if (profile.generation === 3) await readFight(l, source);
   else if (profile.generation === 4) await readFight4(l, source, party);
+  else await readFight5(l, source, party);
   // Gen 3 finds its badge flags through the save block's copy of the team,
   // which exists only after the first save: look again now and then
   if (profile.generation === 3 && !l.badgeRead && Date.now() >= l.badgeRetryAt) {
@@ -580,6 +597,79 @@ async function readFight4(l: Live, source: { runId: number; player: Player }, pa
     }
   }
   if (setOpponent(source.runId, source.player, opponent)) publishChange(source.runId);
+}
+
+// Gen 5: the battle objects live on the heap while a fight lasts (as in
+// Gen 4). Found by structure, piece by piece as in Gen 4 and every other time
+// in the piece where White kept its battle (main module at 0x0226978C in
+// PokeDaisy's captures): first the player's own battle objects, then the
+// battle's lists of battlers pointing at them, whose second list is the
+// opponent's. Each battle object points at the record it was built from,
+// which gives the opponent's personality and trainer.
+const GEN5_BATTLE_HINT = 0x02260000;
+async function readFight5(l: Live, source: { runId: number; player: Player }, party: GameMon[]): Promise<void> {
+  if (!l.playerId) return;
+  let opponent: Opponent | null = null;
+  if (l.battleAt !== null) {
+    opponent = await gen5OpponentAt(l, l.battleAt, party);
+    if (!opponent) {
+      l.battleAt = null;
+      l.foeRecords = null;
+    }
+  }
+  if (!opponent && Date.now() >= l.battleRetryAt) {
+    l.battleRetryAt = Date.now() + GEN4_BATTLE_RETRY_MS;
+    const [base, length] = l.profile!.regions[0];
+    const pieces = Math.ceil(length / GEN4_BATTLE_PIECE);
+    const hint = Math.min(pieces - 1, Math.max(0, Math.floor((GEN5_BATTLE_HINT - base) / GEN4_BATTLE_PIECE)));
+    const step = l.battleScan++;
+    const from = (step % 2 === 0 ? hint : (hint + 1 + (step >> 1)) % pieces) * GEN4_BATTLE_PIECE;
+    const mem = await l.client.read(base + from, Math.min(GEN4_BATTLE_PIECE + GEN5_CLIENTS_SPAN, length - from));
+    if (mem) {
+      // This piece's battle objects replace what was seen there before
+      for (const at of l.ownParams) if (at >= base + from && at < base + from + mem.length) l.ownParams.delete(at);
+      for (const at of findGen5OwnParams(mem, base + from, party)) l.ownParams.add(at);
+      const at = findGen5Clients(mem, base + from, l.ownParams);
+      if (at !== null) {
+        opponent = await gen5OpponentAt(l, at, party);
+        if (opponent) l.battleAt = at;
+      }
+    }
+  }
+  if (setOpponent(source.runId, source.player, opponent)) publishChange(source.runId);
+}
+
+async function gen5OpponentAt(l: Live, at: number, party: GameMon[]): Promise<Opponent | null> {
+  const clients = await l.client.read(at, GEN5_CLIENTS_SPAN);
+  const pointers = clients ? gen5ClientPointers(clients) : null;
+  if (!pointers) return null;
+  // The player's Pokémon out must still be one of the team's
+  const ownHead = await l.client.read(pointers.own, GEN5_PARAM_HEAD);
+  const own = ownHead ? gen5Param(ownHead) : null;
+  if (!own || own.id >= 6 || party[own.id]?.species !== own.species) return null;
+  const params = [];
+  for (const pointer of pointers.foes) {
+    const head = await l.client.read(pointer, GEN5_PARAM_HEAD);
+    const param = head ? gen5Param(head) : null;
+    if (!param) return null;
+    params.push(param);
+  }
+  // The records behind them, read again only when the list changes
+  const key = pointers.foes.join(".");
+  if (l.foeRecords?.key !== key) {
+    const records = [];
+    for (const param of params) {
+      const raw = await l.client.read(param.src, PARTY_SIZE[5]);
+      const mon = raw ? decodeMon(5, raw) : null;
+      records.push({ pid: mon ? pidOf(mon) : null, trainer: mon ? trainerOf(mon) : null });
+    }
+    l.foeRecords = { key, records };
+  }
+  const records = l.foeRecords!.records;
+  return readGen5Opponent(
+    params.map((param, i) => ({ param, ...records[i] })),
+    l.playerId!,
+  );
 }
 
 function pidOf(mon: GameMon): number {

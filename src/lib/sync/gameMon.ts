@@ -22,6 +22,9 @@ export type GameMon = {
   // Party only (null for a box Pokémon)
   level: number | null;
   hp: number | null;
+  // Gen 4/5 party only: the stat the game keeps beside the HP (finds a
+  // Pokémon's battle object in Gen 5)
+  maxHp?: number | null;
   // The battle set as the game's numbers (src/lib/sync/battleRead.ts names them)
   battle: RawBattle;
 };
@@ -224,6 +227,7 @@ function decodeNdsMon(mon: Uint8Array, generation: 4 | 5): GameMon | null {
   const metDp = b.getUint16(0x60 + 0x18, true);
   let level: number | null = null;
   let hp: number | null = null;
+  let maxHp: number | null = null;
   if (mon.length >= partySize) {
     // The party fields have no checksum: take the reading whose level and HP
     // make sense, the flagged way first
@@ -232,12 +236,13 @@ function decodeNdsMon(mon: Uint8Array, generation: 4 | 5): GameMon | null {
       const pv = new DataView(party.buffer);
       if (encrypted) gen4Crypt(pv, 0, party.length, pid);
       const maxHp = pv.getUint16(0x08, true);
-      const fields = { level: party[0x04], hp: pv.getUint16(0x06, true) };
+      const fields = { level: party[0x04], hp: pv.getUint16(0x06, true), maxHp };
       return fields.level >= 1 && fields.level <= 100 && maxHp >= 1 && maxHp <= 999 && fields.hp <= maxHp ? fields : null;
     };
     const fields = partyFields((flags & 1) === 0) ?? partyFields((flags & 1) !== 0);
     level = fields?.level ?? null;
     hp = fields?.hp ?? null;
+    maxHp = fields?.maxHp ?? null;
   }
   return {
     gameKey: `${hex(pid, 8)}-${hex(tid, 4)}${hex(sid, 4)}`,
@@ -249,6 +254,7 @@ function decodeNdsMon(mon: Uint8Array, generation: 4 | 5): GameMon | null {
     form: blocks[0x20 + 0x18] >>> 3,
     level,
     hp,
+    maxHp,
     battle: {
       moves: [0, 1, 2, 3].map((i) => b.getUint16(0x20 + i * 2, true)),
       item: b.getUint16(0x02, true),

@@ -9,6 +9,12 @@ import {
   GEN4_BATTLE_SPAN,
   readGen4Opponent,
   readOpponent,
+  findGen5Clients,
+  findGen5OwnParams,
+  gen5ClientPointers,
+  gen5Param,
+  GEN5_CLIENTS_SPAN,
+  readGen5Opponent,
 } from "@/lib/sync/battle";
 
 // A battle copy (struct BattlePokemon) laid out as in FireRed's memory on 2026-11-30
@@ -139,5 +145,77 @@ describe("the fight going on (Gen 4)", () => {
     gen4BattleMon(mem, 0, { ...roserade, ot: 0x1 });
     gen4BattleMon(mem, GEN4_BATTLE_MON_SIZE, sunkern);
     expect(readGen4Opponent(mem, [roserade.pid], me, null)).toBeNull();
+  });
+});
+
+// Gen 5, synthetic: laid out as PokeDaisy describes the retail games' battle
+// (BPP_CORE_PARAM heads, the main module's two lists of battlers); to be
+// replaced by real memory after the probe run
+describe("the fight going on (Gen 5, synthetic)", () => {
+  const BASE = 0x02260000;
+  function head(mem: Uint8Array, at: number, p: { src: number; species: number; maxHp: number; hp: number; level: number; id: number }) {
+    const v = new DataView(mem.buffer);
+    v.setUint32(at, p.src, true);
+    v.setUint16(at + 0x0c, p.species, true);
+    v.setUint16(at + 0x0e, p.maxHp, true);
+    v.setUint16(at + 0x10, p.hp, true);
+    mem[at + 0x18] = p.level;
+    mem[at + 0x19] = p.id;
+  }
+  const team = [
+    { species: 498, level: 12, maxHp: 38 },
+    { species: 519, level: 10, maxHp: 30 },
+  ];
+  function battle() {
+    const mem = new Uint8Array(0x4000);
+    const v = new DataView(mem.buffer);
+    // The player's battle objects, then the opponent's (ids 12, 13)
+    head(mem, 0x1000, { src: 0x02100000, species: 498, maxHp: 38, hp: 30, level: 12, id: 0 });
+    head(mem, 0x1300, { src: 0x02100100, species: 519, maxHp: 30, hp: 30, level: 10, id: 1 });
+    head(mem, 0x2000, { src: 0x02180000, species: 504, maxHp: 25, hp: 7, level: 9, id: 13 });
+    head(mem, 0x2300, { src: 0x02180100, species: 506, maxHp: 28, hp: 28, level: 9, id: 12 });
+    // The lists: the player's side, then the opponent's (the Pokémon out first)
+    const lists = 0x3000;
+    v.setUint32(lists, BASE + 0x1000, true);
+    v.setUint32(lists + 4, BASE + 0x1300, true);
+    v.setUint32(lists + 0x18, 2, true);
+    v.setUint32(lists + 0x1c, BASE + 0x2000, true);
+    v.setUint32(lists + 0x1c + 4, BASE + 0x2300, true);
+    v.setUint32(lists + 0x1c + 0x18, 2, true);
+    return mem;
+  }
+
+  it("finds the player's battle objects by species, level and max HP", () => {
+    expect(findGen5OwnParams(battle(), BASE, team)).toEqual([BASE + 0x1000, BASE + 0x1300]);
+    // A Pokémon of another level is someone else's
+    expect(findGen5OwnParams(battle(), BASE, [{ ...team[0], level: 13 }])).toEqual([]);
+  });
+
+  it("finds the lists of battlers through the player's battle objects", () => {
+    const mem = battle();
+    const at = findGen5Clients(mem, BASE, new Set([BASE + 0x1000, BASE + 0x1300]));
+    expect(at).toBe(BASE + 0x3000);
+    const pointers = gen5ClientPointers(mem.subarray(at! - BASE, at! - BASE + GEN5_CLIENTS_SPAN));
+    expect(pointers).toEqual({ own: BASE + 0x1000, foes: [BASE + 0x2000, BASE + 0x2300] });
+    expect(findGen5Clients(mem, BASE, new Set())).toBeNull();
+  });
+
+  it("reads the opponent out, the fight by its team, wild or a trainer's", () => {
+    const mem = battle();
+    const out = gen5Param(mem, 0x2000)!;
+    const next = gen5Param(mem, 0x2300)!;
+    const trainer = readGen5Opponent(
+      [
+        { param: out, pid: 0xbeef, trainer: "11112222" },
+        { param: next, pid: 0xcafe, trainer: "11112222" },
+      ],
+      "aaaabbbb",
+    );
+    expect(trainer).toEqual({ pid: 0xbeef, battle: "beef.cafe", species: 504, level: 9, hp: 7, maxHp: 25, status: null, wild: false });
+    const wild = readGen5Opponent([{ param: out, pid: 0x1234, trainer: "aaaabbbb" }], "aaaabbbb");
+    expect(wild?.wild).toBe(true);
+    // No record decoded: the fight is known by its battle objects
+    expect(readGen5Opponent([{ param: out, pid: null, trainer: null }], "aaaabbbb")?.battle).toBe("504-9");
+    expect(gen5Param(new Uint8Array(0x20))).toBeNull();
   });
 });

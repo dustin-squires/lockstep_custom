@@ -175,3 +175,139 @@ export function readGen4Opponent(battle: Uint8Array, playerPids: number[], otId:
     wild: view.getUint32(at + G4_OT_ID, true) >>> 0 === otId >>> 0,
   };
 }
+
+// Gen 5 (Black/White, Black 2/White 2 and their hacks). Each battler is a
+// BTL_POKEPARAM on the battle's heap; its head (BPP_CORE_PARAM) starts with a
+// pointer to the Pokémon record it was built from (the battle setup's party,
+// the 220-byte record the team uses), then species, max HP, HP, item, ...,
+// level and the Pokémon's id (its slot in its party, plus 6 per side). The
+// battle's main module lists each side's battlers as { pointer[6], count }
+// (0x1C bytes a side, the player's first), the first pointer the Pokémon out.
+// From PokeDaisy's reading of the retail games (THIRD_PARTY_NOTICES); not
+// yet checked with a running game here. Found by structure, like Gen 4: the
+// player's own battlers by their team's species, level and max HP, then the
+// list pointing at them.
+export const GEN5_PARAM_HEAD = 0x1a;
+export const GEN5_CLIENTS_SPAN = 2 * 0x1c;
+const P5_SRC = 0x00;
+const P5_SPECIES = 0x0c;
+const P5_MAX_HP = 0x0e;
+const P5_HP = 0x10;
+const P5_LEVEL = 0x18;
+const P5_ID = 0x19;
+const CLIENT_STRIDE = 0x1c;
+const CLIENT_COUNT = 0x18;
+const DS_RAM_START = 0x02000000;
+const DS_RAM_END = 0x02400000;
+
+export type Gen5Param = { src: number; species: number; maxHp: number; hp: number; level: number; id: number };
+
+function inDsRam(address: number): boolean {
+  return address >= DS_RAM_START && address < DS_RAM_END;
+}
+
+// A battle object's head, or null when it is none (`maxSpecies` covers a
+// hack's added species)
+export function gen5Param(mem: Uint8Array, at = 0, maxSpecies = 649): Gen5Param | null {
+  if (at < 0 || at + GEN5_PARAM_HEAD > mem.length) return null;
+  const view = new DataView(mem.buffer, mem.byteOffset, mem.byteLength);
+  const param = {
+    src: view.getUint32(at + P5_SRC, true) >>> 0,
+    species: view.getUint16(at + P5_SPECIES, true),
+    maxHp: view.getUint16(at + P5_MAX_HP, true),
+    hp: view.getUint16(at + P5_HP, true),
+    level: view.getUint8(at + P5_LEVEL),
+    id: view.getUint8(at + P5_ID),
+  };
+  const ok =
+    inDsRam(param.src) &&
+    param.species >= 1 &&
+    param.species <= maxSpecies &&
+    param.maxHp >= 1 &&
+    param.maxHp < 1000 &&
+    param.hp <= param.maxHp &&
+    param.level >= 1 &&
+    param.level <= 100 &&
+    param.id < 24;
+  return ok ? param : null;
+}
+
+type TeamMon = { species: number; level: number | null; maxHp?: number | null };
+
+// The player's battle objects in a stretch of memory: each matches the team
+// member in its slot by species, level and max HP
+export function findGen5OwnParams(mem: Uint8Array, base: number, team: TeamMon[]): number[] {
+  const found: number[] = [];
+  if (team.length === 0) return found;
+  for (let at = 0; at + GEN5_PARAM_HEAD <= mem.length; at += 4) {
+    const param = gen5Param(mem, at);
+    if (!param || param.id >= 6) continue;
+    const mon = team[param.id];
+    if (mon && mon.species === param.species && mon.level === param.level && mon.maxHp === param.maxHp) found.push(base + at);
+  }
+  return found;
+}
+
+// Where the battle's two lists of battlers start: the player's side (its
+// count, the first pointer one of the player's battle objects, every other
+// one in DS memory) and the opponent's right behind it
+export function findGen5Clients(mem: Uint8Array, base: number, own: Set<number>): number | null {
+  if (own.size === 0) return null;
+  const view = new DataView(mem.buffer, mem.byteOffset, mem.byteLength);
+  const side = (at: number) => {
+    const count = view.getUint32(at + CLIENT_COUNT, true);
+    if (count < 1 || count > 6) return false;
+    for (let i = 0; i < count; i++) if (!inDsRam(view.getUint32(at + i * 4, true) >>> 0)) return false;
+    return true;
+  };
+  for (let at = 0; at + GEN5_CLIENTS_SPAN <= mem.length; at += 4) {
+    if (!own.has(view.getUint32(at, true) >>> 0)) continue;
+    if (side(at) && side(at + CLIENT_STRIDE)) return base + at;
+  }
+  return null;
+}
+
+// The two lists (GEN5_CLIENTS_SPAN bytes read at findGen5Clients' address):
+// the player's Pokémon out and the opponent's battle objects, the one out first
+export function gen5ClientPointers(clients: Uint8Array): { own: number; foes: number[] } | null {
+  if (clients.length < GEN5_CLIENTS_SPAN) return null;
+  const view = new DataView(clients.buffer, clients.byteOffset, clients.byteLength);
+  const count = (at: number) => view.getUint32(at + CLIENT_COUNT, true);
+  const ownCount = count(0);
+  const foeCount = count(CLIENT_STRIDE);
+  if (ownCount < 1 || ownCount > 6 || foeCount < 1 || foeCount > 6) return null;
+  const foes = Array.from({ length: foeCount }, (_, i) => view.getUint32(CLIENT_STRIDE + i * 4, true) >>> 0);
+  const own = view.getUint32(0, true) >>> 0;
+  return inDsRam(own) && foes.every(inDsRam) ? { own, foes } : null;
+}
+
+// The opponent from its battle objects (the one out first) and the records
+// they were built from (null where that one did not decode); `playerId` the
+// player's trainer id as the team's game keys carry it
+export function readGen5Opponent(
+  foes: { param: Gen5Param; pid: number | null; trainer: string | null }[],
+  playerId: string,
+): Opponent | null {
+  const out = foes[0];
+  if (!out) return null;
+  const pids = foes.map((f) => f.pid).filter((p): p is number => p !== null);
+  return {
+    pid: out.pid ?? 0,
+    // The fight's id: the opponent's whole team, as Gen 3/4 have it; the
+    // battle objects' species and levels when no record decoded
+    battle:
+      pids.length > 0
+        ? pids
+            .map((p) => (p >>> 0).toString(16))
+            .sort()
+            .join(".")
+        : foes.map((f) => `${f.param.species}-${f.param.level}`).join("."),
+    species: out.param.species,
+    level: out.param.level,
+    hp: out.param.hp,
+    maxHp: out.param.maxHp,
+    status: null,
+    // A wild Pokémon carries the player's trainer id (as in Gen 3/4)
+    wild: out.trainer === playerId,
+  };
+}
