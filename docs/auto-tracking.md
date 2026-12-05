@@ -18,7 +18,7 @@ Every Western language version works (English, German, French, Italian, Spanish)
 
 For the team it also reads each Pokémon's battle set (moves, held item, nature, ability, IVs, EVs and level) for the Team tab's damage-calc export. A set corrected by hand stays until the game shows new values.
 
-**Checked with real games** (2026-11-30): FireRed (English), Emerald, HeartGold (also randomized, in a SoulLink) and Platinum (German), through RetroArch, mGBA and BizHawk. The other games share the code with these but have not been played through yet, notably the badges of Ruby/Sapphire/Emerald, Diamond/Pearl, the hacks and DeSmuME. Gen 5 is built from the documented save structure (PKHeX) and has not been checked with a running game at all: the badges in particular assume the game keeps its save blocks in memory in file order. Gen 5 reads no fights (the Battle & Catch tab's opponent).
+**Checked with real games** (2026-11-30): FireRed (English), Emerald, HeartGold (also randomized, in a SoulLink) and Platinum (German), through RetroArch, mGBA and BizHawk. The other games share the code with these but have not been played through yet, notably the badges of Ruby/Sapphire/Emerald, Diamond/Pearl, the hacks and DeSmuME. Gen 5 is built from the documented save structure (PKHeX) and has not been checked with a running game by us yet. Its layout in memory (the whole save image in file order, which the badges depend on) matches what PokeDaisy reads from the retail games. Gen 5 reads no fights (the Battle & Catch tab's opponent).
 
 ## Setting it up with RetroArch
 

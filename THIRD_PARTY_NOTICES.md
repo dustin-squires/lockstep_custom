@@ -229,3 +229,10 @@ The runtime and build dependencies listed in `package.json` keep their own licen
 ## Universal Pokemon Randomizer ZX (reference only)
 
 `scripts/generate-randomizer-evolutions.mjs` reproduces which evolutions the randomizer's "Change Impossible Evolutions", "Make Evolutions Easier" and "Remove Time-Based Evolutions" options change in Gen 1-7, as described by its source code (https://github.com/Ajarmar/universal-pokemon-randomizer-zx, GPL-3.0). No code of the randomizer is included; the generated `evolution-overrides.json` files list game facts (which Pokémon evolves how).
+
+## Memory and save layout references (reference only)
+
+The auto-tracking (`src/lib/sync/`) reads the games' memory with its own code. Two projects told it where to look; no code of either is included, only facts about the games (offsets, field meanings):
+
+- **PKHeX** (https://github.com/kwsch/PKHeX, GPL-3.0): the Generation 5 Pokémon structure and the save blocks (party, trainer record, badges).
+- **PokeDaisy** by Lidor Itzhari (https://gitlab.com/pokedaisy/pokedaisy, https://pokedaisy.com, GPL-3.0-or-later): confirmed that Black/White and Black 2/White 2 (and the Redux hacks) keep their whole save image in memory in file order, with the party, trainer record and badges where PKHeX puts them in the save; and that the DS games decrypt a Pokémon in place while working on it, with HeartGold/SoulSilver holding one party member unencrypted between frames.

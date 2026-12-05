@@ -111,6 +111,7 @@ export function encodeGen4Mon(spec: MonSpec): Uint8Array {
   const party = new DataView(mon.buffer, GEN4_BOX_SIZE);
   party.setUint8(0x04, spec.level ?? 5);
   party.setUint16(0x06, spec.hp ?? 20, true);
+  party.setUint16(0x08, Math.max(spec.hp ?? 20, 1), true);
   gen4Crypt(party, 0, GEN4_PARTY_SIZE - GEN4_BOX_SIZE, spec.pid);
   return mon;
 }
@@ -148,6 +149,7 @@ export function encodeGen5Mon(spec: MonSpec): Uint8Array {
   const party = new DataView(mon.buffer, GEN4_BOX_SIZE);
   party.setUint8(0x04, spec.level ?? 5);
   party.setUint16(0x06, spec.hp ?? 20, true);
+  party.setUint16(0x08, Math.max(spec.hp ?? 20, 1), true);
   gen4Crypt(party, 0, GEN5_PARTY_SIZE - GEN4_BOX_SIZE, spec.pid);
   return mon;
 }

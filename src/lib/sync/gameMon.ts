@@ -161,10 +161,10 @@ export function gen4Crypt(words: DataView, from: number, to: number, seed: numbe
 }
 
 // The 128 data bytes in A, B, C, D order, decrypted (a copy; the input stays)
-export function gen4Blocks(mon: Uint8Array): Uint8Array {
+export function gen4Blocks(mon: Uint8Array, encrypted = true): Uint8Array {
   const copy = new Uint8Array(mon.subarray(0, GEN4_BOX_SIZE));
   const view = new DataView(copy.buffer);
-  gen4Crypt(view, 0x08, 0x88, view.getUint16(0x06, true));
+  if (encrypted) gen4Crypt(view, 0x08, 0x88, view.getUint16(0x06, true));
   const order = GEN4_ORDER[((view.getUint32(0, true) >>> 13) & 31) % 24];
   const out = new Uint8Array(128);
   for (const [want, letter] of ["A", "B", "C", "D"].entries()) {
@@ -196,11 +196,21 @@ function decodeNdsMon(mon: Uint8Array, generation: 4 | 5): GameMon | null {
   const pid = view.getUint32(0, true);
   const checksum = view.getUint16(0x06, true);
   if (pid === 0 && checksum === 0) return null;
-  const blocks = gen4Blocks(mon);
+  // The game decrypts a Pokémon in place while it works on it and says so in
+  // the flags after the PID (bit 1 the blocks, bit 0 the party fields);
+  // HeartGold/SoulSilver even keep one party member's blocks plain between
+  // frames with the flags clear. So: the flagged way first, then whichever
+  // way the checksum adds up (PokeDaisy's finding, see THIRD_PARTY_NOTICES).
+  const flags = view.getUint16(0x04, true);
+  const sums = (blocks: Uint8Array) => {
+    const v = new DataView(blocks.buffer);
+    let sum = 0;
+    for (let i = 0; i < 128; i += 2) sum = (sum + v.getUint16(i, true)) & 0xffff;
+    return sum === checksum;
+  };
+  const blocks = [gen4Blocks(mon, (flags & 2) === 0), gen4Blocks(mon, (flags & 2) !== 0)].find(sums);
+  if (!blocks) return null;
   const b = new DataView(blocks.buffer);
-  let sum = 0;
-  for (let i = 0; i < 128; i += 2) sum = (sum + b.getUint16(i, true)) & 0xffff;
-  if (sum !== checksum) return null;
   const species = b.getUint16(0x00, true);
   if (species < 1 || species > (generation === 4 ? 493 : 649)) return null;
   const tid = b.getUint16(0x04, true);
@@ -215,11 +225,19 @@ function decodeNdsMon(mon: Uint8Array, generation: 4 | 5): GameMon | null {
   let level: number | null = null;
   let hp: number | null = null;
   if (mon.length >= partySize) {
-    const party = new Uint8Array(mon.subarray(GEN4_BOX_SIZE, partySize));
-    const pv = new DataView(party.buffer);
-    gen4Crypt(pv, 0, party.length, pid);
-    level = party[0x04];
-    hp = pv.getUint16(0x06, true);
+    // The party fields have no checksum: take the reading whose level and HP
+    // make sense, the flagged way first
+    const partyFields = (encrypted: boolean) => {
+      const party = new Uint8Array(mon.subarray(GEN4_BOX_SIZE, partySize));
+      const pv = new DataView(party.buffer);
+      if (encrypted) gen4Crypt(pv, 0, party.length, pid);
+      const maxHp = pv.getUint16(0x08, true);
+      const fields = { level: party[0x04], hp: pv.getUint16(0x06, true) };
+      return fields.level >= 1 && fields.level <= 100 && maxHp >= 1 && maxHp <= 999 && fields.hp <= maxHp ? fields : null;
+    };
+    const fields = partyFields((flags & 1) === 0) ?? partyFields((flags & 1) !== 0);
+    level = fields?.level ?? null;
+    hp = fields?.hp ?? null;
   }
   return {
     gameKey: `${hex(pid, 8)}-${hex(tid, 4)}${hex(sid, 4)}`,
@@ -236,7 +254,8 @@ function decodeNdsMon(mon: Uint8Array, generation: 4 | 5): GameMon | null {
       item: b.getUint16(0x02, true),
       ability: blocks[0x0d],
       abilitySlot: null,
-      nature: generation === 4 ? pid % 25 : blocks[0x20 + 0x19] % 25,
+      // Gen 5's own byte, the PID's when it holds no nature
+      nature: generation === 5 && blocks[0x20 + 0x19] < 25 ? blocks[0x20 + 0x19] : pid % 25,
       ivs: ivsOf(ivWord),
       evs: evsOf(blocks, 0x10),
     },

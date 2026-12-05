@@ -234,6 +234,23 @@ describe("Gen 5 (synthetic, not yet from a real game)", () => {
     expect(decodeGen5Mon(encodeGen5Mon({ pid: 9, ...PLAYER, species: 650 }))).toBeNull();
   });
 
+  it("reads a Pokémon the game holds decrypted, flagged or not", () => {
+    const mon = encodeGen5Mon({ pid: 0x1234abcd, ...PLAYER, species: 571, level: 40, hp: 99 });
+    const view = new DataView(mon.buffer);
+    // The game decrypts in place (the XOR stream is its own inverse)
+    gen4Crypt(view, 0x08, 0x88, view.getUint16(0x06, true));
+    gen4Crypt(new DataView(mon.buffer, 136), 0, 220 - 136, 0x1234abcd);
+    expect(decodeGen5Mon(mon)).toMatchObject({ species: 571, level: 40, hp: 99 });
+    view.setUint16(0x04, 3, true);
+    expect(decodeGen5Mon(mon)).toMatchObject({ species: 571, level: 40, hp: 99 });
+  });
+
+  it("drops party fields that make no sense instead of passing them on", () => {
+    const mon = encodeGen5Mon({ pid: 77, ...PLAYER, species: 571, level: 40, hp: 99 });
+    mon.fill(0xee, 136);
+    expect(decodeGen5Mon(mon)).toMatchObject({ species: 571, level: null, hp: null });
+  });
+
   it("finds a Gen 5 team (220-byte slots) and treats empty slots like Gen 4", () => {
     const mem = memory(0x10000, 11);
     placeParty(mem, 0x5000, [{ pid: 0x0badcafe, ...PLAYER, species: 495 }, { pid: 0x12345678, ...PLAYER, species: 519 }], encodeGen5Mon, 220);
