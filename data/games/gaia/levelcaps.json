@@ -1,0 +1,184 @@
+[
+  {
+    "id": 1,
+    "names": {
+      "de": "Fernando",
+      "en": "Fernando"
+    },
+    "location": {
+      "de": "Seros Village",
+      "en": "Seros Village"
+    },
+    "badge": null,
+    "max_level": 13,
+    "kind": "gym"
+  },
+  {
+    "id": 2,
+    "names": {
+      "de": "Aria",
+      "en": "Aria"
+    },
+    "location": {
+      "de": "Aerous City",
+      "en": "Aerous City"
+    },
+    "badge": null,
+    "max_level": 23,
+    "kind": "gym"
+  },
+  {
+    "id": 3,
+    "names": {
+      "de": "Nina",
+      "en": "Nina"
+    },
+    "location": {
+      "de": "Windmist City",
+      "en": "Windmist City"
+    },
+    "badge": null,
+    "max_level": 28,
+    "kind": "gym"
+  },
+  {
+    "id": 4,
+    "names": {
+      "de": "Vernon",
+      "en": "Vernon"
+    },
+    "location": {
+      "de": "Valoon Town",
+      "en": "Valoon Town"
+    },
+    "badge": null,
+    "max_level": 36,
+    "kind": "gym"
+  },
+  {
+    "id": 5,
+    "names": {
+      "de": "Sid",
+      "en": "Sid"
+    },
+    "location": {
+      "de": "Telmurk City",
+      "en": "Telmurk City"
+    },
+    "badge": null,
+    "max_level": 42,
+    "kind": "gym"
+  },
+  {
+    "id": 6,
+    "names": {
+      "de": "Will",
+      "en": "Will"
+    },
+    "location": {
+      "de": "Precimos Island",
+      "en": "Precimos Island"
+    },
+    "badge": null,
+    "max_level": 44,
+    "kind": "gym"
+  },
+  {
+    "id": 7,
+    "names": {
+      "de": "Marina",
+      "en": "Marina"
+    },
+    "location": {
+      "de": "Atsail City",
+      "en": "Atsail City"
+    },
+    "badge": null,
+    "max_level": 48,
+    "kind": "gym"
+  },
+  {
+    "id": 8,
+    "names": {
+      "de": "Richter",
+      "en": "Richter"
+    },
+    "location": {
+      "de": "Loamas Town",
+      "en": "Loamas Town"
+    },
+    "badge": null,
+    "max_level": 52,
+    "kind": "gym"
+  },
+  {
+    "id": 9,
+    "names": {
+      "de": "Elite Four Kara",
+      "en": "Elite Four Kara"
+    },
+    "location": {
+      "de": "Elite Four",
+      "en": "Elite Four"
+    },
+    "badge": null,
+    "max_level": 58,
+    "kind": "league"
+  },
+  {
+    "id": 10,
+    "names": {
+      "de": "Elite Four Knight",
+      "en": "Elite Four Knight"
+    },
+    "location": {
+      "de": "Elite Four",
+      "en": "Elite Four"
+    },
+    "badge": null,
+    "max_level": 58,
+    "kind": "league"
+  },
+  {
+    "id": 11,
+    "names": {
+      "de": "Elite Four Leif",
+      "en": "Elite Four Leif"
+    },
+    "location": {
+      "de": "Elite Four",
+      "en": "Elite Four"
+    },
+    "badge": null,
+    "max_level": 58,
+    "kind": "league"
+  },
+  {
+    "id": 12,
+    "names": {
+      "de": "Elite Four Nicola",
+      "en": "Elite Four Nicola"
+    },
+    "location": {
+      "de": "Elite Four",
+      "en": "Elite Four"
+    },
+    "badge": null,
+    "max_level": 58,
+    "kind": "league"
+  },
+  {
+    "id": 13,
+    "names": {
+      "de": "Champion Herschel",
+      "en": "Champion Herschel"
+    },
+    "location": {
+      "de": "Elite Four",
+      "en": "Elite Four"
+    },
+    "badge": null,
+    "max_level": 60,
+    "kind": "league"
+  }
+]
