@@ -73,6 +73,8 @@ type Live = {
   target: string;
   profile: (Profile & { language: string | null }) | null;
   gameCode: string | null;
+  // Gaia's species IDs are non-sequential; this table is read from the ROM.
+  speciesMap: Uint16Array | null;
   partyAddress: number | null;
   // The player's trainer id: box Pokémon count as theirs only with it
   playerId: string | null;
@@ -171,6 +173,7 @@ function fresh(target: string, client: MemoryClient): Live {
     target,
     profile: null,
     gameCode: null,
+    speciesMap: null,
     partyAddress: null,
     playerId: null,
     badgeRead: null,
@@ -243,7 +246,7 @@ async function poll(source: { runId: number; player: Player; stateJson: string; 
   if (!raw) return fail(source, l, "unreachable");
   const party: GameMon[] = [];
   for (let s = 0; s < 6; s++) {
-    const mon = decodeMon(profile.generation, raw.subarray(s * size, s * size + size));
+    const mon = decodeMon(profile.generation, raw.subarray(s * size, s * size + size), l.speciesMap ?? undefined);
     if (mon) party.push(mon);
     else break;
   }
@@ -361,6 +364,52 @@ async function locateIn(l: Live, pause: () => Promise<void>, restart: () => void
     if (mem) regions.push({ base, mem });
   }
   restart();
+
+  // Gaia v3.2 uses FireRed rev-0's verified live-party globals, but its
+  // species IDs need the ROM's own species-to-National table.
+  if (l.gameCode === "GAIA") {
+    const base = 0x02000000;
+    const region = regions.find((r) => r.base === base && r.mem.length >= 0x25000);
+    if (!region) {
+      console.warn("auto-tracking: Gaia party probe: FireRed EWRAM region unavailable");
+      return false;
+    }
+    const count = region.mem[0x02024029 - base];
+    const partyAt = 0x02024284;
+    if (count < 1 || count > 6) {
+      console.warn(`auto-tracking: Gaia party probe: invalid party count ${count} at 0x02024029`);
+      return false;
+    }
+    if (!l.speciesMap) {
+      const table = await l.client.read(0x0993c1d0, 934 * 2);
+      if (table && table.length >= 934 * 2) {
+        const view = new DataView(table.buffer, table.byteOffset, table.byteLength);
+        const map = new Uint16Array(935);
+        for (let i = 1; i <= 934; i++) map[i] = view.getUint16((i - 1) * 2, true);
+        l.speciesMap = map;
+        console.info("auto-tracking: Gaia species map loaded from ROM (934 entries)");
+      } else {
+        console.warn("auto-tracking: Gaia species map could not be read from ROM; only standard Gen 3 species can decode");
+      }
+    }
+    const offset = partyAt - base;
+    const mons: GameMon[] = [];
+    for (let slot = 0; slot < count; slot++) {
+      const at = offset + slot * GEN3_PARTY_SIZE;
+      const mon = decodeGen3Mon(region.mem.subarray(at, at + GEN3_PARTY_SIZE), l.speciesMap ?? undefined);
+      if (!mon) {
+        console.warn(`auto-tracking: Gaia party probe: slot ${slot + 1}/${count} failed checksum/species decode (species map ${l.speciesMap ? "loaded" : "unavailable"})`);
+        return false;
+      }
+      mons.push(mon);
+    }
+    l.partyAddress = partyAt;
+    l.playerId = trainerOf(mons[0]);
+    anchorGen3Badges(l, region.mem, base, [], { address: partyAt, mons });
+    console.info(`auto-tracking: Gaia party found at 0x${partyAt.toString(16)} (${count} Pokémon)`);
+    return true;
+  }
+
   for (const { base, mem } of regions) {
     const windows = await findPartyWindowsPaced(mem, base, profile.generation, pause);
     const isTeamOrEmptyAt = (address: number) => {
@@ -483,7 +532,7 @@ function anchorGen3Badges(l: Live, mem: Uint8Array, base: number, windows: Party
   const flagsAt = copyAt + spec.flagsFromParty;
   l.badgeRead = async () => {
     const head = await l.client.read(copyAt - 4, 4 + GEN3_PARTY_SIZE);
-    const first = head ? decodeGen3Mon(head.subarray(4)) : null;
+    const first = head ? decodeGen3Mon(head.subarray(4), l.speciesMap ?? undefined) : null;
     const count = head ? new DataView(head.buffer, head.byteOffset, 4).getUint32(0, true) : 0;
     if (!head || !first || count < 1 || count > 6 || trainerOf(first) !== l.playerId) {
       if (head) {
@@ -528,7 +577,7 @@ async function readFight(l: Live, source: { runId: number; player: Player }): Pr
   if (!enemy || !own) return;
   const pids = (mem: Uint8Array) =>
     Array.from({ length: 6 }, (_, i) => mem.subarray(i * GEN3_PARTY_SIZE, (i + 1) * GEN3_PARTY_SIZE))
-      .filter((slot) => decodeGen3Mon(slot) !== null)
+      .filter((slot) => decodeGen3Mon(slot, l.speciesMap ?? undefined) !== null)
       .map((slot) => new DataView(slot.buffer, slot.byteOffset, 4).getUint32(0, true));
   const enemyPids = pids(enemy);
   let opponent: Opponent | null = null;
