@@ -106,8 +106,8 @@ model Run {
 }
 
 // One SoulLink per (run, route), created once at least one player has a
-// CAUGHT encounter there. Holds 1 encounter (single catch, e.g. static) or 2
-// (both players caught) — "Tot" cascades LinkStatus to all its encounters.
+// CAUGHT encounter there. Holds up to one encounter per run player (1 for a
+// solo/static catch, up to 5 for a full SoulLink route) — status cascades to all.
 model SoulLink {
   id         Int         @id @default(autoincrement())
   runId      Int
