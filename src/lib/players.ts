@@ -2,7 +2,7 @@ import { Player, RunMode } from "@/generated/prisma/enums";
 
 // Who plays a run. A SoulLink run has 2-5 players (Run.playerCount, fixed at
 // creation like the mode), a Classic run exactly one. Everything that used to
-// write out [PLAYER1, PLAYER2] asks this instead, so a three- or four-player
+// write out [PLAYER1, PLAYER2] asks this instead, so a three- to five-player
 // run needs no special case anywhere: every rule that was "both players" is
 // "every player of the run" - a route is done once each has an entry, a link
 // forms once each has caught, and a death takes all of them.
