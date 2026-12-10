@@ -196,7 +196,7 @@ export function decodeGen5Mon(mon: Uint8Array): GameMon | null {
 }
 
 export function decodeMon(generation: Generation, mon: Uint8Array, speciesMap?: Uint16Array): GameMon | null {
-  return generation === 3 ? decodeGen3Mon(mon) : decodeNdsMon(mon, generation);
+  return generation === 3 ? decodeGen3Mon(mon, speciesMap) : decodeNdsMon(mon, generation);
 }
 
 function decodeNdsMon(mon: Uint8Array, generation: 4 | 5): GameMon | null {
