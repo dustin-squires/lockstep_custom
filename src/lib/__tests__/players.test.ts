@@ -14,6 +14,7 @@ describe("runPlayers", () => {
       Player.PLAYER2,
       Player.PLAYER3,
       Player.PLAYER4,
+      Player.PLAYER5,
     ]);
   });
 
@@ -25,14 +26,14 @@ describe("runPlayers", () => {
 
 describe("clampPlayerCount", () => {
   it("keeps 2-4 and replaces everything else with 2", () => {
-    expect([2, 3, 4].map(clampPlayerCount)).toEqual([2, 3, 4]);
-    expect([0, 5, 2.5, "3", null, undefined].map(clampPlayerCount)).toEqual([2, 2, 2, 2, 2, 2]);
+    expect([2, 3, 4, 5].map(clampPlayerCount)).toEqual([2, 3, 4, 5]);
+    expect([0, 6, 2.5, "3", null, undefined].map(clampPlayerCount)).toEqual([2, 2, 2, 2, 2, 2]);
   });
 });
 
 describe("comparePlayers", () => {
   it("sorts by player number", () => {
-    const sorted = [Player.PLAYER3, Player.PLAYER1, Player.PLAYER4, Player.PLAYER2].sort(comparePlayers);
-    expect(sorted).toEqual([Player.PLAYER1, Player.PLAYER2, Player.PLAYER3, Player.PLAYER4]);
+    const sorted = [Player.PLAYER3, Player.PLAYER1, Player.PLAYER5, Player.PLAYER4, Player.PLAYER2].sort(comparePlayers);
+    expect(sorted).toEqual([Player.PLAYER1, Player.PLAYER2, Player.PLAYER3, Player.PLAYER4, Player.PLAYER5]);
   });
 });
