@@ -89,7 +89,7 @@ export const GAME_CODE_ADDRESS = { 3: 0x080000ac, 4: 0x027ffe0c, 5: 0x027ffe0c }
 export const PACKS_BY_ENGINE: Record<Engine, string[]> = {
   rs: ["ruby", "sapphire"],
   e: ["emerald"],
-  frlg: ["firered"],
+  frlg: ["firered", "gaia"],
   dp: ["diamond-pearl"],
   pt: ["platinum", "renegade-platinum"],
   hgss: ["heartgold", "soulsilver", "sacred-gold", "storm-silver"],
