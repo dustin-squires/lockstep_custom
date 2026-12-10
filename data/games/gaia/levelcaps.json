@@ -9,7 +9,10 @@
       "de": "Seros Village",
       "en": "Seros Village"
     },
-    "badge": null,
+    "badge": {
+      "de": "Mystic Badge",
+      "en": "Mystic Badge"
+    },
     "max_level": 13,
     "kind": "gym"
   },
@@ -23,7 +26,10 @@
       "de": "Aerous City",
       "en": "Aerous City"
     },
-    "badge": null,
+    "badge": {
+      "de": "Plume Badge",
+      "en": "Plume Badge"
+    },
     "max_level": 23,
     "kind": "gym"
   },
@@ -37,7 +43,10 @@
       "de": "Windmist City",
       "en": "Windmist City"
     },
-    "badge": null,
+    "badge": {
+      "de": "Ember Badge",
+      "en": "Ember Badge"
+    },
     "max_level": 28,
     "kind": "gym"
   },
@@ -51,7 +60,10 @@
       "de": "Valoon Town",
       "en": "Valoon Town"
     },
-    "badge": null,
+    "badge": {
+      "de": "Honeycomb Badge",
+      "en": "Honeycomb Badge"
+    },
     "max_level": 36,
     "kind": "gym"
   },
@@ -65,7 +77,10 @@
       "de": "Telmurk City",
       "en": "Telmurk City"
     },
-    "badge": null,
+    "badge": {
+      "de": "Pollution Badge",
+      "en": "Pollution Badge"
+    },
     "max_level": 42,
     "kind": "gym"
   },
@@ -79,7 +94,10 @@
       "de": "Precimos Island",
       "en": "Precimos Island"
     },
-    "badge": null,
+    "badge": {
+      "de": "Focus Badge",
+      "en": "Focus Badge"
+    },
     "max_level": 44,
     "kind": "gym"
   },
@@ -93,7 +111,10 @@
       "de": "Atsail City",
       "en": "Atsail City"
     },
-    "badge": null,
+    "badge": {
+      "de": "Scale Badge",
+      "en": "Scale Badge"
+    },
     "max_level": 48,
     "kind": "gym"
   },
@@ -107,7 +128,10 @@
       "de": "Loamas Town",
       "en": "Loamas Town"
     },
-    "badge": null,
+    "badge": {
+      "de": "Tectonic Badge",
+      "en": "Tectonic Badge"
+    },
     "max_level": 52,
     "kind": "gym"
   },
