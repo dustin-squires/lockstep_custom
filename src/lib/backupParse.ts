@@ -24,8 +24,8 @@ export const BACKUP_FORMAT = "nuzlocke-tracker-backup";
 // this constant (an older build reading a newer backup would silently drop
 // fields it doesn't know about, fusions included). 4 added `boundToRouteId` on
 // SoulLink (a split-off wild fusion body's link bound to its route's link),
-// `playerCount` on the run and PLAYER3/PLAYER4 encounters - an older build
-// would read a four-player run as two players plus stray Player-1 rows.
+// `playerCount` on the run and PLAYER3-PLAYER5 encounters - an older build
+// would read a multi-player run as two players plus stray Player-1 rows.
 // 5 added `gamePacks`: the custom game packs (imported in the app, ids
 // "custom-...") the file's runs play, so importing the backup on another
 // server installs the game too instead of falling back to FireRed.
@@ -45,7 +45,8 @@ export const BACKUP_FORMAT = "nuzlocke-tracker-backup";
 // Challenge list (settings.oakEdition); missing = none ticked.
 // 11 added `battleJson` on encounters: the battle set for the damage-calc
 // export (src/lib/battleSet.ts); missing = null, none.
-export const BACKUP_VERSION = 11;
+// 12 adds five-player SoulLinks (PLAYER5 and the run's 2-5 player count).
+export const BACKUP_VERSION = 12;
 
 // A stored battle set is small; anything longer is not one.
 const BATTLE_JSON_MAX = 2000;
@@ -166,7 +167,7 @@ export type BackupOakCheck = {
 export type BackupRun = {
   name: string;
   mode: RunMode;
-  // Added in v4: SoulLink players (2-4). Absent in older files, which were
+  // Added in v4: SoulLink players (2-4; now up to 5). Absent in older files, which were
   // all two-player runs.
   playerCount: number;
   // Game data pack the run plays (data/games/<gameId>/). Old backups
