@@ -58,6 +58,9 @@ const PROFILES: Record<string, Profile> = {
   BPE: { engine: "e", generation: 3, regions: [EWRAM], playerPartyFirst: true, badgeFlags: { flagsFromParty: 0x1270 - SAVE_PARTY_RSE, firstFlag: 0x867, count: 8, trainerFlags: 0x500, saveBlock2ToSaveBlock1: 0xfac, flagsInSaveBlock1: 0x1270, hasPokemonFlag: 0x860 } },
   BPR: { engine: "frlg", generation: 3, regions: [EWRAM], playerPartyFirst: false, badgeFlags: { flagsFromParty: 0x0ee0 - SAVE_PARTY_FRLG, firstFlag: 0x820, count: 8, trainerFlags: 0x500, saveBlock2ToSaveBlock1: 0xfa4, flagsInSaveBlock1: 0x0ee0, hasPokemonFlag: 0x828 } },
   BPG: { engine: "frlg", generation: 3, regions: [EWRAM], playerPartyFirst: false, badgeFlags: { flagsFromParty: 0x0ee0 - SAVE_PARTY_FRLG, firstFlag: 0x820, count: 8, trainerFlags: 0x500, saveBlock2ToSaveBlock1: 0xfa4, flagsInSaveBlock1: 0x0ee0, hasPokemonFlag: 0x828 } },
+  // Pokémon Gaia v3.2 replaces the FireRed header code with GAIA; its Gen 3
+  // memory layout is based on FireRed, so use the verified FRLG profile.
+  GAI: { engine: "frlg", generation: 3, regions: [EWRAM], playerPartyFirst: false, badgeFlags: { flagsFromParty: 0x0ee0 - SAVE_PARTY_FRLG, firstFlag: 0x820, count: 8, trainerFlags: 0x500, saveBlock2ToSaveBlock1: 0xfa4, flagsInSaveBlock1: 0x0ee0, hasPokemonFlag: 0x828 } },
   ADA: { engine: "dp", generation: 4, regions: [DS_MAIN], playerPartyFirst: true },
   APA: { engine: "dp", generation: 4, regions: [DS_MAIN], playerPartyFirst: true },
   CPU: { engine: "pt", generation: 4, regions: [DS_MAIN], playerPartyFirst: true },
