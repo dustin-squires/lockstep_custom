@@ -3,7 +3,10 @@
     "id": 1,
     "names": {
       "de": "Celanto Town",
-      "en": "Celanto Town"
+      "en": "Celanto Town",
+      "fr": "Celanto Town",
+      "es": "Celanto Town",
+      "it": "Celanto Town"
     },
     "type": "static"
   },
@@ -11,7 +14,10 @@
     "id": 2,
     "names": {
       "de": "Reliquia Ruins",
-      "en": "Reliquia Ruins"
+      "en": "Reliquia Ruins",
+      "fr": "Reliquia Ruins",
+      "es": "Reliquia Ruins",
+      "it": "Reliquia Ruins"
     },
     "type": "route"
   },
@@ -19,7 +25,10 @@
     "id": 3,
     "names": {
       "de": "Celanto Path",
-      "en": "Celanto Path"
+      "en": "Celanto Path",
+      "fr": "Celanto Path",
+      "es": "Celanto Path",
+      "it": "Celanto Path"
     },
     "type": "route"
   },
@@ -27,7 +36,10 @@
     "id": 4,
     "names": {
       "de": "Archan Hills",
-      "en": "Archan Hills"
+      "en": "Archan Hills",
+      "fr": "Archan Hills",
+      "es": "Archan Hills",
+      "it": "Archan Hills"
     },
     "type": "route"
   },
@@ -35,7 +47,10 @@
     "id": 5,
     "names": {
       "de": "Archan Tunnel (Room with the kid)",
-      "en": "Archan Tunnel (Room with the kid)"
+      "en": "Archan Tunnel (Room with the kid)",
+      "fr": "Archan Tunnel (Room with the kid)",
+      "es": "Archan Tunnel (Room with the kid)",
+      "it": "Archan Tunnel (Room with the kid)"
     },
     "type": "route"
   },
@@ -43,7 +58,10 @@
     "id": 6,
     "names": {
       "de": "Archan Tunnel (B1F Room with Hiker, Picnicker, Youngster Trainer battles)",
-      "en": "Archan Tunnel (B1F Room with Hiker, Picnicker, Youngster Trainer battles)"
+      "en": "Archan Tunnel (B1F Room with Hiker, Picnicker, Youngster Trainer battles)",
+      "fr": "Archan Tunnel (B1F Room with Hiker, Picnicker, Youngster Trainer battles)",
+      "es": "Archan Tunnel (B1F Room with Hiker, Picnicker, Youngster Trainer battles)",
+      "it": "Archan Tunnel (B1F Room with Hiker, Picnicker, Youngster Trainer battles)"
     },
     "type": "route"
   },
@@ -51,7 +69,10 @@
     "id": 7,
     "names": {
       "de": "Archan Tunnel (1F Exits north of Redwood's house)",
-      "en": "Archan Tunnel (1F Exits north of Redwood's house)"
+      "en": "Archan Tunnel (1F Exits north of Redwood's house)",
+      "fr": "Archan Tunnel (1F Exits north of Redwood's house)",
+      "es": "Archan Tunnel (1F Exits north of Redwood's house)",
+      "it": "Archan Tunnel (1F Exits north of Redwood's house)"
     },
     "type": "route"
   },
@@ -59,7 +80,10 @@
     "id": 8,
     "names": {
       "de": "Archan Tunnel (B2F Room with the Scientist)",
-      "en": "Archan Tunnel (B2F Room with the Scientist)"
+      "en": "Archan Tunnel (B2F Room with the Scientist)",
+      "fr": "Archan Tunnel (B2F Room with the Scientist)",
+      "es": "Archan Tunnel (B2F Room with the Scientist)",
+      "it": "Archan Tunnel (B2F Room with the Scientist)"
     },
     "type": "route"
   },
@@ -67,7 +91,10 @@
     "id": 9,
     "names": {
       "de": "Archan Tunnel (1F Exits to Seros Village)",
-      "en": "Archan Tunnel (1F Exits to Seros Village)"
+      "en": "Archan Tunnel (1F Exits to Seros Village)",
+      "fr": "Archan Tunnel (1F Exits to Seros Village)",
+      "es": "Archan Tunnel (1F Exits to Seros Village)",
+      "it": "Archan Tunnel (1F Exits to Seros Village)"
     },
     "type": "route"
   },
@@ -75,7 +102,10 @@
     "id": 10,
     "names": {
       "de": "Archan Tunnel (B1F Floor with no Trainers)",
-      "en": "Archan Tunnel (B1F Floor with no Trainers)"
+      "en": "Archan Tunnel (B1F Floor with no Trainers)",
+      "fr": "Archan Tunnel (B1F Floor with no Trainers)",
+      "es": "Archan Tunnel (B1F Floor with no Trainers)",
+      "it": "Archan Tunnel (B1F Floor with no Trainers)"
     },
     "type": "route"
   },
@@ -83,7 +113,10 @@
     "id": 11,
     "names": {
       "de": "Secret Temple (Archan Tunnel)",
-      "en": "Secret Temple (Archan Tunnel)"
+      "en": "Secret Temple (Archan Tunnel)",
+      "fr": "Secret Temple (Archan Tunnel)",
+      "es": "Secret Temple (Archan Tunnel)",
+      "it": "Secret Temple (Archan Tunnel)"
     },
     "type": "static"
   },
@@ -91,7 +124,10 @@
     "id": 12,
     "names": {
       "de": "Seros Path",
-      "en": "Seros Path"
+      "en": "Seros Path",
+      "fr": "Seros Path",
+      "es": "Seros Path",
+      "it": "Seros Path"
     },
     "type": "route"
   },
@@ -99,7 +135,10 @@
     "id": 13,
     "names": {
       "de": "Wisp Forest",
-      "en": "Wisp Forest"
+      "en": "Wisp Forest",
+      "fr": "Wisp Forest",
+      "es": "Wisp Forest",
+      "it": "Wisp Forest"
     },
     "type": "route"
   },
@@ -107,7 +146,10 @@
     "id": 14,
     "names": {
       "de": "Aerous Road",
-      "en": "Aerous Road"
+      "en": "Aerous Road",
+      "fr": "Aerous Road",
+      "es": "Aerous Road",
+      "it": "Aerous Road"
     },
     "type": "route"
   },
@@ -115,7 +157,10 @@
     "id": 15,
     "names": {
       "de": "Aerous Road (Hidden Grotto)",
-      "en": "Aerous Road (Hidden Grotto)"
+      "en": "Aerous Road (Hidden Grotto)",
+      "fr": "Aerous Road (Hidden Grotto)",
+      "es": "Aerous Road (Hidden Grotto)",
+      "it": "Aerous Road (Hidden Grotto)"
     },
     "type": "route"
   },
@@ -123,7 +168,10 @@
     "id": 16,
     "names": {
       "de": "Aerous City",
-      "en": "Aerous City"
+      "en": "Aerous City",
+      "fr": "Aerous City",
+      "es": "Aerous City",
+      "it": "Aerous City"
     },
     "type": "route"
   },
@@ -131,7 +179,10 @@
     "id": 17,
     "names": {
       "de": "Archan Tunnel (1F via the Tangrowth Tablet room)",
-      "en": "Archan Tunnel (1F via the Tangrowth Tablet room)"
+      "en": "Archan Tunnel (1F via the Tangrowth Tablet room)",
+      "fr": "Archan Tunnel (1F via the Tangrowth Tablet room)",
+      "es": "Archan Tunnel (1F via the Tangrowth Tablet room)",
+      "it": "Archan Tunnel (1F via the Tangrowth Tablet room)"
     },
     "type": "route"
   },
@@ -139,7 +190,10 @@
     "id": 18,
     "names": {
       "de": "Archan Tunnel (2F, 3F and 4F, exiting at Nestpine Climb)",
-      "en": "Archan Tunnel (2F, 3F and 4F, exiting at Nestpine Climb)"
+      "en": "Archan Tunnel (2F, 3F and 4F, exiting at Nestpine Climb)",
+      "fr": "Archan Tunnel (2F, 3F and 4F, exiting at Nestpine Climb)",
+      "es": "Archan Tunnel (2F, 3F and 4F, exiting at Nestpine Climb)",
+      "it": "Archan Tunnel (2F, 3F and 4F, exiting at Nestpine Climb)"
     },
     "type": "route"
   },
@@ -147,7 +201,10 @@
     "id": 19,
     "names": {
       "de": "Nestpine Climb",
-      "en": "Nestpine Climb"
+      "en": "Nestpine Climb",
+      "fr": "Nestpine Climb",
+      "es": "Nestpine Climb",
+      "it": "Nestpine Climb"
     },
     "type": "route"
   },
@@ -155,7 +212,10 @@
     "id": 20,
     "names": {
       "de": "Nestpine Climb (Hidden Grotto)",
-      "en": "Nestpine Climb (Hidden Grotto)"
+      "en": "Nestpine Climb (Hidden Grotto)",
+      "fr": "Nestpine Climb (Hidden Grotto)",
+      "es": "Nestpine Climb (Hidden Grotto)",
+      "it": "Nestpine Climb (Hidden Grotto)"
     },
     "type": "route"
   },
@@ -163,7 +223,10 @@
     "id": 21,
     "names": {
       "de": "Nestpine Town",
-      "en": "Nestpine Town"
+      "en": "Nestpine Town",
+      "fr": "Nestpine Town",
+      "es": "Nestpine Town",
+      "it": "Nestpine Town"
     },
     "type": "route"
   },
@@ -171,7 +234,10 @@
     "id": 22,
     "names": {
       "de": "Frostbite Cave (1F Exits to Nestpine Town)",
-      "en": "Frostbite Cave (1F Exits to Nestpine Town)"
+      "en": "Frostbite Cave (1F Exits to Nestpine Town)",
+      "fr": "Frostbite Cave (1F Exits to Nestpine Town)",
+      "es": "Frostbite Cave (1F Exits to Nestpine Town)",
+      "it": "Frostbite Cave (1F Exits to Nestpine Town)"
     },
     "type": "route"
   },
@@ -179,7 +245,10 @@
     "id": 23,
     "names": {
       "de": "Frostbite Cave (2F)",
-      "en": "Frostbite Cave (2F)"
+      "en": "Frostbite Cave (2F)",
+      "fr": "Frostbite Cave (2F)",
+      "es": "Frostbite Cave (2F)",
+      "it": "Frostbite Cave (2F)"
     },
     "type": "route"
   },
@@ -187,7 +256,10 @@
     "id": 24,
     "names": {
       "de": "Frostbite Cave (3F First snowy floor)",
-      "en": "Frostbite Cave (3F First snowy floor)"
+      "en": "Frostbite Cave (3F First snowy floor)",
+      "fr": "Frostbite Cave (3F First snowy floor)",
+      "es": "Frostbite Cave (3F First snowy floor)",
+      "it": "Frostbite Cave (3F First snowy floor)"
     },
     "type": "route"
   },
@@ -195,7 +267,10 @@
     "id": 25,
     "names": {
       "de": "Frostbite Cave (4F)",
-      "en": "Frostbite Cave (4F)"
+      "en": "Frostbite Cave (4F)",
+      "fr": "Frostbite Cave (4F)",
+      "es": "Frostbite Cave (4F)",
+      "it": "Frostbite Cave (4F)"
     },
     "type": "route"
   },
@@ -203,7 +278,10 @@
     "id": 26,
     "names": {
       "de": "Frostbite Cave (5F)",
-      "en": "Frostbite Cave (5F)"
+      "en": "Frostbite Cave (5F)",
+      "fr": "Frostbite Cave (5F)",
+      "es": "Frostbite Cave (5F)",
+      "it": "Frostbite Cave (5F)"
     },
     "type": "route"
   },
@@ -211,7 +289,10 @@
     "id": 27,
     "names": {
       "de": "Frostbite Cave (6F Exits to Windmist City)",
-      "en": "Frostbite Cave (6F Exits to Windmist City)"
+      "en": "Frostbite Cave (6F Exits to Windmist City)",
+      "fr": "Frostbite Cave (6F Exits to Windmist City)",
+      "es": "Frostbite Cave (6F Exits to Windmist City)",
+      "it": "Frostbite Cave (6F Exits to Windmist City)"
     },
     "type": "route"
   },
@@ -219,7 +300,10 @@
     "id": 28,
     "names": {
       "de": "Edamist Heights",
-      "en": "Edamist Heights"
+      "en": "Edamist Heights",
+      "fr": "Edamist Heights",
+      "es": "Edamist Heights",
+      "it": "Edamist Heights"
     },
     "type": "route"
   },
@@ -227,7 +311,10 @@
     "id": 29,
     "names": {
       "de": "Frostbite Cave (2F via the Windmist side of Edamist Heights)",
-      "en": "Frostbite Cave (2F via the Windmist side of Edamist Heights)"
+      "en": "Frostbite Cave (2F via the Windmist side of Edamist Heights)",
+      "fr": "Frostbite Cave (2F via the Windmist side of Edamist Heights)",
+      "es": "Frostbite Cave (2F via the Windmist side of Edamist Heights)",
+      "it": "Frostbite Cave (2F via the Windmist side of Edamist Heights)"
     },
     "type": "route"
   },
@@ -235,7 +322,10 @@
     "id": 30,
     "names": {
       "de": "Windmist Summit",
-      "en": "Windmist Summit"
+      "en": "Windmist Summit",
+      "fr": "Windmist Summit",
+      "es": "Windmist Summit",
+      "it": "Windmist Summit"
     },
     "type": "route"
   },
@@ -243,7 +333,10 @@
     "id": 31,
     "names": {
       "de": "Ignis Roost",
-      "en": "Ignis Roost"
+      "en": "Ignis Roost",
+      "fr": "Ignis Roost",
+      "es": "Ignis Roost",
+      "it": "Ignis Roost"
     },
     "type": "route"
   },
@@ -251,7 +344,10 @@
     "id": 32,
     "names": {
       "de": "Sabulo Island",
-      "en": "Sabulo Island"
+      "en": "Sabulo Island",
+      "fr": "Sabulo Island",
+      "es": "Sabulo Island",
+      "it": "Sabulo Island"
     },
     "type": "route"
   },
@@ -259,7 +355,10 @@
     "id": 33,
     "names": {
       "de": "Sabulo Cross",
-      "en": "Sabulo Cross"
+      "en": "Sabulo Cross",
+      "fr": "Sabulo Cross",
+      "es": "Sabulo Cross",
+      "it": "Sabulo Cross"
     },
     "type": "route"
   },
@@ -267,7 +366,10 @@
     "id": 34,
     "names": {
       "de": "Archan Hills (Hidden Grotto)",
-      "en": "Archan Hills (Hidden Grotto)"
+      "en": "Archan Hills (Hidden Grotto)",
+      "fr": "Archan Hills (Hidden Grotto)",
+      "es": "Archan Hills (Hidden Grotto)",
+      "it": "Archan Hills (Hidden Grotto)"
     },
     "type": "route"
   },
@@ -275,7 +377,10 @@
     "id": 35,
     "names": {
       "de": "Sabulo Cross (Secret Temple)",
-      "en": "Sabulo Cross (Secret Temple)"
+      "en": "Sabulo Cross (Secret Temple)",
+      "fr": "Sabulo Cross (Secret Temple)",
+      "es": "Sabulo Cross (Secret Temple)",
+      "it": "Sabulo Cross (Secret Temple)"
     },
     "type": "static"
   },
@@ -283,7 +388,10 @@
     "id": 36,
     "names": {
       "de": "Sharpgust Span",
-      "en": "Sharpgust Span"
+      "en": "Sharpgust Span",
+      "fr": "Sharpgust Span",
+      "es": "Sharpgust Span",
+      "it": "Sharpgust Span"
     },
     "type": "route"
   },
@@ -291,7 +399,10 @@
     "id": 37,
     "names": {
       "de": "Southsea Stretch",
-      "en": "Southsea Stretch"
+      "en": "Southsea Stretch",
+      "fr": "Southsea Stretch",
+      "es": "Southsea Stretch",
+      "it": "Southsea Stretch"
     },
     "type": "route"
   },
@@ -299,7 +410,10 @@
     "id": 38,
     "names": {
       "de": "Valoon Way",
-      "en": "Valoon Way"
+      "en": "Valoon Way",
+      "fr": "Valoon Way",
+      "es": "Valoon Way",
+      "it": "Valoon Way"
     },
     "type": "route"
   },
@@ -307,7 +421,10 @@
     "id": 39,
     "names": {
       "de": "Valoon Town",
-      "en": "Valoon Town"
+      "en": "Valoon Town",
+      "fr": "Valoon Town",
+      "es": "Valoon Town",
+      "it": "Valoon Town"
     },
     "type": "route"
   },
@@ -315,7 +432,10 @@
     "id": 40,
     "names": {
       "de": "Nemesis River",
-      "en": "Nemesis River"
+      "en": "Nemesis River",
+      "fr": "Nemesis River",
+      "es": "Nemesis River",
+      "it": "Nemesis River"
     },
     "type": "route"
   },
@@ -323,7 +443,10 @@
     "id": 41,
     "names": {
       "de": "Nemesis Cave",
-      "en": "Nemesis Cave"
+      "en": "Nemesis Cave",
+      "fr": "Nemesis Cave",
+      "es": "Nemesis Cave",
+      "it": "Nemesis Cave"
     },
     "type": "route"
   },
@@ -331,7 +454,10 @@
     "id": 42,
     "names": {
       "de": "Rimewood Forest",
-      "en": "Rimewood Forest"
+      "en": "Rimewood Forest",
+      "fr": "Rimewood Forest",
+      "es": "Rimewood Forest",
+      "it": "Rimewood Forest"
     },
     "type": "route"
   },
@@ -339,7 +465,10 @@
     "id": 43,
     "names": {
       "de": "Valoon Reserve",
-      "en": "Valoon Reserve"
+      "en": "Valoon Reserve",
+      "fr": "Valoon Reserve",
+      "es": "Valoon Reserve",
+      "it": "Valoon Reserve"
     },
     "type": "route"
   },
@@ -347,7 +476,10 @@
     "id": 44,
     "names": {
       "de": "Telmurk Swamp",
-      "en": "Telmurk Swamp"
+      "en": "Telmurk Swamp",
+      "fr": "Telmurk Swamp",
+      "es": "Telmurk Swamp",
+      "it": "Telmurk Swamp"
     },
     "type": "route"
   },
@@ -355,7 +487,10 @@
     "id": 45,
     "names": {
       "de": "Battle Marsh",
-      "en": "Battle Marsh"
+      "en": "Battle Marsh",
+      "fr": "Battle Marsh",
+      "es": "Battle Marsh",
+      "it": "Battle Marsh"
     },
     "type": "route"
   },
@@ -363,7 +498,10 @@
     "id": 46,
     "names": {
       "de": "Telmurk City",
-      "en": "Telmurk City"
+      "en": "Telmurk City",
+      "fr": "Telmurk City",
+      "es": "Telmurk City",
+      "it": "Telmurk City"
     },
     "type": "route"
   },
@@ -371,7 +509,10 @@
     "id": 47,
     "names": {
       "de": "Telmurk Warehouses (#1 Next to the Game Corner)",
-      "en": "Telmurk Warehouses (#1 Next to the Game Corner)"
+      "en": "Telmurk Warehouses (#1 Next to the Game Corner)",
+      "fr": "Telmurk Warehouses (#1 Next to the Game Corner)",
+      "es": "Telmurk Warehouses (#1 Next to the Game Corner)",
+      "it": "Telmurk Warehouses (#1 Next to the Game Corner)"
     },
     "type": "route"
   },
@@ -379,7 +520,10 @@
     "id": 48,
     "names": {
       "de": "Telmurk Warehouses (#2 Next to the Underground Path)",
-      "en": "Telmurk Warehouses (#2 Next to the Underground Path)"
+      "en": "Telmurk Warehouses (#2 Next to the Underground Path)",
+      "fr": "Telmurk Warehouses (#2 Next to the Underground Path)",
+      "es": "Telmurk Warehouses (#2 Next to the Underground Path)",
+      "it": "Telmurk Warehouses (#2 Next to the Underground Path)"
     },
     "type": "route"
   },
@@ -387,7 +531,10 @@
     "id": 49,
     "names": {
       "de": "Telmurk Warehouses (Floor beneath #2)",
-      "en": "Telmurk Warehouses (Floor beneath #2)"
+      "en": "Telmurk Warehouses (Floor beneath #2)",
+      "fr": "Telmurk Warehouses (Floor beneath #2)",
+      "es": "Telmurk Warehouses (Floor beneath #2)",
+      "it": "Telmurk Warehouses (Floor beneath #2)"
     },
     "type": "route"
   },
@@ -395,7 +542,10 @@
     "id": 50,
     "names": {
       "de": "Telmurk Warehouses (#3 Next to the PC)",
-      "en": "Telmurk Warehouses (#3 Next to the PC)"
+      "en": "Telmurk Warehouses (#3 Next to the PC)",
+      "fr": "Telmurk Warehouses (#3 Next to the PC)",
+      "es": "Telmurk Warehouses (#3 Next to the PC)",
+      "it": "Telmurk Warehouses (#3 Next to the PC)"
     },
     "type": "route"
   },
@@ -403,7 +553,10 @@
     "id": 51,
     "names": {
       "de": "Telmurk Warehouses (#4 East of the Game Corner)",
-      "en": "Telmurk Warehouses (#4 East of the Game Corner)"
+      "en": "Telmurk Warehouses (#4 East of the Game Corner)",
+      "fr": "Telmurk Warehouses (#4 East of the Game Corner)",
+      "es": "Telmurk Warehouses (#4 East of the Game Corner)",
+      "it": "Telmurk Warehouses (#4 East of the Game Corner)"
     },
     "type": "route"
   },
@@ -411,7 +564,10 @@
     "id": 52,
     "names": {
       "de": "Telmurk Outskirts",
-      "en": "Telmurk Outskirts"
+      "en": "Telmurk Outskirts",
+      "fr": "Telmurk Outskirts",
+      "es": "Telmurk Outskirts",
+      "it": "Telmurk Outskirts"
     },
     "type": "route"
   },
@@ -419,7 +575,10 @@
     "id": 53,
     "names": {
       "de": "Telmurk Swamp (Secret Temple)",
-      "en": "Telmurk Swamp (Secret Temple)"
+      "en": "Telmurk Swamp (Secret Temple)",
+      "fr": "Telmurk Swamp (Secret Temple)",
+      "es": "Telmurk Swamp (Secret Temple)",
+      "it": "Telmurk Swamp (Secret Temple)"
     },
     "type": "static"
   },
@@ -427,7 +586,10 @@
     "id": 54,
     "names": {
       "de": "Archan Hills (Secret Temple)",
-      "en": "Archan Hills (Secret Temple)"
+      "en": "Archan Hills (Secret Temple)",
+      "fr": "Archan Hills (Secret Temple)",
+      "es": "Archan Hills (Secret Temple)",
+      "it": "Archan Hills (Secret Temple)"
     },
     "type": "static"
   },
@@ -435,7 +597,10 @@
     "id": 55,
     "names": {
       "de": "Ferre Ruins (1F)",
-      "en": "Ferre Ruins (1F)"
+      "en": "Ferre Ruins (1F)",
+      "fr": "Ferre Ruins (1F)",
+      "es": "Ferre Ruins (1F)",
+      "it": "Ferre Ruins (1F)"
     },
     "type": "route"
   },
@@ -443,7 +608,10 @@
     "id": 56,
     "names": {
       "de": "Ferre Ruins (B1F)",
-      "en": "Ferre Ruins (B1F)"
+      "en": "Ferre Ruins (B1F)",
+      "fr": "Ferre Ruins (B1F)",
+      "es": "Ferre Ruins (B1F)",
+      "it": "Ferre Ruins (B1F)"
     },
     "type": "route"
   },
@@ -451,7 +619,10 @@
     "id": 57,
     "names": {
       "de": "Ferre Ruins (B2F)",
-      "en": "Ferre Ruins (B2F)"
+      "en": "Ferre Ruins (B2F)",
+      "fr": "Ferre Ruins (B2F)",
+      "es": "Ferre Ruins (B2F)",
+      "it": "Ferre Ruins (B2F)"
     },
     "type": "route"
   },
@@ -459,7 +630,10 @@
     "id": 58,
     "names": {
       "de": "Precimos Strait",
-      "en": "Precimos Strait"
+      "en": "Precimos Strait",
+      "fr": "Precimos Strait",
+      "es": "Precimos Strait",
+      "it": "Precimos Strait"
     },
     "type": "route"
   },
@@ -467,7 +641,10 @@
     "id": 59,
     "names": {
       "de": "Precimos Island",
-      "en": "Precimos Island"
+      "en": "Precimos Island",
+      "fr": "Precimos Island",
+      "es": "Precimos Island",
+      "it": "Precimos Island"
     },
     "type": "route"
   },
@@ -475,7 +652,10 @@
     "id": 60,
     "names": {
       "de": "Precimos Depths",
-      "en": "Precimos Depths"
+      "en": "Precimos Depths",
+      "fr": "Precimos Depths",
+      "es": "Precimos Depths",
+      "it": "Precimos Depths"
     },
     "type": "route"
   },
@@ -483,7 +663,10 @@
     "id": 61,
     "names": {
       "de": "Southsea Stretch (Underwater)",
-      "en": "Southsea Stretch (Underwater)"
+      "en": "Southsea Stretch (Underwater)",
+      "fr": "Southsea Stretch (Underwater)",
+      "es": "Southsea Stretch (Underwater)",
+      "it": "Southsea Stretch (Underwater)"
     },
     "type": "route"
   },
@@ -491,7 +674,10 @@
     "id": 62,
     "names": {
       "de": "Precimos Strait (Underwater)",
-      "en": "Precimos Strait (Underwater)"
+      "en": "Precimos Strait (Underwater)",
+      "fr": "Precimos Strait (Underwater)",
+      "es": "Precimos Strait (Underwater)",
+      "it": "Precimos Strait (Underwater)"
     },
     "type": "route"
   },
@@ -499,7 +685,10 @@
     "id": 63,
     "names": {
       "de": "Precimos Depths (Underwater)",
-      "en": "Precimos Depths (Underwater)"
+      "en": "Precimos Depths (Underwater)",
+      "fr": "Precimos Depths (Underwater)",
+      "es": "Precimos Depths (Underwater)",
+      "it": "Precimos Depths (Underwater)"
     },
     "type": "route"
   },
@@ -507,7 +696,10 @@
     "id": 64,
     "names": {
       "de": "Katosurf Trench",
-      "en": "Katosurf Trench"
+      "en": "Katosurf Trench",
+      "fr": "Katosurf Trench",
+      "es": "Katosurf Trench",
+      "it": "Katosurf Trench"
     },
     "type": "route"
   },
@@ -515,7 +707,10 @@
     "id": 65,
     "names": {
       "de": "Katosurf Trench (Underwater)",
-      "en": "Katosurf Trench (Underwater)"
+      "en": "Katosurf Trench (Underwater)",
+      "fr": "Katosurf Trench (Underwater)",
+      "es": "Katosurf Trench (Underwater)",
+      "it": "Katosurf Trench (Underwater)"
     },
     "type": "route"
   },
@@ -523,7 +718,10 @@
     "id": 66,
     "names": {
       "de": "Atsail Bay",
-      "en": "Atsail Bay"
+      "en": "Atsail Bay",
+      "fr": "Atsail Bay",
+      "es": "Atsail Bay",
+      "it": "Atsail Bay"
     },
     "type": "route"
   },
@@ -531,7 +729,10 @@
     "id": 67,
     "names": {
       "de": "Atsail Bay (Underwater)",
-      "en": "Atsail Bay (Underwater)"
+      "en": "Atsail Bay (Underwater)",
+      "fr": "Atsail Bay (Underwater)",
+      "es": "Atsail Bay (Underwater)",
+      "it": "Atsail Bay (Underwater)"
     },
     "type": "route"
   },
@@ -539,7 +740,10 @@
     "id": 68,
     "names": {
       "de": "Edashore Reach",
-      "en": "Edashore Reach"
+      "en": "Edashore Reach",
+      "fr": "Edashore Reach",
+      "es": "Edashore Reach",
+      "it": "Edashore Reach"
     },
     "type": "route"
   },
@@ -547,7 +751,10 @@
     "id": 69,
     "names": {
       "de": "Edashore Town",
-      "en": "Edashore Town"
+      "en": "Edashore Town",
+      "fr": "Edashore Town",
+      "es": "Edashore Town",
+      "it": "Edashore Town"
     },
     "type": "route"
   },
@@ -555,7 +762,10 @@
     "id": 70,
     "names": {
       "de": "Cosmic Caverns (1F Room with the Nurse)",
-      "en": "Cosmic Caverns (1F Room with the Nurse)"
+      "en": "Cosmic Caverns (1F Room with the Nurse)",
+      "fr": "Cosmic Caverns (1F Room with the Nurse)",
+      "es": "Cosmic Caverns (1F Room with the Nurse)",
+      "it": "Cosmic Caverns (1F Room with the Nurse)"
     },
     "type": "route"
   },
@@ -563,7 +773,10 @@
     "id": 71,
     "names": {
       "de": "Cosmic Caverns (B1F Eastern staircase from 1F, with the PokéManiac, Rocker, etc.)",
-      "en": "Cosmic Caverns (B1F Eastern staircase from 1F, with the PokéManiac, Rocker, etc.)"
+      "en": "Cosmic Caverns (B1F Eastern staircase from 1F, with the PokéManiac, Rocker, etc.)",
+      "fr": "Cosmic Caverns (B1F Eastern staircase from 1F, with the PokéManiac, Rocker, etc.)",
+      "es": "Cosmic Caverns (B1F Eastern staircase from 1F, with the PokéManiac, Rocker, etc.)",
+      "it": "Cosmic Caverns (B1F Eastern staircase from 1F, with the PokéManiac, Rocker, etc.)"
     },
     "type": "route"
   },
@@ -571,7 +784,10 @@
     "id": 72,
     "names": {
       "de": "Cosmic Caverns (B1F Northern staircase from 1F, room with the Scientist Trainer)",
-      "en": "Cosmic Caverns (B1F Northern staircase from 1F, room with the Scientist Trainer)"
+      "en": "Cosmic Caverns (B1F Northern staircase from 1F, room with the Scientist Trainer)",
+      "fr": "Cosmic Caverns (B1F Northern staircase from 1F, room with the Scientist Trainer)",
+      "es": "Cosmic Caverns (B1F Northern staircase from 1F, room with the Scientist Trainer)",
+      "it": "Cosmic Caverns (B1F Northern staircase from 1F, room with the Scientist Trainer)"
     },
     "type": "route"
   },
@@ -579,7 +795,10 @@
     "id": 73,
     "names": {
       "de": "Cosmic Caverns (B1F Strength puzzle cave at the south of Edashore Reach)",
-      "en": "Cosmic Caverns (B1F Strength puzzle cave at the south of Edashore Reach)"
+      "en": "Cosmic Caverns (B1F Strength puzzle cave at the south of Edashore Reach)",
+      "fr": "Cosmic Caverns (B1F Strength puzzle cave at the south of Edashore Reach)",
+      "es": "Cosmic Caverns (B1F Strength puzzle cave at the south of Edashore Reach)",
+      "it": "Cosmic Caverns (B1F Strength puzzle cave at the south of Edashore Reach)"
     },
     "type": "route"
   },
@@ -587,7 +806,10 @@
     "id": 74,
     "names": {
       "de": "Cosmic Caverns (B2F via the Strength puzzle cave at the south of Edashore Reach)",
-      "en": "Cosmic Caverns (B2F via the Strength puzzle cave at the south of Edashore Reach)"
+      "en": "Cosmic Caverns (B2F via the Strength puzzle cave at the south of Edashore Reach)",
+      "fr": "Cosmic Caverns (B2F via the Strength puzzle cave at the south of Edashore Reach)",
+      "es": "Cosmic Caverns (B2F via the Strength puzzle cave at the south of Edashore Reach)",
+      "it": "Cosmic Caverns (B2F via the Strength puzzle cave at the south of Edashore Reach)"
     },
     "type": "route"
   },
@@ -595,7 +817,10 @@
     "id": 75,
     "names": {
       "de": "Frostbite Cave (1F Exits on the Edashore side of Edamist Heights)",
-      "en": "Frostbite Cave (1F Exits on the Edashore side of Edamist Heights)"
+      "en": "Frostbite Cave (1F Exits on the Edashore side of Edamist Heights)",
+      "fr": "Frostbite Cave (1F Exits on the Edashore side of Edamist Heights)",
+      "es": "Frostbite Cave (1F Exits on the Edashore side of Edamist Heights)",
+      "it": "Frostbite Cave (1F Exits on the Edashore side of Edamist Heights)"
     },
     "type": "route"
   },
@@ -603,7 +828,10 @@
     "id": 76,
     "names": {
       "de": "Atsail City",
-      "en": "Atsail City"
+      "en": "Atsail City",
+      "fr": "Atsail City",
+      "es": "Atsail City",
+      "it": "Atsail City"
     },
     "type": "route"
   },
@@ -611,7 +839,10 @@
     "id": 77,
     "names": {
       "de": "Loamas Fields",
-      "en": "Loamas Fields"
+      "en": "Loamas Fields",
+      "fr": "Loamas Fields",
+      "es": "Loamas Fields",
+      "it": "Loamas Fields"
     },
     "type": "route"
   },
@@ -619,7 +850,10 @@
     "id": 78,
     "names": {
       "de": "Ignis Catacombs (B1F)",
-      "en": "Ignis Catacombs (B1F)"
+      "en": "Ignis Catacombs (B1F)",
+      "fr": "Ignis Catacombs (B1F)",
+      "es": "Ignis Catacombs (B1F)",
+      "it": "Ignis Catacombs (B1F)"
     },
     "type": "route"
   },
@@ -627,7 +861,10 @@
     "id": 79,
     "names": {
       "de": "Ignis Catacombs (B2F via B1F's north ladder)",
-      "en": "Ignis Catacombs (B2F via B1F's north ladder)"
+      "en": "Ignis Catacombs (B2F via B1F's north ladder)",
+      "fr": "Ignis Catacombs (B2F via B1F's north ladder)",
+      "es": "Ignis Catacombs (B2F via B1F's north ladder)",
+      "it": "Ignis Catacombs (B2F via B1F's north ladder)"
     },
     "type": "route"
   },
@@ -635,7 +872,10 @@
     "id": 80,
     "names": {
       "de": "Ignis Catacombs (B2F via B1F's south ladder)",
-      "en": "Ignis Catacombs (B2F via B1F's south ladder)"
+      "en": "Ignis Catacombs (B2F via B1F's south ladder)",
+      "fr": "Ignis Catacombs (B2F via B1F's south ladder)",
+      "es": "Ignis Catacombs (B2F via B1F's south ladder)",
+      "it": "Ignis Catacombs (B2F via B1F's south ladder)"
     },
     "type": "route"
   },
@@ -643,7 +883,10 @@
     "id": 81,
     "names": {
       "de": "Ignis Catacombs (B3F)",
-      "en": "Ignis Catacombs (B3F)"
+      "en": "Ignis Catacombs (B3F)",
+      "fr": "Ignis Catacombs (B3F)",
+      "es": "Ignis Catacombs (B3F)",
+      "it": "Ignis Catacombs (B3F)"
     },
     "type": "route"
   },
@@ -651,7 +894,10 @@
     "id": 82,
     "names": {
       "de": "Ignis Catacombs (B4F, B5F and B6F)",
-      "en": "Ignis Catacombs (B4F, B5F and B6F)"
+      "en": "Ignis Catacombs (B4F, B5F and B6F)",
+      "fr": "Ignis Catacombs (B4F, B5F and B6F)",
+      "es": "Ignis Catacombs (B4F, B5F and B6F)",
+      "it": "Ignis Catacombs (B4F, B5F and B6F)"
     },
     "type": "route"
   },
@@ -659,7 +905,10 @@
     "id": 83,
     "names": {
       "de": "Ignis Catacombs (B7F, exits to Ignis Valley)",
-      "en": "Ignis Catacombs (B7F, exits to Ignis Valley)"
+      "en": "Ignis Catacombs (B7F, exits to Ignis Valley)",
+      "fr": "Ignis Catacombs (B7F, exits to Ignis Valley)",
+      "es": "Ignis Catacombs (B7F, exits to Ignis Valley)",
+      "it": "Ignis Catacombs (B7F, exits to Ignis Valley)"
     },
     "type": "route"
   },
@@ -667,7 +916,10 @@
     "id": 84,
     "names": {
       "de": "Frostbite Cave (6F Ladder blocked by Strength boulders)",
-      "en": "Frostbite Cave (6F Ladder blocked by Strength boulders)"
+      "en": "Frostbite Cave (6F Ladder blocked by Strength boulders)",
+      "fr": "Frostbite Cave (6F Ladder blocked by Strength boulders)",
+      "es": "Frostbite Cave (6F Ladder blocked by Strength boulders)",
+      "it": "Frostbite Cave (6F Ladder blocked by Strength boulders)"
     },
     "type": "route"
   },
@@ -675,7 +927,10 @@
     "id": 85,
     "names": {
       "de": "Frostbite Cave (Regice Chamber)",
-      "en": "Frostbite Cave (Regice Chamber)"
+      "en": "Frostbite Cave (Regice Chamber)",
+      "fr": "Frostbite Cave (Regice Chamber)",
+      "es": "Frostbite Cave (Regice Chamber)",
+      "it": "Frostbite Cave (Regice Chamber)"
     },
     "type": "route"
   },
@@ -683,7 +938,10 @@
     "id": 86,
     "names": {
       "de": "Loamas Town",
-      "en": "Loamas Town"
+      "en": "Loamas Town",
+      "fr": "Loamas Town",
+      "es": "Loamas Town",
+      "it": "Loamas Town"
     },
     "type": "route"
   },
@@ -691,7 +949,10 @@
     "id": 87,
     "names": {
       "de": "Loamas Town (Hidden Grotto)",
-      "en": "Loamas Town (Hidden Grotto)"
+      "en": "Loamas Town (Hidden Grotto)",
+      "fr": "Loamas Town (Hidden Grotto)",
+      "es": "Loamas Town (Hidden Grotto)",
+      "it": "Loamas Town (Hidden Grotto)"
     },
     "type": "route"
   },
@@ -699,7 +960,10 @@
     "id": 88,
     "names": {
       "de": "Ikos Canyon",
-      "en": "Ikos Canyon"
+      "en": "Ikos Canyon",
+      "fr": "Ikos Canyon",
+      "es": "Ikos Canyon",
+      "it": "Ikos Canyon"
     },
     "type": "route"
   },
@@ -707,7 +971,10 @@
     "id": 89,
     "names": {
       "de": "Ikos Town",
-      "en": "Ikos Town"
+      "en": "Ikos Town",
+      "fr": "Ikos Town",
+      "es": "Ikos Town",
+      "it": "Ikos Town"
     },
     "type": "route"
   },
@@ -715,7 +982,10 @@
     "id": 90,
     "names": {
       "de": "Ikos Ruins",
-      "en": "Ikos Ruins"
+      "en": "Ikos Ruins",
+      "fr": "Ikos Ruins",
+      "es": "Ikos Ruins",
+      "it": "Ikos Ruins"
     },
     "type": "route"
   },
@@ -723,7 +993,10 @@
     "id": 91,
     "names": {
       "de": "Ignis Valley",
-      "en": "Ignis Valley"
+      "en": "Ignis Valley",
+      "fr": "Ignis Valley",
+      "es": "Ignis Valley",
+      "it": "Ignis Valley"
     },
     "type": "route"
   },
@@ -731,7 +1004,10 @@
     "id": 92,
     "names": {
       "de": "Victory Falls",
-      "en": "Victory Falls"
+      "en": "Victory Falls",
+      "fr": "Victory Falls",
+      "es": "Victory Falls",
+      "it": "Victory Falls"
     },
     "type": "route"
   },
@@ -739,7 +1015,10 @@
     "id": 93,
     "names": {
       "de": "Victory Road (1F)",
-      "en": "Victory Road (1F)"
+      "en": "Victory Road (1F)",
+      "fr": "Victory Road (1F)",
+      "es": "Victory Road (1F)",
+      "it": "Victory Road (1F)"
     },
     "type": "route"
   },
@@ -747,7 +1026,10 @@
     "id": 94,
     "names": {
       "de": "Victory Road (2F)",
-      "en": "Victory Road (2F)"
+      "en": "Victory Road (2F)",
+      "fr": "Victory Road (2F)",
+      "es": "Victory Road (2F)",
+      "it": "Victory Road (2F)"
     },
     "type": "route"
   },
@@ -755,7 +1037,10 @@
     "id": 95,
     "names": {
       "de": "Victory Road (2F Underwater)",
-      "en": "Victory Road (2F Underwater)"
+      "en": "Victory Road (2F Underwater)",
+      "fr": "Victory Road (2F Underwater)",
+      "es": "Victory Road (2F Underwater)",
+      "it": "Victory Road (2F Underwater)"
     },
     "type": "route"
   },
@@ -763,7 +1048,10 @@
     "id": 96,
     "names": {
       "de": "Victory Road (3F)",
-      "en": "Victory Road (3F)"
+      "en": "Victory Road (3F)",
+      "fr": "Victory Road (3F)",
+      "es": "Victory Road (3F)",
+      "it": "Victory Road (3F)"
     },
     "type": "route"
   },
@@ -771,7 +1059,10 @@
     "id": 97,
     "names": {
       "de": "Emerald Peak (1F Entered from Nestpine Climb, past the Waterfall)",
-      "en": "Emerald Peak (1F Entered from Nestpine Climb, past the Waterfall)"
+      "en": "Emerald Peak (1F Entered from Nestpine Climb, past the Waterfall)",
+      "fr": "Emerald Peak (1F Entered from Nestpine Climb, past the Waterfall)",
+      "es": "Emerald Peak (1F Entered from Nestpine Climb, past the Waterfall)",
+      "it": "Emerald Peak (1F Entered from Nestpine Climb, past the Waterfall)"
     },
     "type": "route"
   },
@@ -779,7 +1070,10 @@
     "id": 98,
     "names": {
       "de": "Emerald Peak (2F via Nestpine Climb)",
-      "en": "Emerald Peak (2F via Nestpine Climb)"
+      "en": "Emerald Peak (2F via Nestpine Climb)",
+      "fr": "Emerald Peak (2F via Nestpine Climb)",
+      "es": "Emerald Peak (2F via Nestpine Climb)",
+      "it": "Emerald Peak (2F via Nestpine Climb)"
     },
     "type": "route"
   },
@@ -787,7 +1081,10 @@
     "id": 99,
     "names": {
       "de": "Emerald Peak (3F via Nestpine Climb)",
-      "en": "Emerald Peak (3F via Nestpine Climb)"
+      "en": "Emerald Peak (3F via Nestpine Climb)",
+      "fr": "Emerald Peak (3F via Nestpine Climb)",
+      "es": "Emerald Peak (3F via Nestpine Climb)",
+      "it": "Emerald Peak (3F via Nestpine Climb)"
     },
     "type": "route"
   },
@@ -795,7 +1092,10 @@
     "id": 100,
     "names": {
       "de": "Emerald Peak (The Peak)",
-      "en": "Emerald Peak (The Peak)"
+      "en": "Emerald Peak (The Peak)",
+      "fr": "Emerald Peak (The Peak)",
+      "es": "Emerald Peak (The Peak)",
+      "it": "Emerald Peak (The Peak)"
     },
     "type": "static"
   }
