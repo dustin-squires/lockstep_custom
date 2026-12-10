@@ -5,6 +5,7 @@ import { isRouteDone, computeRouteProgress, computeLevelCapProgress, eliteFourIn
 const CLASSIC = [Player.PLAYER1];
 const TWO = [Player.PLAYER1, Player.PLAYER2];
 const THREE = [Player.PLAYER1, Player.PLAYER2, Player.PLAYER3];
+const FIVE = [Player.PLAYER1, Player.PLAYER2, Player.PLAYER3, Player.PLAYER4, Player.PLAYER5];
 type Entry = { routeId: number; player: Player };
 
 const routes = [
@@ -21,7 +22,7 @@ describe("isRouteDone", () => {
     expect(isRouteDone(routes[1], encounters, CLASSIC)).toBe(false);
   });
 
-  it("SoulLink: done only once both players have an entry", () => {
+  it("SoulLink: done only once every player has an entry", () => {
     const encounters: Entry[] = [{ routeId: 1, player: Player.PLAYER1 }];
     expect(isRouteDone(routes[0], encounters, TWO)).toBe(false);
     encounters.push({ routeId: 1, player: Player.PLAYER2 });
@@ -36,6 +37,13 @@ describe("isRouteDone", () => {
     expect(isRouteDone(routes[0], encounters, THREE)).toBe(false);
     encounters.push({ routeId: 1, player: Player.PLAYER3 });
     expect(isRouteDone(routes[0], encounters, THREE)).toBe(true);
+  });
+
+  it("SoulLink with five players: done only once all five have an entry", () => {
+    const encounters: Entry[] = FIVE.slice(0, 4).map((player) => ({ routeId: 1, player }));
+    expect(isRouteDone(routes[0], encounters, FIVE)).toBe(false);
+    encounters.push({ routeId: 1, player: Player.PLAYER5 });
+    expect(isRouteDone(routes[0], encounters, FIVE)).toBe(true);
   });
 });
 
