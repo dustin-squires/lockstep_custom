@@ -7,7 +7,7 @@ type RouteLike = { id: number; type: string; postgame?: boolean; hidden?: boolea
 type EncounterLike = { routeId: number; player: Player };
 
 // A route counts as "done" once every player slot has an entry (any status):
-// each of the run's players (src/lib/players.ts) - all 2-4 in SoulLink,
+// each of the run's players (src/lib/players.ts) - all 2-5 in SoulLink,
 // player 1 alone in Classic.
 export function isRouteDone(
   route: RouteLike,
