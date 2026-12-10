@@ -200,7 +200,7 @@ async function saveEncounterInRun(
   // (routes.json `type`), not a per-catch user choice.
   const isStatic = route.type !== "route";
 
-  // Only the run's own players (one in Classic, 2-4 in SoulLink) can catch.
+  // Only the run's own players (one in Classic, 2-5 in SoulLink) can catch.
   // quickCatch and addFreeTeamMember come through here too.
   if (!runPlayers(run.mode, run.playerCount).includes(player)) {
     return { success: false, error: { key: "playerNotInRun" } };
@@ -672,8 +672,8 @@ export async function markAlive(runKey: string, soulLinkId: number): Promise<Act
 
 // Keeps team slots in step with fusion groups (src/lib/fusionGroups.ts): a
 // group on the team holds exactly as many slots as it needs - one per battle
-// unit of whichever player has more. So once both players have fused the same
-// two routes their group gives a slot back, and while only one of them has,
+// unit count of the player who has the most. Once every player has fused the
+// same two routes the group gives a slot back; while any player has not,
 // the other player's two separate Pokémon keep two. Extra slots are released
 // from the highest position; missing ones are taken from free slots while
 // there are any (a full team just leaves the group short).

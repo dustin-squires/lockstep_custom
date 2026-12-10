@@ -10,13 +10,14 @@ datasource db {
   provider = "sqlite"
 }
 
-// A SoulLink run has 2-4 players (Run.playerCount), a Classic run only ever
+// A SoulLink run has 2-5 players (Run.playerCount), a Classic run only ever
 // PLAYER1. src/lib/players.ts turns a run into its list of players.
 enum Player {
   PLAYER1
   PLAYER2
   PLAYER3
   PLAYER4
+  PLAYER5
 }
 
 enum EncounterStatus {
@@ -30,7 +31,7 @@ enum LinkStatus {
   DEAD
 }
 
-// SOULLINK = 2-4 players catching in parallel (Run.playerCount). CLASSIC =
+// SOULLINK = 2-5 players catching in parallel (Run.playerCount). CLASSIC =
 // solo play - only ever one Encounter (Player.PLAYER1) per route. Fixed at
 // Run creation, never changed afterwards.
 enum RunMode {
@@ -53,7 +54,7 @@ model Run {
   version          Int                @default(0)
   name             String
   mode             RunMode            @default(SOULLINK)
-  // How many players a SOULLINK run has (2-4), fixed at creation like `mode`.
+  // How many players a SOULLINK run has (2-5), fixed at creation like `mode`.
   // Ignored for CLASSIC, which is always one player. Every existing run was a
   // two-player run, hence the default.
   playerCount      Int                @default(2)
@@ -105,8 +106,8 @@ model Run {
 }
 
 // One SoulLink per (run, route), created once at least one player has a
-// CAUGHT encounter there. Holds 1 encounter (single catch, e.g. static) or 2
-// (both players caught) — "Tot" cascades LinkStatus to all its encounters.
+// CAUGHT encounter there. Holds up to one encounter per run player (1 for a
+// solo/static catch, up to 5 for a full SoulLink route) — status cascades to all.
 model SoulLink {
   id         Int         @id @default(autoincrement())
   runId      Int

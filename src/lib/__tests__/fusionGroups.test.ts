@@ -142,6 +142,36 @@ describe("teamSlotsNeeded", () => {
     expect(teamSlotsNeeded([enc(1, 10, "P1"), enc(2, 10, "P2")])).toBe(1);
   });
 
+  it("needs one slot for an ordinary five-player link", () => {
+    expect(teamSlotsNeeded([
+      enc(1, 10, "P1"),
+      enc(2, 10, "P2"),
+      enc(3, 10, "P3"),
+      enc(4, 10, "P4"),
+      enc(5, 10, "P5"),
+    ])).toBe(1);
+  });
+
+  it("keeps two slots until all five players have fused the same routes", () => {
+    const partlyFused = [
+      enc(1, 10, "P1"), enc(6, 20, "P1", 1),
+      enc(2, 10, "P2"), enc(7, 20, "P2"),
+      enc(3, 10, "P3"), enc(8, 20, "P3"),
+      enc(4, 10, "P4"), enc(9, 20, "P4"),
+      enc(5, 10, "P5"), enc(10, 20, "P5"),
+    ];
+    expect(teamSlotsNeeded(partlyFused)).toBe(2);
+
+    const fullyFused = [
+      enc(1, 10, "P1"), enc(6, 20, "P1", 1),
+      enc(2, 10, "P2"), enc(7, 20, "P2", 2),
+      enc(3, 10, "P3"), enc(8, 20, "P3", 3),
+      enc(4, 10, "P4"), enc(9, 20, "P4", 4),
+      enc(5, 10, "P5"), enc(10, 20, "P5", 5),
+    ];
+    expect(teamSlotsNeeded(fullyFused)).toBe(1);
+  });
+
   it("needs one slot once both players fused the same two routes", () => {
     const group = [enc(246, 132, "P1"), enc(249, 132, "P2", 248), enc(247, 133, "P1", 246), enc(248, 133, "P2")];
     expect(teamSlotsNeeded(group)).toBe(1);

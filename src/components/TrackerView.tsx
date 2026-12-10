@@ -42,6 +42,7 @@ const EDITOR_GRID: Record<number, string> = {
   2: "sm:grid-cols-2",
   3: "sm:grid-cols-2 sm:[&>*:last-child]:col-span-2 lg:grid-cols-3 lg:[&>*:last-child]:col-span-1",
   4: "sm:grid-cols-2 lg:grid-cols-4",
+  5: "sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5",
 };
 
 const NO_KEYS: ReadonlySet<string> = new Set();
@@ -61,7 +62,7 @@ export function TrackerView({
   beatenTrainers = [],
 }: {
   runKey: string;
-  // The run's players in order - one in Classic, 2-4 in SoulLink.
+  // The run's players in order - one in Classic, 2-5 in SoulLink.
   players: Player[];
   // Hidden route -> the route it belongs to (split-off fusion bodies), for
   // the Species Clause - see boundRouteMap in src/lib/speciesClause.ts.

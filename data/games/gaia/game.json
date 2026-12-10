@@ -1,0 +1,14 @@
+{
+  "id": "gaia",
+  "sort": 100,
+  "kind": "romhack",
+  "generation": 3,
+  "dataGeneration": 6,
+  "dexLimit": 721,
+  "spriteSet": "modern",
+  "versionGroup": "omega-ruby-alpha-sapphire",
+  "names": {
+    "de": "Pokémon Gaia",
+    "en": "Pokémon Gaia"
+  }
+}

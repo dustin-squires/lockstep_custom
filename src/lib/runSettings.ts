@@ -144,7 +144,7 @@ export const DEFAULT_RUN_SETTINGS: RunSettings = {
   includeKanto: true,
   capsGymsOnly: true,
   capTeamOffset: CAP_TEAM_OFFSET_DEFAULT,
-  playerNames: { PLAYER1: "", PLAYER2: "", PLAYER3: "", PLAYER4: "" },
+  playerNames: { PLAYER1: "", PLAYER2: "", PLAYER3: "", PLAYER4: "", PLAYER5: "" },
   randomized: null,
   oakEdition: null,
 };
@@ -249,6 +249,7 @@ export function parsePlayerNames(raw: unknown): PlayerNames {
     PLAYER2: name("PLAYER2"),
     PLAYER3: name("PLAYER3"),
     PLAYER4: name("PLAYER4"),
+    PLAYER5: name("PLAYER5"),
   };
 }
 

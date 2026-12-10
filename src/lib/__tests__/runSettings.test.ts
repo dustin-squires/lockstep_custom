@@ -37,14 +37,14 @@ describe("parseRunSettings", () => {
     expect(s.playerNames.PLAYER2).toHaveLength(20);
   });
 
-  it("reads names for players 3 and 4 and leaves missing ones empty", () => {
-    const s = parseRunSettings('{"playerNames":{"PLAYER1":"Ash","PLAYER3":"Misty"}}');
-    expect(s.playerNames).toEqual({ PLAYER1: "Ash", PLAYER2: "", PLAYER3: "Misty", PLAYER4: "" });
+  it("reads names for players 3 through 5 and leaves missing ones empty", () => {
+    const s = parseRunSettings('{"playerNames":{"PLAYER1":"Ash","PLAYER3":"Misty","PLAYER5":"Brock"}}');
+    expect(s.playerNames).toEqual({ PLAYER1: "Ash", PLAYER2: "", PLAYER3: "Misty", PLAYER4: "", PLAYER5: "Brock" });
   });
 
   it("falls back to empty player names when malformed", () => {
     const s = parseRunSettings('{"playerNames":{"PLAYER1": 42}}');
-    expect(s.playerNames).toEqual({ PLAYER1: "", PLAYER2: "", PLAYER3: "", PLAYER4: "" });
+    expect(s.playerNames).toEqual({ PLAYER1: "", PLAYER2: "", PLAYER3: "", PLAYER4: "", PLAYER5: "" });
   });
 
   it("defaults customSpritesOnly to off and parses it like any other toggle", () => {
@@ -123,7 +123,7 @@ describe("serializePresetSettings", () => {
     );
     const back = parseRunSettings(serializePresetSettings(settings));
     expect(back.shinyClause).toBe(false);
-    expect(back.playerNames).toEqual({ PLAYER1: "", PLAYER2: "", PLAYER3: "", PLAYER4: "" });
+    expect(back.playerNames).toEqual({ PLAYER1: "", PLAYER2: "", PLAYER3: "", PLAYER4: "", PLAYER5: "" });
   });
 });
 

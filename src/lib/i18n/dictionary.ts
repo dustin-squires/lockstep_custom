@@ -534,6 +534,7 @@ const de = {
     PLAYER2: "Spieler 2",
     PLAYER3: "Spieler 3",
     PLAYER4: "Spieler 4",
+    PLAYER5: "Spieler 5",
   },
   status: {
     CAUGHT: "Gefangen",
@@ -1980,6 +1981,7 @@ const en: Dictionary = {
     PLAYER2: "Player 2",
     PLAYER3: "Player 3",
     PLAYER4: "Player 4",
+    PLAYER5: "Player 5",
   },
   status: {
     CAUGHT: "Caught",
@@ -3416,6 +3418,7 @@ const fr: Dictionary = {
     PLAYER2: "Joueur 2",
     PLAYER3: "Joueur 3",
     PLAYER4: "Joueur 4",
+    PLAYER5: "Joueur 5",
   },
   status: {
     CAUGHT: "Capturé",
@@ -4857,6 +4860,7 @@ const es: Dictionary = {
     PLAYER2: "Jugador 2",
     PLAYER3: "Jugador 3",
     PLAYER4: "Jugador 4",
+    PLAYER5: "Jugador 5",
   },
   status: {
     CAUGHT: "Capturado",
@@ -6298,6 +6302,7 @@ const it: Dictionary = {
     PLAYER2: "Giocatore 2",
     PLAYER3: "Giocatore 3",
     PLAYER4: "Giocatore 4",
+    PLAYER5: "Giocatore 5",
   },
   status: {
     CAUGHT: "Catturato",

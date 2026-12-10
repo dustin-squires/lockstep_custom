@@ -1,0 +1,310 @@
+[
+  {
+    "id": 1,
+    "names": {
+      "de": "Fernando",
+      "en": "Fernando",
+      "fr": "Fernando",
+      "es": "Fernando",
+      "it": "Fernando"
+    },
+    "location": {
+      "de": "Seros Village",
+      "en": "Seros Village",
+      "fr": "Seros Village",
+      "es": "Seros Village",
+      "it": "Seros Village"
+    },
+    "badge": {
+      "de": "Mystic Badge",
+      "en": "Mystic Badge",
+      "fr": "Mystic Badge",
+      "es": "Mystic Badge",
+      "it": "Mystic Badge"
+    },
+    "max_level": 13,
+    "kind": "gym"
+  },
+  {
+    "id": 2,
+    "names": {
+      "de": "Aria",
+      "en": "Aria",
+      "fr": "Aria",
+      "es": "Aria",
+      "it": "Aria"
+    },
+    "location": {
+      "de": "Nestpine Town",
+      "en": "Nestpine Town",
+      "fr": "Nestpine Town",
+      "es": "Nestpine Town",
+      "it": "Nestpine Town"
+    },
+    "badge": {
+      "de": "Plume Badge",
+      "en": "Plume Badge",
+      "fr": "Plume Badge",
+      "es": "Plume Badge",
+      "it": "Plume Badge"
+    },
+    "max_level": 23,
+    "kind": "gym"
+  },
+  {
+    "id": 3,
+    "names": {
+      "de": "Nina",
+      "en": "Nina",
+      "fr": "Nina",
+      "es": "Nina",
+      "it": "Nina"
+    },
+    "location": {
+      "de": "Windmist City",
+      "en": "Windmist City",
+      "fr": "Windmist City",
+      "es": "Windmist City",
+      "it": "Windmist City"
+    },
+    "badge": {
+      "de": "Ember Badge",
+      "en": "Ember Badge",
+      "fr": "Ember Badge",
+      "es": "Ember Badge",
+      "it": "Ember Badge"
+    },
+    "max_level": 28,
+    "kind": "gym"
+  },
+  {
+    "id": 4,
+    "names": {
+      "de": "Vernon",
+      "en": "Vernon",
+      "fr": "Vernon",
+      "es": "Vernon",
+      "it": "Vernon"
+    },
+    "location": {
+      "de": "Valoon Town",
+      "en": "Valoon Town",
+      "fr": "Valoon Town",
+      "es": "Valoon Town",
+      "it": "Valoon Town"
+    },
+    "badge": {
+      "de": "Honeycomb Badge",
+      "en": "Honeycomb Badge",
+      "fr": "Honeycomb Badge",
+      "es": "Honeycomb Badge",
+      "it": "Honeycomb Badge"
+    },
+    "max_level": 36,
+    "kind": "gym"
+  },
+  {
+    "id": 5,
+    "names": {
+      "de": "Sid",
+      "en": "Sid",
+      "fr": "Sid",
+      "es": "Sid",
+      "it": "Sid"
+    },
+    "location": {
+      "de": "Telmurk City",
+      "en": "Telmurk City",
+      "fr": "Telmurk City",
+      "es": "Telmurk City",
+      "it": "Telmurk City"
+    },
+    "badge": {
+      "de": "Pollution Badge",
+      "en": "Pollution Badge",
+      "fr": "Pollution Badge",
+      "es": "Pollution Badge",
+      "it": "Pollution Badge"
+    },
+    "max_level": 42,
+    "kind": "gym"
+  },
+  {
+    "id": 6,
+    "names": {
+      "de": "Will",
+      "en": "Will",
+      "fr": "Will",
+      "es": "Will",
+      "it": "Will"
+    },
+    "location": {
+      "de": "Precimos Island",
+      "en": "Precimos Island",
+      "fr": "Precimos Island",
+      "es": "Precimos Island",
+      "it": "Precimos Island"
+    },
+    "badge": {
+      "de": "Focus Badge",
+      "en": "Focus Badge",
+      "fr": "Focus Badge",
+      "es": "Focus Badge",
+      "it": "Focus Badge"
+    },
+    "max_level": 44,
+    "kind": "gym"
+  },
+  {
+    "id": 7,
+    "names": {
+      "de": "Marina",
+      "en": "Marina",
+      "fr": "Marina",
+      "es": "Marina",
+      "it": "Marina"
+    },
+    "location": {
+      "de": "Atsail City",
+      "en": "Atsail City",
+      "fr": "Atsail City",
+      "es": "Atsail City",
+      "it": "Atsail City"
+    },
+    "badge": {
+      "de": "Scale Badge",
+      "en": "Scale Badge",
+      "fr": "Scale Badge",
+      "es": "Scale Badge",
+      "it": "Scale Badge"
+    },
+    "max_level": 48,
+    "kind": "gym"
+  },
+  {
+    "id": 8,
+    "names": {
+      "de": "Richter",
+      "en": "Richter",
+      "fr": "Richter",
+      "es": "Richter",
+      "it": "Richter"
+    },
+    "location": {
+      "de": "Loamas Town",
+      "en": "Loamas Town",
+      "fr": "Loamas Town",
+      "es": "Loamas Town",
+      "it": "Loamas Town"
+    },
+    "badge": {
+      "de": "Tectonic Badge",
+      "en": "Tectonic Badge",
+      "fr": "Tectonic Badge",
+      "es": "Tectonic Badge",
+      "it": "Tectonic Badge"
+    },
+    "max_level": 52,
+    "kind": "gym"
+  },
+  {
+    "id": 9,
+    "names": {
+      "de": "Elite Four Kara",
+      "en": "Elite Four Kara",
+      "fr": "Elite Four Kara",
+      "es": "Elite Four Kara",
+      "it": "Elite Four Kara"
+    },
+    "location": {
+      "de": "Elite Four",
+      "en": "Elite Four",
+      "fr": "Elite Four",
+      "es": "Elite Four",
+      "it": "Elite Four"
+    },
+    "badge": null,
+    "max_level": 58,
+    "kind": "league"
+  },
+  {
+    "id": 10,
+    "names": {
+      "de": "Elite Four Knight",
+      "en": "Elite Four Knight",
+      "fr": "Elite Four Knight",
+      "es": "Elite Four Knight",
+      "it": "Elite Four Knight"
+    },
+    "location": {
+      "de": "Elite Four",
+      "en": "Elite Four",
+      "fr": "Elite Four",
+      "es": "Elite Four",
+      "it": "Elite Four"
+    },
+    "badge": null,
+    "max_level": 58,
+    "kind": "league"
+  },
+  {
+    "id": 11,
+    "names": {
+      "de": "Elite Four Leif",
+      "en": "Elite Four Leif",
+      "fr": "Elite Four Leif",
+      "es": "Elite Four Leif",
+      "it": "Elite Four Leif"
+    },
+    "location": {
+      "de": "Elite Four",
+      "en": "Elite Four",
+      "fr": "Elite Four",
+      "es": "Elite Four",
+      "it": "Elite Four"
+    },
+    "badge": null,
+    "max_level": 58,
+    "kind": "league"
+  },
+  {
+    "id": 12,
+    "names": {
+      "de": "Elite Four Nicola",
+      "en": "Elite Four Nicola",
+      "fr": "Elite Four Nicola",
+      "es": "Elite Four Nicola",
+      "it": "Elite Four Nicola"
+    },
+    "location": {
+      "de": "Elite Four",
+      "en": "Elite Four",
+      "fr": "Elite Four",
+      "es": "Elite Four",
+      "it": "Elite Four"
+    },
+    "badge": null,
+    "max_level": 58,
+    "kind": "league"
+  },
+  {
+    "id": 13,
+    "names": {
+      "de": "Champion Herschel",
+      "en": "Champion Herschel",
+      "fr": "Champion Herschel",
+      "es": "Champion Herschel",
+      "it": "Champion Herschel"
+    },
+    "location": {
+      "de": "Elite Four",
+      "en": "Elite Four",
+      "fr": "Elite Four",
+      "es": "Elite Four",
+      "it": "Elite Four"
+    },
+    "badge": null,
+    "max_level": 60,
+    "kind": "league"
+  }
+]
