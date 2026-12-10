@@ -88,7 +88,14 @@ const GEN3_INTERNAL: Record<string, number> = gen3Species.internalToNational;
 
 export function gen3National(internal: number): number | null {
   if (internal >= 1 && internal <= 251) return internal;
-  return GEN3_INTERNAL[String(internal)] ?? null;
+  const vanilla = GEN3_INTERNAL[String(internal)];
+  if (vanilla !== undefined) return vanilla;
+  // Gaia v3.2 extends FireRed's Gen 3 internal species table after the
+  // original 411 entries. Its added National Dex species (387-721) occupy
+  // the subsequent internal IDs (412-746); 252-276 remain unused as in FRLG.
+  // Keep the base-game table first so vanilla Hoenn IDs retain their mapping.
+  if (internal >= 412 && internal <= 746) return internal - 25;
+  return null;
 }
 
 // The 48 data bytes in G, A, E, M order, decrypted
