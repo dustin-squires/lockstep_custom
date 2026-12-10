@@ -123,7 +123,7 @@ describe("serializePresetSettings", () => {
     );
     const back = parseRunSettings(serializePresetSettings(settings));
     expect(back.shinyClause).toBe(false);
-    expect(back.playerNames).toEqual({ PLAYER1: "", PLAYER2: "", PLAYER3: "", PLAYER4: "" });
+    expect(back.playerNames).toEqual({ PLAYER1: "", PLAYER2: "", PLAYER3: "", PLAYER4: "", PLAYER5: "" });
   });
 });
 
