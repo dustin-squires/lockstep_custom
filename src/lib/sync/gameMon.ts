@@ -86,16 +86,16 @@ const GEN3_ORDER = [
 ];
 const GEN3_INTERNAL: Record<string, number> = gen3Species.internalToNational;
 
-export function gen3National(internal: number): number | null {
+export function gen3National(internal: number, speciesMap?: Uint16Array): number | null {
+  // Gaia has its own non-sequential species IDs. When its ROM-derived
+  // species-to-National table is available, it takes precedence over vanilla.
+  if (speciesMap) {
+    const national = speciesMap[internal];
+    return national > 0 ? national : null;
+  }
   if (internal >= 1 && internal <= 251) return internal;
   const vanilla = GEN3_INTERNAL[String(internal)];
-  if (vanilla !== undefined) return vanilla;
-  // Gaia v3.2 extends FireRed's Gen 3 internal species table after the
-  // original 411 entries. Its added National Dex species (387-721) occupy
-  // the subsequent internal IDs (412-746); 252-276 remain unused as in FRLG.
-  // Keep the base-game table first so vanilla Hoenn IDs retain their mapping.
-  if (internal >= 412 && internal <= 746) return internal - 25;
-  return null;
+  return vanilla ?? null;
 }
 
 // The 48 data bytes in G, A, E, M order, decrypted
@@ -116,7 +116,7 @@ export function gen3Blocks(mon: Uint8Array): Uint8Array {
 
 // null for an empty slot, a failed checksum (a read in the middle of the game
 // writing) or an unknown species
-export function decodeGen3Mon(mon: Uint8Array): GameMon | null {
+export function decodeGen3Mon(mon: Uint8Array, speciesMap?: Uint16Array): GameMon | null {
   if (mon.length < GEN3_BOX_SIZE) return null;
   const view = new DataView(mon.buffer, mon.byteOffset, mon.byteLength);
   const pid = view.getUint32(0, true);
@@ -127,7 +127,7 @@ export function decodeGen3Mon(mon: Uint8Array): GameMon | null {
   let sum = 0;
   for (let i = 0; i < 48; i += 2) sum = (sum + b.getUint16(i, true)) & 0xffff;
   if (sum !== view.getUint16(0x1c, true)) return null;
-  const species = gen3National(b.getUint16(0, true));
+  const species = gen3National(b.getUint16(0, true), speciesMap);
   if (species === null) return null;
   const ivWord = b.getUint32(36 + 4, true);
   const party = mon.length >= GEN3_PARTY_SIZE;
@@ -195,7 +195,7 @@ export function decodeGen5Mon(mon: Uint8Array): GameMon | null {
   return decodeNdsMon(mon, 5);
 }
 
-export function decodeMon(generation: Generation, mon: Uint8Array): GameMon | null {
+export function decodeMon(generation: Generation, mon: Uint8Array, speciesMap?: Uint16Array): GameMon | null {
   return generation === 3 ? decodeGen3Mon(mon) : decodeNdsMon(mon, generation);
 }
 
