@@ -114,6 +114,27 @@ export function gen3Blocks(mon: Uint8Array): Uint8Array {
   return out;
 }
 
+// Safe diagnostics for failed Gen 3 decoding; deliberately excludes names and IDs.
+export function gen3DecodeDiagnostics(mon: Uint8Array, speciesMap?: Uint16Array) {
+  if (mon.length < GEN3_BOX_SIZE) return { length: mon.length };
+  const view = new DataView(mon.buffer, mon.byteOffset, mon.byteLength);
+  const blocks = gen3Blocks(mon);
+  const b = new DataView(blocks.buffer);
+  let sum = 0;
+  for (let i = 0; i < 48; i += 2) sum = (sum + b.getUint16(i, true)) & 0xffff;
+  const internal = b.getUint16(0, true);
+  return {
+    storedChecksum: view.getUint16(0x1c, true),
+    calculatedChecksum: sum,
+    checksumMatches: sum === view.getUint16(0x1c, true),
+    decryptedInternalSpecies: internal,
+    mappedNationalSpecies: speciesMap ? (speciesMap[internal] || null) : gen3National(internal),
+    plaintextInternalSpecies: view.getUint16(0x20, true),
+    partyLevel: mon.length >= GEN3_PARTY_SIZE ? view.getUint8(0x54) : null,
+    flags: view.getUint8(0x13),
+  };
+}
+
 // null for an empty slot, a failed checksum (a read in the middle of the game
 // writing) or an unknown species
 export function decodeGen3Mon(mon: Uint8Array, speciesMap?: Uint16Array): GameMon | null {
