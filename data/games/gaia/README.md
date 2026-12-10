@@ -4,7 +4,7 @@ This pack targets the English Pokémon Gaia Beta v3.2 release.
 
 ## Included
 
-- 100 Orbtus encounter areas, in the order used by the Gaia area guide.
+- 50 consolidated Orbtus encounter areas. Cave floors, hidden grottos, underwater sections, and secret temples are grouped under their main area to follow the group's SoulLink encounter rules.
 - Eight Gym level caps, the four Elite Four fights, and Champion Herschel.
 - Generation 3 engine settings with Generation 6 data and Omega Ruby / Alpha Sapphire move data.
 

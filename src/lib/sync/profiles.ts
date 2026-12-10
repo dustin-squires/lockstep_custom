@@ -58,6 +58,9 @@ const PROFILES: Record<string, Profile> = {
   BPE: { engine: "e", generation: 3, regions: [EWRAM], playerPartyFirst: true, badgeFlags: { flagsFromParty: 0x1270 - SAVE_PARTY_RSE, firstFlag: 0x867, count: 8, trainerFlags: 0x500, saveBlock2ToSaveBlock1: 0xfac, flagsInSaveBlock1: 0x1270, hasPokemonFlag: 0x860 } },
   BPR: { engine: "frlg", generation: 3, regions: [EWRAM], playerPartyFirst: false, badgeFlags: { flagsFromParty: 0x0ee0 - SAVE_PARTY_FRLG, firstFlag: 0x820, count: 8, trainerFlags: 0x500, saveBlock2ToSaveBlock1: 0xfa4, flagsInSaveBlock1: 0x0ee0, hasPokemonFlag: 0x828 } },
   BPG: { engine: "frlg", generation: 3, regions: [EWRAM], playerPartyFirst: false, badgeFlags: { flagsFromParty: 0x0ee0 - SAVE_PARTY_FRLG, firstFlag: 0x820, count: 8, trainerFlags: 0x500, saveBlock2ToSaveBlock1: 0xfa4, flagsInSaveBlock1: 0x0ee0, hasPokemonFlag: 0x828 } },
+  // Pokémon Gaia v3.2 replaces the FireRed header code with GAIA; its Gen 3
+  // memory layout is based on FireRed, so use the verified FRLG profile.
+  GAI: { engine: "frlg", generation: 3, regions: [EWRAM], playerPartyFirst: false, badgeFlags: { flagsFromParty: 0x0ee0 - SAVE_PARTY_FRLG, firstFlag: 0x820, count: 8, trainerFlags: 0x500, saveBlock2ToSaveBlock1: 0xfa4, flagsInSaveBlock1: 0x0ee0, hasPokemonFlag: 0x828 } },
   ADA: { engine: "dp", generation: 4, regions: [DS_MAIN], playerPartyFirst: true },
   APA: { engine: "dp", generation: 4, regions: [DS_MAIN], playerPartyFirst: true },
   CPU: { engine: "pt", generation: 4, regions: [DS_MAIN], playerPartyFirst: true },
@@ -71,7 +74,7 @@ const PROFILES: Record<string, Profile> = {
   IRD: { engine: "b2w2", generation: 5, regions: [DS_MAIN], playerPartyFirst: true, gen5BadgesFromRecord: 0x21100 - 0x19400 + 4 },
 };
 
-export const LANGUAGES: Record<string, string> = { E: "en", D: "de", F: "fr", I: "it", S: "es", J: "ja", K: "ko", P: "en" };
+export const LANGUAGES: Record<string, string> = { E: "en", D: "de", F: "fr", I: "it", S: "es", J: "ja", K: "ko", P: "en", A: "en" };
 
 // "BPRD" -> FireRed, German. null for a game the auto-tracking does not know.
 export function profileFor(gameCode: string): (Profile & { language: string | null }) | null {
@@ -89,7 +92,7 @@ export const GAME_CODE_ADDRESS = { 3: 0x080000ac, 4: 0x027ffe0c, 5: 0x027ffe0c }
 export const PACKS_BY_ENGINE: Record<Engine, string[]> = {
   rs: ["ruby", "sapphire"],
   e: ["emerald"],
-  frlg: ["firered"],
+  frlg: ["firered", "gaia"],
   dp: ["diamond-pearl"],
   pt: ["platinum", "renegade-platinum"],
   hgss: ["heartgold", "soulsilver", "sacred-gold", "storm-silver"],
