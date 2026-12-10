@@ -47,7 +47,7 @@ import {
 } from "@/lib/sync/battle";
 import { setOpponent } from "@/lib/sync/server/opponents";
 import { publishChange } from "@/lib/liveBus";
-import { BOX_SIZE, decodeGen3Mon, decodeMon, decodeGen4Mon, GEN3_PARTY_SIZE, GEN4_PARTY_SIZE, PARTY_SIZE, type GameMon } from "@/lib/sync/gameMon";
+import { BOX_SIZE, decodeGen3Mon, gen3DecodeDiagnostics, decodeMon, decodeGen4Mon, GEN3_PARTY_SIZE, GEN4_PARTY_SIZE, PARTY_SIZE, type GameMon } from "@/lib/sync/gameMon";
 import { reconcile, staticPlacesOf, teamTarget, type KnownEncounter, type Step } from "@/lib/sync/reconcile";
 import { isStarterRoute } from "@/lib/battleKnowledge";
 
@@ -398,7 +398,7 @@ async function locateIn(l: Live, pause: () => Promise<void>, restart: () => void
       const at = offset + slot * GEN3_PARTY_SIZE;
       const mon = decodeGen3Mon(region.mem.subarray(at, at + GEN3_PARTY_SIZE), l.speciesMap ?? undefined);
       if (!mon) {
-        console.warn(`auto-tracking: Gaia party probe: slot ${slot + 1}/${count} failed checksum/species decode (species map ${l.speciesMap ? "loaded" : "unavailable"})`);
+        console.warn(`auto-tracking: Gaia party probe: slot ${slot + 1}/${count} decode failed`, gen3DecodeDiagnostics(region.mem.subarray(at, at + GEN3_PARTY_SIZE), l.speciesMap ?? undefined));
         return false;
       }
       mons.push(mon);
