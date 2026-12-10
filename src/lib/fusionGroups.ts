@@ -125,9 +125,9 @@ export function isFoldedDonor(e: GroupableEncounter, groupEncounterIds: Set<numb
 }
 
 // How many team slots a group needs: the most battle units any one player has
-// in it. Player 1 with one fusion and player 2 with the same two catches still
-// unfused need two slots (player 2 carries two Pokémon); once player 2 fuses
-// as well, one slot is enough. Never less than 1.
+// in it. If one player has a fusion and another still carries the same two
+// catches separately, the group needs two slots; once every player has fused
+// those routes, one slot is enough. Never less than 1.
 export function teamSlotsNeeded(groupEncounters: GroupableEncounter[]): number {
   const ids = new Set(groupEncounters.map((e) => e.id));
   const units = new Map<string, number>();
