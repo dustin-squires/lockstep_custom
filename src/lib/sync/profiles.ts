@@ -74,7 +74,7 @@ const PROFILES: Record<string, Profile> = {
   IRD: { engine: "b2w2", generation: 5, regions: [DS_MAIN], playerPartyFirst: true, gen5BadgesFromRecord: 0x21100 - 0x19400 + 4 },
 };
 
-export const LANGUAGES: Record<string, string> = { E: "en", D: "de", F: "fr", I: "it", S: "es", J: "ja", K: "ko", P: "en" };
+export const LANGUAGES: Record<string, string> = { E: "en", D: "de", F: "fr", I: "it", S: "es", J: "ja", K: "ko", P: "en", A: "en" };
 
 // "BPRD" -> FireRed, German. null for a game the auto-tracking does not know.
 export function profileFor(gameCode: string): (Profile & { language: string | null }) | null {
