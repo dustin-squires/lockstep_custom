@@ -24,7 +24,7 @@ export const BACKUP_FORMAT = "nuzlocke-tracker-backup";
 // this constant (an older build reading a newer backup would silently drop
 // fields it doesn't know about, fusions included). 4 added `boundToRouteId` on
 // SoulLink (a split-off wild fusion body's link bound to its route's link),
-// `playerCount` on the run and PLAYER3-PLAYER5 encounters - an older build
+// `playerCount` on the run and PLAYER3/PLAYER4 encounters - an older build
 // would read a multi-player run as two players plus stray Player-1 rows.
 // 5 added `gamePacks`: the custom game packs (imported in the app, ids
 // "custom-...") the file's runs play, so importing the backup on another
