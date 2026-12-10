@@ -62,7 +62,7 @@ export function TrackerView({
   beatenTrainers = [],
 }: {
   runKey: string;
-  // The run's players in order - one in Classic, 2-4 in SoulLink.
+  // The run's players in order - one in Classic, 2-5 in SoulLink.
   players: Player[];
   // Hidden route -> the route it belongs to (split-off fusion bodies), for
   // the Species Clause - see boundRouteMap in src/lib/speciesClause.ts.
