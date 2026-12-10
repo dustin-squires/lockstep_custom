@@ -95,28 +95,30 @@ describe("parseBackup v4 fields", () => {
     const counts = parseBackup(
       envelope([
         { name: "Four", playerCount: 4, soulLinks: [], encounters: [] },
+        { name: "Five", playerCount: 5, soulLinks: [], encounters: [] },
         { name: "Old", soulLinks: [], encounters: [] },
         { name: "Broken", playerCount: 9, soulLinks: [], encounters: [] },
       ]),
     )!.runs.map((r) => r.playerCount);
-    expect(counts).toEqual([4, 2, 2]);
+    expect(counts).toEqual([4, 5, 2, 2]);
   });
 
-  it("keeps encounters of players 3 and 4", () => {
+  it("keeps encounters of players 3, 4 and 5", () => {
     const parsed = parseBackup(
       envelope([
         {
-          name: "Four",
-          playerCount: 4,
+          name: "Five",
+          playerCount: 5,
           soulLinks: [],
           encounters: [
             { routeId: 3, player: "PLAYER3", pokemonId: 1, status: "CAUGHT" },
             { routeId: 3, player: "PLAYER4", pokemonId: 4, status: "CAUGHT" },
+            { routeId: 3, player: "PLAYER5", pokemonId: 5, status: "CAUGHT" },
           ],
         },
       ]),
     )!;
-    expect(parsed.runs[0].encounters.map((e) => e.player)).toEqual(["PLAYER3", "PLAYER4"]);
+    expect(parsed.runs[0].encounters.map((e) => e.player)).toEqual(["PLAYER3", "PLAYER4", "PLAYER5"]);
   });
 
   const run = (soulLinks: unknown[]) => ({
