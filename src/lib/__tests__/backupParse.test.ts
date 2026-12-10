@@ -183,8 +183,8 @@ describe("rulePresets (v6)", () => {
     expect(withPresets([])?.rulePresets).toBeUndefined();
   });
 
-  it("is version 11", () => {
-    expect(BACKUP_VERSION).toBe(11);
+  it("is version 12", () => {
+    expect(BACKUP_VERSION).toBe(12);
   });
 });
 
