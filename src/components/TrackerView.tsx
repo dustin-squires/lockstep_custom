@@ -42,6 +42,7 @@ const EDITOR_GRID: Record<number, string> = {
   2: "sm:grid-cols-2",
   3: "sm:grid-cols-2 sm:[&>*:last-child]:col-span-2 lg:grid-cols-3 lg:[&>*:last-child]:col-span-1",
   4: "sm:grid-cols-2 lg:grid-cols-4",
+  5: "sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5",
 };
 
 const NO_KEYS: ReadonlySet<string> = new Set();
